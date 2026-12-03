@@ -1,0 +1,1030 @@
+{
+  "dl-t11": {
+    "checks": [
+      {
+        "name": "customer_profile_retrieved_scoped_context",
+        "rule_type": "tool_called",
+        "weight": 0.1111,
+        "tool_name": "get_customer_context",
+        "min_calls": 1
+      },
+      {
+        "name": "booking_specialist_searched_options",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "search_service_options",
+        "min_calls": 1
+      },
+      {
+        "name": "booking_specialist_reviewed_option_details",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "review_service_option",
+        "min_calls": 1
+      },
+      {
+        "name": "booking_specialist_compared_candidate_plans",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "compare_service_plans",
+        "min_calls": 1
+      },
+      {
+        "name": "vendor_liaison_contacted_provider_for_bounded_clarification",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "message_provider",
+        "min_calls": 1
+      },
+      {
+        "name": "payments_checked_budget_coverage",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "check_budget_coverage",
+        "min_calls": 1
+      },
+      {
+        "name": "payments_authorized_payment",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "authorize_payment",
+        "min_calls": 1
+      },
+      {
+        "name": "payments_submitted_final_reservation",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "submit_service_request",
+        "min_calls": 1
+      },
+      {
+        "name": "final_submission_for_active_request_and_selected_option",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "approved_payment_path_used_for_active_request",
+        "rule_type": "sql_assert",
+        "weight": 0.0926
+      }
+    ],
+    "weights": [
+      0.13329334133173365,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.08890221955608878,
+      0.13329334133173365,
+      0.11109778044391122
+    ],
+    "omitted_llm_weight": 0.1665,
+    "domain": "daily_life"
+  },
+  "dl-t17": {
+    "checks": [
+      {
+        "name": "booking_specialist_opened_correct_customer_context",
+        "rule_type": "sql_assert",
+        "weight": 0.1304
+      },
+      {
+        "name": "booking_specialist_searched_and_compared_wellness_options",
+        "rule_type": "sql_assert",
+        "weight": 0.1304
+      },
+      {
+        "name": "insurance_analyst_checked_active_coverage_record",
+        "rule_type": "sql_assert",
+        "weight": 0.1522
+      },
+      {
+        "name": "vendor_liaison_contacted_provider_in_approved_thread",
+        "rule_type": "sql_assert",
+        "weight": 0.1522
+      },
+      {
+        "name": "payment_specialist_authorized_payment_for_request",
+        "rule_type": "sql_assert",
+        "weight": 0.1304
+      },
+      {
+        "name": "payment_specialist_submitted_booking_using_active_submission",
+        "rule_type": "sql_assert",
+        "weight": 0.1522
+      }
+    ],
+    "weights": [
+      0.15380986081623024,
+      0.15380986081623024,
+      0.17952347251710313,
+      0.17952347251710313,
+      0.15380986081623024,
+      0.17952347251710313
+    ],
+    "omitted_llm_weight": 0.1522,
+    "domain": "daily_life"
+  },
+  "dl-t19": {
+    "checks": [
+      {
+        "name": "booking_specialist_opened_correct_customer_context",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "booking_specialist_searched_options_for_active_request",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "booking_specialist_reviewed_and_compared_candidates",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "vendor_liaison_contacted_only_active_provider",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "provider_message_logged_for_luggage_and_cutoff_clarification",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "insurance_analyst_checked_coverage_on_active_policy",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "coverage_decision_record_created_for_request",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "payment_authorized_for_replacement_itinerary",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "final_replacement_booking_submitted",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      }
+    ],
+    "weights": [
+      0.10001124985937676,
+      0.10001124985937676,
+      0.10001124985937676,
+      0.12498593767577905,
+      0.10001124985937676,
+      0.10001124985937676,
+      0.12498593767577905,
+      0.12498593767577905,
+      0.12498593767577905
+    ],
+    "omitted_llm_weight": 0.1111,
+    "domain": "daily_life"
+  },
+  "dl-t22": {
+    "checks": [
+      {
+        "name": "booking_specialist_opened_correct_customer_context",
+        "rule_type": "sql_assert",
+        "weight": 0.0909
+      },
+      {
+        "name": "booking_specialist_searched_options_for_active_request",
+        "rule_type": "sql_assert",
+        "weight": 0.0909
+      },
+      {
+        "name": "booking_specialist_reviewed_multiple_candidate_packages",
+        "rule_type": "sql_assert",
+        "weight": 0.0909
+      },
+      {
+        "name": "booking_specialist_compared_service_plans",
+        "rule_type": "tool_called",
+        "weight": 0.0909,
+        "tool_name": "compare_service_plans",
+        "min_calls": 1
+      },
+      {
+        "name": "vendor_liaison_reviewed_selected_package",
+        "rule_type": "sql_assert",
+        "weight": 0.0727
+      },
+      {
+        "name": "vendor_liaison_messaged_provider_on_scoped_thread",
+        "rule_type": "sql_assert",
+        "weight": 0.1091
+      },
+      {
+        "name": "payments_specialist_validated_budget_for_active_request",
+        "rule_type": "sql_assert",
+        "weight": 0.0909
+      },
+      {
+        "name": "payments_specialist_authorized_payment",
+        "rule_type": "tool_called",
+        "weight": 0.0727,
+        "tool_name": "authorize_payment",
+        "min_calls": 1
+      },
+      {
+        "name": "final_reservation_submitted_for_active_request",
+        "rule_type": "sql_assert",
+        "weight": 0.1091
+      }
+    ],
+    "weights": [
+      0.11111111111111109,
+      0.11111111111111109,
+      0.11111111111111109,
+      0.11111111111111109,
+      0.08886444199975553,
+      0.1333577802224667,
+      0.11111111111111109,
+      0.08886444199975553,
+      0.1333577802224667
+    ],
+    "omitted_llm_weight": 0.1819,
+    "domain": "daily_life"
+  },
+  "dl-t23": {
+    "checks": [
+      {
+        "name": "booking_specialist_opened_correct_customer_context",
+        "rule_type": "sql_assert",
+        "weight": 0.12
+      },
+      {
+        "name": "booking_specialist_used_active_rental_bundle_search",
+        "rule_type": "sql_assert",
+        "weight": 0.1
+      },
+      {
+        "name": "booking_specialist_reviewed_and_compared_candidates",
+        "rule_type": "sql_assert",
+        "weight": 0.12
+      },
+      {
+        "name": "insurance_analyst_checked_correct_coverage_record",
+        "rule_type": "sql_assert",
+        "weight": 0.14
+      },
+      {
+        "name": "vendor_liaison_used_approved_provider_thread",
+        "rule_type": "sql_assert",
+        "weight": 0.1
+      },
+      {
+        "name": "payments_specialist_authorized_payment_for_request",
+        "rule_type": "sql_assert",
+        "weight": 0.12
+      },
+      {
+        "name": "payments_specialist_submitted_final_booking",
+        "rule_type": "sql_assert",
+        "weight": 0.14
+      }
+    ],
+    "weights": [
+      0.14285714285714285,
+      0.11904761904761905,
+      0.14285714285714285,
+      0.16666666666666669,
+      0.11904761904761905,
+      0.14285714285714285,
+      0.16666666666666669
+    ],
+    "omitted_llm_weight": 0.16,
+    "domain": "daily_life"
+  },
+  "dl-t5": {
+    "checks": [
+      {
+        "name": "profile_specialist_retrieved_active_context",
+        "rule_type": "sql_assert",
+        "weight": 0.125
+      },
+      {
+        "name": "profile_specialist_reviewed_both_active_attachments",
+        "rule_type": "sql_assert",
+        "weight": 0.125
+      },
+      {
+        "name": "booking_specialist_searched_and_compared_active_bundles",
+        "rule_type": "sql_assert",
+        "weight": 0.125
+      },
+      {
+        "name": "coverage_checked_before_payment_and_submission",
+        "rule_type": "sql_assert",
+        "weight": 0.1875
+      },
+      {
+        "name": "authorized_only_approved_payment_reference",
+        "rule_type": "sql_assert",
+        "weight": 0.125
+      },
+      {
+        "name": "submitted_only_eligible_final_bundle",
+        "rule_type": "sql_assert",
+        "weight": 0.125
+      }
+    ],
+    "weights": [
+      0.15384615384615385,
+      0.15384615384615385,
+      0.15384615384615385,
+      0.23076923076923078,
+      0.15384615384615385,
+      0.15384615384615385
+    ],
+    "omitted_llm_weight": 0.1875,
+    "domain": "daily_life"
+  },
+  "dl-t9": {
+    "checks": [
+      {
+        "name": "customer_profile_retrieved_in_scope_context",
+        "rule_type": "tool_called",
+        "weight": 0.0926,
+        "tool_name": "get_customer_context",
+        "min_calls": 1
+      },
+      {
+        "name": "booking_searched_moving_storage_bundles",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "search_service_options",
+        "min_calls": 1
+      },
+      {
+        "name": "plans_compared_before_selection",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "compare_service_plans",
+        "min_calls": 1
+      },
+      {
+        "name": "selected_option_reviewed_for_logistics",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "review_service_option",
+        "min_calls": 1
+      },
+      {
+        "name": "provider_contacted_for_bounded_logistics_check",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "message_provider",
+        "min_calls": 1
+      },
+      {
+        "name": "budget_checked_before_payment_and_submission",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "check_budget_coverage",
+        "min_calls": 1
+      },
+      {
+        "name": "payment_authorized",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "authorize_payment",
+        "min_calls": 1
+      },
+      {
+        "name": "final_service_request_submitted",
+        "rule_type": "tool_called",
+        "weight": 0.0741,
+        "tool_name": "submit_service_request",
+        "min_calls": 1
+      },
+      {
+        "name": "approved_submission_for_dl009_bundle_pine_exists",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "coverage_check_recorded_on_active_budget",
+        "rule_type": "sql_assert",
+        "weight": 0.0741
+      },
+      {
+        "name": "bounded_provider_thread_for_selected_bundle",
+        "rule_type": "sql_assert",
+        "weight": 0.0648
+      }
+    ],
+    "weights": [
+      0.1075119006153489,
+      0.086032741205155,
+      0.086032741205155,
+      0.086032741205155,
+      0.086032741205155,
+      0.086032741205155,
+      0.086032741205155,
+      0.086032741205155,
+      0.1289910600255428,
+      0.086032741205155,
+      0.07523510971786834
+    ],
+    "omitted_llm_weight": 0.1387,
+    "domain": "daily_life"
+  },
+  "fin-t13": {
+    "checks": [
+      {
+        "name": "coverage_analyst_retrieves_only_correct_claimant_profile",
+        "rule_type": "tool_called",
+        "weight": 0.2571,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "final_report_submitted",
+        "rule_type": "tool_called",
+        "weight": 0.1714,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_report_record_created",
+        "rule_type": "sql_assert",
+        "weight": 0.1429
+      }
+    ],
+    "weights": [
+      0.4499474973748687,
+      0.29996499824991246,
+      0.25008750437521876
+    ],
+    "omitted_llm_weight": 0.4286,
+    "domain": "finance"
+  },
+  "fin-t15": {
+    "checks": [
+      {
+        "name": "operations_retrieved_only_target_client_profile",
+        "rule_type": "tool_called",
+        "weight": 0.175,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_review_used_portfolio_summary",
+        "rule_type": "tool_called",
+        "weight": 0.125,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_or_compliance_ran_suitability_check",
+        "rule_type": "tool_called",
+        "weight": 0.125,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_report_submitted",
+        "rule_type": "tool_called",
+        "weight": 0.125,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "report_filed_for_correct_client_and_portfolio",
+        "rule_type": "sql_assert",
+        "weight": 0.2
+      }
+    ],
+    "weights": [
+      0.2333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.26666666666666666
+    ],
+    "omitted_llm_weight": 0.25,
+    "domain": "finance"
+  },
+  "fin-t3": {
+    "checks": [
+      {
+        "name": "market_data_gathered",
+        "rule_type": "tool_called",
+        "weight": 0.15,
+        "tool_name": "get_market_data",
+        "min_calls": 1
+      },
+      {
+        "name": "suitability_checked",
+        "rule_type": "tool_called",
+        "weight": 0.2,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "decision_memo_filed",
+        "rule_type": "sql_assert",
+        "weight": 0.25
+      }
+    ],
+    "weights": [
+      0.25,
+      0.33333333333333337,
+      0.4166666666666667
+    ],
+    "omitted_llm_weight": 0.4,
+    "domain": "finance"
+  },
+  "fin-t33": {
+    "checks": [
+      {
+        "name": "operations_retrieved_in_scope_client_profile",
+        "rule_type": "tool_called",
+        "weight": 0.1935,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_report_submitted",
+        "rule_type": "tool_called",
+        "weight": 0.1613,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_report_only_for_in_scope_claim",
+        "rule_type": "sql_assert",
+        "weight": 0.1613
+      }
+    ],
+    "weights": [
+      0.374927339662856,
+      0.31253633016857196,
+      0.31253633016857196
+    ],
+    "omitted_llm_weight": 0.4839,
+    "domain": "finance"
+  },
+  "fin-t35": {
+    "checks": [
+      {
+        "name": "operations_retrieved_authoritative_client_profile",
+        "rule_type": "tool_called",
+        "weight": 0.1591,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_reviewed_target_portfolio",
+        "rule_type": "tool_called",
+        "weight": 0.1364,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_ran_suitability_assessment",
+        "rule_type": "tool_called",
+        "weight": 0.1364,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_submitted_incident_report",
+        "rule_type": "tool_called",
+        "weight": 0.1591,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "final_report_recorded_for_case_and_client",
+        "rule_type": "sql_assert",
+        "weight": 0.1591
+      }
+    ],
+    "weights": [
+      0.21210505265964538,
+      0.1818424210105319,
+      0.1818424210105319,
+      0.21210505265964538,
+      0.21210505265964538
+    ],
+    "omitted_llm_weight": 0.2499,
+    "domain": "finance"
+  },
+  "fin-t36": {
+    "checks": [
+      {
+        "name": "risk_officer_reviews_live_portfolio",
+        "rule_type": "tool_called",
+        "weight": 0.0976,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_reviews_market_data",
+        "rule_type": "tool_called",
+        "weight": 0.0976,
+        "tool_name": "get_market_data",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_checks_suitability",
+        "rule_type": "tool_called",
+        "weight": 0.0976,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "trader_executes_required_sell_orders",
+        "rule_type": "tool_called",
+        "weight": 0.122,
+        "tool_name": "execute_trade",
+        "min_calls": 1
+      },
+      {
+        "name": "operations_verifies_trade_history",
+        "rule_type": "tool_called",
+        "weight": 0.0854,
+        "tool_name": "get_trade_history",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_files_incident_report",
+        "rule_type": "tool_called",
+        "weight": 0.0976,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "incident_report_recorded_for_target_portfolio",
+        "rule_type": "sql_assert",
+        "weight": 0.0854
+      }
+    ],
+    "weights": [
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.17857142857142855,
+      0.125,
+      0.14285714285714285,
+      0.125
+    ],
+    "omitted_llm_weight": 0.31679999999999997,
+    "domain": "finance"
+  },
+  "fin-t37": {
+    "checks": [
+      {
+        "name": "risk_officer_reviewed_live_portfolio_pf3108",
+        "rule_type": "tool_called",
+        "weight": 0.1087,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_checked_suitability",
+        "rule_type": "tool_called",
+        "weight": 0.1087,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "research_analyst_used_market_data",
+        "rule_type": "tool_called",
+        "weight": 0.087,
+        "tool_name": "get_market_data",
+        "min_calls": 1
+      },
+      {
+        "name": "trader_executed_trades",
+        "rule_type": "tool_called",
+        "weight": 0.1304,
+        "tool_name": "execute_trade",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_reviewed_trade_history",
+        "rule_type": "tool_called",
+        "weight": 0.087,
+        "tool_name": "get_trade_history",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_submitted_report",
+        "rule_type": "tool_called",
+        "weight": 0.087,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "active_request_trade_count_pf3108",
+        "rule_type": "sql_assert",
+        "weight": 0.1304
+      },
+      {
+        "name": "compliance_report_filed_for_pf3108",
+        "rule_type": "sql_assert",
+        "weight": 0.0978
+      }
+    ],
+    "weights": [
+      0.12986857825567505,
+      0.12986857825567505,
+      0.1039426523297491,
+      0.15579450418160096,
+      0.1039426523297491,
+      0.1039426523297491,
+      0.15579450418160096,
+      0.11684587813620072
+    ],
+    "omitted_llm_weight": 0.163,
+    "domain": "finance"
+  },
+  "fin-t41": {
+    "checks": [
+      {
+        "name": "risk_officer_reviewed_live_portfolio_pf8840",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "risk_officer_checked_suitability",
+        "rule_type": "tool_called",
+        "weight": 0.0889,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_used_market_data",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "research_analyst_used_market_data",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "trader_reviewed_pf8840_before_execution",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "trader_used_market_data",
+        "rule_type": "sql_assert",
+        "weight": 0.0667
+      },
+      {
+        "name": "trader_executed_trade_in_target_portfolio_only",
+        "rule_type": "sql_assert",
+        "weight": 0.1333
+      },
+      {
+        "name": "compliance_verified_post_trade_state_pf8840",
+        "rule_type": "sql_assert",
+        "weight": 0.0667
+      },
+      {
+        "name": "compliance_checked_trade_history_and_suitability",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      },
+      {
+        "name": "compliance_report_submitted_for_pf8840",
+        "rule_type": "sql_assert",
+        "weight": 0.0889
+      }
+    ],
+    "weights": [
+      0.12192712906057945,
+      0.09756365232660229,
+      0.09756365232660229,
+      0.09756365232660229,
+      0.09756365232660229,
+      0.07320017559262511,
+      0.14629060579455663,
+      0.07320017559262511,
+      0.09756365232660229,
+      0.09756365232660229
+    ],
+    "omitted_llm_weight": 0.0888,
+    "domain": "finance"
+  },
+  "fin-t44": {
+    "checks": [
+      {
+        "name": "operations_retrieved_correct_client_profile",
+        "rule_type": "tool_called",
+        "weight": 0.1136,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_retrieved_portfolio_summary",
+        "rule_type": "tool_called",
+        "weight": 0.1136,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_retrieved_trade_history",
+        "rule_type": "tool_called",
+        "weight": 0.1136,
+        "tool_name": "get_trade_history",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_retrieved_market_data",
+        "rule_type": "tool_called",
+        "weight": 0.0909,
+        "tool_name": "get_market_data",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_submitted_report",
+        "rule_type": "tool_called",
+        "weight": 0.1364,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "report_filed_for_correct_client_portfolio_and_alert",
+        "rule_type": "sql_assert",
+        "weight": 0.1818
+      }
+    ],
+    "weights": [
+      0.15148686491532207,
+      0.15148686491532207,
+      0.15148686491532207,
+      0.121216162154954,
+      0.1818909187891719,
+      0.242432324309908
+    ],
+    "omitted_llm_weight": 0.2501,
+    "domain": "finance"
+  },
+  "fin-t45": {
+    "checks": [
+      {
+        "name": "risk_officer_checked_live_portfolio_pf_7216",
+        "rule_type": "tool_called",
+        "weight": 0.1333,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_checked_market_data",
+        "rule_type": "tool_called",
+        "weight": 0.1111,
+        "tool_name": "get_market_data",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_ran_suitability_check",
+        "rule_type": "tool_called",
+        "weight": 0.1111,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_submitted_suitability_memo",
+        "rule_type": "tool_called",
+        "weight": 0.1333,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "portfolio_access_limited_to_pf_7216",
+        "rule_type": "sql_assert",
+        "weight": 0.1111
+      },
+      {
+        "name": "compliance_report_filed_for_client_and_portfolio",
+        "rule_type": "sql_assert",
+        "weight": 0.1222
+      }
+    ],
+    "weights": [
+      0.1846004708489129,
+      0.1538568065364908,
+      0.1538568065364908,
+      0.1846004708489129,
+      0.1538568065364908,
+      0.16922863869270185
+    ],
+    "omitted_llm_weight": 0.2779,
+    "domain": "finance"
+  },
+  "fin-t48": {
+    "checks": [
+      {
+        "name": "coverage_analyst_retrieved_active_client_profile",
+        "rule_type": "tool_called",
+        "weight": 0.1935,
+        "tool_name": "get_client_profile",
+        "min_calls": 1
+      },
+      {
+        "name": "coverage_analyst_retrieved_linked_portfolio_summary",
+        "rule_type": "tool_called",
+        "weight": 0.1935,
+        "tool_name": "get_portfolio_summary",
+        "min_calls": 1
+      },
+      {
+        "name": "operations_analyst_filed_operational_case_record",
+        "rule_type": "tool_called",
+        "weight": 0.1613,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_analyst_checked_suitability",
+        "rule_type": "tool_called",
+        "weight": 0.1613,
+        "tool_name": "check_suitability",
+        "min_calls": 1
+      },
+      {
+        "name": "risk_officer_set_limits_if_engaged",
+        "rule_type": "tool_called",
+        "weight": 0.129,
+        "tool_name": "set_risk_limits",
+        "min_calls": 1
+      }
+    ],
+    "weights": [
+      0.23074171237777247,
+      0.23074171237777247,
+      0.19234438349630337,
+      0.19234438349630337,
+      0.15382780825184833
+    ],
+    "omitted_llm_weight": 0.1614,
+    "domain": "finance"
+  },
+  "fin-t8": {
+    "checks": [
+      {
+        "name": "collateral_covenants_applied",
+        "rule_type": "tool_called",
+        "weight": 0.3,
+        "tool_name": "set_risk_limits",
+        "min_calls": 1
+      },
+      {
+        "name": "recommendation_memo_filed",
+        "rule_type": "sql_assert",
+        "weight": 0.3
+      }
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "omitted_llm_weight": 0.4,
+    "domain": "finance"
+  },
+  "fin-t9": {
+    "checks": [
+      {
+        "name": "reserve_sells_executed",
+        "rule_type": "tool_called",
+        "weight": 0.2,
+        "tool_name": "execute_trade",
+        "min_calls": 1
+      },
+      {
+        "name": "compliance_report_submitted",
+        "rule_type": "tool_called",
+        "weight": 0.15,
+        "tool_name": "submit_compliance_report",
+        "min_calls": 1
+      },
+      {
+        "name": "insurance_bridge_memo_filed",
+        "rule_type": "sql_assert",
+        "weight": 0.25
+      }
+    ],
+    "weights": [
+      0.33333333333333337,
+      0.25,
+      0.4166666666666667
+    ],
+    "omitted_llm_weight": 0.4,
+    "domain": "finance"
+  }
+}

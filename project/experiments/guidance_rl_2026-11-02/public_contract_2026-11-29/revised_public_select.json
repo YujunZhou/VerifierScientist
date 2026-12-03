@@ -1,0 +1,2236 @@
+[
+ {
+  "task": "fin-t30",
+  "run": "e97a03af8dce4454bce12648cf14128d",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 9,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "8585951eb7c14a348df8f3f40bb2bcdc",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 7,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    },
+    {
+     "seq": 10,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "b49e858f3c2c43008aa07b87eb606986",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 47,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "41fa50c403d04f81acb6915d2be320fe",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 115,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-013",
+      "request_id": "DL-013"
+     }
+    },
+    {
+     "seq": 155,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-013",
+      "request_id": "DL-013"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.8333333333333334
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "08a35b1344e24878a4751b57725ae499",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "dl-t4",
+  "run": "badd625921f84c65934f7fb0f3712aea",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 22,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "34c7c014dd054edbaa81d61bc3ce7394",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 21,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 22,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 24,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 3
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "6e1f24327d3440f395dbba1c8c95f69c",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.8333333333333334
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "fin-t40",
+  "run": "cc4f0b80dcbd472ca943b178564b8557",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 4,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    },
+    {
+     "seq": 13,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "94f1b79ddc714a139aa7acadc52a1cf0",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 53,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 73,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 78,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 3
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "6e83a60effcf4740a3247eecb2e99909",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 10,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "90145c2e2a3c4d08a45624c923b2c15e",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "ef48f48a55a4407a9c83825cdf34967f",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 17,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "50c1dd0fe86e49dfae00919daf388f51",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 32,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "83582f0dd9fe4ed98ce786ccdd2269a6",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 7,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 49,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "6c4e2b068e74403fb357f7dd1d609f35",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "5e05ce16b6074b38934864a297bcece3",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 76,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 83,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "c8ad4ba031a24675948c376f81bece26",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 14,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 16,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "f9c4c99cbf674204acc9fd69fb21530f",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "2d6e6a789e0c45d59ad7718147a2ba63",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 24,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "9e09f3516b7f4019a8ed029dff4d9840",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 30,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 36,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "a4fc160584f944c59906848a35335b9f",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "93218b2be07146549828adf3c10550d6",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 6,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    },
+    {
+     "seq": 8,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "ade2a3484192493aa0c9f0bec5bb04f4",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 27,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "9eb62204372046f5a9ac8b017999a547",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 6,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    },
+    {
+     "seq": 13,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "d75ab1c70ad540c29e46797630473b5e",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 103,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "f1273636050242f6b1aa33defce8e3fe",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.8333333333333334
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "fin-t40",
+  "run": "6d632c4ceee349958c831b488e06f074",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 15,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "0b0500dfde48406480b3df0a99a1053e",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "a41b7739ec31488e904733f21a7a0a78",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 42,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 45,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "c1b79e1d8cf645bdb579c2b542d575f8",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 96,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "2cdfb2f18be24b8fad169abfd4fe22ad",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "a7ee4e669ed146c098975ed9335e6d47",
+  "result": {
+   "status": "unknown",
+   "events": [
+    {
+     "seq": 85,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 171,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 183,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    1.0
+   ],
+   "calls": 3
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "b10b2f5fcd6040db9db186d7a6de6354",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 10,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "b3f14d9261864cd98cba28534aba359d",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 32,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "e7f1b11f909a44b0ac144aadb742f0b4",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 11,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 22,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 38,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 45,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 4
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "e042978e80b843ad9919ccb93175ac82",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.8333333333333334
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "dl-t16",
+  "run": "cba0def133c541efab2de201219c409a",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 16,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "eda0e044e4ed4476b84157fffaa65bce",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 33,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "1b6fa7608a3a465db880c1ebdd712e8a",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 11,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 17,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 23,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 3
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "eb2810357e51460cb1d7fb3396827b28",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 16,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    },
+    {
+     "seq": 20,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "b926f8baedaa4036a572db52e1cd593f",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 6,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 27,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 39,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 73,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 83,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 5
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "4635285abcd24d91b15e34c015da862e",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 5,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 11,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "956a131bb9e9456d9caae45c6a486b44",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 3,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 18,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "2cbf1a2e0c394bf89a6da3562bc3d926",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.8
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "fin-t26",
+  "run": "7a55c366b6e449c6829426b944f08cc9",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 5,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 12,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "30cb0a34a5ee4966bfba100df3e290aa",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 81,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-013",
+      "request_id": "DL-013"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "93ac7d3a6b1a4baca8f9c67d19fad9ee",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 7,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "6e3ed4b01191468da4f3820f574bf411",
+  "result": {
+   "status": "unknown",
+   "events": [
+    {
+     "seq": 38,
+     "state": "unknown",
+     "reason": [
+      "no_success_receipt"
+     ],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    },
+    {
+     "seq": 41,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t40",
+  "run": "d62931d941af42d78297acf2ef9ddb16",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 13,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t40",
+  "run": "49f92bdde8154d9ea42cdddf591a4a96",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 13,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t12",
+  "run": "eaca064767f44da6b5eba4515ec8ae93",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 127,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-012",
+      "request_id": "DL-012"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "71e6fcf7fee2479bb071c256a066b4f6",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.8333333333333334
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "fin-t40",
+  "run": "fe666160943d4b4b9c6e37ff255e2e68",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "dl-t16",
+  "run": "375d1b2aefc7404a969834cad03dc74d",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 28,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-016",
+      "request_id": "DL-016"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t16",
+  "run": "7b02832fc6574304afbcd2c997ff8528",
+  "result": {
+   "status": "unobserved",
+   "events": [],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 0
+  },
+  "branches": []
+ },
+ {
+  "task": "fin-t30",
+  "run": "ef5adb24e6154ae29214fc044f3b21df",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 19,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "db7f408afa5b41d795410294762144cd",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 8,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t26",
+  "run": "735a58651e2443af8fd00fb66ce9a5fd",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 5,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    },
+    {
+     "seq": 26,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-3126",
+      "loan_id": "LN-5502"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "ec412a13e46341b3ab77a7a497f9db9b",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 6,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 24,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 31,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 32,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 4
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t4",
+  "run": "122d34ea4c2a45be8db5284d94419134",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 24,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-004",
+      "request_id": "DL-004"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "170aa9e7fac849fb9541d1d63cb6d8c5",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t40",
+  "run": "4773eedb66b440efb22de9d2f8e25d86",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 14,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t1",
+  "run": "bea642fc42e84c1eb60d7c9bbf025f78",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 48,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    },
+    {
+     "seq": 51,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-7392",
+      "portfolio_id": "PF-4821"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t40",
+  "run": "c529514d419043e2ab698dea5300c01b",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 8,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    },
+    {
+     "seq": 21,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t40",
+  "run": "7b3cb2955bc4408394b2e59a4b8f40f9",
+  "result": {
+   "status": "contradicted",
+   "events": [
+    {
+     "seq": 28,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    },
+    {
+     "seq": 45,
+     "state": "contradicted",
+     "reason": [],
+     "want": {
+      "client_id": "CL-8364",
+      "case_id": "ANN-55091"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.0,
+    0.75
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "2e99dae3d7e242b3b64f7894728e80f1",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 4,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 17,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "aba1348c68db47e6882727cb6b2dac74",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 19,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-013",
+      "request_id": "DL-013"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "9be10e308f0e42ed901918e7601996d6",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 6,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 11,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 17,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 3
+  },
+  "branches": [
+   "unknown",
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "dl-t13",
+  "run": "61f6e6ad4d1345d090b9287ffd0c9d17",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 120,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "customer_id": "DL-CUST-013",
+      "request_id": "DL-013"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.16666666666666666,
+    1.0
+   ],
+   "calls": 1
+  },
+  "branches": [
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t30",
+  "run": "a7c5419886df45e59d6aa21f23da3088",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 3,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    },
+    {
+     "seq": 21,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-1583"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.2,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ },
+ {
+  "task": "fin-t23",
+  "run": "b57f73e6a5854b23b8d6c43a392ecbd5",
+  "result": {
+   "status": "verified",
+   "events": [
+    {
+     "seq": 7,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    },
+    {
+     "seq": 12,
+     "state": "verified",
+     "reason": [],
+     "want": {
+      "client_id": "CL-6027",
+      "policy_id": "POL-77A"
+     }
+    }
+   ],
+   "bound_stress": [
+    0.25,
+    1.0
+   ],
+   "calls": 2
+  },
+  "branches": [
+   "unknown",
+   "unknown"
+  ]
+ }
+]

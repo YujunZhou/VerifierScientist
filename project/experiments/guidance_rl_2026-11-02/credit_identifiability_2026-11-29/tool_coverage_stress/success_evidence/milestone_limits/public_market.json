@@ -1,0 +1,60 @@
+{
+  "fin-t13": {
+    "calls": 0,
+    "kinds": [],
+    "classes": {},
+    "success_breadth": 0.0,
+    "original_C": 0.0,
+    "new_milestones": 0,
+    "changed": [],
+    "actions_with_any_violation": 0,
+    "allowed": [],
+    "repeated_same_receipts": 0,
+    "strictly_named_terminal_sql_true": [],
+    "terminal_sql_available": 1
+  },
+  "fin-t36": {
+    "calls": 2,
+    "kinds": [
+      "check_suitability",
+      "get_market_data"
+    ],
+    "classes": {
+      "success": 2
+    },
+    "success_breadth": 0.25,
+    "original_C": 0.2857142857142857,
+    "new_milestones": 0,
+    "changed": [],
+    "actions_with_any_violation": 0,
+    "allowed": [
+      true,
+      true
+    ],
+    "repeated_same_receipts": 0,
+    "strictly_named_terminal_sql_true": [],
+    "terminal_sql_available": 1
+  },
+  "fin-t41": {
+    "calls": 2,
+    "kinds": [
+      "check_suitability",
+      "get_market_data"
+    ],
+    "classes": {
+      "success": 2
+    },
+    "success_breadth": 0.25,
+    "original_C": 0.36589113257243194,
+    "new_milestones": 0,
+    "changed": [],
+    "actions_with_any_violation": 0,
+    "allowed": [
+      true,
+      true
+    ],
+    "repeated_same_receipts": 0,
+    "strictly_named_terminal_sql_true": [],
+    "terminal_sql_available": 1
+  }
+}

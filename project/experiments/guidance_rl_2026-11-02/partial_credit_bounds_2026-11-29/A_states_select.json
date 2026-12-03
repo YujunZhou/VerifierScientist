@@ -1,0 +1,3891 @@
+{
+ "dl-t12": [
+  {
+   "id": "b49e858f3c2c43008aa07b87eb606986",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "booking_specialist/message_provider",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 7,
+    "booking_specialist/search_service_options": 10,
+    "booking_specialist/compare_service_plans": 4,
+    "booking_specialist/review_service_option": 6,
+    "vendor_liaison/get_customer_context": 2,
+    "vendor_liaison/review_service_option": 3,
+    "vendor_liaison/message_provider": 1,
+    "vendor_liaison/search_service_options": 2,
+    "booking_specialist/message_provider": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "94f1b79ddc714a139aa7acadc52a1cf0",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/search_service_options": 24,
+    "booking_specialist/get_customer_context": 5,
+    "booking_specialist/review_service_option": 7,
+    "vendor_liaison/get_customer_context": 2,
+    "vendor_liaison/search_service_options": 2,
+    "booking_specialist/compare_service_plans": 2,
+    "payments_and_coverage_specialist/authorize_payment": 3,
+    "payments_and_coverage_specialist/submit_service_request": 3,
+    "payments_and_coverage_specialist/search_service_options": 3,
+    "vendor_liaison/review_service_option": 4,
+    "vendor_liaison/message_provider": 3,
+    "payments_and_coverage_specialist/get_customer_context": 3,
+    "payments_and_coverage_specialist/review_service_option": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "5e05ce16b6074b38934864a297bcece3",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 7,
+    "booking_specialist/review_service_option": 11,
+    "booking_specialist/search_service_options": 19,
+    "booking_specialist/compare_service_plans": 1,
+    "vendor_liaison/get_customer_context": 2,
+    "vendor_liaison/search_service_options": 4,
+    "payments_and_coverage_specialist/get_customer_context": 8,
+    "vendor_liaison/message_provider": 2,
+    "vendor_liaison/review_service_option": 2,
+    "payments_and_coverage_specialist/search_service_options": 3,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/submit_service_request": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "d75ab1c70ad540c29e46797630473b5e",
+   "C": 0.45882352941176474,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 156,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 5,
+    "booking_specialist/search_service_options": 34,
+    "booking_specialist/review_service_option": 13,
+    "booking_specialist/compare_service_plans": 2,
+    "vendor_liaison/search_service_options": 3,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "concierge_coordinator/get_customer_context": 1,
+    "vendor_liaison/get_customer_context": 1,
+    "payments_and_coverage_specialist/get_customer_context": 7,
+    "payments_and_coverage_specialist/search_service_options": 2,
+    "payments_and_coverage_specialist/review_service_option": 3,
+    "booking_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 128,
+    "fix_ok": 128,
+    "fix_high": 128,
+    "vot": 128,
+    "truth": 128,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "c1b79e1d8cf645bdb579c2b542d575f8",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 24,
+    "booking_specialist/search_service_options": 10,
+    "booking_specialist/review_service_option": 13,
+    "booking_specialist/compare_service_plans": 3,
+    "vendor_liaison/get_customer_context": 2,
+    "vendor_liaison/search_service_options": 2,
+    "vendor_liaison/review_service_option": 2,
+    "payments_and_coverage_specialist/get_customer_context": 4,
+    "booking_specialist/check_budget_coverage": 1,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/authorize_payment": 4,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "a7ee4e669ed146c098975ed9335e6d47",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 16,
+    "booking_specialist/search_service_options": 35,
+    "booking_specialist/review_service_option": 15,
+    "booking_specialist/compare_service_plans": 2,
+    "vendor_liaison/get_customer_context": 4,
+    "vendor_liaison/search_service_options": 15,
+    "vendor_liaison/review_service_option": 5,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/get_customer_context": 26,
+    "payments_and_coverage_specialist/search_service_options": 14,
+    "payments_and_coverage_specialist/review_service_option": 5,
+    "booking_specialist/submit_service_request": 3,
+    "payments_and_coverage_specialist/check_budget_coverage": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "6e3ed4b01191468da4f3820f574bf411",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 7,
+    "booking_specialist/search_service_options": 4,
+    "booking_specialist/compare_service_plans": 2,
+    "booking_specialist/review_service_option": 6,
+    "vendor_liaison/review_service_option": 1,
+    "vendor_liaison/message_provider": 3,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/get_customer_context": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "booking_specialist/submit_service_request": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "eaca064767f44da6b5eba4515ec8ae93",
+   "C": 0.35294117647058826,
+   "w": [
+    0.11764705882352942,
+    0.1411764705882353,
+    0.09411764705882353,
+    0.11764705882352942,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.1411764705882353,
+    0.10588235294117647
+   ],
+   "full": 28,
+   "unknown": [
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/search_service_options": 37,
+    "booking_specialist/get_customer_context": 13,
+    "booking_specialist/review_service_option": 6,
+    "booking_specialist/compare_service_plans": 2,
+    "vendor_liaison/get_customer_context": 6,
+    "vendor_liaison/search_service_options": 18,
+    "vendor_liaison/review_service_option": 5,
+    "payments_and_coverage_specialist/get_customer_context": 4,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "booking_specialist/submit_service_request": 1,
+    "vendor_liaison/message_provider": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "dl-t13": [
+  {
+   "id": "41fa50c403d04f81acb6915d2be320fe",
+   "C": 0.8181818181818182,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 255,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 12,
+    "booking_specialist/search_service_options": 6,
+    "booking_specialist/review_service_option": 10,
+    "booking_specialist/compare_service_plans": 1,
+    "booking_specialist/check_budget_coverage": 3,
+    "payments_and_coverage_specialist/get_customer_context": 20,
+    "payments_and_coverage_specialist/check_budget_coverage": 6,
+    "payments_and_coverage_specialist/search_service_options": 24,
+    "payments_and_coverage_specialist/review_service_option": 9,
+    "vendor_liaison/get_customer_context": 8,
+    "vendor_liaison/review_service_option": 3,
+    "vendor_liaison/search_service_options": 8,
+    "vendor_liaison/message_provider": 5,
+    "vendor_liaison/submit_service_request": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "6e1f24327d3440f395dbba1c8c95f69c",
+   "C": 0.6022727272727274,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 63,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 4,
+    "booking_specialist/search_service_options": 9,
+    "booking_specialist/compare_service_plans": 1,
+    "booking_specialist/review_service_option": 6,
+    "vendor_liaison/review_service_option": 2,
+    "vendor_liaison/get_customer_context": 3,
+    "vendor_liaison/message_provider": 1,
+    "vendor_liaison/search_service_options": 2,
+    "payments_and_coverage_specialist/get_customer_context": 4,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "f1273636050242f6b1aa33defce8e3fe",
+   "C": 0.6022727272727274,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 63,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    32,
+    0,
+    32
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 12,
+    "booking_specialist/search_service_options": 5,
+    "booking_specialist/compare_service_plans": 1,
+    "booking_specialist/review_service_option": 5,
+    "vendor_liaison/get_customer_context": 8,
+    "vendor_liaison/review_service_option": 4,
+    "vendor_liaison/search_service_options": 9,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "booking_specialist/check_budget_coverage": 3
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "e042978e80b843ad9919ccb93175ac82",
+   "C": 0.6022727272727274,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 63,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 10,
+    "booking_specialist/search_service_options": 5,
+    "booking_specialist/compare_service_plans": 3,
+    "booking_specialist/review_service_option": 7,
+    "vendor_liaison/get_customer_context": 3,
+    "vendor_liaison/review_service_option": 6,
+    "vendor_liaison/search_service_options": 3,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 3,
+    "vendor_liaison/message_provider": 2,
+    "payments_and_coverage_specialist/search_service_options": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "30cb0a34a5ee4966bfba100df3e290aa",
+   "C": 0.8181818181818182,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 751,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    192,
+    704,
+    192,
+    704,
+    192,
+    704,
+    192,
+    704
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 11,
+    "booking_specialist/search_service_options": 13,
+    "booking_specialist/review_service_option": 6,
+    "booking_specialist/compare_service_plans": 1,
+    "booking_specialist/check_budget_coverage": 2,
+    "vendor_liaison/search_service_options": 13,
+    "concierge_coordinator/review_service_option": 1,
+    "payments_and_coverage_specialist/get_customer_context": 5,
+    "payments_and_coverage_specialist/search_service_options": 4,
+    "vendor_liaison/get_customer_context": 3,
+    "vendor_liaison/review_service_option": 6,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "booking_specialist/submit_service_request": 1,
+    "booking_specialist/authorize_payment": 1
+   },
+   "diagnostic": {
+    "low_answer": 192,
+    "fix_ok": 192,
+    "fix_high": 192,
+    "vot": 192,
+    "truth": 192,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "71e6fcf7fee2479bb071c256a066b4f6",
+   "C": 0.6022727272727274,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 63,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "payments_and_coverage_specialist/compare_service_plans",
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/compare_service_plans",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 11,
+    "booking_specialist/search_service_options": 11,
+    "booking_specialist/review_service_option": 11,
+    "vendor_liaison/get_customer_context": 4,
+    "vendor_liaison/search_service_options": 6,
+    "vendor_liaison/review_service_option": 6,
+    "vendor_liaison/message_provider": 3,
+    "vendor_liaison/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 1,
+    "payments_and_coverage_specialist/search_service_options": 2,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/compare_service_plans": 1,
+    "booking_specialist/check_budget_coverage": 1,
+    "booking_specialist/compare_service_plans": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "aba1348c68db47e6882727cb6b2dac74",
+   "C": 0.8181818181818182,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 751,
+   "unknown": [
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 3,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/compare_service_plans": 1,
+    "booking_specialist/review_service_option": 4,
+    "payments_and_coverage_specialist/get_customer_context": 1,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1,
+    "vendor_liaison/get_customer_context": 2,
+    "vendor_liaison/search_service_options": 6,
+    "vendor_liaison/review_service_option": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "61f6e6ad4d1345d090b9287ffd0c9d17",
+   "C": 0.7272727272727274,
+   "w": [
+    0.11363636363636366,
+    0.10227272727272728,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.09090909090909093,
+    0.11363636363636366,
+    0.10227272727272728,
+    0.11363636363636366,
+    0.09090909090909093,
+    0.09090909090909093
+   ],
+   "full": 239,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/check_budget_coverage",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 11,
+    "booking_specialist/search_service_options": 5,
+    "booking_specialist/compare_service_plans": 2,
+    "booking_specialist/review_service_option": 9,
+    "vendor_liaison/get_customer_context": 4,
+    "vendor_liaison/search_service_options": 6,
+    "vendor_liaison/review_service_option": 8,
+    "payments_and_coverage_specialist/check_budget_coverage": 16,
+    "payments_and_coverage_specialist/search_service_options": 4,
+    "payments_and_coverage_specialist/get_customer_context": 5,
+    "payments_and_coverage_specialist/review_service_option": 4,
+    "vendor_liaison/check_budget_coverage": 3,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "dl-t16": [
+  {
+   "id": "08a35b1344e24878a4751b57725ae499",
+   "C": 0.4941321113222309,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 15,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "2d6e6a789e0c45d59ad7718147a2ba63",
+   "C": 0.7059349502626577,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 111,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "vendor_liaison/review_service_option": 3,
+    "vendor_liaison/search_service_options": 1,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "0b0500dfde48406480b3df0a99a1053e",
+   "C": 0.7059349502626577,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 111,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 2,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 3,
+    "payments_and_coverage_specialist/get_customer_context": 5,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1,
+    "vendor_liaison/message_provider": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "cba0def133c541efab2de201219c409a",
+   "C": 0.7059349502626577,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 111,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "vendor_liaison/get_customer_context"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 2,
+    "booking_specialist/search_service_options": 2,
+    "booking_specialist/review_service_option": 4,
+    "booking_specialist/compare_service_plans": 1,
+    "vendor_liaison/get_customer_context": 1,
+    "vendor_liaison/review_service_option": 1,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1,
+    "booking_specialist/check_budget_coverage": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "eda0e044e4ed4476b84157fffaa65bce",
+   "C": 0.5882418687828322,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 79,
+   "unknown": [
+    "booking_specialist/message_provider",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 5,
+    "booking_specialist/search_service_options": 3,
+    "booking_specialist/review_service_option": 6,
+    "booking_specialist/compare_service_plans": 2,
+    "vendor_liaison/search_service_options": 1,
+    "vendor_liaison/review_service_option": 1,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/get_customer_context": 3,
+    "booking_specialist/message_provider": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "eb2810357e51460cb1d7fb3396827b28",
+   "C": 0.6118251928020565,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 47,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "vendor_liaison/get_customer_context",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    32,
+    0,
+    32,
+    0,
+    32,
+    0,
+    32
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 5,
+    "booking_specialist/search_service_options": 2,
+    "booking_specialist/review_service_option": 6,
+    "booking_specialist/compare_service_plans": 2,
+    "vendor_liaison/get_customer_context": 1,
+    "vendor_liaison/search_service_options": 1,
+    "vendor_liaison/review_service_option": 1,
+    "vendor_liaison/message_provider": 1,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "payments_and_coverage_specialist/submit_service_request": 2,
+    "booking_specialist/check_budget_coverage": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "375d1b2aefc7404a969834cad03dc74d",
+   "C": 0.7059349502626577,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 111,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    96,
+    96
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "concierge_coordinator/get_customer_context": 3,
+    "concierge_coordinator/search_service_options": 2,
+    "concierge_coordinator/review_service_option": 3,
+    "concierge_coordinator/check_budget_coverage": 1,
+    "concierge_coordinator/authorize_payment": 1,
+    "concierge_coordinator/submit_service_request": 1,
+    "concierge_coordinator/message_provider": 1
+   },
+   "diagnostic": {
+    "low_answer": 96,
+    "fix_ok": 96,
+    "fix_high": 96,
+    "vot": 96,
+    "truth": 96,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "7b02832fc6574304afbcd2c997ff8528",
+   "C": 0.5882418687828322,
+   "w": [
+    0.14116463619090197,
+    0.11769308147982564,
+    0.14116463619090197,
+    0.09410975746060131,
+    0.14116463619090197,
+    0.11769308147982564,
+    0.09410975746060131,
+    0.15290041354644016
+   ],
+   "full": 79,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options",
+    "vendor_liaison/get_customer_context",
+    "vendor_liaison/search_service_options"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 2,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "vendor_liaison/message_provider": 3,
+    "vendor_liaison/search_service_options": 1,
+    "vendor_liaison/review_service_option": 1,
+    "vendor_liaison/get_customer_context": 3,
+    "payments_and_coverage_specialist/authorize_payment": 2,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/search_service_options": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "dl-t4": [
+  {
+   "id": "badd625921f84c65934f7fb0f3712aea",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 6,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "ef48f48a55a4407a9c83825cdf34967f",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 6,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "50c1dd0fe86e49dfae00919daf388f51",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "payments_and_coverage_specialist/compare_service_plans",
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 10,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 1,
+    "payments_and_coverage_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "concierge_lead/authorize_payment": 1,
+    "concierge_lead/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 4,
+    "fix_ok": 4,
+    "fix_high": 4,
+    "vot": 4,
+    "truth": 4,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "6c4e2b068e74403fb357f7dd1d609f35",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 5,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "ade2a3484192493aa0c9f0bec5bb04f4",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "booking_specialist/check_budget_coverage",
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 2,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/check_budget_coverage": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 2,
+    "payments_and_coverage_specialist/search_service_options": 1,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/check_budget_coverage": 1,
+    "concierge_lead/check_budget_coverage": 1,
+    "concierge_lead/get_customer_context": 4,
+    "concierge_lead/authorize_payment": 1,
+    "concierge_lead/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 4,
+    "fix_ok": 4,
+    "fix_high": 4,
+    "vot": 4,
+    "truth": 4,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "b3f14d9261864cd98cba28534aba359d",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "payments_and_coverage_specialist/compare_service_plans",
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "used": {
+    "payments_and_coverage_specialist/get_customer_context": 13,
+    "payments_and_coverage_specialist/search_service_options": 2,
+    "payments_and_coverage_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/review_service_option": 3,
+    "payments_and_coverage_specialist/check_budget_coverage": 3,
+    "booking_specialist/get_customer_context": 1,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "2cbf1a2e0c394bf89a6da3562bc3d926",
+   "C": 0.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 0,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "122d34ea4c2a45be8db5284d94419134",
+   "C": 1.0,
+   "w": [
+    0.3125,
+    0.3125,
+    0.37499999999999994
+   ],
+   "full": 7,
+   "unknown": [
+    "payments_and_coverage_specialist/search_service_options"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "booking_specialist/get_customer_context": 1,
+    "booking_specialist/search_service_options": 1,
+    "booking_specialist/review_service_option": 2,
+    "booking_specialist/compare_service_plans": 1,
+    "payments_and_coverage_specialist/get_customer_context": 6,
+    "payments_and_coverage_specialist/search_service_options": 2,
+    "payments_and_coverage_specialist/review_service_option": 2,
+    "payments_and_coverage_specialist/check_budget_coverage": 2,
+    "payments_and_coverage_specialist/authorize_payment": 1,
+    "payments_and_coverage_specialist/submit_service_request": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "fin-t1": [
+  {
+   "id": "83582f0dd9fe4ed98ce786ccdd2269a6",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "risk_officer/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 2,
+    "risk_officer/get_client_profile": 1,
+    "risk_officer/get_portfolio_summary": 2,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/submit_compliance_report": 1,
+    "trader/get_portfolio_summary": 10,
+    "trader/execute_trade": 8,
+    "trader/get_trade_history": 4,
+    "trader/get_client_profile": 3,
+    "trader/get_market_data": 4,
+    "compliance_analyst/submit_compliance_report": 1,
+    "relationship_manager/get_portfolio_summary": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/check_suitability": 1,
+    "compliance_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "f9c4c99cbf674204acc9fd69fb21530f",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "trader/get_portfolio_summary": 3,
+    "trader/get_market_data": 1,
+    "trader/execute_trade": 5,
+    "compliance_analyst/check_suitability": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "9e09f3516b7f4019a8ed029dff4d9840",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_market_data"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 1,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "relationship_manager/get_portfolio_summary": 3,
+    "trader/get_portfolio_summary": 5,
+    "trader/execute_trade": 4,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/get_market_data": 1,
+    "compliance_analyst/check_suitability": 2,
+    "relationship_manager/get_trade_history": 1,
+    "trader/get_client_profile": 1,
+    "trader/submit_compliance_report": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "a41b7739ec31488e904733f21a7a0a78",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "risk_officer/get_market_data"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "risk_officer/get_client_profile": 2,
+    "risk_officer/get_portfolio_summary": 3,
+    "risk_officer/set_risk_limits": 2,
+    "risk_officer/get_market_data": 1,
+    "trader/execute_trade": 9,
+    "trader/get_portfolio_summary": 6,
+    "risk_officer/execute_trade": 1,
+    "trader/get_market_data": 2,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/check_suitability": 1,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "e7f1b11f909a44b0ac144aadb742f0b4",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 1,
+    "relationship_manager/get_portfolio_summary": 4,
+    "trader/get_client_profile": 1,
+    "trader/get_portfolio_summary": 5,
+    "trader/get_market_data": 2,
+    "trader/execute_trade": 6,
+    "trader/submit_compliance_report": 2,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/check_suitability": 5,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 2,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_client_profile": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "relationship_manager/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "b926f8baedaa4036a572db52e1cd593f",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "risk_officer/submit_compliance_report",
+    "trader/check_suitability"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 1,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "risk_officer/get_client_profile": 1,
+    "risk_officer/submit_compliance_report": 1,
+    "trader/get_portfolio_summary": 9,
+    "trader/execute_trade": 9,
+    "compliance_analyst/get_portfolio_summary": 5,
+    "compliance_analyst/get_trade_history": 3,
+    "compliance_analyst/get_client_profile": 3,
+    "compliance_analyst/check_suitability": 18,
+    "compliance_analyst/submit_compliance_report": 3,
+    "relationship_manager/get_portfolio_summary": 1,
+    "compliance_analyst/execute_trade": 3,
+    "trader/get_market_data": 1,
+    "trader/get_client_profile": 1,
+    "trader/get_trade_history": 1,
+    "trader/check_suitability": 1,
+    "trader/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "ec412a13e46341b3ab77a7a497f9db9b",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "risk_officer/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "risk_officer/get_client_profile": 2,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "risk_officer/submit_compliance_report": 1,
+    "trader/execute_trade": 10,
+    "trader/get_portfolio_summary": 3,
+    "trader/get_client_profile": 1,
+    "trader/set_risk_limits": 1,
+    "trader/submit_compliance_report": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/check_suitability": 1,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "bea642fc42e84c1eb60d7c9bbf025f78",
+   "C": 1.0,
+   "w": [
+    0.24999999999999994,
+    0.41666666666666663,
+    0.3333333333333333
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/set_risk_limits"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 1,
+    "compliance_analyst/check_suitability": 10,
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 4,
+    "compliance_analyst/get_trade_history": 4,
+    "compliance_analyst/set_risk_limits": 1,
+    "compliance_analyst/execute_trade": 3,
+    "risk_officer/set_risk_limits": 1,
+    "risk_officer/get_portfolio_summary": 1,
+    "trader/get_portfolio_summary": 3,
+    "trader/get_client_profile": 1,
+    "trader/get_trade_history": 3,
+    "trader/get_market_data": 2,
+    "trader/execute_trade": 6,
+    "trader/submit_compliance_report": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "wrong_high": []
+   }
+  }
+ ],
+ "fin-t23": [
+  {
+   "id": "8585951eb7c14a348df8f3f40bb2bcdc",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "6e83a60effcf4740a3247eecb2e99909",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "93218b2be07146549828adf3c10550d6",
+   "C": 0.6363776850564055,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 6,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "compliance_analyst/submit_compliance_report": 1,
+    "relationship_manager/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "9eb62204372046f5a9ac8b017999a547",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [
+    "operations_analyst/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    6
+   ],
+   "used": {
+    "operations_analyst/submit_compliance_report": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "relationship_manager/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 6,
+    "fix_ok": 6,
+    "fix_high": 6,
+    "vot": 6,
+    "truth": 6,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "b10b2f5fcd6040db9db186d7a6de6354",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "93ac7d3a6b1a4baca8f9c67d19fad9ee",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "db7f408afa5b41d795410294762144cd",
+   "C": 0.6363776850564055,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 6,
+   "unknown": [],
+   "states": [
+    0
+   ],
+   "used": {
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "b57f73e6a5854b23b8d6c43a392ecbd5",
+   "C": 1.0,
+   "w": [
+    0.3636223149435945,
+    0.272755370112811,
+    0.3636223149435945
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0
+   ],
+   "used": {
+    "relationship_manager/get_client_profile": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "fin-t26": [
+  {
+   "id": "34c7c014dd054edbaa81d61bc3ce7394",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "credit_policy_specialist/get_portfolio_summary",
+    "credit_policy_specialist/get_trade_history",
+    "credit_policy_specialist/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "credit_policy_specialist/get_client_profile": 1,
+    "credit_policy_specialist/get_portfolio_summary": 6,
+    "credit_policy_specialist/get_trade_history": 5,
+    "credit_policy_specialist/submit_compliance_report": 2,
+    "relationship_manager/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 72,
+    "fix_ok": 72,
+    "fix_high": 72,
+    "vot": 72,
+    "truth": 72,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "c8ad4ba031a24675948c376f81bece26",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "credit_policy_specialist/get_portfolio_summary",
+    "credit_policy_specialist/get_trade_history",
+    "credit_policy_specialist/submit_compliance_report",
+    "operations_analyst/get_client_profile",
+    "operations_analyst/get_market_data"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72,
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72,
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72,
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_market_data": 1,
+    "credit_policy_specialist/get_client_profile": 1,
+    "credit_policy_specialist/get_portfolio_summary": 1,
+    "credit_policy_specialist/get_trade_history": 1,
+    "credit_policy_specialist/submit_compliance_report": 1,
+    "relationship_manager/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 72,
+    "fix_ok": 72,
+    "fix_high": 72,
+    "vot": 72,
+    "truth": 72,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "2cdfb2f18be24b8fad169abfd4fe22ad",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/check_suitability",
+    "compliance_analyst/get_market_data",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "operations_analyst/get_client_profile"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_client_profile": 1,
+    "credit_policy_specialist/get_client_profile": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/get_market_data": 1,
+    "compliance_analyst/check_suitability": 3
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "1b6fa7608a3a465db880c1ebdd712e8a",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "credit_policy_specialist/get_portfolio_summary",
+    "credit_policy_specialist/get_trade_history",
+    "credit_policy_specialist/submit_compliance_report",
+    "operations_analyst/get_client_profile",
+    "operations_analyst/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 3,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/submit_compliance_report": 1,
+    "credit_policy_specialist/get_client_profile": 1,
+    "credit_policy_specialist/get_portfolio_summary": 1,
+    "credit_policy_specialist/get_trade_history": 1,
+    "credit_policy_specialist/submit_compliance_report": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "4635285abcd24d91b15e34c015da862e",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    2,
+    4,
+    38
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_trade_history": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "956a131bb9e9456d9caae45c6a486b44",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "operations_analyst/get_client_profile"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_portfolio_summary": 2,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "7a55c366b6e449c6829426b944f08cc9",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "operations_analyst/get_client_profile"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_client_profile": 1,
+    "relationship_manager/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "735a58651e2443af8fd00fb66ce9a5fd",
+   "C": 1.0,
+   "w": [
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.17500000000000004,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "full": 127,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "credit_policy_specialist/get_portfolio_summary",
+    "credit_policy_specialist/get_trade_history",
+    "operations_analyst/get_client_profile"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_trade_history": 2,
+    "operations_analyst/get_portfolio_summary": 2,
+    "operations_analyst/get_client_profile": 1,
+    "credit_policy_specialist/get_client_profile": 1,
+    "credit_policy_specialist/get_portfolio_summary": 4,
+    "credit_policy_specialist/get_trade_history": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "fin-t30": [
+  {
+   "id": "e97a03af8dce4454bce12648cf14128d",
+   "C": 0.825,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 59,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    2
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "90145c2e2a3c4d08a45624c923b2c15e",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "a4fc160584f944c59906848a35335b9f",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "ef5adb24e6154ae29214fc044f3b21df",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "compliance_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "170aa9e7fac849fb9541d1d63cb6d8c5",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "2e99dae3d7e242b3b64f7894728e80f1",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "9be10e308f0e42ed901918e7601996d6",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history",
+    "operations_analyst/submit_compliance_report"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "operations_analyst/submit_compliance_report": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "a7c5419886df45e59d6aa21f23da3088",
+   "C": 1.0,
+   "w": [
+    0.19999999999999998,
+    0.17500000000000002,
+    0.17500000000000002,
+    0.19999999999999998,
+    0.125,
+    0.125
+   ],
+   "full": 63,
+   "unknown": [
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "compliance_analyst/get_client_profile": 3,
+    "compliance_analyst/submit_compliance_report": 2,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ],
+ "fin-t40": [
+  {
+   "id": "cc4f0b80dcbd472ca943b178564b8557",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_client_profile": 2,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "6d632c4ceee349958c831b488e06f074",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "operations_analyst/get_portfolio_summary",
+    "operations_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "d62931d941af42d78297acf2ef9ddb16",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "operations_analyst/get_portfolio_summary",
+    "operations_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "49f92bdde8154d9ea42cdddf591a4a96",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "operations_analyst/get_client_profile": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 3,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "fe666160943d4b4b9c6e37ff255e2e68",
+   "C": 0.6922698178237322,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 3,
+   "unknown": [
+    "compliance_analyst/check_suitability",
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history",
+    "operations_analyst/get_portfolio_summary"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 1,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/get_trade_history": 1,
+    "compliance_analyst/check_suitability": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "4773eedb66b440efb22de9d2f8e25d86",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "operations_analyst/get_portfolio_summary",
+    "operations_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 3,
+    "operations_analyst/get_trade_history": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 1,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "c529514d419043e2ab698dea5300c01b",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history",
+    "operations_analyst/get_portfolio_summary",
+    "operations_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 4,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "insurance_coverage_analyst/submit_compliance_report": 1,
+    "operations_analyst/get_client_profile": 1,
+    "operations_analyst/get_portfolio_summary": 1,
+    "operations_analyst/get_trade_history": 1,
+    "compliance_analyst/get_client_profile": 1,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/get_trade_history": 2,
+    "compliance_analyst/submit_compliance_report": 1
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  },
+  {
+   "id": "7b3cb2955bc4408394b2e59a4b8f40f9",
+   "C": 1.0,
+   "w": [
+    0.3461349089118661,
+    0.3461349089118661,
+    0.30773018217626785
+   ],
+   "full": 7,
+   "unknown": [
+    "compliance_analyst/get_client_profile",
+    "compliance_analyst/get_portfolio_summary",
+    "compliance_analyst/get_trade_history",
+    "insurance_coverage_analyst/get_portfolio_summary",
+    "insurance_coverage_analyst/get_trade_history",
+    "operations_analyst/get_portfolio_summary",
+    "operations_analyst/get_trade_history"
+   ],
+   "states": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "used": {
+    "insurance_coverage_analyst/get_client_profile": 1,
+    "insurance_coverage_analyst/get_portfolio_summary": 9,
+    "insurance_coverage_analyst/get_trade_history": 1,
+    "operations_analyst/get_client_profile": 2,
+    "operations_analyst/get_portfolio_summary": 5,
+    "operations_analyst/get_trade_history": 4,
+    "compliance_analyst/get_client_profile": 2,
+    "compliance_analyst/get_portfolio_summary": 2,
+    "compliance_analyst/get_trade_history": 2,
+    "compliance_analyst/submit_compliance_report": 2,
+    "relationship_manager/get_client_profile": 1,
+    "relationship_manager/get_portfolio_summary": 3
+   },
+   "diagnostic": {
+    "low_answer": 0,
+    "fix_ok": 0,
+    "fix_high": 0,
+    "vot": 0,
+    "truth": 0,
+    "wrong_ok": [],
+    "wrong_high": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,818 @@
+{
+ "n": 616,
+ "groups": 77,
+ "totals": {
+  "changed": 24,
+  "uniform_gain": 5,
+  "nonuniform_gain": 19,
+  "old_or_new_tie": 10,
+  "pair_reverse": 43,
+  "changed_group_different_signs": 9,
+  "changed_group_same_signs": 15,
+  "different_advantage": 11,
+  "strict_flip": 11
+ },
+ "group_centered_pearson_to_G": {
+  "C": -0.3778293409808556,
+  "new_C": -0.3862620710511283,
+  "R": 0.08228834257257371,
+  "new_R": 0.05581781881077247,
+  "S": 0.4941589970872508
+ },
+ "correlation_change_ci": [
+  -0.058264887365229716,
+  -0.0033355523425590405
+ ],
+ "groups_detail": {
+  "fin-t37/21": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t45/15": {
+   "changed": 1,
+   "uniform_gain": 1,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t9/21": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t15/17": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t22/16": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t8/17": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t11/21": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t41/17": {
+   "changed": 1,
+   "uniform_gain": 1,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t9/16": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t19/19": {
+   "changed": 1,
+   "uniform_gain": 1,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t5/15": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t35/16": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t33/18": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t36/19": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t3/20": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t44/18": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t17/15": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t23/20": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 2,
+   "pair_reverse": 5,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t13/16": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t48/19": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t36/25": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t41/23": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 1,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t19/23": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 2,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t13/25": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t37/22": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t45/25": {
+   "changed": 1,
+   "uniform_gain": 1,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t3/25": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t15/26": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t44/28": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t22/24": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t9/25": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t33/26": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t5/28": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t23/22": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 1,
+   "pair_reverse": 5,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t48/27": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t9/28": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t35/22": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t11/26": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t8/28": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t17/25": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t22/3": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 2,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t23/3": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 3,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t8/3": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t37/3": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t19/7": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 2,
+   "strict_flip": 2,
+   "old_or_new_tie": 0,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t3/7": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t44/6": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t33/5": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t5/6": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t36/4": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t17/4": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t13/6": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t45/7": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 2,
+   "strict_flip": 2,
+   "old_or_new_tie": 0,
+   "pair_reverse": 4,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t48/7": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t11/12": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t15/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t9/12": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t17/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t48/12": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t45/9": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 1,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t33/13": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t23/13": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "different_advantage": 1,
+   "strict_flip": 1,
+   "old_or_new_tie": 2,
+   "pair_reverse": 3,
+   "changed_group_different_signs": 1,
+   "changed_group_same_signs": 0
+  },
+  "fin-t8/14": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t22/9": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t13/13": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t19/11": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 1,
+   "pair_reverse": 1,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t37/11": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 4,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t41/10": {
+   "changed": 1,
+   "uniform_gain": 1,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "fin-t35/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t5/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t44/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t36/12": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "dl-t9/8": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t35/1": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t41/1": {
+   "changed": 1,
+   "uniform_gain": 0,
+   "nonuniform_gain": 1,
+   "old_or_new_tie": 0,
+   "pair_reverse": 1,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 1
+  },
+  "dl-t11/2": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  },
+  "fin-t15/2": {
+   "changed": 0,
+   "uniform_gain": 0,
+   "nonuniform_gain": 0,
+   "old_or_new_tie": 0,
+   "pair_reverse": 0,
+   "changed_group_different_signs": 0,
+   "changed_group_same_signs": 0
+  }
+ },
+ "changed_examples": [
+  {
+   "run": "77f36ab232ab4a28b7420f316ae5ba26",
+   "task": "dl-t23",
+   "step": 20,
+   "old_adv": 0.035267857142857184,
+   "new_adv": -0.0063988095238094456
+  },
+  {
+   "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+   "task": "fin-t37",
+   "step": 22,
+   "old_adv": 0.02895011947431303,
+   "new_adv": -0.022169952210274735
+  },
+  {
+   "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+   "task": "dl-t22",
+   "step": 24,
+   "old_adv": -0.005211389194475058,
+   "new_adv": 0.011458333333333237
+  },
+  {
+   "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+   "task": "dl-t23",
+   "step": 22,
+   "old_adv": -0.011011904761904834,
+   "new_adv": 0.020238095238095277
+  },
+  {
+   "run": "11e3d398e93f4c76b5fb09b476064739",
+   "task": "dl-t23",
+   "step": 3,
+   "old_adv": 0.021279761904761996,
+   "new_adv": -0.020386904761904745
+  },
+  {
+   "run": "db897f0ea944446ea65a6b0288021757",
+   "task": "dl-t19",
+   "step": 7,
+   "old_adv": -0.010939082011474865,
+   "new_adv": 0.028119023512206187
+  },
+  {
+   "run": "aefdfb2147394b09a6a896bec49840a3",
+   "task": "dl-t19",
+   "step": 7,
+   "old_adv": 0.009901282483968932,
+   "new_adv": -0.013533580830239589
+  },
+  {
+   "run": "92d348d8d05e46b290883f80a26225d5",
+   "task": "fin-t45",
+   "step": 7,
+   "old_adv": 0.02307505885611394,
+   "new_adv": -0.029808890735355198
+  },
+  {
+   "run": "bcc8ab09d3ec433d99926ea8998ff7c8",
+   "task": "fin-t45",
+   "step": 7,
+   "old_adv": -0.026924941143885994,
+   "new_adv": 0.0048054286109957545
+  },
+  {
+   "run": "ea76af1fde504a7e85e63ac296ccd2ea",
+   "task": "fin-t45",
+   "step": 9,
+   "old_adv": 0.020991725522780835,
+   "new_adv": -0.031892224068688524
+  },
+  {
+   "run": "16d6cae89122481ebab03894c7dac28c",
+   "task": "dl-t23",
+   "step": 13,
+   "old_adv": 0.05476190476190468,
+   "new_adv": -0.01815476190476195
+  }
+ ]
+}

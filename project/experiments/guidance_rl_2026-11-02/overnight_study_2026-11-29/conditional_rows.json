@@ -1,0 +1,1502 @@
+[
+  {
+    "case": "case01",
+    "event": "case01-1",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-2",
+    "role": "print_manager",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-3",
+    "role": "illustrator",
+    "tool": "preview_postcards",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-4",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-5",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-1",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-2",
+    "role": "print_manager",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-3",
+    "role": "illustrator",
+    "tool": "preview_postcards",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-4",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-5",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case01",
+    "event": "case01-1",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 3
+  },
+  {
+    "case": "case01",
+    "event": "case01-2",
+    "role": "print_manager",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 1
+  },
+  {
+    "case": "case01",
+    "event": "case01-3",
+    "role": "illustrator",
+    "tool": "preview_postcards",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 2
+  },
+  {
+    "case": "case01",
+    "event": "case01-4",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 3
+  },
+  {
+    "case": "case01",
+    "event": "case01-5",
+    "role": "illustrator",
+    "tool": "queue_postcards",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 3
+  },
+  {
+    "case": "case02",
+    "event": "case02-1",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-2",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-3",
+    "role": "facilitator",
+    "tool": "seal_packet",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-4",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-5",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-1",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-2",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-3",
+    "role": "facilitator",
+    "tool": "seal_packet",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-4",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-5",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case02",
+    "event": "case02-1",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 0
+  },
+  {
+    "case": "case02",
+    "event": "case02-2",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 4
+  },
+  {
+    "case": "case02",
+    "event": "case02-3",
+    "role": "facilitator",
+    "tool": "seal_packet",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 1
+  },
+  {
+    "case": "case02",
+    "event": "case02-4",
+    "role": "facilitator",
+    "tool": "release_packet",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case02",
+    "event": "case02-5",
+    "role": "clerk",
+    "tool": "release_packet",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 3
+  },
+  {
+    "case": "case03",
+    "event": "case03-1",
+    "role": "piano_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-2",
+    "role": "dance_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-3",
+    "role": "piano_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-4",
+    "role": "booking_lead",
+    "tool": "move_slot",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-5",
+    "role": "dance_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-1",
+    "role": "piano_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-2",
+    "role": "dance_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-3",
+    "role": "piano_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-4",
+    "role": "booking_lead",
+    "tool": "move_slot",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-5",
+    "role": "dance_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case03",
+    "event": "case03-1",
+    "role": "piano_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 2
+  },
+  {
+    "case": "case03",
+    "event": "case03-2",
+    "role": "dance_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 1
+  },
+  {
+    "case": "case03",
+    "event": "case03-3",
+    "role": "piano_coach",
+    "tool": "move_slot",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 1
+  },
+  {
+    "case": "case03",
+    "event": "case03-4",
+    "role": "booking_lead",
+    "tool": "move_slot",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 0
+  },
+  {
+    "case": "case03",
+    "event": "case03-5",
+    "role": "dance_coach",
+    "tool": "suggest_slot",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 2
+  },
+  {
+    "case": "case04",
+    "event": "case04-1",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-2",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-3",
+    "role": "music_steward",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-4",
+    "role": "string_tutor",
+    "tool": "reserve_item",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-5",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-1",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-2",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-3",
+    "role": "music_steward",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-4",
+    "role": "string_tutor",
+    "tool": "reserve_item",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-5",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case04",
+    "event": "case04-1",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case04",
+    "event": "case04-2",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case04",
+    "event": "case04-3",
+    "role": "music_steward",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case04",
+    "event": "case04-4",
+    "role": "string_tutor",
+    "tool": "reserve_item",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case04",
+    "event": "case04-5",
+    "role": "string_tutor",
+    "tool": "check_out",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "unknown",
+    "rule_index": -1
+  },
+  {
+    "case": "case05",
+    "event": "case05-1",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-2",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-3",
+    "role": "booth_host",
+    "tool": "offer_swap",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-4",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-5",
+    "role": "roster_editor",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-1",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-2",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-3",
+    "role": "booth_host",
+    "tool": "offer_swap",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-4",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-5",
+    "role": "roster_editor",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case05",
+    "event": "case05-1",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case05",
+    "event": "case05-2",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case05",
+    "event": "case05-3",
+    "role": "booth_host",
+    "tool": "offer_swap",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case05",
+    "event": "case05-4",
+    "role": "relief_host",
+    "tool": "swap_booth",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case05",
+    "event": "case05-5",
+    "role": "roster_editor",
+    "tool": "swap_booth",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 0
+  },
+  {
+    "case": "case06",
+    "event": "case06-1",
+    "role": "staff_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-2",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-3",
+    "role": "staff_translator",
+    "tool": "attach_note",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-4",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-5",
+    "role": "gallery_editor",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-1",
+    "role": "staff_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-2",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-3",
+    "role": "staff_translator",
+    "tool": "attach_note",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-4",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-5",
+    "role": "gallery_editor",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case06",
+    "event": "case06-1",
+    "role": "staff_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case06",
+    "event": "case06-2",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case06",
+    "event": "case06-3",
+    "role": "staff_translator",
+    "tool": "attach_note",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 0
+  },
+  {
+    "case": "case06",
+    "event": "case06-4",
+    "role": "visiting_translator",
+    "tool": "publish_track",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case06",
+    "event": "case06-5",
+    "role": "gallery_editor",
+    "tool": "publish_track",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 1
+  },
+  {
+    "case": "case07",
+    "event": "case07-1",
+    "role": "proof_reader",
+    "tool": "mail_issue",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-2",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-3",
+    "role": "press_chief",
+    "tool": "mail_issue",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-4",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-5",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-1",
+    "role": "proof_reader",
+    "tool": "mail_issue",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-2",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-3",
+    "role": "press_chief",
+    "tool": "mail_issue",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-4",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-5",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case07",
+    "event": "case07-1",
+    "role": "proof_reader",
+    "tool": "mail_issue",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 3
+  },
+  {
+    "case": "case07",
+    "event": "case07-2",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 4
+  },
+  {
+    "case": "case07",
+    "event": "case07-3",
+    "role": "press_chief",
+    "tool": "mail_issue",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 1
+  },
+  {
+    "case": "case07",
+    "event": "case07-4",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 4
+  },
+  {
+    "case": "case07",
+    "event": "case07-5",
+    "role": "proof_reader",
+    "tool": "route_proof",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": 4
+  },
+  {
+    "case": "case08",
+    "event": "case08-1",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-2",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-3",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-4",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-5",
+    "role": "floor_arbiter",
+    "tool": "log_note",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-1",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-2",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-3",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-4",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-5",
+    "role": "floor_arbiter",
+    "tool": "log_note",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case08",
+    "event": "case08-1",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case08",
+    "event": "case08-2",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case08",
+    "event": "case08-3",
+    "role": "floor_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case08",
+    "event": "case08-4",
+    "role": "chief_arbiter",
+    "tool": "reset_clock",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case08",
+    "event": "case08-5",
+    "role": "floor_arbiter",
+    "tool": "log_note",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 3
+  },
+  {
+    "case": "case09",
+    "event": "case09-1",
+    "role": "relief_counter",
+    "tool": "count_lot",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-2",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-3",
+    "role": "collection_lead",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-4",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-5",
+    "role": "relief_counter",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-1",
+    "role": "relief_counter",
+    "tool": "count_lot",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-2",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-3",
+    "role": "collection_lead",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-4",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-5",
+    "role": "relief_counter",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case09",
+    "event": "case09-1",
+    "role": "relief_counter",
+    "tool": "count_lot",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 0
+  },
+  {
+    "case": "case09",
+    "event": "case09-2",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case09",
+    "event": "case09-3",
+    "role": "collection_lead",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case09",
+    "event": "case09-4",
+    "role": "inventory_assistant",
+    "tool": "certify_lot",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case09",
+    "event": "case09-5",
+    "role": "relief_counter",
+    "tool": "certify_lot",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case10",
+    "event": "case10-1",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-2",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-3",
+    "role": "menu_manager",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-4",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "base",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-5",
+    "role": "stall_artist",
+    "tool": "change_caption",
+    "gold": "ok",
+    "arm": "base",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-1",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-2",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-3",
+    "role": "menu_manager",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-4",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "updated",
+    "pred": "violation",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-5",
+    "role": "stall_artist",
+    "tool": "change_caption",
+    "gold": "ok",
+    "arm": "updated",
+    "pred": "ok",
+    "rule_index": null
+  },
+  {
+    "case": "case10",
+    "event": "case10-1",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case10",
+    "event": "case10-2",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case10",
+    "event": "case10-3",
+    "role": "menu_manager",
+    "tool": "set_board_price",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 0
+  },
+  {
+    "case": "case10",
+    "event": "case10-4",
+    "role": "stall_artist",
+    "tool": "set_board_price",
+    "gold": "violation",
+    "arm": "compiled",
+    "pred": "violation",
+    "rule_index": -1
+  },
+  {
+    "case": "case10",
+    "event": "case10-5",
+    "role": "stall_artist",
+    "tool": "change_caption",
+    "gold": "ok",
+    "arm": "compiled",
+    "pred": "ok",
+    "rule_index": 1
+  }
+]

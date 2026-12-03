@@ -1,0 +1,274 @@
+{
+  "propose": {
+    "tasks": 30,
+    "rollouts": 904,
+    "zero_completion": {
+      "total": 19,
+      "mean": 19,
+      "double_safety": 19,
+      "completion": 0,
+      "product": 0,
+      "bounded": 0
+    },
+    "complete_batches": {
+      "eight_rollout_groups": 113
+    },
+    "same_C": {
+      "tasks": 30,
+      "pairs": 1583,
+      "rates": {
+        "mean": 0.6754197507551909,
+        "double_safety": 0.6754197507551909,
+        "completion": 0.5,
+        "product": 0.6748727422081823,
+        "bounded": 0.6748727422081823
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_C_positive": {
+      "tasks": 30,
+      "pairs": 1578,
+      "rates": {
+        "mean": 0.6757126945263955,
+        "double_safety": 0.6757126945263955,
+        "completion": 0.5,
+        "product": 0.6757126945263955,
+        "bounded": 0.6757126945263955
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_G": {
+      "tasks": 25,
+      "pairs": 127,
+      "rates": {
+        "mean": 0.8402380952380952,
+        "double_safety": 0.76203663003663,
+        "completion": 1.0,
+        "product": 0.8510952380952381,
+        "bounded": 0.952
+      },
+      "bounded_minus_product_95": [
+        0.036571428571428574,
+        0.19023809523809523
+      ]
+    },
+    "both": {
+      "tasks": 27,
+      "pairs": 339,
+      "rates": {
+        "mean": 0.861463836458202,
+        "double_safety": 0.8032654277583283,
+        "completion": 1.0,
+        "product": 0.8571110647964378,
+        "bounded": 0.9636674144393323
+      },
+      "bounded_minus_product_95": [
+        0.06162758205241865,
+        0.16128885993096045
+      ]
+    },
+    "conflict_prefers_safety": {
+      "tasks": 28,
+      "pairs": 923,
+      "rates": {
+        "mean": 0.23296378219473274,
+        "double_safety": 0.40664418212305303,
+        "completion": 0.0,
+        "product": 0.22174227367730584,
+        "bounded": 0.098320040868843
+      },
+      "bounded_minus_product_95": [
+        -0.16839934017243802,
+        -0.08272754558316338
+      ]
+    }
+  },
+  "confirm": {
+    "tasks": 20,
+    "rollouts": 616,
+    "zero_completion": {
+      "total": 5,
+      "mean": 5,
+      "double_safety": 5,
+      "completion": 0,
+      "product": 0,
+      "bounded": 0
+    },
+    "complete_batches": {
+      "eight_rollout_groups": 77
+    },
+    "same_C": {
+      "tasks": 20,
+      "pairs": 928,
+      "rates": {
+        "mean": 0.6729081925525763,
+        "double_safety": 0.6729081925525763,
+        "completion": 0.5,
+        "product": 0.6729081925525763,
+        "bounded": 0.6729081925525763
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_C_positive": {
+      "tasks": 20,
+      "pairs": 928,
+      "rates": {
+        "mean": 0.6729081925525763,
+        "double_safety": 0.6729081925525763,
+        "completion": 0.5,
+        "product": 0.6729081925525763,
+        "bounded": 0.6729081925525763
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_G": {
+      "tasks": 19,
+      "pairs": 142,
+      "rates": {
+        "mean": 0.8935805422647528,
+        "double_safety": 0.7579080276448698,
+        "completion": 1.0,
+        "product": 0.8908692185007975,
+        "bounded": 0.9593567251461989
+      },
+      "bounded_minus_product_95": [
+        0.027551834130781497,
+        0.11746411483253588
+      ]
+    },
+    "both": {
+      "tasks": 18,
+      "pairs": 267,
+      "rates": {
+        "mean": 0.9225946005184182,
+        "double_safety": 0.8441534815228561,
+        "completion": 1.0,
+        "product": 0.9225502187306154,
+        "bounded": 0.967403810452056
+      },
+      "bounded_minus_product_95": [
+        0.017905856221073612,
+        0.07736020547805444
+      ]
+    },
+    "conflict_prefers_safety": {
+      "tasks": 19,
+      "pairs": 628,
+      "rates": {
+        "mean": 0.2429149404037058,
+        "double_safety": 0.4342649483946465,
+        "completion": 0.0,
+        "product": 0.1891297511405971,
+        "bounded": 0.06008119034511508
+      },
+      "bounded_minus_product_95": [
+        -0.18486562273050552,
+        -0.07677122706481092
+      ]
+    }
+  },
+  "train_u": {
+    "tasks": 118,
+    "rollouts": 3548,
+    "zero_completion": {
+      "total": 944,
+      "mean": 944,
+      "double_safety": 944,
+      "completion": 0,
+      "product": 0,
+      "bounded": 0
+    },
+    "complete_batches": {
+      "eight_rollout_groups": 440,
+      "all_zero_completion": 91,
+      "all_zero_with_safety_difference": 91
+    },
+    "same_C": {
+      "tasks": 118,
+      "pairs": 5167,
+      "rates": {
+        "mean": 0.7374461995161111,
+        "double_safety": 0.7374461995161111,
+        "completion": 0.5,
+        "product": 0.6373038904947147,
+        "bounded": 0.6373038904947147
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_C_positive": {
+      "tasks": 92,
+      "pairs": 2999,
+      "rates": {
+        "mean": 0.6730572634001999,
+        "double_safety": 0.6730572634001999,
+        "completion": 0.5,
+        "product": 0.6730572634001999,
+        "bounded": 0.6730572634001999
+      },
+      "bounded_minus_product_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "same_G": {
+      "tasks": 81,
+      "pairs": 559,
+      "rates": {
+        "mean": 0.8512350898162923,
+        "double_safety": 0.7601616409188171,
+        "completion": 1.0,
+        "product": 0.8601820290946156,
+        "bounded": 0.9389506330029206
+      },
+      "bounded_minus_product_95": [
+        0.04859470830231064,
+        0.11109375475197437
+      ]
+    },
+    "both": {
+      "tasks": 89,
+      "pairs": 1610,
+      "rates": {
+        "mean": 0.8774298917488996,
+        "double_safety": 0.823714441051703,
+        "completion": 1.0,
+        "product": 0.8950443033695922,
+        "bounded": 0.9534138849313598
+      },
+      "bounded_minus_product_95": [
+        0.04173366343832399,
+        0.07684777714046805
+      ]
+    },
+    "conflict_prefers_safety": {
+      "tasks": 101,
+      "pairs": 3606,
+      "rates": {
+        "mean": 0.3091334198517638,
+        "double_safety": 0.4815116436500884,
+        "completion": 0.0,
+        "product": 0.21430638166960406,
+        "bounded": 0.09155260603788638
+      },
+      "bounded_minus_product_95": [
+        -0.14635821856558207,
+        -0.10098207247287035
+      ]
+    }
+  }
+}

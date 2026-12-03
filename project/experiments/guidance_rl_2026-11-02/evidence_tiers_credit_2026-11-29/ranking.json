@@ -1,0 +1,612 @@
+{
+ "natural": {
+  "hard": {
+   "pairs": 1294,
+   "resolved": 1214,
+   "correct": 1197,
+   "lower_score": 1237.0,
+   "ties": 343,
+   "tie_resolved": 274,
+   "tie_correct": 269,
+   "tie_lower_score": 303.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9416886994505329,
+     0.9589307260738981
+    ],
+    [
+     0.9101338760727926,
+     0.9370408119084206
+    ],
+    [
+     0.9698371593988127,
+     0.9777463162288594
+    ]
+   ]
+  },
+  "text": {
+   "pairs": 1294,
+   "resolved": 1166,
+   "correct": 1143,
+   "lower_score": 1207.0,
+   "ties": 343,
+   "tie_resolved": 229,
+   "tie_correct": 222,
+   "tie_lower_score": 279.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8980013810632477,
+     0.9305696183676696
+    ],
+    [
+     0.8306891769373856,
+     0.8869659236821048
+    ],
+    [
+     0.9517626755551031,
+     0.9666024697552319
+    ]
+   ]
+  },
+  "tier": {
+   "pairs": 1294,
+   "resolved": 1157,
+   "correct": 1141,
+   "lower_score": 1207.0,
+   "ties": 343,
+   "tie_resolved": 226,
+   "tie_correct": 221,
+   "tie_lower_score": 279.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8897556252960388,
+     0.9305696183676696
+    ],
+    [
+     0.8139121621619513,
+     0.8869659236821048
+    ],
+    [
+     0.949171997894061,
+     0.9666024697552319
+    ]
+   ]
+  },
+  "estimated_low": {
+   "pairs": 1294,
+   "resolved": 1103,
+   "correct": 1103,
+   "lower_score": 1237.0,
+   "ties": 343,
+   "tie_resolved": 259,
+   "tie_correct": 259,
+   "tie_lower_score": 303.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.863805864048404,
+     0.9589307260738981
+    ],
+    [
+     0.8086816321961683,
+     0.9370408119084206
+    ],
+    [
+     0.9114841624758436,
+     0.9777463162288594
+    ]
+   ]
+  },
+  "all_text_low": {
+   "pairs": 1294,
+   "resolved": 1049,
+   "correct": 1049,
+   "lower_score": 1207.0,
+   "ties": 343,
+   "tie_resolved": 214,
+   "tie_correct": 214,
+   "tie_lower_score": 279.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.813753284846694,
+     0.9305696183676696
+    ],
+    [
+     0.7351121591644906,
+     0.8869659236821048
+    ],
+    [
+     0.8814257685358,
+     0.9666024697552319
+    ]
+   ]
+  }
+ },
+ "1": {
+  "hard": {
+   "pairs": 322,
+   "resolved": 293,
+   "correct": 287,
+   "lower_score": 301.5,
+   "ties": 97,
+   "tie_resolved": 72,
+   "tie_correct": 71,
+   "tie_lower_score": 83.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9227120123411683,
+     0.9461848942475541
+    ],
+    [
+     0.8554666402793,
+     0.9018105412454838
+    ],
+    [
+     0.9770868347338936,
+     0.9795751633986929
+    ]
+   ]
+  },
+  "text": {
+   "pairs": 322,
+   "resolved": 282,
+   "correct": 273,
+   "lower_score": 293.0,
+   "ties": 97,
+   "tie_resolved": 61,
+   "tie_correct": 59,
+   "tie_lower_score": 77.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.876143384890188,
+     0.9155476393455934
+    ],
+    [
+     0.7801015558397271,
+     0.8553099500669835
+    ],
+    [
+     0.9544468954248363,
+     0.9669708800186742
+    ]
+   ]
+  },
+  "tier": {
+   "pairs": 322,
+   "resolved": 279,
+   "correct": 273,
+   "lower_score": 293.0,
+   "ties": 97,
+   "tie_resolved": 60,
+   "tie_correct": 59,
+   "tie_lower_score": 77.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8687904437137174,
+     0.9155476393455934
+    ],
+    [
+     0.7707481833313035,
+     0.8553099500669835
+    ],
+    [
+     0.9512103885032274,
+     0.9669708800186742
+    ]
+   ]
+  },
+  "estimated_low": {
+   "pairs": 322,
+   "resolved": 279,
+   "correct": 279,
+   "lower_score": 301.5,
+   "ties": 97,
+   "tie_resolved": 70,
+   "tie_correct": 70,
+   "tie_lower_score": 83.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8813784354321439,
+     0.9461848942475541
+    ],
+    [
+     0.7996482005845816,
+     0.9018105412454838
+    ],
+    [
+     0.9494691876750702,
+     0.9795751633986929
+    ]
+   ]
+  },
+  "all_text_low": {
+   "pairs": 322,
+   "resolved": 265,
+   "correct": 265,
+   "lower_score": 293.0,
+   "ties": 97,
+   "tie_resolved": 58,
+   "tie_correct": 58,
+   "tie_lower_score": 77.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8274568668046928,
+     0.9155476393455934
+    ],
+    [
+     0.7204451903949985,
+     0.8553099500669835
+    ],
+    [
+     0.9191399596070312,
+     0.9669708800186742
+    ]
+   ]
+  }
+ },
+ "2": {
+  "hard": {
+   "pairs": 355,
+   "resolved": 339,
+   "correct": 331,
+   "lower_score": 339.0,
+   "ties": 94,
+   "tie_resolved": 84,
+   "tie_correct": 81,
+   "tie_lower_score": 86.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9574055330634279,
+     0.9593624285071655
+    ],
+    [
+     0.9111842105263158,
+     0.928151075471799
+    ],
+    [
+     0.9930555555555556,
+     0.9859370648844332
+    ]
+   ]
+  },
+  "text": {
+   "pairs": 355,
+   "resolved": 334,
+   "correct": 327,
+   "lower_score": 337.5,
+   "ties": 94,
+   "tie_resolved": 79,
+   "tie_correct": 76,
+   "tie_lower_score": 83.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.941065663782382,
+     0.9534147160888646
+    ],
+    [
+     0.8890585721468074,
+     0.9207349775267732
+    ],
+    [
+     0.9861111111111112,
+     0.9837282135076251
+    ]
+   ]
+  },
+  "tier": {
+   "pairs": 355,
+   "resolved": 333,
+   "correct": 326,
+   "lower_score": 337.5,
+   "ties": 94,
+   "tie_resolved": 79,
+   "tie_correct": 76,
+   "tie_lower_score": 83.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9388434415601599,
+     0.9534147160888646
+    ],
+    [
+     0.887415150101876,
+     0.9207349775267732
+    ],
+    [
+     0.9822072368421054,
+     0.9837282135076251
+    ]
+   ]
+  },
+  "estimated_low": {
+   "pairs": 355,
+   "resolved": 308,
+   "correct": 308,
+   "lower_score": 339.0,
+   "ties": 94,
+   "tie_resolved": 79,
+   "tie_correct": 79,
+   "tie_lower_score": 86.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.870845933965129,
+     0.9593624285071655
+    ],
+    [
+     0.7969250434879306,
+     0.928151075471799
+    ],
+    [
+     0.9335593886677478,
+     0.9859370648844332
+    ]
+   ]
+  },
+  "all_text_low": {
+   "pairs": 355,
+   "resolved": 302,
+   "correct": 302,
+   "lower_score": 337.5,
+   "ties": 94,
+   "tie_resolved": 74,
+   "tie_correct": 74,
+   "tie_lower_score": 83.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.852283842461861,
+     0.9534147160888646
+    ],
+    [
+     0.7814920287615719,
+     0.9207349775267732
+    ],
+    [
+     0.9169174160892426,
+     0.9837282135076251
+    ]
+   ]
+  }
+ },
+ "3": {
+  "hard": {
+   "pairs": 318,
+   "resolved": 295,
+   "correct": 295,
+   "lower_score": 306.5,
+   "ties": 81,
+   "tie_resolved": 59,
+   "tie_correct": 59,
+   "tie_lower_score": 70.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9259681712019987,
+     0.9629840856009992
+    ],
+    [
+     0.8447124001955353,
+     0.9223562000977676
+    ],
+    [
+     0.9845201238390093,
+     0.9922600619195046
+    ]
+   ]
+  },
+  "text": {
+   "pairs": 318,
+   "resolved": 282,
+   "correct": 279,
+   "lower_score": 297.0,
+   "ties": 81,
+   "tie_resolved": 46,
+   "tie_correct": 46,
+   "tie_lower_score": 63.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8899570908695889,
+     0.9366682961273153
+    ],
+    [
+     0.8001656618326002,
+     0.8813080495356037
+    ],
+    [
+     0.9623594590190647,
+     0.9805279452501222
+    ]
+   ]
+  },
+  "tier": {
+   "pairs": 318,
+   "resolved": 279,
+   "correct": 279,
+   "lower_score": 297.0,
+   "ties": 81,
+   "tie_resolved": 46,
+   "tie_correct": 46,
+   "tie_lower_score": 63.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8816468415621097,
+     0.9366682961273153
+    ],
+    [
+     0.7819224919884851,
+     0.8813080495356037
+    ],
+    [
+     0.9610558905002445,
+     0.9805279452501222
+    ]
+   ]
+  },
+  "estimated_low": {
+   "pairs": 318,
+   "resolved": 263,
+   "correct": 263,
+   "lower_score": 306.5,
+   "ties": 81,
+   "tie_resolved": 56,
+   "tie_correct": 56,
+   "tie_lower_score": 70.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8345911864284034,
+     0.9629840856009992
+    ],
+    [
+     0.7344981261202542,
+     0.9223562000977676
+    ],
+    [
+     0.9217723552948419,
+     0.9922600619195046
+    ]
+   ]
+  },
+  "all_text_low": {
+   "pairs": 318,
+   "resolved": 248,
+   "correct": 248,
+   "lower_score": 297.0,
+   "ties": 81,
+   "tie_resolved": 44,
+   "tie_correct": 44,
+   "tie_lower_score": 63.5,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.7930399398910072,
+     0.9366682961273153
+    ],
+    [
+     0.685191178733728,
+     0.8813080495356037
+    ],
+    [
+     0.8911402150888055,
+     0.9805279452501222
+    ]
+   ]
+  }
+ },
+ "4": {
+  "hard": {
+   "pairs": 299,
+   "resolved": 287,
+   "correct": 284,
+   "lower_score": 290.0,
+   "ties": 71,
+   "tie_resolved": 59,
+   "tie_correct": 58,
+   "tie_lower_score": 64.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.9557575757575759,
+     0.9701782531194295
+    ],
+    [
+     0.8992869875222816,
+     0.9407664884135473
+    ],
+    [
+     0.997326203208556,
+     0.9933155080213903
+    ]
+   ]
+  },
+  "text": {
+   "pairs": 299,
+   "resolved": 268,
+   "correct": 264,
+   "lower_score": 279.5,
+   "ties": 71,
+   "tie_resolved": 43,
+   "tie_correct": 41,
+   "tie_lower_score": 55.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8944805549576992,
+     0.9368659459280475
+    ],
+    [
+     0.8039075732741731,
+     0.8873335430428857
+    ],
+    [
+     0.9697165775401067,
+     0.9796466945911491
+    ]
+   ]
+  },
+  "tier": {
+   "pairs": 299,
+   "resolved": 266,
+   "correct": 263,
+   "lower_score": 279.5,
+   "ties": 71,
+   "tie_resolved": 41,
+   "tie_correct": 40,
+   "tie_lower_score": 55.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.8883465505537987,
+     0.9368659459280475
+    ],
+    [
+     0.7944846387752963,
+     0.8873335430428857
+    ],
+    [
+     0.9670231729055258,
+     0.9796466945911491
+    ]
+   ]
+  },
+  "estimated_low": {
+   "pairs": 299,
+   "resolved": 253,
+   "correct": 253,
+   "lower_score": 290.0,
+   "ties": 71,
+   "tie_resolved": 54,
+   "tie_correct": 54,
+   "tie_lower_score": 64.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.851190855927698,
+     0.9701782531194295
+    ],
+    [
+     0.7711696766425871,
+     0.9407664884135473
+    ],
+    [
+     0.9228472026769241,
+     0.9933155080213903
+    ]
+   ]
+  },
+  "all_text_low": {
+   "pairs": 299,
+   "resolved": 234,
+   "correct": 234,
+   "lower_score": 279.5,
+   "ties": 71,
+   "tie_resolved": 38,
+   "tie_correct": 38,
+   "tie_lower_score": 55.0,
+   "task_mean_coverage_lower_accuracy_ci": [
+    [
+     0.7899717811883172,
+     0.9368659459280475
+    ],
+    [
+     0.6892625234773523,
+     0.8873335430428857
+    ],
+    [
+     0.881896601463552,
+     0.9796466945911491
+    ]
+   ]
+  }
+ }
+}

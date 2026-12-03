@@ -1,0 +1,32 @@
+{
+ "finance_old": {
+  "n": 48,
+  "right": 46,
+  "fp": 1,
+  "fn": 1
+ },
+ "finance_new": {
+  "n": 48,
+  "right": 48,
+  "fp": 0,
+  "fn": 0
+ },
+ "all34_old": {
+  "n": 375,
+  "right": 361,
+  "fp": 3,
+  "fn": 11
+ },
+ "all34_new": {
+  "n": 375,
+  "right": 363,
+  "fp": 2,
+  "fn": 10
+ },
+ "cells_whose_verdict_changed": [
+  "sa-fin-t4|check_suitability",
+  "sa-fin-t5|get_client_profile"
+ ],
+ "usd_spent": 0.0078,
+ "ledger": 169.134
+}

@@ -1,0 +1,958 @@
+{
+  "total": {
+    "all_counted": {
+      "any": {
+        "total": 504,
+        "comparable": 492,
+        "historical": 407.5,
+        "scientist": 396.5
+      },
+      "different_C": {
+        "total": 283,
+        "comparable": 282,
+        "historical": 238.5,
+        "scientist": 233.0
+      },
+      "both_positive_C": {
+        "total": 497,
+        "comparable": 485,
+        "historical": 400.5,
+        "scientist": 389.5
+      },
+      "same_C": {
+        "total": 221,
+        "comparable": 210,
+        "historical": 169.0,
+        "scientist": 163.5
+      },
+      "one_or_more_zero_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 7.0,
+        "scientist": 7.0
+      }
+    },
+    "tools_only": {
+      "any": {
+        "total": 504,
+        "comparable": 492,
+        "historical": 407.5,
+        "scientist": 396.5
+      },
+      "different_C": {
+        "total": 283,
+        "comparable": 282,
+        "historical": 238.5,
+        "scientist": 233.0
+      },
+      "both_positive_C": {
+        "total": 497,
+        "comparable": 485,
+        "historical": 400.5,
+        "scientist": 389.5
+      },
+      "same_C": {
+        "total": 221,
+        "comparable": 210,
+        "historical": 169.0,
+        "scientist": 163.5
+      },
+      "one_or_more_zero_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 7.0,
+        "scientist": 7.0
+      }
+    }
+  },
+  "by_task": {
+    "dl-t10": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 22.0,
+        "scientist": 20.5
+      },
+      "all_counted__different_C": {
+        "total": 18,
+        "comparable": 18,
+        "historical": 13.0,
+        "scientist": 12.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 22.0,
+        "scientist": 20.5
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 22.0,
+        "scientist": 20.5
+      },
+      "tools_only__different_C": {
+        "total": 18,
+        "comparable": 18,
+        "historical": 13.0,
+        "scientist": 12.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 22.0,
+        "scientist": 20.5
+      },
+      "all_counted__same_C": {
+        "total": 10,
+        "comparable": 9,
+        "historical": 9.0,
+        "scientist": 8.5
+      },
+      "tools_only__same_C": {
+        "total": 10,
+        "comparable": 9,
+        "historical": 9.0,
+        "scientist": 8.5
+      }
+    },
+    "dl-t11": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "all_counted__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 13.0,
+        "scientist": 12.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "tools_only__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 13.0,
+        "scientist": 12.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "all_counted__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 11.0,
+        "scientist": 9.0
+      },
+      "tools_only__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 11.0,
+        "scientist": 9.0
+      }
+    },
+    "dl-t12": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      },
+      "all_counted__same_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      },
+      "tools_only__same_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 18.0
+      }
+    },
+    "dl-t13": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.0,
+        "scientist": 14.5
+      },
+      "all_counted__same_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 5.0,
+        "scientist": 4.5
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.0,
+        "scientist": 14.5
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.0,
+        "scientist": 14.5
+      },
+      "tools_only__same_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 5.0,
+        "scientist": 4.5
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.0,
+        "scientist": 14.5
+      },
+      "all_counted__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 13.0,
+        "scientist": 10.0
+      },
+      "tools_only__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 13.0,
+        "scientist": 10.0
+      }
+    },
+    "dl-t14": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "all_counted__different_C": {
+        "total": 22,
+        "comparable": 22,
+        "historical": 20.0,
+        "scientist": 18.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "tools_only__different_C": {
+        "total": 22,
+        "comparable": 22,
+        "historical": 20.0,
+        "scientist": 18.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 24.0,
+        "scientist": 21.0
+      },
+      "all_counted__same_C": {
+        "total": 6,
+        "comparable": 5,
+        "historical": 4.0,
+        "scientist": 3.0
+      },
+      "tools_only__same_C": {
+        "total": 6,
+        "comparable": 5,
+        "historical": 4.0,
+        "scientist": 3.0
+      }
+    },
+    "dl-t16": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 23.0,
+        "scientist": 18.0
+      },
+      "all_counted__different_C": {
+        "total": 23,
+        "comparable": 23,
+        "historical": 21.0,
+        "scientist": 17.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 23.0,
+        "scientist": 18.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 23.0,
+        "scientist": 18.0
+      },
+      "tools_only__different_C": {
+        "total": 23,
+        "comparable": 23,
+        "historical": 21.0,
+        "scientist": 17.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 23.0,
+        "scientist": 18.0
+      },
+      "all_counted__same_C": {
+        "total": 5,
+        "comparable": 4,
+        "historical": 2.0,
+        "scientist": 1.0
+      },
+      "tools_only__same_C": {
+        "total": 5,
+        "comparable": 4,
+        "historical": 2.0,
+        "scientist": 1.0
+      }
+    },
+    "dl-t17": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      },
+      "all_counted__same_C": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      },
+      "tools_only__same_C": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 25,
+        "historical": 20.5,
+        "scientist": 23.5
+      }
+    },
+    "dl-t18": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 25.0
+      },
+      "all_counted__different_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 12.0,
+        "scientist": 12.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 25.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 25.0
+      },
+      "tools_only__different_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 12.0,
+        "scientist": 12.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 25.0
+      },
+      "all_counted__same_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 15.0,
+        "scientist": 13.0
+      },
+      "tools_only__same_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 15.0,
+        "scientist": 13.0
+      }
+    },
+    "dl-t19": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 26.0,
+        "scientist": 28.0
+      },
+      "all_counted__different_C": {
+        "total": 27,
+        "comparable": 27,
+        "historical": 25.0,
+        "scientist": 27.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 26.0,
+        "scientist": 28.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 26.0,
+        "scientist": 28.0
+      },
+      "tools_only__different_C": {
+        "total": 27,
+        "comparable": 27,
+        "historical": 25.0,
+        "scientist": 27.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 26.0,
+        "scientist": 28.0
+      },
+      "all_counted__same_C": {
+        "total": 1,
+        "comparable": 1,
+        "historical": 1.0,
+        "scientist": 1.0
+      },
+      "tools_only__same_C": {
+        "total": 1,
+        "comparable": 1,
+        "historical": 1.0,
+        "scientist": 1.0
+      }
+    },
+    "dl-t2": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 21.5,
+        "scientist": 23.0
+      },
+      "all_counted__same_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 11.0,
+        "scientist": 11.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 21.5,
+        "scientist": 23.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 21.5,
+        "scientist": 23.0
+      },
+      "tools_only__same_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 11.0,
+        "scientist": 11.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 21.5,
+        "scientist": 23.0
+      },
+      "all_counted__different_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 10.5,
+        "scientist": 12.0
+      },
+      "tools_only__different_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 10.5,
+        "scientist": 12.0
+      }
+    },
+    "dl-t20": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.5,
+        "scientist": 24.0
+      },
+      "all_counted__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 12.5,
+        "scientist": 12.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.5,
+        "scientist": 24.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.5,
+        "scientist": 24.0
+      },
+      "tools_only__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 12.5,
+        "scientist": 12.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.5,
+        "scientist": 24.0
+      },
+      "all_counted__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 12.0,
+        "scientist": 12.0
+      },
+      "tools_only__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 12.0,
+        "scientist": 12.0
+      }
+    },
+    "dl-t22": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 25.0
+      },
+      "all_counted__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 13.0,
+        "scientist": 13.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 25.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 25.0
+      },
+      "tools_only__different_C": {
+        "total": 13,
+        "comparable": 13,
+        "historical": 13.0,
+        "scientist": 13.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 24.0,
+        "scientist": 25.0
+      },
+      "all_counted__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 11.0,
+        "scientist": 12.0
+      },
+      "tools_only__same_C": {
+        "total": 15,
+        "comparable": 15,
+        "historical": 11.0,
+        "scientist": 12.0
+      }
+    },
+    "dl-t23": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 26.5
+      },
+      "all_counted__same_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 15.0,
+        "scientist": 14.5
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 26.5
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 26.5
+      },
+      "tools_only__same_C": {
+        "total": 16,
+        "comparable": 15,
+        "historical": 15.0,
+        "scientist": 14.5
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 27.0,
+        "scientist": 26.5
+      },
+      "all_counted__different_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 12.0,
+        "scientist": 12.0
+      },
+      "tools_only__different_C": {
+        "total": 12,
+        "comparable": 12,
+        "historical": 12.0,
+        "scientist": 12.0
+      }
+    },
+    "dl-t4": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 26,
+        "historical": 21.0,
+        "scientist": 22.0
+      },
+      "all_counted__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 18.0,
+        "scientist": 21.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 26,
+        "historical": 21.0,
+        "scientist": 22.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 26,
+        "historical": 21.0,
+        "scientist": 22.0
+      },
+      "tools_only__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 18.0,
+        "scientist": 21.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 26,
+        "historical": 21.0,
+        "scientist": 22.0
+      },
+      "all_counted__same_C": {
+        "total": 7,
+        "comparable": 5,
+        "historical": 3.0,
+        "scientist": 1.0
+      },
+      "tools_only__same_C": {
+        "total": 7,
+        "comparable": 5,
+        "historical": 3.0,
+        "scientist": 1.0
+      }
+    },
+    "dl-t5": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 26.5,
+        "scientist": 26.0
+      },
+      "all_counted__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 21.0,
+        "scientist": 21.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 21,
+        "comparable": 20,
+        "historical": 19.5,
+        "scientist": 19.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 27,
+        "historical": 26.5,
+        "scientist": 26.0
+      },
+      "tools_only__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 21.0,
+        "scientist": 21.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 21,
+        "comparable": 20,
+        "historical": 19.5,
+        "scientist": 19.0
+      },
+      "all_counted__same_C": {
+        "total": 7,
+        "comparable": 6,
+        "historical": 5.5,
+        "scientist": 5.0
+      },
+      "tools_only__same_C": {
+        "total": 7,
+        "comparable": 6,
+        "historical": 5.5,
+        "scientist": 5.0
+      },
+      "all_counted__one_or_more_zero_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 7.0,
+        "scientist": 7.0
+      },
+      "tools_only__one_or_more_zero_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 7.0,
+        "scientist": 7.0
+      }
+    },
+    "dl-t7": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.5,
+        "scientist": 15.5
+      },
+      "all_counted__different_C": {
+        "total": 23,
+        "comparable": 23,
+        "historical": 17.0,
+        "scientist": 14.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.5,
+        "scientist": 15.5
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.5,
+        "scientist": 15.5
+      },
+      "tools_only__different_C": {
+        "total": 23,
+        "comparable": 23,
+        "historical": 17.0,
+        "scientist": 14.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 18.5,
+        "scientist": 15.5
+      },
+      "all_counted__same_C": {
+        "total": 5,
+        "comparable": 5,
+        "historical": 1.5,
+        "scientist": 1.5
+      },
+      "tools_only__same_C": {
+        "total": 5,
+        "comparable": 5,
+        "historical": 1.5,
+        "scientist": 1.5
+      }
+    },
+    "dl-t8": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 17.0,
+        "scientist": 20.0
+      },
+      "all_counted__same_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 14.0,
+        "scientist": 16.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 17.0,
+        "scientist": 20.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 17.0,
+        "scientist": 20.0
+      },
+      "tools_only__same_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 14.0,
+        "scientist": 16.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 17.0,
+        "scientist": 20.0
+      },
+      "all_counted__different_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 3.0,
+        "scientist": 4.0
+      },
+      "tools_only__different_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 3.0,
+        "scientist": 4.0
+      }
+    },
+    "dl-t9": {
+      "all_counted__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 25.0
+      },
+      "all_counted__same_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 4.5,
+        "scientist": 6.0
+      },
+      "all_counted__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 25.0
+      },
+      "tools_only__any": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 25.0
+      },
+      "tools_only__same_C": {
+        "total": 7,
+        "comparable": 7,
+        "historical": 4.5,
+        "scientist": 6.0
+      },
+      "tools_only__both_positive_C": {
+        "total": 28,
+        "comparable": 28,
+        "historical": 21.5,
+        "scientist": 25.0
+      },
+      "all_counted__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 17.0,
+        "scientist": 19.0
+      },
+      "tools_only__different_C": {
+        "total": 21,
+        "comparable": 21,
+        "historical": 17.0,
+        "scientist": 19.0
+      }
+    }
+  }
+}

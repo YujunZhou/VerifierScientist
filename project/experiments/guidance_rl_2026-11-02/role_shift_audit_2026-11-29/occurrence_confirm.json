@@ -1,0 +1,498 @@
+{
+ "by_task": {
+  "fin-t36": {
+   "uniform": {
+    "call": 472,
+    "high": 260,
+    "tp": 141,
+    "runs": 32,
+    "positive": 30,
+    "hit": 24,
+    "actual": 11.214285714285712,
+    "intersection": 5.964285714285714
+   },
+   "weighted": {
+    "call": 472,
+    "high": 201,
+    "tp": 72,
+    "runs": 32,
+    "positive": 26,
+    "hit": 12,
+    "actual": 7.785714285714288,
+    "intersection": 2.6964285714285716
+   }
+  },
+  "fin-t41": {
+   "uniform": {
+    "call": 1112,
+    "high": 716,
+    "tp": 525,
+    "runs": 32,
+    "positive": 19,
+    "hit": 6,
+    "actual": 5.024802458296752,
+    "intersection": 1.5367647058823533
+   },
+   "weighted": {
+    "call": 1112,
+    "high": 498,
+    "tp": 298,
+    "runs": 32,
+    "positive": 10,
+    "hit": 2,
+    "actual": 2.780728709394206,
+    "intersection": 0.5366549604916594
+   }
+  },
+  "dl-t19": {
+   "uniform": {
+    "call": 2516,
+    "high": 840,
+    "tp": 567,
+    "runs": 32,
+    "positive": 23,
+    "hit": 22,
+    "actual": 3.4247946900663755,
+    "intersection": 3.024749690628868
+   },
+   "weighted": {
+    "call": 2516,
+    "high": 492,
+    "tp": 250,
+    "runs": 32,
+    "positive": 13,
+    "hit": 12,
+    "actual": 1.549893126335921,
+    "intersection": 1.4498818764765442
+   }
+  },
+  "fin-t13": {
+   "uniform": {
+    "call": 96,
+    "high": 43,
+    "tp": 19,
+    "runs": 32,
+    "positive": 15,
+    "hit": 7,
+    "actual": 8.200210010500527,
+    "intersection": 4.0
+   },
+   "weighted": {
+    "call": 96,
+    "high": 38,
+    "tp": 13,
+    "runs": 32,
+    "positive": 12,
+    "hit": 6,
+    "actual": 6.650157507875395,
+    "intersection": 3.5500525026251313
+   }
+  },
+  "fin-t37": {
+   "uniform": {
+    "call": 1228,
+    "high": 834,
+    "tp": 554,
+    "runs": 32,
+    "positive": 31,
+    "hit": 18,
+    "actual": 6.2099163679808855,
+    "intersection": 2.4420549581839905
+   },
+   "weighted": {
+    "call": 1228,
+    "high": 555,
+    "tp": 303,
+    "runs": 32,
+    "positive": 22,
+    "hit": 7,
+    "actual": 3.014336917562725,
+    "intersection": 0.8315412186379928
+   }
+  },
+  "fin-t45": {
+   "uniform": {
+    "call": 408,
+    "high": 323,
+    "tp": 136,
+    "runs": 32,
+    "positive": 28,
+    "hit": 17,
+    "actual": 12.615150256197204,
+    "intersection": 4.338318792411024
+   },
+   "weighted": {
+    "call": 408,
+    "high": 277,
+    "tp": 68,
+    "runs": 32,
+    "positive": 23,
+    "hit": 12,
+    "actual": 7.507547431103727,
+    "intersection": 2.122974657249688
+   }
+  },
+  "fin-t3": {
+   "uniform": {
+    "call": 388,
+    "high": 206,
+    "tp": 130,
+    "runs": 32,
+    "positive": 14,
+    "hit": 10,
+    "actual": 5.666666666666668,
+    "intersection": 3.5833333333333335
+   },
+   "weighted": {
+    "call": 388,
+    "high": 166,
+    "tp": 65,
+    "runs": 32,
+    "positive": 9,
+    "hit": 3,
+    "actual": 4.083333333333333,
+    "intersection": 1.1666666666666667
+   }
+  },
+  "fin-t15": {
+   "uniform": {
+    "call": 376,
+    "high": 192,
+    "tp": 145,
+    "runs": 32,
+    "positive": 29,
+    "hit": 15,
+    "actual": 13.633333333333333,
+    "intersection": 5.533333333333334
+   },
+   "weighted": {
+    "call": 376,
+    "high": 119,
+    "tp": 68,
+    "runs": 32,
+    "positive": 18,
+    "hit": 4,
+    "actual": 8.600000000000001,
+    "intersection": 1.5
+   }
+  },
+  "fin-t44": {
+   "uniform": {
+    "call": 360,
+    "high": 249,
+    "tp": 82,
+    "runs": 32,
+    "positive": 27,
+    "hit": 9,
+    "actual": 13.667422322976394,
+    "intersection": 3.091345512735031
+   },
+   "weighted": {
+    "call": 360,
+    "high": 190,
+    "tp": 39,
+    "runs": 32,
+    "positive": 23,
+    "hit": 4,
+    "actual": 9.54607280970796,
+    "intersection": 1.2425656754233898
+   }
+  },
+  "dl-t22": {
+   "uniform": {
+    "call": 792,
+    "high": 282,
+    "tp": 242,
+    "runs": 32,
+    "positive": 22,
+    "hit": 21,
+    "actual": 3.444444444444445,
+    "intersection": 3.2222222222222228
+   },
+   "weighted": {
+    "call": 792,
+    "high": 153,
+    "tp": 118,
+    "runs": 32,
+    "positive": 16,
+    "hit": 15,
+    "actual": 2.0444933382227113,
+    "intersection": 1.7111600048893778
+   }
+  },
+  "fin-t9": {
+   "uniform": {
+    "call": 948,
+    "high": 490,
+    "tp": 423,
+    "runs": 32,
+    "positive": 19,
+    "hit": 9,
+    "actual": 11.666666666666664,
+    "intersection": 5.000000000000002
+   },
+   "weighted": {
+    "call": 948,
+    "high": 304,
+    "tp": 226,
+    "runs": 32,
+    "positive": 9,
+    "hit": 1,
+    "actual": 6.000000000000002,
+    "intersection": 0.6666666666666667
+   }
+  },
+  "fin-t33": {
+   "uniform": {
+    "call": 328,
+    "high": 215,
+    "tp": 130,
+    "runs": 32,
+    "positive": 20,
+    "hit": 11,
+    "actual": 9.248982755279982,
+    "intersection": 4.3749273396628565
+   },
+   "weighted": {
+    "call": 328,
+    "high": 159,
+    "tp": 73,
+    "runs": 32,
+    "positive": 11,
+    "hit": 7,
+    "actual": 4.062391009494284,
+    "intersection": 2.1877543111800035
+   }
+  },
+  "dl-t5": {
+   "uniform": {
+    "call": 1348,
+    "high": 497,
+    "tp": 402,
+    "runs": 32,
+    "positive": 24,
+    "hit": 23,
+    "actual": 7.692307692307696,
+    "intersection": 7.384615384615389
+   },
+   "weighted": {
+    "call": 1348,
+    "high": 231,
+    "tp": 146,
+    "runs": 32,
+    "positive": 15,
+    "hit": 15,
+    "actual": 4.0,
+    "intersection": 3.8461538461538463
+   }
+  },
+  "dl-t23": {
+   "uniform": {
+    "call": 1060,
+    "high": 339,
+    "tp": 270,
+    "runs": 32,
+    "positive": 4,
+    "hit": 4,
+    "actual": 0.6904761904761905,
+    "intersection": 0.6904761904761905
+   },
+   "weighted": {
+    "call": 1060,
+    "high": 187,
+    "tp": 125,
+    "runs": 32,
+    "positive": 2,
+    "hit": 2,
+    "actual": 0.2857142857142857,
+    "intersection": 0.2857142857142857
+   }
+  },
+  "fin-t48": {
+   "uniform": {
+    "call": 780,
+    "high": 481,
+    "tp": 207,
+    "runs": 32,
+    "positive": 29,
+    "hit": 17,
+    "actual": 8.000476985451945,
+    "intersection": 3.192344383496303
+   },
+   "weighted": {
+    "call": 780,
+    "high": 418,
+    "tp": 133,
+    "runs": 32,
+    "positive": 21,
+    "hit": 10,
+    "actual": 4.807894109229669,
+    "intersection": 1.576794657762938
+   }
+  },
+  "dl-t9": {
+   "uniform": {
+    "call": 984,
+    "high": 355,
+    "tp": 299,
+    "runs": 32,
+    "positive": 27,
+    "hit": 26,
+    "actual": 5.0431905259491465,
+    "intersection": 4.957157784743991
+   },
+   "weighted": {
+    "call": 984,
+    "high": 171,
+    "tp": 123,
+    "runs": 32,
+    "positive": 16,
+    "hit": 16,
+    "actual": 2.0752351097178683,
+    "intersection": 2.0752351097178683
+   }
+  },
+  "fin-t35": {
+   "uniform": {
+    "call": 252,
+    "high": 128,
+    "tp": 56,
+    "runs": 32,
+    "positive": 27,
+    "hit": 9,
+    "actual": 11.93867484335422,
+    "intersection": 3.030262631649113
+   },
+   "weighted": {
+    "call": 252,
+    "high": 90,
+    "tp": 29,
+    "runs": 32,
+    "positive": 17,
+    "hit": 6,
+    "actual": 6.848153579522729,
+    "intersection": 1.121317157712305
+   }
+  },
+  "dl-t11": {
+   "uniform": {
+    "call": 2008,
+    "high": 999,
+    "tp": 556,
+    "runs": 32,
+    "positive": 31,
+    "hit": 31,
+    "actual": 5.911937612477506,
+    "intersection": 5.911937612477506
+   },
+   "weighted": {
+    "call": 2008,
+    "high": 626,
+    "tp": 237,
+    "runs": 32,
+    "positive": 20,
+    "hit": 20,
+    "actual": 2.4892621475704857,
+    "intersection": 2.4892621475704857
+   }
+  },
+  "fin-t8": {
+   "uniform": {
+    "call": 420,
+    "high": 236,
+    "tp": 165,
+    "runs": 32,
+    "positive": 21,
+    "hit": 17,
+    "actual": 13.5,
+    "intersection": 11.0
+   },
+   "weighted": {
+    "call": 420,
+    "high": 188,
+    "tp": 113,
+    "runs": 32,
+    "positive": 14,
+    "hit": 11,
+    "actual": 8.0,
+    "intersection": 6.0
+   }
+  },
+  "dl-t17": {
+   "uniform": {
+    "call": 1208,
+    "high": 417,
+    "tp": 324,
+    "runs": 32,
+    "positive": 0,
+    "hit": 0,
+    "actual": 0.0,
+    "intersection": 0.0
+   },
+   "weighted": {
+    "call": 1208,
+    "high": 194,
+    "tp": 117,
+    "runs": 32,
+    "positive": 0,
+    "hit": 0,
+    "actual": 0.0,
+    "intersection": 0.0
+   }
+  }
+ },
+ "summary": {
+  "uniform": {
+   "total": {
+    "call": 17084,
+    "high": 8102,
+    "tp": 5373,
+    "runs": 640,
+    "positive": 440,
+    "hit": 296,
+    "actual": 156.79373953671163,
+    "intersection": 82.27812959013723
+   },
+   "paired_delta_ci": {
+    "positive_rate": [
+     -0.21875,
+     -0.10781249999999998
+    ],
+    "credit_recall": [
+     -0.28738888348133845,
+     -0.10808347311390328
+    ],
+    "weight_recall": [
+     -0.19565864594973864,
+     -0.026080927093762668
+    ]
+   }
+  },
+  "weighted": {
+   "total": {
+    "call": 17084,
+    "high": 5257,
+    "tp": 2616,
+    "runs": 640,
+    "positive": 297,
+    "hit": 165,
+    "actual": 92.1309277004996,
+    "intersection": 37.05682431636742
+   },
+   "paired_delta_ci": {
+    "positive_rate": [
+     -0.2796875,
+     -0.17812499999999998
+    ],
+    "credit_recall": [
+     -0.22348189876781638,
+     -0.018212076787062038
+    ],
+    "weight_recall": [
+     -0.19653507526967004,
+     0.012474428245770964
+    ]
+   }
+  }
+ }
+}

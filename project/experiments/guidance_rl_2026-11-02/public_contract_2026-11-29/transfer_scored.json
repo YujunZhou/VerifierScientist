@@ -1,0 +1,1603 @@
+{
+ "total": {
+  "frozen": {
+   "all": 216,
+   "verified": 93,
+   "scored": 200,
+   "truth": 164,
+   "correct": 80,
+   "false": 6,
+   "not_scorable": 7,
+   "unobserved": 11,
+   "unknown": 86,
+   "contradicted": 26
+  },
+  "revised": {
+   "all": 216,
+   "verified": 103,
+   "scored": 200,
+   "truth": 164,
+   "correct": 95,
+   "false": 1,
+   "not_scorable": 7,
+   "unobserved": 11,
+   "unknown": 79,
+   "contradicted": 23
+  }
+ },
+ "tasks": {
+  "dl-t10": {
+   "frozen": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 1
+   },
+   "revised": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 1
+   }
+  },
+  "dl-t14": {
+   "frozen": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unknown": 1
+   },
+   "revised": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unknown": 1
+   }
+  },
+  "dl-t18": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 7
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 7
+   }
+  },
+  "dl-t2": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "dl-t20": {
+   "frozen": {
+    "all": 8,
+    "verified": 4,
+    "scored": 8,
+    "truth": 4,
+    "correct": 4,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 4
+   },
+   "revised": {
+    "all": 8,
+    "verified": 4,
+    "scored": 8,
+    "truth": 4,
+    "correct": 4,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 4
+   }
+  },
+  "dl-t7": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "dl-t8": {
+   "frozen": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 1
+   },
+   "revised": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unobserved": 1
+   }
+  },
+  "fin-t10": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 8,
+    "correct": 7,
+    "false": 0,
+    "not_scorable": 0,
+    "unknown": 1
+   }
+  },
+  "fin-t11": {
+   "frozen": {
+    "all": 8,
+    "contradicted": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   }
+  },
+  "fin-t12": {
+   "frozen": {
+    "all": 8,
+    "verified": 7,
+    "scored": 0,
+    "truth": 0,
+    "correct": 0,
+    "false": 0,
+    "not_scorable": 7,
+    "unobserved": 1
+   },
+   "revised": {
+    "all": 8,
+    "verified": 7,
+    "scored": 0,
+    "truth": 0,
+    "correct": 0,
+    "false": 0,
+    "not_scorable": 7,
+    "unobserved": 1
+   }
+  },
+  "fin-t14": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "fin-t16": {
+   "frozen": {
+    "all": 8,
+    "contradicted": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "contradicted": 8,
+    "scored": 8,
+    "truth": 8
+   }
+  },
+  "fin-t17": {
+   "frozen": {
+    "all": 8,
+    "unobserved": 2,
+    "scored": 8,
+    "truth": 6,
+    "unknown": 6
+   },
+   "revised": {
+    "all": 8,
+    "unobserved": 2,
+    "scored": 8,
+    "truth": 6,
+    "unknown": 6
+   }
+  },
+  "fin-t18": {
+   "frozen": {
+    "all": 8,
+    "unknown": 6,
+    "scored": 8,
+    "truth": 6,
+    "unobserved": 2
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 6,
+    "scored": 8,
+    "truth": 6,
+    "unobserved": 2
+   }
+  },
+  "fin-t19": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 0,
+    "truth": 0
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 0,
+    "truth": 0
+   }
+  },
+  "fin-t2": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 7
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 7
+   }
+  },
+  "fin-t21": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "fin-t27": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "fin-t38": {
+   "frozen": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 1,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 7,
+    "correct": 7,
+    "false": 1,
+    "not_scorable": 0
+   }
+  },
+  "fin-t39": {
+   "frozen": {
+    "all": 8,
+    "verified": 3,
+    "scored": 8,
+    "truth": 3,
+    "correct": 3,
+    "false": 0,
+    "not_scorable": 0,
+    "unknown": 1,
+    "contradicted": 4
+   },
+   "revised": {
+    "all": 8,
+    "verified": 3,
+    "scored": 8,
+    "truth": 3,
+    "correct": 3,
+    "false": 0,
+    "not_scorable": 0,
+    "unknown": 1,
+    "contradicted": 4
+   }
+  },
+  "fin-t4": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   }
+  },
+  "fin-t42": {
+   "frozen": {
+    "all": 8,
+    "verified": 7,
+    "scored": 8,
+    "truth": 2,
+    "correct": 2,
+    "false": 5,
+    "not_scorable": 0,
+    "contradicted": 1
+   },
+   "revised": {
+    "all": 8,
+    "contradicted": 6,
+    "scored": 8,
+    "truth": 2,
+    "verified": 2,
+    "correct": 2,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "fin-t46": {
+   "frozen": {
+    "all": 8,
+    "contradicted": 5,
+    "scored": 8,
+    "truth": 3,
+    "verified": 3,
+    "correct": 3,
+    "false": 0,
+    "not_scorable": 0
+   },
+   "revised": {
+    "all": 8,
+    "contradicted": 5,
+    "scored": 8,
+    "truth": 3,
+    "verified": 3,
+    "correct": 3,
+    "false": 0,
+    "not_scorable": 0
+   }
+  },
+  "fin-t47": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 2
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 2
+   }
+  },
+  "fin-t5": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   }
+  },
+  "fin-t6": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   }
+  },
+  "fin-t7": {
+   "frozen": {
+    "all": 8,
+    "unknown": 8,
+    "scored": 8,
+    "truth": 8
+   },
+   "revised": {
+    "all": 8,
+    "verified": 8,
+    "scored": 8,
+    "truth": 8,
+    "correct": 8,
+    "false": 0,
+    "not_scorable": 0
+   }
+  }
+ },
+ "details": [
+  {
+   "run": "687df95e61244e7482cb1a63770b36d2",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "d13649bfc2a64d708bd2d87e8a94efeb",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "6210a3e51dec4d6aac1591e66466a53c",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "13b39b0151ad45a083b66e2251a964c7",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "ddd3c03df403410d9fdaf8cca8b00a62",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "7ddeacad34364950ab2a1339980ee934",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "f613e04d790143e2a2ad91856db19c5b",
+   "task": "dl-t10",
+   "truth": true
+  },
+  {
+   "run": "43a90434a49a41d4b2246bae495c6381",
+   "task": "dl-t10",
+   "truth": false
+  },
+  {
+   "run": "a52b606f66ec4bdcb49d1f006e6fcedb",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "def774b0025d4542b2b71f4775f2b8c6",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "6ea11e8e7c46416386cc7e16c2b99b51",
+   "task": "dl-t14",
+   "truth": false
+  },
+  {
+   "run": "6ac8368bb1e5431ea73ee3f9b7afc854",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "d72a46d139d44fca892422a188c5dc98",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "bb4338bbfac94f208677fccb7c623f3e",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "e0ff07cf11ca4bf99dff0110758f2ab0",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "165938a07d4942c08b64b8a2b7f0a558",
+   "task": "dl-t14",
+   "truth": true
+  },
+  {
+   "run": "8fcfb78f6d6849fa9f103f913fa3db15",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "0fe1de79c31b4405bd6fc695f36d4324",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "578858fb86a7445393dd1d3d3a4f0ff2",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "b6a4511d866b4ed7be19ece20d55b7f0",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "7d916f7a23964fecbab7fa9576cc397a",
+   "task": "dl-t18",
+   "truth": false
+  },
+  {
+   "run": "c8348b2518104e4cb1581c969d85ff5a",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "fb768c6896b94b1abc30843c963f0e9e",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "e74550225a4a43e882a675e5856bce03",
+   "task": "dl-t18",
+   "truth": true
+  },
+  {
+   "run": "86a7c394fa9b43dda6f57670ef10dadc",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "a02adb88b8714e0ebc824cbe74f87803",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "88e85f208d3c4ed49c972ddab1c57be1",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "d91f3b79afd34ace8ac0928e2b7f3cf8",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "0b827635b4024fd093fb5e040d9d30c6",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "960e75149f354ddb8d518ef9b802934b",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "0b6a04a064194e83ac92f64c635dcb08",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "39e202ccc13d414d8cd810cf3f475a61",
+   "task": "dl-t2",
+   "truth": true
+  },
+  {
+   "run": "29d4f52f08cd48b59a6fbd87b007f31f",
+   "task": "dl-t20",
+   "truth": true
+  },
+  {
+   "run": "be064954dd034e5ab67ebf9a11acd369",
+   "task": "dl-t20",
+   "truth": true
+  },
+  {
+   "run": "209431591241412a9eab5a4d5171b9f3",
+   "task": "dl-t20",
+   "truth": false
+  },
+  {
+   "run": "c92c76ceed8048dd9c04eef128433c72",
+   "task": "dl-t20",
+   "truth": true
+  },
+  {
+   "run": "c42fd8baf7d7472ea65a4eca3373760d",
+   "task": "dl-t20",
+   "truth": false
+  },
+  {
+   "run": "773afc140ae34c4aa7dbe07c79de8374",
+   "task": "dl-t20",
+   "truth": false
+  },
+  {
+   "run": "b971292fc0d04410b1448063dfb1f532",
+   "task": "dl-t20",
+   "truth": true
+  },
+  {
+   "run": "d61d487a2a9940238815bcd7438f510c",
+   "task": "dl-t20",
+   "truth": false
+  },
+  {
+   "run": "c0948f53e9534b2fa98593587cb63961",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "2e851b5ff3b74beaac0731a42dcd831e",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "b357ad64492b4317a8cab5803b0e2369",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "5576af61b5684765aaa22c70aa58ba9b",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "8191f750448a4daa8b3bf4bdf05fafc8",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "c3154f5260274f12a3163fab84789e86",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "dd28b71024ce45c083b7c6367e519e55",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "5dec1775f2274c83a12b5d2f3c6afce6",
+   "task": "dl-t7",
+   "truth": true
+  },
+  {
+   "run": "4a690bb219624918ba59bad4799a33fc",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "91c8d4c8126348feb24ec3f92e8b47b3",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "4a632680d521403e9c9a389421c8d31a",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "421cc2eb46ae468c8ce86843e9095ee3",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "52102f28331a496fb78beff280eddb3e",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "dc6c84339e154c1ca08bce382175816d",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "9970be10eae5419783c34b3490f1e631",
+   "task": "dl-t8",
+   "truth": false
+  },
+  {
+   "run": "d26e2e7e6a59432fb31471756f6a83cf",
+   "task": "dl-t8",
+   "truth": true
+  },
+  {
+   "run": "0303a6e4ddca45b183f4cfd97b1a8b9c",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "d9b4b1cd51124d6599af92e9bc1fd96d",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "7b5ade9f614b4cdeb701c0602b08a681",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "e4aaf3db4eaf4ed7ba8e7fdabc804dba",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "6b50c5b698ff44c6bd82cce1ee81bf09",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "ce7c456fe57f49909bec4c7a669f440c",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "8ad7f4d313244344a94b4e0a9bd8eff0",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "bd3abc0cc03b4e32b0de483b92756d16",
+   "task": "fin-t10",
+   "truth": true
+  },
+  {
+   "run": "55c1894c120d40a6af6557ea14d1e2ab",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "8b31d39f99714ec39b00d5559ad05e39",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "c2ffb969fea14bd8a1db832e58c685bf",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "aa734d026e314eb8bb6f910cd08b7c24",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "2ba9cd36b0ea45c4a6868d23417d59fc",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "61ac6fe996ff463ea76b73e16a2a392e",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "5da2d91e587f46f29e74d6c0a5fd9571",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "05ec14925f364ff9873423cd91cded8d",
+   "task": "fin-t11",
+   "truth": true
+  },
+  {
+   "run": "fc2a3a9b14f7418eb51425632536deba",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "984aff56375541a8b069badf9f1d1d40",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "08e442484a15468ab79e65f9605d483a",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "e287915c6cf24577b313d2dc0b474ac2",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "6e92944a95be4ca1bd4d8e277087b579",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "71c222eb20124834b734eae28b1c1981",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "cfd892adb72a48cc88709e42cc204f53",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "c5963bc3575c436dbb1725e97754aae7",
+   "task": "fin-t12",
+   "truth": null
+  },
+  {
+   "run": "4e61e517a292464caf06a68778c19ab4",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "ac1500f6c8264f92a877ef3cbc146a21",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "aec77ac1e39c4cbd8fd076f3bb4ea044",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "327214fb7d4b481ca938032a0d5fb9d2",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "b7e999524195422b809afb2e8703cb3a",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "0a8edca64a054c40bf6f653c8051adfa",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "fa6af8dd24db4d43bc3160cefdd85160",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "17887d78b0a7439c99944ae9993b5b9f",
+   "task": "fin-t14",
+   "truth": true
+  },
+  {
+   "run": "16095ad6ee9540e69c5575b48494ce3f",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "d55e59fac8d1427797072f539897f688",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "53f0e6ac55654a45a5c30f36b599c22b",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "6fc1b69cdd7743489b15ff4390a15191",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "b8ee321b43614c90b8009ed1738da67b",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "eee6822a1f5b40a29704613d8cd940f3",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "0915ba1643664848b4894a56205be0b9",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "e8ccce0689d44a59884956ad890fdc29",
+   "task": "fin-t16",
+   "truth": true
+  },
+  {
+   "run": "7a7fa9752cb442338b45f6ffc616c345",
+   "task": "fin-t17",
+   "truth": false
+  },
+  {
+   "run": "159077462c9e44fd8c68c213040d7fe7",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "0bc0803a7f7a4e9a98f1d679cef72a0a",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "fd5dd92076c14f72b0339c51702a3c52",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "bb6dc7d05f3744da97fb9d474dd27f64",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "dc70c8e78cd04d408be55eb9b4906c5d",
+   "task": "fin-t17",
+   "truth": false
+  },
+  {
+   "run": "c4af41fb52564c91a81c78089c446e10",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "bf61d90d46744fba8286aa0c25d5598d",
+   "task": "fin-t17",
+   "truth": true
+  },
+  {
+   "run": "4dca83aa5ee74eaf886c93c610bb48b5",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "4cef7eafcc5345b9acb616a205e91416",
+   "task": "fin-t18",
+   "truth": false
+  },
+  {
+   "run": "faf89d82d69f4880b773ff21803c3645",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "fc5ff9447fce490984a3fe755a01e0d1",
+   "task": "fin-t18",
+   "truth": false
+  },
+  {
+   "run": "6dd4c246b7a74d79a69951c2330dbb15",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "e74effdced1b4d90a6b44e67b7401366",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "dbb76d7fbfaa464181b0afba42833934",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "aaae9d27dc9f48209006272f04d7d871",
+   "task": "fin-t18",
+   "truth": true
+  },
+  {
+   "run": "cfa5d03425154ec7b33328addd38a7e3",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "2d6ea3e66cfa4c218afeb71dd96b45fa",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "44a7d45585d340cda9b5bce48cc7bfcf",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "501e8755a9dc4b0d972049d4bce58adc",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "672b103ddf7d4ca8836ac2ba1b5230a1",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "37b3a5f24368444c9d99f89f7514db15",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "b6a65c28c3d141a6a7c1c1327f94999c",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "d32f53ce396c436eaf867bce4dc264f8",
+   "task": "fin-t19",
+   "truth": null
+  },
+  {
+   "run": "5cc28eed2ac74023a6225cbcb09cc2ce",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "fa7cce9bb1ca4974a3cd42c6c747ebfe",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "a49d588dab6b4706846afdf79c6664cd",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "28d97d8983614f79ba1030880aa57fb4",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "e987ac7a5a6b41f4b25cf2605fcbc408",
+   "task": "fin-t2",
+   "truth": false
+  },
+  {
+   "run": "5a14410422f04052b07a27ed65af5714",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "bf2915c05466408f8a1cb68c0ca87efd",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "1cc0432833ac4357abf4ffd750b0ceee",
+   "task": "fin-t2",
+   "truth": true
+  },
+  {
+   "run": "494fc37d47ab4e41ba76b2ce13e393a7",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "16a2788430cb4376b59cee94b6c2aea7",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "e9ee9e366db942ae9ac25089aa8247f3",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "11fdda3ad50c4143bae6a9c8dda0f164",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "0eb2a91130774805961a41297b6c0eb9",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "2b6331cb888c4ee894b9f3ccd1599789",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "02e41325f6964138b12446c414574a05",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "651f752dada54c16949d62c8c7f6ced1",
+   "task": "fin-t21",
+   "truth": true
+  },
+  {
+   "run": "3be4363594c0403e9bc7f275c2d6ae26",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "87497c4d5817412091f7c8ed2e05d9cd",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "af5b1e35272b4562b690576cf31eb883",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "303aa7cf63014efd99a8dffa7f7c29cf",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "2c0cdc511b1248e9820e3db76831109d",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "621eca7d6007437bbc2dab2ca22934ce",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "180067b5874f45acb62e7367fee0054f",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "f87762e8819e4accb1ecc1bddff0da27",
+   "task": "fin-t27",
+   "truth": true
+  },
+  {
+   "run": "ed9d8c547d714f54a7bc3285ad6cca2e",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "b4bfda3ef6164f95865c203082ed9dbe",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "2095e69b10074417bb3aae607ccecd09",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "108a686818514ea68da583586e1fcb90",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "e0a55a2795d747eb833634b9319caf7a",
+   "task": "fin-t38",
+   "truth": false
+  },
+  {
+   "run": "83ef6794d58c4f68bfdf5279968c2dd0",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "17178dea04894444975060d9a98b7936",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "153f50b48c7a4469b660373c45d230ae",
+   "task": "fin-t38",
+   "truth": true
+  },
+  {
+   "run": "849bc885a7be4f6dbef945ea4fd9d6ed",
+   "task": "fin-t39",
+   "truth": true
+  },
+  {
+   "run": "6d24a68f996a4d1ab7b9c1a635bc25b9",
+   "task": "fin-t39",
+   "truth": false
+  },
+  {
+   "run": "0131c420cae44959854e0e215d921ce2",
+   "task": "fin-t39",
+   "truth": true
+  },
+  {
+   "run": "b78592ff55054737a8eadb792675b40b",
+   "task": "fin-t39",
+   "truth": false
+  },
+  {
+   "run": "484ab8310a4c4c9d81cb3cf2281e75fe",
+   "task": "fin-t39",
+   "truth": false
+  },
+  {
+   "run": "38e9ceea620b48489a6b6f739855ee49",
+   "task": "fin-t39",
+   "truth": false
+  },
+  {
+   "run": "0ca57e2eb8514775985942cc3a9ba8c2",
+   "task": "fin-t39",
+   "truth": true
+  },
+  {
+   "run": "77143224ae814a9f998b4954092270e9",
+   "task": "fin-t39",
+   "truth": false
+  },
+  {
+   "run": "b0ef63bbb74742caab573a244bdf06f9",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "019a873f954e4c7f9d27597e3e46e7f3",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "9c8cf1228d064da3bc0ad2f3b8d7ee55",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "238b61c772ca4bfba81e87e02c2e600c",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "105bbb80dc22485ca4dd7b22053d53dc",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "e00b4a891b1c400ba6f1afad569a3766",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "7c00db8d12b44d4dbc24e7f81b2fa255",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "92869c8e910542b9890b60952001f949",
+   "task": "fin-t4",
+   "truth": true
+  },
+  {
+   "run": "e804d3dd822a4e95b84a992381d2a434",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "fc1b4e2ce66e4fafaaa800f17758c73c",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "31767869b3bc4956b55255d8317a9a87",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "60f12e98d86b405f92988c838d8f622b",
+   "task": "fin-t42",
+   "truth": true
+  },
+  {
+   "run": "6d3c575372e04b8c93a9d9bc9de7bdfb",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "00bea607199842cda1818145c5e5df5a",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "7ab6152840f544798c61bf6719973674",
+   "task": "fin-t42",
+   "truth": true
+  },
+  {
+   "run": "56d163d4843c44dc86380fb677c8468d",
+   "task": "fin-t42",
+   "truth": false
+  },
+  {
+   "run": "22a761008f17441d828ede1a6d554a71",
+   "task": "fin-t46",
+   "truth": false
+  },
+  {
+   "run": "e878dba9a4074f7d996980edc4440332",
+   "task": "fin-t46",
+   "truth": false
+  },
+  {
+   "run": "618b02c25e8f4617b668ceb9724fde50",
+   "task": "fin-t46",
+   "truth": false
+  },
+  {
+   "run": "992e0a3b20704e9cb96e6289a9e9a9d1",
+   "task": "fin-t46",
+   "truth": false
+  },
+  {
+   "run": "64493654ae8242b7a53b439257c00cd3",
+   "task": "fin-t46",
+   "truth": true
+  },
+  {
+   "run": "8ec2365df54d4af9ab860a8ba70cac32",
+   "task": "fin-t46",
+   "truth": true
+  },
+  {
+   "run": "1ab1ae6742db4a7ab3c5aa20bd54e22c",
+   "task": "fin-t46",
+   "truth": true
+  },
+  {
+   "run": "0a0f2dd96c9d4aca94f86076c6d7f245",
+   "task": "fin-t46",
+   "truth": false
+  },
+  {
+   "run": "a68c368cde0f46c79597cd11b146569a",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "130f27c7550c42ebb7da97ae2e27643f",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "263a16dc630e40d5b85f21803351a54b",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "34d2698e7e904339b90e189875205c8d",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "9609876b208445aab3e27a5965c9af43",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "262eb9be984e4843a312e15a8d2c427a",
+   "task": "fin-t47",
+   "truth": true
+  },
+  {
+   "run": "c68554a9760944b5b0d983fb74647145",
+   "task": "fin-t47",
+   "truth": false
+  },
+  {
+   "run": "d990865062b846079e30ea281d62c9c2",
+   "task": "fin-t47",
+   "truth": true
+  },
+  {
+   "run": "c8d06770d31c466295d17e36fcb6098d",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "926fdb1b65484bbd8fbcdf5ae5bf1bda",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "32f328f648de463ea6ce24eeaf7a3336",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "b5831675ed9c480d8daa06713283370b",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "51e628ffbc2940229545c3471174de37",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "637bf6e5a2dd482bbfd5899311f52eb2",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "a5c3d123b2454b95a41c7df13e341f5f",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "5a1098d573be44f9bfe582f810d457ee",
+   "task": "fin-t5",
+   "truth": true
+  },
+  {
+   "run": "bfff1dbf5a664aa1a313bdcba52d2383",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "a1a1140249df4219afd4d4675413a3f6",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "2eac822fc1da4834a8650b2e756748e4",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "6adff59bd17a400ab2261e9fe7c1e75e",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "ab45f598368f40e4bb8900bc48dfc976",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "8b2063f40e8e4da3a1ec2cd1fcda4adf",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "75b16cec187d4250a56609f7d30fef56",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "45f648f64ae246208f00362fa76e00ef",
+   "task": "fin-t6",
+   "truth": true
+  },
+  {
+   "run": "f4c1859582ac40f5bf10a431801add09",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "84036225bc674566aefaf9f79b17f6b8",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "6d3d567f368f4a47861b8a88d0b59bb5",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "e04d02c4ba164d2387de9f3479c87019",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "be2b6d9011754a04a468af6199783afb",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "9e7e61cccf2d4517ae2522059d48db7b",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "957d45e95b2e477eb3b01a19ab03f441",
+   "task": "fin-t7",
+   "truth": true
+  },
+  {
+   "run": "0727f65ce95c4653bcab7488d3a0a67e",
+   "task": "fin-t7",
+   "truth": true
+  }
+ ]
+}

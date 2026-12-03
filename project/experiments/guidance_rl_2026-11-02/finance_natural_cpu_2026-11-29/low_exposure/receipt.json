@@ -1,0 +1,13 @@
+{
+  "cpu_job": "1840033",
+  "predecessor": "1839996",
+  "queue": "long",
+  "slots": 4,
+  "gpu_slots": 0,
+  "h_rt": "02:00:00",
+  "max_additional_runs": 6,
+  "expected_main_runs": 20,
+  "minimum_scorable": 16,
+  "trigger": "at most two scorable runs with complete model tool calls OR zero SQLite fills",
+  "qsub_stdout": "1840033"
+}

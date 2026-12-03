@@ -1,0 +1,71 @@
+{
+  "instance_id": "pydata__xarray-6721",
+  "fixture": "pydata-xarray-6721",
+  "ok": true,
+  "python": "python3.10",
+  "seconds": 339,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/repos/pydata-xarray-6721",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/repos/pydata-xarray-6721/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pydata-xarray-6721/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "xarray/tests/test_dataset.py::TestDataset::test_chunks_does_not_load_data",
+      "returncode": 0,
+      "tail": "xarray/tests/test_dataset.py::TestDataset::test_chunks_does_not_load_data\n\n=============================== warnings summary ===============================\n.venv/lib/python3.10/site-packages/flox/aggregate_npg.py:4\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/repos/pydata-xarray-6721/.venv/lib/python3.10/site-packages/flox/aggregate_npg.py:4: DeprecationWarning: numpy-groupies will require Python 3.11 or newer from version 0.15, and the 0.14 releases are the last to support Python 3.10.\n    import numpy_groupies as npg\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 test collected in 1.56s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pydata__xarray-6721",
+    "fixture": "pydata-xarray-6721",
+    "usable": true,
+    "tests": [
+      "xarray/tests/test_dataset.py::TestDataset::test_chunks_does_not_load_data"
+    ],
+    "base": [
+      [
+        1,
+        8
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          7
+        ]
+      ]
+    ],
+    "base_tail": "guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/repos/pydata-xarray-6721/.venv/lib/python3.10/site-packages/flox/aggregate_npg.py:4: DeprecationWarning: numpy-groupies will require Python 3.11 or newer from version 0.15, and the 0.14 releases are the last to support Python 3.10.\n    import numpy_groupies as npg\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED xarray/tests/test_dataset.py::TestDataset::test_chunks_does_not_load_data\n1 failed, 1 warning in 2.45s\n\n--- stderr ---\n",
+    "gold_tail": "=====\n../../../repos/pydata-xarray-6721/.venv/lib/python3.10/site-packages/flox/aggregate_npg.py:4\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-6721/repos/pydata-xarray-6721/.venv/lib/python3.10/site-packages/flox/aggregate_npg.py:4: DeprecationWarning: numpy-groupies will require Python 3.11 or newer from version 0.15, and the 0.14 releases are the last to support Python 3.10.\n    import numpy_groupies as npg\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 1 warning in 1.41s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "af8c2a3ec3392efa70656aa4d048f56b31858679",
+  "git_tree": "fd75299502d3137d3035c53d4c3edf75a80b38af",
+  "tracked_files_sha256": "aad0d24d5f1dd367a0ed08c8384e09ae6ae4094b6722bdd84f7ec5a35ff0a11c"
+}

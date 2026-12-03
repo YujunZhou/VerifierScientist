@@ -1,0 +1,56 @@
+{
+ "baseline": {
+  "raw": 30446,
+  "raw_max": 8192,
+  "bank_runs": 3846,
+  "bank_runs_max": 512,
+  "bank_p95": 16.0,
+  "fallback_bank_runs": 3495,
+  "eligible_bank_runs": 351
+ },
+ "full_guard": {
+  "raw": 33839,
+  "raw_max": 8192,
+  "bank_runs": 4801,
+  "bank_runs_max": 512,
+  "bank_p95": 31.0,
+  "fallback_bank_runs": 4432,
+  "eligible_bank_runs": 369
+ },
+ "public_route": {
+  "raw": 31639,
+  "raw_max": 8192,
+  "bank_runs": 4185,
+  "bank_runs_max": 512,
+  "bank_p95": 19.75,
+  "fallback_bank_runs": 3816,
+  "eligible_bank_runs": 369
+ },
+ "public_single": {
+  "raw": 41550,
+  "raw_max": 8192,
+  "bank_runs": 6143,
+  "bank_runs_max": 1024,
+  "bank_p95": 31.0,
+  "fallback_bank_runs": 5639,
+  "eligible_bank_runs": 504
+ },
+ "public_group": {
+  "raw": 147504,
+  "raw_max": 65536,
+  "bank_runs": 6713,
+  "bank_runs_max": 1024,
+  "bank_p95": 32.0,
+  "fallback_bank_runs": 6209,
+  "eligible_bank_runs": 504
+ },
+ "public_replacement": {
+  "raw": 137593,
+  "raw_max": 65536,
+  "bank_runs": 4755,
+  "bank_runs_max": 512,
+  "bank_p95": 31.0,
+  "fallback_bank_runs": 4386,
+  "eligible_bank_runs": 369
+ }
+}

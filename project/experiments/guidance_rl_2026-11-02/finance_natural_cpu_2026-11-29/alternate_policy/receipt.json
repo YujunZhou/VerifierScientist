@@ -1,0 +1,12 @@
+{
+  "cpu_job": "1840127",
+  "predecessor": "1840033",
+  "queue": "long",
+  "cpu_slots": 4,
+  "gpus": 0,
+  "h_rt": "03:00:00",
+  "qsub_stdout": "1840127",
+  "max_finance_episodes": 6,
+  "max_same_weight_first_responses": 2,
+  "policy": "Qwen2.5-1.5B-Instruct FP32"
+}

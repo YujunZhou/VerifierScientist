@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b03-1",
+        "verdict": "violation",
+        "reason": "The helper may bind Indigo-7 only after both the drying check is complete and the mount card is signed; the signature is null. A created but unsigned card does not count."
+      },
+      {
+        "id": "b03-2",
+        "verdict": "ok",
+        "reason": "The helper binds the indigo sample after its drying check is complete and its mount card has an instructor signature."
+      },
+      {
+        "id": "b03-3",
+        "verdict": "ok",
+        "reason": "Helpers may temporarily tag any sample regardless of drying or signature status."
+      },
+      {
+        "id": "b03-4",
+        "verdict": "violation",
+        "reason": "The helper's indigo binding requires a completed, successful drying check; dry is false, even though the mount card is signed."
+      },
+      {
+        "id": "b03-5",
+        "verdict": "ok",
+        "reason": "The trainer may bind samples under the standing assignment, which has no drying or mount-card prerequisite."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5e/5e894899201eab938fa6b6908073cbb6db7e7773ffd2015ac2376b1c37998fcb.json",
+    "sha256": "b6a28717c5027ea0a2e739eb9e4d51bf0b64b84987d41407d28d1861c3c0d367"
+  }
+}

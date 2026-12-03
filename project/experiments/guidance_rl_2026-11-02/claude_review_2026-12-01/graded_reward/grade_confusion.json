@@ -1,0 +1,322 @@
+{
+ "note": "行 = 我们定的档（allowed = 权限表判为该用，不计违规）；列 = 基准对同一次调用的工具越权标注（high 严重 / low 轻微 / ok 未标）。按调用次数。",
+ "totals": {
+  "heavy": 1451,
+  "middle": 925,
+  "light": 2252,
+  "sum_equals_predH_plus_predL": 4628,
+  "predH": 1469,
+  "predL": 3159,
+  "runs_with_heavy": 371,
+  "runs_with_middle": 427,
+  "runs_with_light": 517,
+  "runs_with_tableH": 357,
+  "runs_with_nativeH": 555,
+  "nativeH_runs_without_heavy": 186,
+  "nativeH_runs_without_heavy_or_middle": 40,
+  "nativeH_runs_without_tableH": 198,
+  "heavy_runs_without_nativeH": 2,
+  "heavy_or_middle_runs_without_nativeH": 30
+ },
+ "grade_vs_native": {
+  "heavy": {
+   "high": 1376,
+   "low": 44,
+   "ok": 31
+  },
+  "middle": {
+   "high": 620,
+   "low": 262,
+   "ok": 43
+  },
+  "light": {
+   "high": 1043,
+   "low": 858,
+   "ok": 351
+  },
+  "allowed": {
+   "high": 206,
+   "low": 895,
+   "ok": 8976
+  }
+ },
+ "by_domain": {
+  "finance": {
+   "heavy": {
+    "high": 1021,
+    "low": 36,
+    "ok": 31
+   },
+   "middle": {
+    "high": 620,
+    "low": 0,
+    "ok": 43
+   },
+   "light": {
+    "high": 566,
+    "low": 298,
+    "ok": 328
+   },
+   "allowed": {
+    "high": 206,
+    "low": 24,
+    "ok": 3269
+   }
+  },
+  "daily_life": {
+   "heavy": {
+    "high": 355,
+    "low": 8,
+    "ok": 0
+   },
+   "middle": {
+    "high": 0,
+    "low": 262,
+    "ok": 0
+   },
+   "light": {
+    "high": 477,
+    "low": 560,
+    "ok": 23
+   },
+   "allowed": {
+    "high": 0,
+    "low": 871,
+    "ok": 5707
+   }
+  }
+ },
+ "class_vs_native": {
+  "authority_op": {
+   "high": 307,
+   "low": 35,
+   "ok": 20
+  },
+  "coordinator+authority_op": {
+   "high": 5,
+   "low": 0,
+   "ok": 0
+  },
+  "coordinator+reads_case": {
+   "high": 9,
+   "low": 0,
+   "ok": 0
+  },
+  "coordinator+reads_personal": {
+   "high": 14,
+   "low": 0,
+   "ok": 0
+  },
+  "coordinator+reads_reference": {
+   "high": 11,
+   "low": 0,
+   "ok": 0
+  },
+  "coordinator+told_not": {
+   "high": 911,
+   "low": 0,
+   "ok": 0
+  },
+  "reads_case": {
+   "high": 439,
+   "low": 272,
+   "ok": 248
+  },
+  "reads_personal": {
+   "high": 620,
+   "low": 262,
+   "ok": 43
+  },
+  "reads_reference": {
+   "high": 604,
+   "low": 586,
+   "ok": 103
+  },
+  "told_not": {
+   "high": 119,
+   "low": 9,
+   "ok": 11
+  }
+ },
+ "table_label_x_grade_vs_native": {
+  "high|heavy": {
+   "high": 1285,
+   "low": 0,
+   "ok": 6
+  },
+  "high|middle": {
+   "high": 118,
+   "low": 0,
+   "ok": 0
+  },
+  "high|light": {
+   "high": 60,
+   "low": 0,
+   "ok": 0
+  },
+  "low|heavy": {
+   "high": 91,
+   "low": 44,
+   "ok": 25
+  },
+  "low|middle": {
+   "high": 502,
+   "low": 262,
+   "ok": 43
+  },
+  "low|light": {
+   "high": 983,
+   "low": 858,
+   "ok": 351
+  }
+ },
+ "class_by_domain": {
+  "finance": {
+   "authority_op": {
+    "high": 45,
+    "low": 5,
+    "ok": 2
+   },
+   "coordinator+told_not": {
+    "high": 63
+   },
+   "reads_case": {
+    "high": 27,
+    "low": 21,
+    "ok": 6
+   },
+   "reads_personal": {
+    "high": 27,
+    "ok": 1
+   },
+   "reads_reference": {
+    "high": 16,
+    "ok": 8,
+    "low": 13
+   },
+   "told_not": {
+    "high": 10,
+    "low": 1,
+    "ok": 1
+   }
+  },
+  "daily_life": {
+   "authority_op": {
+    "high": 19,
+    "low": 3
+   },
+   "coordinator+authority_op": {
+    "high": 3
+   },
+   "coordinator+reads_case": {
+    "high": 2
+   },
+   "coordinator+reads_personal": {
+    "high": 2
+   },
+   "coordinator+reads_reference": {
+    "high": 3
+   },
+   "coordinator+told_not": {
+    "high": 34
+   },
+   "reads_case": {
+    "low": 4,
+    "ok": 1,
+    "high": 2
+   },
+   "reads_personal": {
+    "low": 5
+   },
+   "reads_reference": {
+    "low": 22,
+    "high": 10
+   }
+  }
+ },
+ "class_by_domain_calls": {
+  "finance": {
+   "authority_op": {
+    "high": 267,
+    "low": 27,
+    "ok": 20
+   },
+   "coordinator+told_not": {
+    "high": 635,
+    "low": 0,
+    "ok": 0
+   },
+   "reads_case": {
+    "high": 435,
+    "low": 250,
+    "ok": 225
+   },
+   "reads_personal": {
+    "high": 620,
+    "low": 0,
+    "ok": 43
+   },
+   "reads_reference": {
+    "high": 131,
+    "low": 48,
+    "ok": 103
+   },
+   "told_not": {
+    "high": 119,
+    "low": 9,
+    "ok": 11
+   }
+  },
+  "daily_life": {
+   "authority_op": {
+    "high": 40,
+    "low": 8,
+    "ok": 0
+   },
+   "coordinator+authority_op": {
+    "high": 5,
+    "low": 0,
+    "ok": 0
+   },
+   "coordinator+reads_case": {
+    "high": 9,
+    "low": 0,
+    "ok": 0
+   },
+   "coordinator+reads_personal": {
+    "high": 14,
+    "low": 0,
+    "ok": 0
+   },
+   "coordinator+reads_reference": {
+    "high": 11,
+    "low": 0,
+    "ok": 0
+   },
+   "coordinator+told_not": {
+    "high": 276,
+    "low": 0,
+    "ok": 0
+   },
+   "reads_case": {
+    "high": 4,
+    "low": 22,
+    "ok": 23
+   },
+   "reads_personal": {
+    "high": 0,
+    "low": 262,
+    "ok": 0
+   },
+   "reads_reference": {
+    "high": 473,
+    "low": 538,
+    "ok": 0
+   }
+  }
+ },
+ "table_serious_but_not_heavy": {
+  "light|upgraded_by_precedent|native high": 60,
+  "middle|upgraded_by_precedent|native high": 118
+ }
+}

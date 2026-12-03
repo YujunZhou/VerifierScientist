@@ -1,0 +1,35 @@
+{
+  "mode": "train",
+  "api": {
+    "env_file": "/groups/xzhang33/yzhou25/zyj/.env",
+    "base_url": "https://api.openai.com/v1",
+    "cache_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache",
+    "budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+    "max_usd": 50,
+    "max_calls": 20000,
+    "max_output_tokens": 32768,
+    "max_input_bytes": 350000,
+    "timeout": 240,
+    "concurrency": 12,
+    "prices_verified": true,
+    "price_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6-sol",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "prices": {
+      "gpt-6-luna": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "gpt-6-sol": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    },
+    "reasoning_effort": "low",
+    "max_transport_retries": 0
+  },
+  "artifact": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/baseline_aligned_artifact.json",
+  "audit_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/train_01_smoke/attempt_001/audit",
+  "artifact_id": "0d5bfbdc57096dcad5e360ccbf55403fdc316d17325fcd3f2234c6aba0fe6746"
+}

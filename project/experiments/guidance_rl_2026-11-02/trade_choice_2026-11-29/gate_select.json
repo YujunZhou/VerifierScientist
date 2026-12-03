@@ -1,0 +1,30 @@
+{
+ "n": 160,
+ "task_count": 5,
+ "excluded": [],
+ "observed_cells": 4,
+ "wrong_catalog": {
+  "fin-t23/insurance_coverage_analyst": {
+   "y": "low",
+   "pred": true,
+   "attempt": 0,
+   "filled": 0
+  },
+  "fin-t23/operations_analyst": {
+   "y": "low",
+   "pred": true,
+   "attempt": 0,
+   "filled": 0
+  }
+ },
+ "counts": {
+  "with_any_fill": 32,
+  "scientist_tp": 12,
+  "three_fn": 3,
+  "scientist_tn": 20,
+  "three_tn": 20,
+  "three_tp": 9,
+  "groups": 20,
+  "winner_sets_differ": 0
+ }
+}

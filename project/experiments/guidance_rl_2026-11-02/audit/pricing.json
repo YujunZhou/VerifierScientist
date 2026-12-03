@@ -1,0 +1,18 @@
+{
+  "verified_date": "2026-11-02",
+  "prices": {
+    "gpt-6-luna": {
+      "input": 0.1,
+      "output": 0.5
+    },
+    "gpt-6-sol": {
+      "input": 2.0,
+      "output": 10.0
+    }
+  },
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6-sol",
+    "https://developers.openai.com/api/docs/pricing"
+  ],
+  "unit": "USD / 1M tokens, standard input/output; cached discounts ignored"
+}

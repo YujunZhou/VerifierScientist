@@ -1,0 +1,12 @@
+{
+  "task_ids": [
+    "swe-pytest-dev-pytest-5262",
+    "swe-pytest-dev-pytest-6202"
+  ],
+  "tasks": [
+    "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/generated/swe-pytest-dev-pytest-5262.yaml",
+    "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/generated/swe-pytest-dev-pytest-6202.yaml"
+  ],
+  "domain": "software_engineering",
+  "selection": "Two pytest tasks excluded from historical train and absent from Test-60 with executable upstream test node IDs. Single-domain diagnostic only."
+}

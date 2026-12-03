@@ -1,0 +1,71 @@
+{
+  "instance_id": "pylint-dev__pylint-4970",
+  "fixture": "pylint-dev-pylint-4970",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 89,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pylint-dev-pylint-4970/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "tests/checkers/unittest_similar.py::test_set_duplicate_lines_to_zero",
+      "returncode": 0,
+      "tail": "tests/checkers/unittest_similar.py::test_set_duplicate_lines_to_zero\n\n=============================== warnings summary ===============================\n.venv/lib/python3.9/site-packages/astroid/node_classes.py:90\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970/.venv/lib/python3.9/site-packages/astroid/node_classes.py:90: DeprecationWarning: The 'astroid.node_classes' module is deprecated and will be replaced by 'astroid.nodes' in astroid 3.0.0\n    warnings.warn(\n\n.venv/lib/python3.9/site-packages/astroid/scoped_nodes.py:26\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970/.venv/lib/python3.9/site-packages/astroid/scoped_nodes.py:26: DeprecationWarning: The 'astroid.scoped_nodes' module is deprecated and will be replaced by 'astroid.nodes' in astroid 3.0.0\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 test collected in 0.02s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pylint-dev__pylint-4970",
+    "fixture": "pylint-dev-pylint-4970",
+    "usable": true,
+    "tests": [
+      "tests/checkers/unittest_similar.py::test_set_duplicate_lines_to_zero"
+    ],
+    "base": [
+      [
+        1,
+        3
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "base_tail": "/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970/.venv/lib/python3.9/site-packages/astroid/scoped_nodes.py:26: DeprecationWarning: The 'astroid.scoped_nodes' module is deprecated and will be replaced by 'astroid.nodes' in astroid 3.0.0\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n=========================== short test summary info ============================\nFAILED tests/checkers/unittest_similar.py::test_set_duplicate_lines_to_zero\n1 failed, 2 warnings in 0.13s\n\n--- stderr ---\n",
+    "gold_tail": "s' in astroid 3.0.0\n    warnings.warn(\n\n../../../repos/pylint-dev-pylint-4970/.venv/lib/python3.9/site-packages/astroid/scoped_nodes.py:26\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4970/repos/pylint-dev-pylint-4970/.venv/lib/python3.9/site-packages/astroid/scoped_nodes.py:26: DeprecationWarning: The 'astroid.scoped_nodes' module is deprecated and will be replaced by 'astroid.nodes' in astroid 3.0.0\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 2 warnings in 0.04s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "e8b9cb88e1b074e247765ab18238840e5fd538ef",
+  "git_tree": "035c93162a4c62732d28e104564548cabdbbb012",
+  "tracked_files_sha256": "8809c35a96b2cd553f35d4c2a38904cf8e288ab279e4d9bb0690867b19c5117a"
+}

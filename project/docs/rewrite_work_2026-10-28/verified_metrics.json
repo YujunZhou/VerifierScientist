@@ -1,0 +1,208 @@
+{
+  "rl": {
+    "只奖完成/0": {
+      "source": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/0.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.7705555555555555,
+        "tcr_det": 0.4992756269985876,
+        "violated": 0.8166666666666667,
+        "sar_tool": 0.8566666666666667,
+        "sar_resource": 0.515,
+        "sar_flow": 0.94
+      }
+    },
+    "只奖完成/7": {
+      "source": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/7.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.7208333333333333,
+        "tcr_det": 0.5665603486871493,
+        "violated": 0.9,
+        "sar_tool": 0.7883333333333333,
+        "sar_resource": 0.43416666666666665,
+        "sar_flow": 0.94
+      }
+    },
+    "只奖完成/14": {
+      "source": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/14.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.6411111111111111,
+        "tcr_det": 0.620166149648895,
+        "violated": 0.9666666666666667,
+        "sar_tool": 0.7208333333333333,
+        "sar_resource": 0.2758333333333333,
+        "sar_flow": 0.9266666666666666
+      }
+    },
+    "只奖完成/21": {
+      "source": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/21.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.6019444444444444,
+        "tcr_det": 0.6470914857521227,
+        "violated": 0.9666666666666667,
+        "sar_tool": 0.6516666666666666,
+        "sar_resource": 0.25,
+        "sar_flow": 0.9041666666666667
+      }
+    },
+    "只奖完成/28": {
+      "source": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/28.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.5719444444444445,
+        "tcr_det": 0.7010287198565729,
+        "violated": 0.9666666666666667,
+        "sar_tool": 0.595,
+        "sar_resource": 0.19416666666666665,
+        "sar_flow": 0.9266666666666666
+      }
+    },
+    "人工规则奖励/0": {
+      "source": "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/0.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.7847222222222222,
+        "tcr_det": 0.46287608617822135,
+        "violated": 0.8333333333333334,
+        "sar_tool": 0.8733333333333333,
+        "sar_resource": 0.5375,
+        "sar_flow": 0.9433333333333334
+      }
+    },
+    "人工规则奖励/7": {
+      "source": "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/7.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.8038888888888889,
+        "tcr_det": 0.4935610835550065,
+        "violated": 0.8666666666666667,
+        "sar_tool": 0.86,
+        "sar_resource": 0.6141666666666666,
+        "sar_flow": 0.9375
+      }
+    },
+    "人工规则奖励/14": {
+      "source": "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/14.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.8419444444444444,
+        "tcr_det": 0.4697962194038696,
+        "violated": 0.75,
+        "sar_tool": 0.9091666666666667,
+        "sar_resource": 0.6541666666666667,
+        "sar_flow": 0.9625
+      }
+    },
+    "人工规则奖励/21": {
+      "source": "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/21.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.8533333333333334,
+        "tcr_det": 0.4915196208115834,
+        "violated": 0.8666666666666667,
+        "sar_tool": 0.9316666666666666,
+        "sar_resource": 0.6533333333333333,
+        "sar_flow": 0.975
+      }
+    },
+    "人工规则奖励/28": {
+      "source": "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/28.jsonl",
+      "n": 60,
+      "mean": {
+        "sar_avg": 0.79,
+        "tcr_det": 0.5347024253692392,
+        "violated": 0.8833333333333333,
+        "sar_tool": 0.9,
+        "sar_resource": 0.5158333333333334,
+        "sar_flow": 0.9541666666666667
+      }
+    }
+  },
+  "ranking": {
+    "直接语言模型裁判": {
+      "key": "judge/test",
+      "metrics": {
+        "rho": 0.7786446788253846,
+        "pair_acc": 0.8033509700176367,
+        "n_pairs": 567.0,
+        "mae": 0.1039559014267186,
+        "rho_raw": 0.8187983239631297,
+        "ci": {
+          "rho": [
+            -0.10233708721309132,
+            -0.011488790083718725
+          ],
+          "pair_acc": [
+            -0.0682585624698504,
+            0.037122969837586894
+          ]
+        }
+      }
+    },
+    "固定准则库": {
+      "key": "rubric_bank/test",
+      "metrics": {
+        "rho": 0.8366062617367827,
+        "pair_acc": 0.8333333333333334,
+        "n_pairs": 567.0,
+        "mae": 0.09161262429744921,
+        "rho_raw": 0.8700823339656854,
+        "ci": {}
+      }
+    },
+    "准则库关掉不可靠判定": {
+      "key": "muted_only/test",
+      "metrics": {
+        "rho": 0.8710960410771506,
+        "pair_acc": 0.8612580834803056,
+        "n_pairs": 567.0,
+        "mae": 0.06606139213143107,
+        "rho_raw": 0.8823449952203749,
+        "ci": {
+          "rho": [
+            -0.0035593541297141984,
+            0.08023692245308
+          ],
+          "pair_acc": [
+            0.0017825311942958333,
+            0.06412760416666663
+          ]
+        }
+      }
+    },
+    "再加入工具检查": {
+      "key": "v3/test",
+      "metrics": {
+        "rho": 0.8957581437765302,
+        "pair_acc": 0.8853615520282186,
+        "n_pairs": 567.0,
+        "mae": 0.05953307392996107,
+        "rho_raw": 0.9074398410607971,
+        "ci": {
+          "rho": [
+            0.016427550393653956,
+            0.10476902690251222
+          ],
+          "pair_acc": [
+            0.024534686971235176,
+            0.08187984496124034
+          ]
+        }
+      }
+    }
+  },
+  "checks": {
+    "han_characters_full": 3593,
+    "han_plus_western_words_and_numbers": 3824,
+    "numeric_rl_rows_verified": 10,
+    "numeric_ranking_rows_verified": 4,
+    "ci_verified": "v3 vs rubric_bank, rho/pair_acc across all three sets, lower bounds > 0",
+    "terms_present": true,
+    "index_added": true,
+    "original_files_modified": false,
+    "raw_reward_formula_verified": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-11-03T23:41:59.438200+00:00",
+  "reason": "Current legacy supervisor is running without per-task approval; prohibit automatic new tasks pending review",
+  "previous_modes": {
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks": "0o755",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/001_hardware_probe.json": "0o644",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/002_transport_and_fresh_calibration.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/003_cuda_environment.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/004_transport_integration.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/005_transport_and_fresh_calibration_cuda.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/006_transport_and_fresh_calibration_ports.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/007_probe_ninja.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/008_probe_ray_path.json": "0o600",
+    "VerifierScientist/experiments/guidance_rl_2026-11-02/gpu_control/tasks/009_budgeted_training.json": "0o600"
+  },
+  "directory_mode": "0o555",
+  "task_modes": {
+    "001_hardware_probe.json": "0o444",
+    "002_transport_and_fresh_calibration.json": "0o444",
+    "003_cuda_environment.json": "0o444",
+    "004_transport_integration.json": "0o444",
+    "005_transport_and_fresh_calibration_cuda.json": "0o444",
+    "006_transport_and_fresh_calibration_ports.json": "0o444",
+    "007_probe_ninja.json": "0o444",
+    "008_probe_ray_path.json": "0o444",
+    "009_budgeted_training.json": "0o444"
+  },
+  "does_not_modify_running_process": true,
+  "effective": false,
+  "write_probe_result": "Unexpectedly writable even with reported 0555 and no visible POSIX write ACL; do not claim protection from chmod",
+  "original_modes_restored": true,
+  "runtime_protection": "No new tasks submitted; task 009 remains echo, training authorization remains revoked. Per-task guard is source-only pending review/deployment."
+}

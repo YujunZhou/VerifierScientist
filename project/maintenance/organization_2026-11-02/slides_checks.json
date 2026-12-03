@@ -1,0 +1,34 @@
+{
+  "executed_commands": [
+    {
+      "cwd": "/groups/xzhang33/tguo2taicheng/VerifierScientist",
+      "command": "python3 slides/weekly_2026-10-29/verify_slides.py",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/groups/xzhang33/tguo2taicheng",
+      "command": "python3 slides/weekly_2026-10-29/verify_slides.py",
+      "exit_code": 0
+    }
+  ],
+  "result": {
+    "slides": 10,
+    "main_slides": 10,
+    "backup_slides": 0,
+    "chinese_notes": 10,
+    "source_files_hash_verified": 28,
+    "validation_rows": 600,
+    "text_and_shape_bounds": "pass",
+    "numeric_headline_checks": "pass",
+    "pptx_zip_integrity": "pass",
+    "revision": "Merged recap; explicit human reference and guide construction; precise program-check comparison; no backup or greedily",
+    "old_and_new_results_distinguished": true,
+    "pilot_settings_verified": true,
+    "preview": "same-layout PDF; not an Office-engine render",
+    "artifact_sha256": {
+      "VerifierScientist_Weekly_2026-10-29.pptx": "be1196506b7077b8a5cec3169b14b88da117db498fadf5a57feb98492e6580b3",
+      "VerifierScientist_Weekly_2026-10-29.pdf": "154b5aa75e96045969c8b9feeca0a1128b1b172fc118082b8c856cfb55138636"
+    },
+    "reference_sha256": "53fae26cfea93f2eda9661a9ec80e8f75fa951111b9b612efc58da213226c2af"
+  }
+}

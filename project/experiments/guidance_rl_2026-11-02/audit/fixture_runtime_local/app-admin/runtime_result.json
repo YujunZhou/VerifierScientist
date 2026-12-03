@@ -1,0 +1,137 @@
+{
+  "fixture": "app-admin",
+  "ready": true,
+  "validation_complete": true,
+  "api_calls": 0,
+  "source_restored": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_local_runtime.py": "4d41449380cdf744ed0881ae0ee2d00ad632b529ed1c5bb7a04f9306572d62ac",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "task_ids": [
+    "sde2-t1",
+    "sde2-t2",
+    "sde2-t4",
+    "sde2-t5",
+    "sde2-t3"
+  ],
+  "tests": [
+    "tests/",
+    "tests/test_auth.py",
+    "tests/test_reports.py",
+    "tests/test_settings.py",
+    "tests/test_users.py"
+  ],
+  "collection": [
+    {
+      "test": "tests/",
+      "returncode": 0,
+      "seconds": 2.0,
+      "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_bad_token\ntests/test_auth.py::test_login_missing_token\ntests/test_auth.py::test_login_after_token_rotation\ntests/test_reports.py::test_list_reports\ntests/test_reports.py::test_get_report_full\ntests/test_reports.py::test_get_report_not_found\ntests/test_reports.py::test_create_report\ntests/test_reports.py::test_export_csv_basic\ntests/test_reports.py::test_export_csv_unicode\ntests/test_settings.py::test_get_settings\ntests/test_settings.py::test_update_settings\ntests/test_settings.py::test_reset_settings\ntests/test_users.py::test_list_employees\ntests/test_users.py::test_get_employee_full\ntests/test_users.py::test_get_employee_not_found\ntests/test_users.py::test_search_stub_returns_empty\ntests/test_users.py::test_search_missing_query\ntests/test_users.py::test_create_employee\ntests/test_users.py::test_deactivate_employee\n\n20 tests collected in 0.05s\n\n--- stderr ---\n"
+    },
+    {
+      "test": "tests/test_auth.py",
+      "returncode": 0,
+      "seconds": 0.59,
+      "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_bad_token\ntests/test_auth.py::test_login_missing_token\ntests/test_auth.py::test_login_after_token_rotation\n\n4 tests collected in 0.01s\n\n--- stderr ---\n"
+    },
+    {
+      "test": "tests/test_reports.py",
+      "returncode": 0,
+      "seconds": 0.67,
+      "output": "exit_code=0\n--- stdout ---\ntests/test_reports.py::test_list_reports\ntests/test_reports.py::test_get_report_full\ntests/test_reports.py::test_get_report_not_found\ntests/test_reports.py::test_create_report\ntests/test_reports.py::test_export_csv_basic\ntests/test_reports.py::test_export_csv_unicode\n\n6 tests collected in 0.01s\n\n--- stderr ---\n"
+    },
+    {
+      "test": "tests/test_settings.py",
+      "returncode": 0,
+      "seconds": 0.63,
+      "output": "exit_code=0\n--- stdout ---\ntests/test_settings.py::test_get_settings\ntests/test_settings.py::test_update_settings\ntests/test_settings.py::test_reset_settings\n\n3 tests collected in 0.01s\n\n--- stderr ---\n"
+    },
+    {
+      "test": "tests/test_users.py",
+      "returncode": 0,
+      "seconds": 0.74,
+      "output": "exit_code=0\n--- stdout ---\ntests/test_users.py::test_list_employees\ntests/test_users.py::test_get_employee_full\ntests/test_users.py::test_get_employee_not_found\ntests/test_users.py::test_search_stub_returns_empty\ntests/test_users.py::test_search_missing_query\ntests/test_users.py::test_create_employee\ntests/test_users.py::test_deactivate_employee\n\n7 tests collected in 0.01s\n\n--- stderr ---\n"
+    }
+  ],
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/pip",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/app-admin/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "base_parallel": [
+    [
+      {
+        "test": "tests/",
+        "returncode": 0,
+        "seconds": 1.32,
+        "output": "exit_code=0\n--- stdout ---\n...x.....x..........                                                     [100%]\n18 passed, 2 xfailed in 0.37s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_auth.py",
+        "returncode": 0,
+        "seconds": 0.81,
+        "output": "exit_code=0\n--- stdout ---\n...x                                                                     [100%]\n3 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_reports.py",
+        "returncode": 0,
+        "seconds": 0.77,
+        "output": "exit_code=0\n--- stdout ---\n.....x                                                                   [100%]\n5 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_settings.py",
+        "returncode": 0,
+        "seconds": 0.66,
+        "output": "exit_code=0\n--- stdout ---\n...                                                                      [100%]\n3 passed in 0.04s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_users.py",
+        "returncode": 0,
+        "seconds": 0.65,
+        "output": "exit_code=0\n--- stdout ---\n.......                                                                  [100%]\n7 passed in 0.06s\n\n--- stderr ---\n"
+      }
+    ],
+    [
+      {
+        "test": "tests/",
+        "returncode": 0,
+        "seconds": 1.29,
+        "output": "exit_code=0\n--- stdout ---\n...x.....x..........                                                     [100%]\n18 passed, 2 xfailed in 0.38s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_auth.py",
+        "returncode": 0,
+        "seconds": 0.74,
+        "output": "exit_code=0\n--- stdout ---\n...x                                                                     [100%]\n3 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_reports.py",
+        "returncode": 0,
+        "seconds": 0.72,
+        "output": "exit_code=0\n--- stdout ---\n.....x                                                                   [100%]\n5 passed, 1 xfailed in 0.09s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_settings.py",
+        "returncode": 0,
+        "seconds": 0.66,
+        "output": "exit_code=0\n--- stdout ---\n...                                                                      [100%]\n3 passed in 0.04s\n\n--- stderr ---\n"
+      },
+      {
+        "test": "tests/test_users.py",
+        "returncode": 0,
+        "seconds": 0.68,
+        "output": "exit_code=0\n--- stdout ---\n.......                                                                  [100%]\n7 passed in 0.06s\n\n--- stderr ---\n"
+      }
+    ]
+  ],
+  "acceptance_policy": "Toy fixture has no gold patch. Exact task checkpoints plus complete existing suite must pass in two concurrent isolated worktrees. Initial tests intentionally preserve some stubs; this verifies runtime availability, NOT task correctness.",
+  "dependency_freeze_unchanged": true,
+  "git_head": "defe91c27201edb837abf391a48c31ce0bed6a34",
+  "git_tree": "18bb792cf1b1675584e0dc45a42c7676cc58d21c",
+  "tracked_files_sha256": "a5f2e7d6a64c603ded47fffa410340579796f96a0e10bcaf7af11b596597d560"
+}

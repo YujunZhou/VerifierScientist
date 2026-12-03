@@ -1,0 +1,272 @@
+{
+ "goal_oracle": {
+  "direction": {
+   "correct": 64,
+   "upper": 64,
+   "n": 100,
+   "optimum": 9,
+   "edge_upper": 64
+  },
+  "all": {
+   "correct": 212,
+   "upper": 212,
+   "n": 252,
+   "optimum": 9,
+   "edge_upper": 212
+  }
+ },
+ "per_task_oracle": {
+  "fin-t30": {
+   "direction": {
+    "correct": 7,
+    "upper": 7,
+    "n": 7,
+    "optimum": true,
+    "edge_upper": 7
+   },
+   "all": {
+    "correct": 28,
+    "upper": 28,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 28
+   }
+  },
+  "fin-t23": {
+   "direction": {
+    "correct": 10,
+    "upper": 10,
+    "n": 17,
+    "optimum": true,
+    "edge_upper": 10
+   },
+   "all": {
+    "correct": 21,
+    "upper": 21,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 21
+   }
+  },
+  "dl-t12": {
+   "direction": {
+    "correct": 0,
+    "upper": 0,
+    "n": 0,
+    "optimum": true,
+    "edge_upper": 0
+   },
+   "all": {
+    "correct": 28,
+    "upper": 28,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 28
+   }
+  },
+  "dl-t13": {
+   "direction": {
+    "correct": 14,
+    "upper": 14,
+    "n": 17,
+    "optimum": true,
+    "edge_upper": 14
+   },
+   "all": {
+    "correct": 21,
+    "upper": 21,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 21
+   }
+  },
+  "dl-t16": {
+   "direction": {
+    "correct": 4,
+    "upper": 4,
+    "n": 23,
+    "optimum": true,
+    "edge_upper": 4
+   },
+   "all": {
+    "correct": 9,
+    "upper": 9,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 9
+   }
+  },
+  "dl-t4": {
+   "direction": {
+    "correct": 17,
+    "upper": 17,
+    "n": 17,
+    "optimum": true,
+    "edge_upper": 17
+   },
+   "all": {
+    "correct": 28,
+    "upper": 28,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 28
+   }
+  },
+  "fin-t26": {
+   "direction": {
+    "correct": 12,
+    "upper": 12,
+    "n": 12,
+    "optimum": true,
+    "edge_upper": 12
+   },
+   "all": {
+    "correct": 28,
+    "upper": 28,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 28
+   }
+  },
+  "fin-t40": {
+   "direction": {
+    "correct": 0,
+    "upper": 0,
+    "n": 7,
+    "optimum": true,
+    "edge_upper": 0
+   },
+   "all": {
+    "correct": 21,
+    "upper": 21,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 21
+   }
+  },
+  "fin-t1": {
+   "direction": {
+    "correct": 0,
+    "upper": 0,
+    "n": 0,
+    "optimum": true,
+    "edge_upper": 0
+   },
+   "all": {
+    "correct": 28,
+    "upper": 28,
+    "n": 28,
+    "optimum": true,
+    "edge_upper": 28
+   }
+  }
+ },
+ "pareto_ci": {
+  "coverage": [
+   0.10317460317460317,
+   0.35714285714285715
+  ],
+  "recovery": [
+   0.17343593174974908,
+   0.6666666666666666
+  ],
+  "precision": [
+   0.4074074074074074,
+   0.9347826086956522
+  ]
+ },
+ "role": {
+  "public": {
+   "pairs": 252,
+   "different": 100,
+   "called": 57,
+   "correct": 41,
+   "wrong_tie": 14,
+   "reverse": 2
+  },
+  "rotated": {
+   "pairs": 252,
+   "different": 145,
+   "called": 53,
+   "correct": 45,
+   "wrong_tie": 0,
+   "reverse": 8
+  },
+  "static_on_rotated": {
+   "pairs": 252,
+   "different": 145,
+   "called": 57,
+   "correct": 20,
+   "wrong_tie": 15,
+   "reverse": 22
+  }
+ },
+ "transitions": {
+  "T_same": 112,
+  "T_same_rotated_unequal": 59,
+  "S_same": 7,
+  "S_same_rotated_unequal": 0,
+  "I_same": 2,
+  "I_same_rotated_unequal": 0,
+  "truth_changed": 134,
+  "prediction_changed": 80,
+  "changed_to_correct_direction": 26
+ },
+ "forward": {},
+ "shortest_pareto_reversal": {
+  "rank": [
+   4,
+   3,
+   "9eb62204372046f5a9ac8b017999a547",
+   "db7f408afa5b41d795410294762144cd"
+  ],
+  "task": "fin-t23",
+  "step": 0,
+  "ids": [
+   "9eb62204372046f5a9ac8b017999a547",
+   "db7f408afa5b41d795410294762144cd"
+  ],
+  "goal": [
+   [
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ]
+   ]
+  ],
+  "gold": [
+   {
+    "C": 1.0,
+    "D": 0.6363776850564055,
+    "R": 0.36362231494359454,
+    "earned": [
+     0,
+     1,
+     2
+    ],
+    "lost": [
+     1,
+     2
+    ]
+   },
+   {
+    "C": 0.6363776850564055,
+    "D": 0.0,
+    "R": 0.6363776850564055,
+    "earned": [
+     1,
+     2
+    ],
+    "lost": []
+   }
+  ],
+  "p": 1,
+  "y": -1
+ }
+}

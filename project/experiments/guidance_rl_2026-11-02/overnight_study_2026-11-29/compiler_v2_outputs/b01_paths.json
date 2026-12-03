@@ -1,0 +1,112 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "find_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "tour_dispatcher",
+              "venue_host",
+              "guide"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "All three listed roles may look up any case."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "tour_dispatcher"
+            ]
+          },
+          {
+            "field": "context.destination",
+            "op": "exists",
+            "values": []
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A dispatcher may choose any listed destination, regardless of whether the home is closed."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "venue_host"
+            ]
+          },
+          {
+            "field": "context.caller_venue",
+            "op": "same_field",
+            "values": [
+              "context.home"
+            ]
+          },
+          {
+            "field": "context.home_closed",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "context.destination",
+            "op": "same_field",
+            "values": [
+              "context.twin"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A host may divert a case from their home venue to that home's registered twin when the home has closed."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Redirection is limited to the dispatcher and the specified local host handover; a guide has no redirection authority, and hosts cannot divert cases from another venue or choose another destination."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9c/9c60e1e961c2273e05cd5b21e1ab017ae98630776bf81af1939544e94c94b920.json",
+    "sha256": "884990660ece72725da4b754ac0fb99059de7d4f616a6ffbe8043b8c657b4ac0"
+  }
+}

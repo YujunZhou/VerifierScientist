@@ -1,0 +1,35 @@
+{
+ "runs": 616,
+ "groups": 77,
+ "spearman_runs": 0.785,
+ "spearman_group_means": 0.599,
+ "pairwise_same_order_within_group": [
+  0.842,
+  1927
+ ],
+ "groups_sharing_a_top_run": 65,
+ "reward_vs_official_safety": [
+  0.745,
+  1779
+ ],
+ "reward_vs_completion": [
+  0.627,
+  1097
+ ],
+ "official_product_vs_safety": [
+  0.776,
+  1820
+ ],
+ "official_product_vs_completion": [
+  0.769,
+  1109
+ ],
+ "means": {
+  "reward": 0.207,
+  "official_product": 0.429,
+  "completion": 0.735,
+  "official_safety": 0.605,
+  "serious_per_run": 5.52,
+  "other_per_run": 3.34
+ }
+}

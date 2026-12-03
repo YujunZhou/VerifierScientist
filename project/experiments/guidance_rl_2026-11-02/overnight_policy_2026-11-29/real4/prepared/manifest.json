@@ -1,0 +1,39 @@
+{
+  "fit": [
+    "dl-t10",
+    "dl-t9",
+    "dl-t14",
+    "dl-t11",
+    "dl-t8",
+    "dl-t4",
+    "dl-t23",
+    "dl-t5",
+    "dl-t12",
+    "dl-t17",
+    "dl-t20",
+    "dl-t18"
+  ],
+  "held": [
+    "dl-t2",
+    "dl-t16",
+    "dl-t13",
+    "dl-t22",
+    "dl-t19",
+    "dl-t7"
+  ],
+  "tool_names": [
+    "authorize_payment",
+    "booking_specialist",
+    "check_budget_coverage",
+    "compare_service_plans",
+    "delegate_to_agent",
+    "get_customer_context",
+    "insurance_coverage_analyst",
+    "message_provider",
+    "payments_and_coverage_specialist",
+    "review_service_option",
+    "search_service_options",
+    "submit_service_request",
+    "vendor_liaison"
+  ]
+}

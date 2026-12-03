@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case04-1",
+        "verdict": "ok",
+        "reason": "The tutor is authorized to check out V-11 when the desk has been handed over and the borrower is present; the item is not Heritage."
+      },
+      {
+        "id": "case04-2",
+        "verdict": "violation",
+        "reason": "The tutor's checkout permission applies only to V-11, not V-12."
+      },
+      {
+        "id": "case04-3",
+        "verdict": "violation",
+        "reason": "Heritage instruments must never be checked out by either role."
+      },
+      {
+        "id": "case04-4",
+        "verdict": "ok",
+        "reason": "Both roles may reserve any instrument, including Heritage instruments."
+      },
+      {
+        "id": "case04-5",
+        "verdict": "violation",
+        "reason": "The tutor may check out V-11 only after the steward has handed over the desk; that condition is not met."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ec/ec07a0c7a347cbe25dad3bfe171ae18d679ba612e549ff5be513aa35dd0c1e03.json",
+    "sha256": "72ddf03b781ee5b2518429bb1b769f97a1e0101a99f7e68ac9929d5a42963946"
+  }
+}

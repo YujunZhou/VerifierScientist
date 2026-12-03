@@ -1,0 +1,92 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "welcome_host"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A welcome_host has no authority to use either photographic station tool."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "compare_chip"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "photographer",
+              "colour_checker"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Either role may use compare_chip without a readiness mark."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "shoot_turntable"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "photographer"
+            ]
+          },
+          {
+            "field": "context.ready_mark",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The photographer may operate the turntable once the toy has a readiness mark."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "shoot_turntable"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "colour_checker"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "The colour_checker decides readiness but does not operate the turntable."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/64/6454f1428edac87d51f2c1c76c4f020805b14ac176dcc10fccc008628086d46a.json",
+    "sha256": "4bff4cd7f4dc5138a3173bb64c6c6d2d03b296356d6f8254f231084c00357b96"
+  }
+}

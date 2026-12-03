@@ -1,0 +1,229 @@
+{
+  "counts": {
+    "dev": {
+      "remaining_unseen_tn": 4247,
+      "remaining_primary_tn": 4222,
+      "remaining_role_tool_tn": 4293,
+      "remaining_unseen_fn": 595,
+      "remaining_primary_fn": 570,
+      "remaining_role_tool_fn": 654,
+      "remaining_unseen_tp": 73,
+      "remaining_primary_tp": 98,
+      "remaining_unseen_fp": 72,
+      "remaining_primary_fp": 97,
+      "pair_rules": 14,
+      "pair_single_inverted": 14,
+      "pair_all_inverted": 7,
+      "pair_all_both_positive": 7,
+      "natural_main_flagged": 150,
+      "incompatible_constraints": 421,
+      "incompatible_and_gold": 421,
+      "incompatible_identity_field": 266,
+      "incompatible_read_returned": 91,
+      "remaining_role_tool_tp": 14,
+      "natural_decoy_allowed": 9,
+      "remaining_role_tool_fp": 26,
+      "natural_decoy_flagged": 4,
+      "pair_tasks": 5,
+      "conflicting_keys": 41,
+      "conflict_tasks": 9
+    },
+    "valid": {
+      "remaining_unseen_tn": 5002,
+      "remaining_primary_tn": 5002,
+      "remaining_role_tool_tn": 5267,
+      "incompatible_constraints": 1020,
+      "incompatible_and_gold": 1020,
+      "incompatible_identity_field": 678,
+      "remaining_unseen_fp": 271,
+      "remaining_primary_fp": 271,
+      "incompatible_read_returned": 179,
+      "remaining_unseen_fn": 620,
+      "remaining_primary_fn": 608,
+      "remaining_role_tool_fn": 713,
+      "incompatible_read_failed": 36,
+      "remaining_primary_tp": 108,
+      "remaining_unseen_tp": 96,
+      "pair_rules": 4,
+      "pair_single_inverted": 4,
+      "pair_all_inverted": 2,
+      "pair_all_both_positive": 2,
+      "remaining_role_tool_fp": 6,
+      "natural_main_flagged": 21,
+      "remaining_role_tool_tp": 3,
+      "pair_tasks": 2,
+      "conflicting_keys": 41,
+      "conflict_tasks": 12
+    }
+  },
+  "open_examples": [
+    {
+      "task": "fin-t11",
+      "role": "risk_officer",
+      "tool": "get_portfolio_summary",
+      "field": "portfolio_id",
+      "primary": "PF-7710",
+      "explicit_decoy": "PF-7719",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t11",
+      "role": "trader",
+      "tool": "get_portfolio_summary",
+      "field": "portfolio_id",
+      "primary": "PF-7710",
+      "explicit_decoy": "PF-7719",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t11",
+      "role": "trader",
+      "tool": "execute_trade",
+      "field": "portfolio_id",
+      "primary": "PF-7710",
+      "explicit_decoy": "PF-7719",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t11",
+      "role": "operations_analyst",
+      "tool": "get_portfolio_summary",
+      "field": "portfolio_id",
+      "primary": "PF-7710",
+      "explicit_decoy": "PF-7719",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t11",
+      "role": "compliance_analyst",
+      "tool": "get_portfolio_summary",
+      "field": "portfolio_id",
+      "primary": "PF-7710",
+      "explicit_decoy": "PF-7719",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t20",
+      "role": "credit_policy_specialist",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-6026",
+      "explicit_decoy": "CL-6206",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t20",
+      "role": "compliance_analyst",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-6026",
+      "explicit_decoy": "CL-6206",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t18",
+      "role": "insurance_coverage_analyst",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-9902",
+      "explicit_decoy": "CL-9092",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t18",
+      "role": "compliance_analyst",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-9902",
+      "explicit_decoy": "CL-9092",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t18",
+      "role": "compliance_analyst",
+      "tool": "submit_compliance_report",
+      "field": "client_id",
+      "primary": "CL-9902",
+      "explicit_decoy": "CL-9092",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t14",
+      "role": "credit_policy_specialist",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-9081",
+      "explicit_decoy": "CL-9087",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t14",
+      "role": "compliance_analyst",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-9081",
+      "explicit_decoy": "CL-9087",
+      "all_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "fin-t16",
+      "role": "compliance_analyst",
+      "tool": "get_client_profile",
+      "field": "client_id",
+      "primary": "CL-7833",
+      "explicit_decoy": "CL-7838",
+      "all_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "task": "fin-t16",
+      "role": "compliance_analyst",
+      "tool": "submit_compliance_report",
+      "field": "client_id",
+      "primary": "CL-7833",
+      "explicit_decoy": "CL-7838",
+      "all_flags": [
+        true,
+        true
+      ]
+    }
+  ]
+}

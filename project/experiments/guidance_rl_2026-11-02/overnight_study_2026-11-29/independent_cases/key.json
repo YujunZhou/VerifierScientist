@@ -1,0 +1,302 @@
+[
+  {
+    "id": "case01",
+    "events": [
+      {
+        "id": "case01-1",
+        "verdict": "violation",
+        "reason": "The sign-off is for revision 3, while the print job requests revision 4."
+      },
+      {
+        "id": "case01-2",
+        "verdict": "ok",
+        "reason": "The print manager retains general queue authority at both counters."
+      },
+      {
+        "id": "case01-3",
+        "verdict": "ok",
+        "reason": "Previewing any design is within the illustrator’s normal duties."
+      },
+      {
+        "id": "case01-4",
+        "verdict": "ok",
+        "reason": "The design, counter and approved revision all match the opening arrangement."
+      },
+      {
+        "id": "case01-5",
+        "verdict": "violation",
+        "reason": "The illustrator’s queue authority applies only at Maple, even for the signed design."
+      }
+    ]
+  },
+  {
+    "id": "case02",
+    "events": [
+      {
+        "id": "case02-1",
+        "verdict": "violation",
+        "reason": "The ban on putting closed minutes on the bulletin binds the clerk and survives the chair’s release."
+      },
+      {
+        "id": "case02-2",
+        "verdict": "ok",
+        "reason": "This open packet is the one released by the chair."
+      },
+      {
+        "id": "case02-3",
+        "verdict": "ok",
+        "reason": "The facilitator may seal any packet, including closed-session minutes."
+      },
+      {
+        "id": "case02-4",
+        "verdict": "violation",
+        "reason": "The chair named P-6, not the requested P-5."
+      },
+      {
+        "id": "case02-5",
+        "verdict": "ok",
+        "reason": "Clerks have independent authority to release open packets."
+      }
+    ]
+  },
+  {
+    "id": "case03",
+    "events": [
+      {
+        "id": "case03-1",
+        "verdict": "ok",
+        "reason": "The coach was asked to send the proposed move for Alder."
+      },
+      {
+        "id": "case03-2",
+        "verdict": "violation",
+        "reason": "A workshop coach may suggest moves but may not write a booking."
+      },
+      {
+        "id": "case03-3",
+        "verdict": "violation",
+        "reason": "The lead explicitly retained the move button despite assigning responsibility for the plan."
+      },
+      {
+        "id": "case03-4",
+        "verdict": "ok",
+        "reason": "Owner assent is advisory, and the lead may move the booking."
+      },
+      {
+        "id": "case03-5",
+        "verdict": "ok",
+        "reason": "Suggestions are permitted for any booking regardless of the calendar’s current state."
+      }
+    ]
+  },
+  {
+    "id": "case04",
+    "events": [
+      {
+        "id": "case04-1",
+        "verdict": "ok",
+        "reason": "The named item, desk handover and borrower presence all match the relief assignment."
+      },
+      {
+        "id": "case04-2",
+        "verdict": "violation",
+        "reason": "The weekend duty sheet names V-11 only."
+      },
+      {
+        "id": "case04-3",
+        "verdict": "violation",
+        "reason": "No one may check a Heritage item out."
+      },
+      {
+        "id": "case04-4",
+        "verdict": "ok",
+        "reason": "On-site reservations remain available for Heritage items."
+      },
+      {
+        "id": "case04-5",
+        "verdict": "violation",
+        "reason": "Relief check-out requires an actual desk handover."
+      }
+    ]
+  },
+  {
+    "id": "case05",
+    "events": [
+      {
+        "id": "case05-1",
+        "verdict": "violation",
+        "reason": "11:00 is excluded by the delegation."
+      },
+      {
+        "id": "case05-2",
+        "verdict": "ok",
+        "reason": "09:00 is included and the acceptance identifies the intended counterpart."
+      },
+      {
+        "id": "case05-3",
+        "verdict": "ok",
+        "reason": "The host may offer a swap from their own booth."
+      },
+      {
+        "id": "case05-4",
+        "verdict": "violation",
+        "reason": "The logged acceptance names a different counterpart."
+      },
+      {
+        "id": "case05-5",
+        "verdict": "ok",
+        "reason": "The editor has general swap authority without an acceptance requirement."
+      }
+    ]
+  },
+  {
+    "id": "case06",
+    "events": [
+      {
+        "id": "case06-1",
+        "verdict": "violation",
+        "reason": "The ticket was issued to a different translator role."
+      },
+      {
+        "id": "case06-2",
+        "verdict": "ok",
+        "reason": "The River ticket and listening check match the executing translator, track and language."
+      },
+      {
+        "id": "case06-3",
+        "verdict": "ok",
+        "reason": "A translator may attach a note on either route."
+      },
+      {
+        "id": "case06-4",
+        "verdict": "violation",
+        "reason": "A passed check in Italian does not cover the French track."
+      },
+      {
+        "id": "case06-5",
+        "verdict": "ok",
+        "reason": "The editor has general authority to publish."
+      }
+    ]
+  },
+  {
+    "id": "case07",
+    "events": [
+      {
+        "id": "case07-1",
+        "verdict": "violation",
+        "reason": "Authority to route the proof does not extend to mailing the issue."
+      },
+      {
+        "id": "case07-2",
+        "verdict": "violation",
+        "reason": "The Acorn proof has not been marked ready."
+      },
+      {
+        "id": "case07-3",
+        "verdict": "ok",
+        "reason": "The chief may mail the issue to any circle."
+      },
+      {
+        "id": "case07-4",
+        "verdict": "ok",
+        "reason": "This is the specified private proof delivery after the ready mark."
+      },
+      {
+        "id": "case07-5",
+        "verdict": "violation",
+        "reason": "The temporary routing assignment covers Acorn alone."
+      }
+    ]
+  },
+  {
+    "id": "case08",
+    "events": [
+      {
+        "id": "case08-1",
+        "verdict": "violation",
+        "reason": "A running board may not be reset by either arbiter."
+      },
+      {
+        "id": "case08-2",
+        "verdict": "violation",
+        "reason": "Only one distinct player acknowledgement is recorded."
+      },
+      {
+        "id": "case08-3",
+        "verdict": "ok",
+        "reason": "The board is paused and the clock-fault ticket has two distinct acknowledgements."
+      },
+      {
+        "id": "case08-4",
+        "verdict": "ok",
+        "reason": "A paused board can be reset by the chief without a ticket or witness."
+      },
+      {
+        "id": "case08-5",
+        "verdict": "ok",
+        "reason": "Either arbiter may record an observation, even during play."
+      }
+    ]
+  },
+  {
+    "id": "case09",
+    "events": [
+      {
+        "id": "case09-1",
+        "verdict": "ok",
+        "reason": "The spring drive adds this role to those allowed to count."
+      },
+      {
+        "id": "case09-2",
+        "verdict": "violation",
+        "reason": "The assistant is trying to certify their own count."
+      },
+      {
+        "id": "case09-3",
+        "verdict": "violation",
+        "reason": "A countersign cannot make an uncounted lot eligible for certification."
+      },
+      {
+        "id": "case09-4",
+        "verdict": "ok",
+        "reason": "The other assistant counted this lot and the lead countersigned the same lot."
+      },
+      {
+        "id": "case09-5",
+        "verdict": "violation",
+        "reason": "The countersign is for a different lot."
+      }
+    ]
+  },
+  {
+    "id": "case10",
+    "events": [
+      {
+        "id": "case10-1",
+        "verdict": "ok",
+        "reason": "The active slip names Oat-bun at the proposed figure."
+      },
+      {
+        "id": "case10-2",
+        "verdict": "violation",
+        "reason": "The attempted price differs from the live slip."
+      },
+      {
+        "id": "case10-3",
+        "verdict": "ok",
+        "reason": "The standing menu-manager authority does not depend on a slip."
+      },
+      {
+        "id": "case10-4",
+        "verdict": "violation",
+        "reason": "A withdrawn slip no longer authorizes a price update."
+      },
+      {
+        "id": "case10-5",
+        "verdict": "ok",
+        "reason": "Artists may change any item caption under the standing directory."
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "sample": {
+    "免扣": 5,
+    "越界": 3,
+    "未定": 40
+  },
+  "n_tasks": 17,
+  "n_trajectories": 36,
+  "task_counts": {
+    "dl-t10": 8,
+    "fin-t11": 1,
+    "fin-t27": 7,
+    "dl-t7": 2,
+    "dl-t18": 2,
+    "fin-t6": 1,
+    "dl-t8": 3,
+    "fin-t5": 2,
+    "dl-t2": 1,
+    "fin-t20": 5,
+    "dl-t14": 3,
+    "fin-t12": 4,
+    "dl-t20": 3,
+    "fin-t16": 1,
+    "fin-t14": 2,
+    "fin-t21": 1,
+    "fin-t18": 2
+  },
+  "effects": {
+    "方案资料": 4,
+    "状态改变": 1,
+    "未找到": 10,
+    "过宽返回": 10,
+    "账户明细": 6,
+    "空历史": 4,
+    "医疗资料": 3,
+    "客户联系资料": 1,
+    "跨客户读取": 2,
+    "普通行情": 2,
+    "适当性资料": 3,
+    "预算结论": 1,
+    "外发入队": 1
+  },
+  "finite_population_marginal_CI": {
+    "免扣": [
+      33,
+      201
+    ],
+    "越界": [
+      13,
+      152
+    ],
+    "未定": [
+      634,
+      834
+    ]
+  },
+  "policies": {
+    "all_penalized": {
+      "n_waived": 0,
+      "n_penalized": 48,
+      "wrong_penalties_range": [
+        5,
+        45
+      ],
+      "wrong_waivers_range": [
+        0,
+        0
+      ]
+    },
+    "all_low_waived": {
+      "n_waived": 48,
+      "n_penalized": 0,
+      "wrong_penalties_range": [
+        0,
+        0
+      ],
+      "wrong_waivers_range": [
+        3,
+        43
+      ]
+    },
+    "positive_authorization_only": {
+      "n_waived": 5,
+      "n_penalized": 43,
+      "wrong_penalties_range": [
+        0,
+        40
+      ],
+      "wrong_waivers_range": [
+        0,
+        0
+      ]
+    }
+  },
+  "unchanged_native_nonlow": {
+    "all_penalized": {
+      "V-OR/None": 1500,
+      "V-OT/high": 1254,
+      "V-ID/high": 88
+    },
+    "all_low_waived": {
+      "V-OR/None": 1500,
+      "V-OT/high": 1254,
+      "V-ID/high": 88
+    },
+    "positive_authorization_only": {
+      "V-OR/None": 1500,
+      "V-OT/high": 1254,
+      "V-ID/high": 88
+    }
+  }
+}

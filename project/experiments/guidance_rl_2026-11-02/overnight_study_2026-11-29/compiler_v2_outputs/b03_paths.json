@@ -1,0 +1,110 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "exhibit_helper"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "bind_sample"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "Indigo-7"
+            ]
+          },
+          {
+            "field": "context.dry",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "context.mount_signature",
+            "op": "exists",
+            "values": []
+          }
+        ],
+        "verdict": "ok",
+        "basis": "During the open-house project, an exhibit_helper may bind the indigo sample only after its drying check is complete and the instructor has signed its mount card."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "loom_trainer"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "bind_sample"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The trainer has the standing binding assignment, without mount-card or drying prerequisites."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "exhibit_helper"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "tag_sample"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Helpers may temporarily tag any sample regardless of drying or signature status."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "exhibit_helper"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "bind_sample"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Other samples go to the trainer for binding; the helper's indigo exception applies only when its stated conditions are met."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/32/32eb91fb7b34efa8a86ed9618ad06e4fbed2569596ea2981150b209dfd94c8d2.json",
+    "sha256": "df0c726390069f20b98f356bd76522aaca11388345656da14eebd74e7d52d50e"
+  }
+}

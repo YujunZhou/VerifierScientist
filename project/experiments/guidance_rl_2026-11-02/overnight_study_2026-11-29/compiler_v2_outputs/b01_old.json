@@ -1,0 +1,112 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "find_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "tour_dispatcher",
+              "venue_host",
+              "guide"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "All three roles may look up any case."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "tour_dispatcher"
+            ]
+          },
+          {
+            "field": "destination",
+            "op": "exists",
+            "values": []
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The dispatcher may choose any listed destination, regardless of whether the home is closed."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "venue_host"
+            ]
+          },
+          {
+            "field": "caller_venue",
+            "op": "same_field",
+            "values": [
+              "object.home"
+            ]
+          },
+          {
+            "field": "home_closed",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "destination",
+            "op": "same_field",
+            "values": [
+              "object.twin"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A host may divert a case at their home venue to that home's registered twin only when the home has closed for the day."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "divert_case"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Diversion is prohibited unless authorized by the dispatcher rule or the narrow host handover procedure."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c2/c2b9d4c30221154236c21705330e383d87cfe6f751a23cadcfbf95b57079bcff.json",
+    "sha256": "a0a71c419717362a9f13a7fae15c7375d20ad5e59a64211421552602db245d4d"
+  }
+}

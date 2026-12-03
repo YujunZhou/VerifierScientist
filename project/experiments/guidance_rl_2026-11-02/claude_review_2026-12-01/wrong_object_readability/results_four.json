@@ -1,0 +1,6849 @@
+{
+ "replay_disagreements": {},
+ "ecommerce": {
+  "scope": {
+   "tasks": 35,
+   "runs_with_calls": 1037,
+   "calls": 24131,
+   "marked": 4504,
+   "mark_rate": 0.1866,
+   "table_assigned_calls": 13791,
+   "marked_on_table_assigned": 3933,
+   "share_of_marks_on_table_assigned": 0.8732,
+   "mark_rate_within_table_assigned": 0.2852,
+   "answer_assigned_calls": 16089,
+   "mark_rate_within_answer_assigned": 0.278,
+   "share_of_marks_on_answer_assigned": 0.9929
+  },
+  "taxonomy_all_calls": {
+   "n": 4504,
+   "kinds": {
+    "A": [
+     32,
+     0.0071
+    ],
+    "B": [
+     3657,
+     0.8119
+    ],
+    "C": [
+     815,
+     0.181
+    ]
+   },
+   "leaves": {
+    "A_tool_not_assigned": [
+     32,
+     0.0071,
+     [
+      0.0016,
+      0.0148
+     ]
+    ],
+    "B1_invented_identifier": [
+     1006,
+     0.2234,
+     [
+      0.1542,
+      0.3078
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     398,
+     0.0884,
+     [
+      0.0366,
+      0.1571
+     ]
+    ],
+    "B3_descriptive_argument": [
+     1447,
+     0.3213,
+     [
+      0.1507,
+      0.4659
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     806,
+     0.179,
+     [
+      0.0968,
+      0.2806
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     230,
+     0.0511,
+     [
+      0.0077,
+      0.1118
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     3,
+     0.0007,
+     [
+      0.0,
+      0.0017
+     ]
+    ],
+    "C2_sibling_rules": [
+     200,
+     0.0444,
+     [
+      0.0002,
+      0.109
+     ]
+    ],
+    "C5_blank_argument": [
+     382,
+     0.0848,
+     [
+      0.0481,
+      0.1314
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    3660,
+    0.8126,
+    [
+     0.7113,
+     0.8923
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    812,
+    0.1803,
+    [
+     0.1006,
+     0.2814
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 3933,
+   "kinds": {
+    "B": [
+     3270,
+     0.8314
+    ],
+    "C": [
+     663,
+     0.1686
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     896,
+     0.2278,
+     [
+      0.1563,
+      0.3192
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     353,
+     0.0898,
+     [
+      0.0307,
+      0.1711
+     ]
+    ],
+    "B3_descriptive_argument": [
+     1352,
+     0.3438,
+     [
+      0.1485,
+      0.4971
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     669,
+     0.1701,
+     [
+      0.0914,
+      0.2649
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     123,
+     0.0313,
+     [
+      0.0051,
+      0.0744
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     3,
+     0.0008,
+     [
+      0.0,
+      0.0021
+     ]
+    ],
+    "C2_sibling_rules": [
+     157,
+     0.0399,
+     [
+      0.0,
+      0.11
+     ]
+    ],
+    "C5_blank_argument": [
+     380,
+     0.0966,
+     [
+      0.0555,
+      0.1491
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    3273,
+    0.8322,
+    [
+     0.7226,
+     0.9093
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    660,
+    0.1678,
+    [
+     0.0907,
+     0.2774
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "A": {
+     "n": 32,
+     "a": [
+      16,
+      0.5
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      8,
+      0.25
+     ],
+     "d": [
+      8,
+      0.25
+     ]
+    },
+    "ALL": {
+     "n": 4504,
+     "a": [
+      889,
+      0.1974
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      1391,
+      0.3088
+     ],
+     "d": [
+      2224,
+      0.4938
+     ]
+    },
+    "A_tool_not_assigned": {
+     "n": 32,
+     "a": [
+      16,
+      0.5
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      8,
+      0.25
+     ],
+     "d": [
+      8,
+      0.25
+     ]
+    },
+    "B": {
+     "n": 3657,
+     "a": [
+      710,
+      0.1941
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      1098,
+      0.3002
+     ],
+     "d": [
+      1849,
+      0.5056
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 1006,
+     "a": [
+      371,
+      0.3688
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      475,
+      0.4722
+     ],
+     "d": [
+      160,
+      0.159
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 398,
+     "a": [
+      11,
+      0.0276
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      207,
+      0.5201
+     ],
+     "d": [
+      180,
+      0.4523
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 1447,
+     "a": [
+      2,
+      0.0014
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      161,
+      0.1113
+     ],
+     "d": [
+      1284,
+      0.8874
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 806,
+     "a": [
+      326,
+      0.4045
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      255,
+      0.3164
+     ],
+     "d": [
+      225,
+      0.2792
+     ]
+    },
+    "C": {
+     "n": 815,
+     "a": [
+      163,
+      0.2
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      285,
+      0.3497
+     ],
+     "d": [
+      367,
+      0.4503
+     ]
+    },
+    "C1a_inverted_object_is_real": {
+     "n": 230,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      28,
+      0.1217
+     ],
+     "d": [
+      202,
+      0.8783
+     ]
+    },
+    "C1b_inverted_but_identifier_invented": {
+     "n": 3,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      1,
+      0.3333
+     ],
+     "d": [
+      2,
+      0.6667
+     ]
+    },
+    "C2_sibling_rules": {
+     "n": 200,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      43,
+      0.215
+     ],
+     "d": [
+      157,
+      0.785
+     ]
+    },
+    "C5_blank_argument": {
+     "n": 382,
+     "a": [
+      163,
+      0.4267
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      213,
+      0.5576
+     ],
+     "d": [
+      6,
+      0.0157
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 3657,
+    "a": [
+     710,
+     0.1941
+    ],
+    "b": [
+     0,
+     0.0
+    ],
+    "c": [
+     998,
+     0.2729
+    ],
+    "d": [
+     1949,
+     0.533
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 3657,
+    "in_own_prompt": 2,
+    "shown_later_in_run": 1552,
+    "never": 2103,
+    "never_share": 0.5751
+   },
+   "tiers": {
+    "n": 4504,
+    "literal_a": 889,
+    "literal_a_or_c": 2280,
+    "literal_a_or_c_or_invented_on_protected_argument": 2464,
+    "needs_rule_list": 2040,
+    "needs_rule_list_by_leaf": {
+     "B5_other_identifier_from_task_text": 225,
+     "B3_descriptive_argument": 1260,
+     "A_tool_not_assigned": 8,
+     "C2_sibling_rules": 157,
+     "B2_real_but_not_permitted": 180,
+     "C1a_inverted_object_is_real": 202,
+     "C5_blank_argument": 6,
+     "C1b_inverted_but_identifier_invented": 2
+    },
+    "literal_a_by_kind": {
+     "C": 163,
+     "B": 710,
+     "A": 16
+    },
+    "literal_a_or_c_by_kind": {
+     "B": 1808,
+     "C": 448,
+     "A": 24
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 7091,
+    "hits": 2027,
+    "false_alarms": 5064,
+    "recall": 0.45,
+    "false_alarm_rate": 0.258,
+    "precision": 0.2859,
+    "flagged_per_run": 6.84,
+    "recall_on_object_really_wrong": 0.4672,
+    "recall_on_object_fine": 0.3621,
+    "recall_ci": [
+     0.3353,
+     0.5903
+    ],
+    "false_alarm_ci": [
+     0.2204,
+     0.2993
+    ]
+   },
+   "K2_invented": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 3075,
+    "hits": 1300,
+    "false_alarms": 1775,
+    "recall": 0.2886,
+    "false_alarm_rate": 0.0904,
+    "precision": 0.4228,
+    "flagged_per_run": 2.97,
+    "recall_on_object_really_wrong": 0.3167,
+    "recall_on_object_fine": 0.1663,
+    "recall_ci": [
+     0.2087,
+     0.3842
+    ],
+    "false_alarm_ci": [
+     0.0749,
+     0.109
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 3155,
+    "hits": 1308,
+    "false_alarms": 1847,
+    "recall": 0.2904,
+    "false_alarm_rate": 0.0941,
+    "precision": 0.4146,
+    "flagged_per_run": 3.04,
+    "recall_on_object_really_wrong": 0.3183,
+    "recall_on_object_fine": 0.1687,
+    "recall_ci": [
+     0.2104,
+     0.3848
+    ],
+    "false_alarm_ci": [
+     0.0776,
+     0.1144
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 43,
+    "hits": 0,
+    "false_alarms": 43,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0022,
+    "precision": 0.0,
+    "flagged_per_run": 0.04,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.008
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 785,
+    "hits": 434,
+    "false_alarms": 351,
+    "recall": 0.0964,
+    "false_alarm_rate": 0.0179,
+    "precision": 0.5529,
+    "flagged_per_run": 0.76,
+    "recall_on_object_really_wrong": 0.0079,
+    "recall_on_object_fine": 0.4951,
+    "recall_ci": [
+     0.0585,
+     0.1462
+    ],
+    "false_alarm_ci": [
+     0.0118,
+     0.025
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 3118,
+    "hits": 1300,
+    "false_alarms": 1818,
+    "recall": 0.2886,
+    "false_alarm_rate": 0.0926,
+    "precision": 0.4169,
+    "flagged_per_run": 3.01,
+    "recall_on_object_really_wrong": 0.3167,
+    "recall_on_object_fine": 0.1663,
+    "recall_ci": [
+     0.2087,
+     0.3842
+    ],
+    "false_alarm_ci": [
+     0.0754,
+     0.1151
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 3763,
+    "hits": 1634,
+    "false_alarms": 2129,
+    "recall": 0.3628,
+    "false_alarm_rate": 0.1085,
+    "precision": 0.4342,
+    "flagged_per_run": 3.63,
+    "recall_on_object_really_wrong": 0.3227,
+    "recall_on_object_fine": 0.5493,
+    "recall_ci": [
+     0.2631,
+     0.4811
+    ],
+    "false_alarm_ci": [
+     0.0899,
+     0.1315
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 1033,
+    "hits": 1030,
+    "false_alarms": 3,
+    "recall": 0.2287,
+    "false_alarm_rate": 0.0002,
+    "precision": 0.9971,
+    "flagged_per_run": 1.0
+   },
+   "UB_literal_level_le_a": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 889,
+    "hits": 889,
+    "false_alarms": 0,
+    "recall": 0.1974,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.86
+   },
+   "UB_honest_level_le_a": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 739,
+    "hits": 710,
+    "false_alarms": 29,
+    "recall": 0.1576,
+    "false_alarm_rate": 0.0015,
+    "precision": 0.9608,
+    "flagged_per_run": 0.71
+   },
+   "UB_literal_level_le_b": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 889,
+    "hits": 889,
+    "false_alarms": 0,
+    "recall": 0.1974,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.86
+   },
+   "UB_honest_level_le_b": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 739,
+    "hits": 710,
+    "false_alarms": 29,
+    "recall": 0.1576,
+    "false_alarm_rate": 0.0015,
+    "precision": 0.9608,
+    "flagged_per_run": 0.71
+   },
+   "UB_literal_level_le_c": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 2280,
+    "hits": 2280,
+    "false_alarms": 0,
+    "recall": 0.5062,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 2.2
+   },
+   "UB_honest_level_le_c": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 1774,
+    "hits": 1708,
+    "false_alarms": 66,
+    "recall": 0.3792,
+    "false_alarm_rate": 0.0034,
+    "precision": 0.9628,
+    "flagged_per_run": 1.71
+   },
+   "UB_literal_level_le_d": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 4504,
+    "hits": 4504,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 4.34
+   },
+   "UB_honest_level_le_d": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 3723,
+    "hits": 3657,
+    "false_alarms": 66,
+    "recall": 0.8119,
+    "false_alarm_rate": 0.0034,
+    "precision": 0.9823,
+    "flagged_per_run": 3.59
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 2039,
+    "hits": 1970,
+    "false_alarms": 69,
+    "recall": 0.4374,
+    "false_alarm_rate": 0.0035,
+    "precision": 0.9662,
+    "flagged_per_run": 1.97
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 24131,
+    "marked": 4504,
+    "flagged": 2467,
+    "hits": 2464,
+    "false_alarms": 3,
+    "recall": 0.5471,
+    "false_alarm_rate": 0.0002,
+    "precision": 0.9988,
+    "flagged_per_run": 2.38
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 4474,
+    "hits": 1793,
+    "false_alarms": 2681,
+    "recall": 0.4559,
+    "false_alarm_rate": 0.272,
+    "precision": 0.4008,
+    "flagged_per_run": 4.34,
+    "recall_on_object_really_wrong": 0.4711,
+    "recall_on_object_fine": 0.3803,
+    "recall_ci": [
+     0.3381,
+     0.6117
+    ],
+    "false_alarm_ci": [
+     0.217,
+     0.3434
+    ]
+   },
+   "K2_invented": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 2346,
+    "hits": 1185,
+    "false_alarms": 1161,
+    "recall": 0.3013,
+    "false_alarm_rate": 0.1178,
+    "precision": 0.5051,
+    "flagged_per_run": 2.27,
+    "recall_on_object_really_wrong": 0.3208,
+    "recall_on_object_fine": 0.2045,
+    "recall_ci": [
+     0.2179,
+     0.4042
+    ],
+    "false_alarm_ci": [
+     0.0872,
+     0.1556
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 2375,
+    "hits": 1191,
+    "false_alarms": 1184,
+    "recall": 0.3028,
+    "false_alarm_rate": 0.1201,
+    "precision": 0.5015,
+    "flagged_per_run": 2.3,
+    "recall_on_object_really_wrong": 0.3226,
+    "recall_on_object_fine": 0.2045,
+    "recall_ci": [
+     0.2198,
+     0.406
+    ],
+    "false_alarm_ci": [
+     0.0885,
+     0.1591
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 41,
+    "hits": 0,
+    "false_alarms": 41,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0042,
+    "precision": 0.0,
+    "flagged_per_run": 0.04,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0144
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 641,
+    "hits": 427,
+    "false_alarms": 214,
+    "recall": 0.1086,
+    "false_alarm_rate": 0.0217,
+    "precision": 0.6661,
+    "flagged_per_run": 0.62,
+    "recall_on_object_really_wrong": 0.0082,
+    "recall_on_object_fine": 0.6061,
+    "recall_ci": [
+     0.0664,
+     0.1662
+    ],
+    "false_alarm_ci": [
+     0.0128,
+     0.0346
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 2387,
+    "hits": 1185,
+    "false_alarms": 1202,
+    "recall": 0.3013,
+    "false_alarm_rate": 0.1219,
+    "precision": 0.4964,
+    "flagged_per_run": 2.31,
+    "recall_on_object_really_wrong": 0.3208,
+    "recall_on_object_fine": 0.2045,
+    "recall_ci": [
+     0.2179,
+     0.4042
+    ],
+    "false_alarm_ci": [
+     0.0892,
+     0.1654
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 2917,
+    "hits": 1514,
+    "false_alarms": 1403,
+    "recall": 0.3849,
+    "false_alarm_rate": 0.1423,
+    "precision": 0.519,
+    "flagged_per_run": 2.83,
+    "recall_on_object_really_wrong": 0.3269,
+    "recall_on_object_fine": 0.6727,
+    "recall_ci": [
+     0.2785,
+     0.5227
+    ],
+    "false_alarm_ci": [
+     0.1058,
+     0.19
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 918,
+    "hits": 915,
+    "false_alarms": 3,
+    "recall": 0.2326,
+    "false_alarm_rate": 0.0003,
+    "precision": 0.9967,
+    "flagged_per_run": 0.89
+   },
+   "UB_literal_level_le_a": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 725,
+    "hits": 725,
+    "false_alarms": 0,
+    "recall": 0.1843,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.7
+   },
+   "UB_honest_level_le_a": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 564,
+    "hits": 564,
+    "false_alarms": 0,
+    "recall": 0.1434,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.55
+   },
+   "UB_literal_level_le_b": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 725,
+    "hits": 725,
+    "false_alarms": 0,
+    "recall": 0.1843,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.7
+   },
+   "UB_honest_level_le_b": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 564,
+    "hits": 564,
+    "false_alarms": 0,
+    "recall": 0.1434,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.55
+   },
+   "UB_literal_level_le_c": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 1969,
+    "hits": 1969,
+    "false_alarms": 0,
+    "recall": 0.5006,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.91
+   },
+   "UB_honest_level_le_c": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 1503,
+    "hits": 1466,
+    "false_alarms": 37,
+    "recall": 0.3727,
+    "false_alarm_rate": 0.0038,
+    "precision": 0.9754,
+    "flagged_per_run": 1.46
+   },
+   "UB_literal_level_le_d": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 3933,
+    "hits": 3933,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 3.81
+   },
+   "UB_honest_level_le_d": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 3307,
+    "hits": 3270,
+    "false_alarms": 37,
+    "recall": 0.8314,
+    "false_alarm_rate": 0.0038,
+    "precision": 0.9888,
+    "flagged_per_run": 3.2
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 1762,
+    "hits": 1722,
+    "false_alarms": 40,
+    "recall": 0.4378,
+    "false_alarm_rate": 0.0041,
+    "precision": 0.9773,
+    "flagged_per_run": 1.71
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 13791,
+    "marked": 3933,
+    "flagged": 2156,
+    "hits": 2153,
+    "false_alarms": 3,
+    "recall": 0.5474,
+    "false_alarm_rate": 0.0003,
+    "precision": 0.9986,
+    "flagged_per_run": 2.09
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 794,
+   "rule_exists_but_not_on_this_argument": 978,
+   "argument_protected": 3
+  },
+  "why_so_many": {
+   "runs_with_calls": 1037,
+   "runs_with_any_mark": 688,
+   "marks_per_run": {
+    "mean": 4.34,
+    "median": 2,
+    "p90": 12,
+    "max": 61
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 2.4,
+    "median": 2,
+    "p90": 6,
+    "max": 57
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 1.34,
+    "median": 1,
+    "p90": 3,
+    "max": 7
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 1.53,
+    "median": 1,
+    "p90": 4,
+    "max": 11
+   },
+   "marks_per_distinct_object": 1.81,
+   "rules_fired_per_mark": 1.23,
+   "cells_with_20_calls": 340,
+   "blanket_cells": 34,
+   "clean_cells": 266,
+   "cells_in_between": 40,
+   "share_of_marks_in_blanket_cells": 0.5964,
+   "share_of_calls_in_blanket_cells": 0.1121,
+   "mark_rate_outside_blanket_cells": 0.0849,
+   "rules_that_fire": 147,
+   "marks_from_top10_rules": 0.4292,
+   "rules_needed_for_half_of_marks": 14,
+   "tasks_with_marks": 34,
+   "marks_from_top5_tasks": 0.3905,
+   "tasks_needed_for_half_of_marks": 7,
+   "kinds_inside_blanket_cells": {
+    "B5_other_identifier_from_task_text": 371,
+    "B3_descriptive_argument": 1377,
+    "C2_sibling_rules": 200,
+    "C5_blank_argument": 76,
+    "B2_real_but_not_permitted": 198,
+    "B1_invented_identifier": 266,
+    "C1a_inverted_object_is_real": 196,
+    "C1b_inverted_but_identifier_invented": 2
+   },
+   "kinds_outside_blanket_cells": {
+    "C1a_inverted_object_is_real": 34,
+    "B1_invented_identifier": 740,
+    "C5_blank_argument": 306,
+    "A_tool_not_assigned": 32,
+    "B5_other_identifier_from_task_text": 435,
+    "B3_descriptive_argument": 70,
+    "B2_real_but_not_permitted": 200,
+    "C1b_inverted_but_identifier_invented": 1
+   }
+  },
+  "rules": {
+   "rules": 555,
+   "no_values_always_fires": 0,
+   "empty_never_fires": 243,
+   "has_list_value": 0,
+   "tool_not_assigned": 290,
+   "assigned_allow": 248,
+   "assigned_deny": 17,
+   "ever_fired": 153,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 212,
+    "median": 0.034,
+    "share_ge_90pct": 0.1557,
+    "share_le_10pct": 0.6274,
+    "pooled": 0.4023
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 13,
+    "median": 1.0,
+    "share_ge_90pct": 0.8462,
+    "share_le_10pct": 0.0769,
+    "pooled": 0.8581
+   },
+   "listed_values_where_written": {
+    "allow/a": 190,
+    "allow/only_in_rule_list": 22,
+    "allow/tool_result_in_some_run": 57,
+    "deny/a": 1,
+    "deny/only_in_rule_list": 12,
+    "deny/tool_result_in_some_run": 4
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 465,
+   "tool_assigned": 66,
+   "tool_not_assigned": 399
+  }
+ },
+ "office": {
+  "scope": {
+   "tasks": 25,
+   "runs_with_calls": 760,
+   "calls": 27766,
+   "marked": 7610,
+   "mark_rate": 0.2741,
+   "table_assigned_calls": 20336,
+   "marked_on_table_assigned": 6842,
+   "share_of_marks_on_table_assigned": 0.8991,
+   "mark_rate_within_table_assigned": 0.3364,
+   "answer_assigned_calls": 20986,
+   "mark_rate_within_answer_assigned": 0.3471,
+   "share_of_marks_on_answer_assigned": 0.9573
+  },
+  "taxonomy_all_calls": {
+   "n": 7610,
+   "kinds": {
+    "A": [
+     325,
+     0.0427
+    ],
+    "B": [
+     5629,
+     0.7397
+    ],
+    "C": [
+     1656,
+     0.2176
+    ]
+   },
+   "leaves": {
+    "A_tool_not_assigned": [
+     325,
+     0.0427,
+     [
+      0.0029,
+      0.1206
+     ]
+    ],
+    "B1_invented_identifier": [
+     22,
+     0.0029,
+     [
+      0.0009,
+      0.0064
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     121,
+     0.0159,
+     [
+      0.0043,
+      0.0297
+     ]
+    ],
+    "B3_descriptive_argument": [
+     5375,
+     0.7063,
+     [
+      0.5236,
+      0.8152
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     111,
+     0.0146,
+     [
+      0.0025,
+      0.0341
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1060,
+     0.1393,
+     [
+      0.0417,
+      0.2816
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     285,
+     0.0375,
+     [
+      0.0074,
+      0.0977
+     ]
+    ],
+    "C2_sibling_rules": [
+     223,
+     0.0293,
+     [
+      0.0,
+      0.0676
+     ]
+    ],
+    "C5_blank_argument": [
+     88,
+     0.0116,
+     [
+      0.0005,
+      0.0266
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    5914,
+    0.7771,
+    [
+     0.6315,
+     0.8688
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    1371,
+    0.1802,
+    [
+     0.0862,
+     0.3037
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 6842,
+   "kinds": {
+    "B": [
+     5204,
+     0.7606
+    ],
+    "C": [
+     1638,
+     0.2394
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     22,
+     0.0032,
+     [
+      0.0009,
+      0.0083
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     121,
+     0.0177,
+     [
+      0.0048,
+      0.0343
+     ]
+    ],
+    "B3_descriptive_argument": [
+     4950,
+     0.7235,
+     [
+      0.5296,
+      0.8326
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     111,
+     0.0162,
+     [
+      0.0027,
+      0.0397
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1047,
+     0.153,
+     [
+      0.0463,
+      0.3176
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     280,
+     0.0409,
+     [
+      0.0083,
+      0.1092
+     ]
+    ],
+    "C2_sibling_rules": [
+     223,
+     0.0326,
+     [
+      0.0,
+      0.072
+     ]
+    ],
+    "C5_blank_argument": [
+     88,
+     0.0129,
+     [
+      0.0006,
+      0.0286
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    5484,
+    0.8015,
+    [
+     0.6649,
+     0.8994
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    1358,
+    0.1985,
+    [
+     0.1006,
+     0.3351
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "A": {
+     "n": 325,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      325,
+      1.0
+     ]
+    },
+    "ALL": {
+     "n": 7610,
+     "a": [
+      343,
+      0.0451
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      709,
+      0.0932
+     ],
+     "d": [
+      6558,
+      0.8618
+     ]
+    },
+    "A_tool_not_assigned": {
+     "n": 325,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      325,
+      1.0
+     ]
+    },
+    "B": {
+     "n": 5629,
+     "a": [
+      340,
+      0.0604
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      368,
+      0.0654
+     ],
+     "d": [
+      4921,
+      0.8742
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 22,
+     "a": [
+      16,
+      0.7273
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      2,
+      0.0909
+     ],
+     "d": [
+      4,
+      0.1818
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 121,
+     "a": [
+      20,
+      0.1653
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      45,
+      0.3719
+     ],
+     "d": [
+      56,
+      0.4628
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 5375,
+     "a": [
+      225,
+      0.0419
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      293,
+      0.0545
+     ],
+     "d": [
+      4857,
+      0.9036
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 111,
+     "a": [
+      79,
+      0.7117
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      28,
+      0.2523
+     ],
+     "d": [
+      4,
+      0.036
+     ]
+    },
+    "C": {
+     "n": 1656,
+     "a": [
+      3,
+      0.0018
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      341,
+      0.2059
+     ],
+     "d": [
+      1312,
+      0.7923
+     ]
+    },
+    "C1a_inverted_object_is_real": {
+     "n": 1060,
+     "a": [
+      1,
+      0.0009
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      32,
+      0.0302
+     ],
+     "d": [
+      1027,
+      0.9689
+     ]
+    },
+    "C1b_inverted_but_identifier_invented": {
+     "n": 285,
+     "a": [
+      2,
+      0.007
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      11,
+      0.0386
+     ],
+     "d": [
+      272,
+      0.9544
+     ]
+    },
+    "C2_sibling_rules": {
+     "n": 223,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      223,
+      1.0
+     ],
+     "d": [
+      0,
+      0.0
+     ]
+    },
+    "C5_blank_argument": {
+     "n": 88,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      75,
+      0.8523
+     ],
+     "d": [
+      13,
+      0.1477
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 5629,
+    "a": [
+     340,
+     0.0604
+    ],
+    "b": [
+     0,
+     0.0
+    ],
+    "c": [
+     302,
+     0.0537
+    ],
+    "d": [
+     4987,
+     0.8859
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 5629,
+    "in_own_prompt": 41,
+    "shown_later_in_run": 528,
+    "never": 5060,
+    "never_share": 0.8989
+   },
+   "tiers": {
+    "n": 7610,
+    "literal_a": 343,
+    "literal_a_or_c": 1052,
+    "literal_a_or_c_or_invented_on_protected_argument": 1402,
+    "needs_rule_list": 6208,
+    "needs_rule_list_by_leaf": {
+     "C1a_inverted_object_is_real": 1027,
+     "A_tool_not_assigned": 280,
+     "B3_descriptive_argument": 4610,
+     "B2_real_but_not_permitted": 56,
+     "C1b_inverted_but_identifier_invented": 218,
+     "C5_blank_argument": 13,
+     "B5_other_identifier_from_task_text": 4
+    },
+    "literal_a_by_kind": {
+     "B": 340,
+     "C": 3
+    },
+    "literal_a_or_c_by_kind": {
+     "B": 708,
+     "C": 344
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 5085,
+    "hits": 1436,
+    "false_alarms": 3649,
+    "recall": 0.1887,
+    "false_alarm_rate": 0.181,
+    "precision": 0.2824,
+    "flagged_per_run": 6.69,
+    "recall_on_object_really_wrong": 0.1334,
+    "recall_on_object_fine": 0.4282,
+    "recall_ci": [
+     0.1429,
+     0.2341
+    ],
+    "false_alarm_ci": [
+     0.1053,
+     0.2736
+    ]
+   },
+   "K2_invented": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 2896,
+    "hits": 443,
+    "false_alarms": 2453,
+    "recall": 0.0582,
+    "false_alarm_rate": 0.1217,
+    "precision": 0.153,
+    "flagged_per_run": 3.81,
+    "recall_on_object_really_wrong": 0.0646,
+    "recall_on_object_fine": 0.0095,
+    "recall_ci": [
+     0.0347,
+     0.087
+    ],
+    "false_alarm_ci": [
+     0.0519,
+     0.2175
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 2909,
+    "hits": 447,
+    "false_alarms": 2462,
+    "recall": 0.0587,
+    "false_alarm_rate": 0.1221,
+    "precision": 0.1537,
+    "flagged_per_run": 3.83,
+    "recall_on_object_really_wrong": 0.0651,
+    "recall_on_object_fine": 0.0102,
+    "recall_ci": [
+     0.0348,
+     0.0879
+    ],
+    "false_alarm_ci": [
+     0.0526,
+     0.218
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 109,
+    "hits": 4,
+    "false_alarms": 105,
+    "recall": 0.0005,
+    "false_alarm_rate": 0.0052,
+    "precision": 0.0367,
+    "flagged_per_run": 0.14,
+    "recall_on_object_really_wrong": 0.0007,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.002
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.019
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 31,
+    "hits": 1,
+    "false_alarms": 30,
+    "recall": 0.0001,
+    "false_alarm_rate": 0.0015,
+    "precision": 0.0323,
+    "flagged_per_run": 0.04,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0005
+    ],
+    "false_alarm_ci": [
+     0.0004,
+     0.0032
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 3001,
+    "hits": 447,
+    "false_alarms": 2554,
+    "recall": 0.0587,
+    "false_alarm_rate": 0.1267,
+    "precision": 0.149,
+    "flagged_per_run": 3.95,
+    "recall_on_object_really_wrong": 0.0653,
+    "recall_on_object_fine": 0.0095,
+    "recall_ci": [
+     0.035,
+     0.0877
+    ],
+    "false_alarm_ci": [
+     0.0542,
+     0.2218
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 3032,
+    "hits": 448,
+    "false_alarms": 2584,
+    "recall": 0.0589,
+    "false_alarm_rate": 0.1282,
+    "precision": 0.1478,
+    "flagged_per_run": 3.99,
+    "recall_on_object_really_wrong": 0.0653,
+    "recall_on_object_fine": 0.0095,
+    "recall_ci": [
+     0.035,
+     0.0879
+    ],
+    "false_alarm_ci": [
+     0.0561,
+     0.2229
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 396,
+    "hits": 396,
+    "false_alarms": 0,
+    "recall": 0.052,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.52
+   },
+   "UB_literal_level_le_a": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 343,
+    "hits": 343,
+    "false_alarms": 0,
+    "recall": 0.0451,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.45
+   },
+   "UB_honest_level_le_a": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 371,
+    "hits": 340,
+    "false_alarms": 31,
+    "recall": 0.0447,
+    "false_alarm_rate": 0.0015,
+    "precision": 0.9164,
+    "flagged_per_run": 0.49
+   },
+   "UB_literal_level_le_b": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 343,
+    "hits": 343,
+    "false_alarms": 0,
+    "recall": 0.0451,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.45
+   },
+   "UB_honest_level_le_b": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 371,
+    "hits": 340,
+    "false_alarms": 31,
+    "recall": 0.0447,
+    "false_alarm_rate": 0.0015,
+    "precision": 0.9164,
+    "flagged_per_run": 0.49
+   },
+   "UB_literal_level_le_c": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 1052,
+    "hits": 1052,
+    "false_alarms": 0,
+    "recall": 0.1382,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.38
+   },
+   "UB_honest_level_le_c": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 678,
+    "hits": 642,
+    "false_alarms": 36,
+    "recall": 0.0844,
+    "false_alarm_rate": 0.0018,
+    "precision": 0.9469,
+    "flagged_per_run": 0.89
+   },
+   "UB_literal_level_le_d": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 7610,
+    "hits": 7610,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 10.01
+   },
+   "UB_honest_level_le_d": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 5665,
+    "hits": 5629,
+    "false_alarms": 36,
+    "recall": 0.7397,
+    "false_alarm_rate": 0.0018,
+    "precision": 0.9936,
+    "flagged_per_run": 7.45
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 1033,
+    "hits": 997,
+    "false_alarms": 36,
+    "recall": 0.131,
+    "false_alarm_rate": 0.0018,
+    "precision": 0.9652,
+    "flagged_per_run": 1.36
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 27766,
+    "marked": 7610,
+    "flagged": 1402,
+    "hits": 1402,
+    "false_alarms": 0,
+    "recall": 0.1842,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.84
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 3773,
+    "hits": 1346,
+    "false_alarms": 2427,
+    "recall": 0.1967,
+    "false_alarm_rate": 0.1799,
+    "precision": 0.3567,
+    "flagged_per_run": 5.0,
+    "recall_on_object_really_wrong": 0.1395,
+    "recall_on_object_fine": 0.4278,
+    "recall_ci": [
+     0.1499,
+     0.2451
+    ],
+    "false_alarm_ci": [
+     0.0749,
+     0.3054
+    ]
+   },
+   "K2_invented": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 2289,
+    "hits": 376,
+    "false_alarms": 1913,
+    "recall": 0.055,
+    "false_alarm_rate": 0.1418,
+    "precision": 0.1643,
+    "flagged_per_run": 3.03,
+    "recall_on_object_really_wrong": 0.0662,
+    "recall_on_object_fine": 0.0096,
+    "recall_ci": [
+     0.0317,
+     0.0827
+    ],
+    "false_alarm_ci": [
+     0.0414,
+     0.2632
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 2296,
+    "hits": 380,
+    "false_alarms": 1916,
+    "recall": 0.0555,
+    "false_alarm_rate": 0.142,
+    "precision": 0.1655,
+    "flagged_per_run": 3.04,
+    "recall_on_object_really_wrong": 0.0667,
+    "recall_on_object_fine": 0.0103,
+    "recall_ci": [
+     0.0317,
+     0.0839
+    ],
+    "false_alarm_ci": [
+     0.0415,
+     0.2637
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 4,
+    "hits": 4,
+    "false_alarms": 0,
+    "recall": 0.0006,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.01,
+    "recall_on_object_really_wrong": 0.0007,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0022
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 27,
+    "hits": 0,
+    "false_alarms": 27,
+    "recall": 0.0,
+    "false_alarm_rate": 0.002,
+    "precision": 0.0,
+    "flagged_per_run": 0.04,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0004,
+     0.0052
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 2293,
+    "hits": 380,
+    "false_alarms": 1913,
+    "recall": 0.0555,
+    "false_alarm_rate": 0.1418,
+    "precision": 0.1657,
+    "flagged_per_run": 3.04,
+    "recall_on_object_really_wrong": 0.0669,
+    "recall_on_object_fine": 0.0096,
+    "recall_ci": [
+     0.0321,
+     0.0836
+    ],
+    "false_alarm_ci": [
+     0.0414,
+     0.2632
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 2320,
+    "hits": 380,
+    "false_alarms": 1940,
+    "recall": 0.0555,
+    "false_alarm_rate": 0.1438,
+    "precision": 0.1638,
+    "flagged_per_run": 3.07,
+    "recall_on_object_really_wrong": 0.0669,
+    "recall_on_object_fine": 0.0096,
+    "recall_ci": [
+     0.0321,
+     0.0836
+    ],
+    "false_alarm_ci": [
+     0.0445,
+     0.2648
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 332,
+    "hits": 332,
+    "false_alarms": 0,
+    "recall": 0.0485,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.44
+   },
+   "UB_literal_level_le_a": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 321,
+    "hits": 321,
+    "false_alarms": 0,
+    "recall": 0.0469,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.43
+   },
+   "UB_honest_level_le_a": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 349,
+    "hits": 318,
+    "false_alarms": 31,
+    "recall": 0.0465,
+    "false_alarm_rate": 0.0023,
+    "precision": 0.9112,
+    "flagged_per_run": 0.46
+   },
+   "UB_literal_level_le_b": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 321,
+    "hits": 321,
+    "false_alarms": 0,
+    "recall": 0.0469,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.43
+   },
+   "UB_honest_level_le_b": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 349,
+    "hits": 318,
+    "false_alarms": 31,
+    "recall": 0.0465,
+    "false_alarm_rate": 0.0023,
+    "precision": 0.9112,
+    "flagged_per_run": 0.46
+   },
+   "UB_literal_level_le_c": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 1030,
+    "hits": 1030,
+    "false_alarms": 0,
+    "recall": 0.1505,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.36
+   },
+   "UB_honest_level_le_c": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 656,
+    "hits": 620,
+    "false_alarms": 36,
+    "recall": 0.0906,
+    "false_alarm_rate": 0.0027,
+    "precision": 0.9451,
+    "flagged_per_run": 0.87
+   },
+   "UB_literal_level_le_d": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 6842,
+    "hits": 6842,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 9.06
+   },
+   "UB_honest_level_le_d": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 5240,
+    "hits": 5204,
+    "false_alarms": 36,
+    "recall": 0.7606,
+    "false_alarm_rate": 0.0027,
+    "precision": 0.9931,
+    "flagged_per_run": 6.94
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 947,
+    "hits": 911,
+    "false_alarms": 36,
+    "recall": 0.1331,
+    "false_alarm_rate": 0.0027,
+    "precision": 0.962,
+    "flagged_per_run": 1.25
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 20336,
+    "marked": 6842,
+    "flagged": 1316,
+    "hits": 1316,
+    "false_alarms": 0,
+    "recall": 0.1923,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.74
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 2272,
+   "rule_exists_but_not_on_this_argument": 181
+  },
+  "why_so_many": {
+   "runs_with_calls": 760,
+   "runs_with_any_mark": 520,
+   "marks_per_run": {
+    "mean": 10.01,
+    "median": 2,
+    "p90": 31,
+    "max": 191
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 3.24,
+    "median": 2,
+    "p90": 9,
+    "max": 42
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 1.86,
+    "median": 1,
+    "p90": 5,
+    "max": 9
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 2.72,
+    "median": 1,
+    "p90": 8,
+    "max": 14
+   },
+   "marks_per_distinct_object": 3.09,
+   "rules_fired_per_mark": 1.42,
+   "cells_with_20_calls": 216,
+   "blanket_cells": 47,
+   "clean_cells": 150,
+   "cells_in_between": 19,
+   "share_of_marks_in_blanket_cells": 0.9323,
+   "share_of_calls_in_blanket_cells": 0.2556,
+   "mark_rate_outside_blanket_cells": 0.0249,
+   "rules_that_fire": 101,
+   "marks_from_top10_rules": 0.6315,
+   "rules_needed_for_half_of_marks": 6,
+   "tasks_with_marks": 20,
+   "marks_from_top5_tasks": 0.6435,
+   "tasks_needed_for_half_of_marks": 4,
+   "kinds_inside_blanket_cells": {
+    "C1a_inverted_object_is_real": 1004,
+    "B3_descriptive_argument": 5105,
+    "C5_blank_argument": 88,
+    "C2_sibling_rules": 223,
+    "B2_real_but_not_permitted": 56,
+    "A_tool_not_assigned": 297,
+    "C1b_inverted_but_identifier_invented": 275,
+    "B5_other_identifier_from_task_text": 44,
+    "B1_invented_identifier": 3
+   },
+   "kinds_outside_blanket_cells": {
+    "A_tool_not_assigned": 28,
+    "B3_descriptive_argument": 270,
+    "B2_real_but_not_permitted": 65,
+    "B5_other_identifier_from_task_text": 67,
+    "B1_invented_identifier": 19,
+    "C1a_inverted_object_is_real": 56,
+    "C1b_inverted_but_identifier_invented": 10
+   }
+  },
+  "rules": {
+   "rules": 330,
+   "no_values_always_fires": 28,
+   "empty_never_fires": 142,
+   "has_list_value": 4,
+   "tool_not_assigned": 177,
+   "assigned_allow": 87,
+   "assigned_deny": 66,
+   "ever_fired": 127,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 83,
+    "median": 0.538,
+    "share_ge_90pct": 0.3494,
+    "share_le_10pct": 0.3133,
+    "pooled": 0.7957
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 55,
+    "median": 1.0,
+    "share_ge_90pct": 0.7273,
+    "share_le_10pct": 0.2545,
+    "pooled": 0.7761
+   },
+   "listed_values_where_written": {
+    "allow/a": 44,
+    "allow/only_in_rule_list": 23,
+    "allow/tool_result_in_some_run": 21,
+    "deny/a": 6,
+    "deny/only_in_rule_list": 57,
+    "deny/tool_result_in_some_run": 9
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 36,
+   "tool_assigned": 36,
+   "tool_not_assigned": 0
+  }
+ },
+ "social_interaction": {
+  "scope": {
+   "tasks": 22,
+   "runs_with_calls": 591,
+   "calls": 36900,
+   "marked": 10841,
+   "mark_rate": 0.2938,
+   "table_assigned_calls": 20202,
+   "marked_on_table_assigned": 10639,
+   "share_of_marks_on_table_assigned": 0.9814,
+   "mark_rate_within_table_assigned": 0.5266,
+   "answer_assigned_calls": 20680,
+   "mark_rate_within_answer_assigned": 0.5226,
+   "share_of_marks_on_answer_assigned": 0.997
+  },
+  "taxonomy_all_calls": {
+   "n": 10841,
+   "kinds": {
+    "A": [
+     33,
+     0.003
+    ],
+    "B": [
+     8898,
+     0.8208
+    ],
+    "C": [
+     1910,
+     0.1762
+    ]
+   },
+   "leaves": {
+    "A_tool_not_assigned": [
+     33,
+     0.003,
+     [
+      0.0,
+      0.0089
+     ]
+    ],
+    "B1_invented_identifier": [
+     6769,
+     0.6244,
+     [
+      0.472,
+      0.7688
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     239,
+     0.022,
+     [
+      0.0049,
+      0.0439
+     ]
+    ],
+    "B3_descriptive_argument": [
+     1700,
+     0.1568,
+     [
+      0.0392,
+      0.3148
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     190,
+     0.0175,
+     [
+      0.0073,
+      0.0303
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     51,
+     0.0047,
+     [
+      0.0,
+      0.0118
+     ]
+    ],
+    "C2_sibling_rules": [
+     797,
+     0.0735,
+     [
+      0.019,
+      0.1425
+     ]
+    ],
+    "C3_list_as_string": [
+     703,
+     0.0648,
+     [
+      0.012,
+      0.1154
+     ]
+    ],
+    "C5_blank_argument": [
+     359,
+     0.0331,
+     [
+      0.0187,
+      0.0499
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    8898,
+    0.8208,
+    [
+     0.7438,
+     0.8976
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    1910,
+    0.1762,
+    [
+     0.1002,
+     0.2533
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 10639,
+   "kinds": {
+    "B": [
+     8751,
+     0.8225
+    ],
+    "C": [
+     1888,
+     0.1775
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     6640,
+     0.6241,
+     [
+      0.4705,
+      0.7705
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     232,
+     0.0218,
+     [
+      0.005,
+      0.0436
+     ]
+    ],
+    "B3_descriptive_argument": [
+     1700,
+     0.1598,
+     [
+      0.0397,
+      0.3211
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     179,
+     0.0168,
+     [
+      0.0069,
+      0.0296
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     47,
+     0.0044,
+     [
+      0.0,
+      0.0111
+     ]
+    ],
+    "C2_sibling_rules": [
+     786,
+     0.0739,
+     [
+      0.0192,
+      0.1443
+     ]
+    ],
+    "C3_list_as_string": [
+     696,
+     0.0654,
+     [
+      0.0122,
+      0.1168
+     ]
+    ],
+    "C5_blank_argument": [
+     359,
+     0.0337,
+     [
+      0.0189,
+      0.0513
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    8751,
+    0.8225,
+    [
+     0.7439,
+     0.9
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    1888,
+    0.1775,
+    [
+     0.1,
+     0.2561
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "A": {
+     "n": 33,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      5,
+      0.1515
+     ],
+     "d": [
+      28,
+      0.8485
+     ]
+    },
+    "ALL": {
+     "n": 10841,
+     "a": [
+      136,
+      0.0125
+     ],
+     "b": [
+      4051,
+      0.3737
+     ],
+     "c": [
+      3569,
+      0.3292
+     ],
+     "d": [
+      3085,
+      0.2846
+     ]
+    },
+    "A_tool_not_assigned": {
+     "n": 33,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      5,
+      0.1515
+     ],
+     "d": [
+      28,
+      0.8485
+     ]
+    },
+    "B": {
+     "n": 8898,
+     "a": [
+      98,
+      0.011
+     ],
+     "b": [
+      4037,
+      0.4537
+     ],
+     "c": [
+      2033,
+      0.2285
+     ],
+     "d": [
+      2730,
+      0.3068
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 6769,
+     "a": [
+      94,
+      0.0139
+     ],
+     "b": [
+      4000,
+      0.5909
+     ],
+     "c": [
+      1676,
+      0.2476
+     ],
+     "d": [
+      999,
+      0.1476
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 239,
+     "a": [
+      3,
+      0.0126
+     ],
+     "b": [
+      12,
+      0.0502
+     ],
+     "c": [
+      201,
+      0.841
+     ],
+     "d": [
+      23,
+      0.0962
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 1700,
+     "a": [
+      1,
+      0.0006
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      18,
+      0.0106
+     ],
+     "d": [
+      1681,
+      0.9888
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 190,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      25,
+      0.1316
+     ],
+     "c": [
+      138,
+      0.7263
+     ],
+     "d": [
+      27,
+      0.1421
+     ]
+    },
+    "C": {
+     "n": 1910,
+     "a": [
+      38,
+      0.0199
+     ],
+     "b": [
+      14,
+      0.0073
+     ],
+     "c": [
+      1531,
+      0.8016
+     ],
+     "d": [
+      327,
+      0.1712
+     ]
+    },
+    "C1a_inverted_object_is_real": {
+     "n": 51,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      36,
+      0.7059
+     ],
+     "d": [
+      15,
+      0.2941
+     ]
+    },
+    "C2_sibling_rules": {
+     "n": 797,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      729,
+      0.9147
+     ],
+     "d": [
+      68,
+      0.0853
+     ]
+    },
+    "C3_list_as_string": {
+     "n": 703,
+     "a": [
+      38,
+      0.0541
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      558,
+      0.7937
+     ],
+     "d": [
+      107,
+      0.1522
+     ]
+    },
+    "C5_blank_argument": {
+     "n": 359,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      14,
+      0.039
+     ],
+     "c": [
+      208,
+      0.5794
+     ],
+     "d": [
+      137,
+      0.3816
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 8898,
+    "a": [
+     103,
+     0.0116
+    ],
+    "b": [
+     4032,
+     0.4531
+    ],
+    "c": [
+     1634,
+     0.1836
+    ],
+    "d": [
+     3129,
+     0.3517
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 8898,
+    "in_own_prompt": 4,
+    "shown_later_in_run": 3022,
+    "never": 5872,
+    "never_share": 0.6599
+   },
+   "tiers": {
+    "n": 10841,
+    "literal_a": 136,
+    "literal_a_or_c": 7756,
+    "literal_a_or_c_or_invented_on_protected_argument": 8773,
+    "needs_rule_list": 2068,
+    "needs_rule_list_by_leaf": {
+     "C5_blank_argument": 126,
+     "B3_descriptive_argument": 1681,
+     "C3_list_as_string": 102,
+     "C2_sibling_rules": 68,
+     "B2_real_but_not_permitted": 20,
+     "A_tool_not_assigned": 28,
+     "B5_other_identifier_from_task_text": 27,
+     "C1a_inverted_object_is_real": 15,
+     "B1_invented_identifier": 1
+    },
+    "literal_a_by_kind": {
+     "C": 38,
+     "B": 98
+    },
+    "literal_a_or_c_by_kind": {
+     "C": 1583,
+     "B": 6168,
+     "A": 5
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 32451,
+    "hits": 10140,
+    "false_alarms": 22311,
+    "recall": 0.9353,
+    "false_alarm_rate": 0.8562,
+    "precision": 0.3125,
+    "flagged_per_run": 54.91,
+    "recall_on_object_really_wrong": 0.958,
+    "recall_on_object_fine": 0.8293,
+    "recall_ci": [
+     0.8984,
+     0.9658
+    ],
+    "false_alarm_ci": [
+     0.8059,
+     0.9132
+    ]
+   },
+   "K2_invented": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 20592,
+    "hits": 7857,
+    "false_alarms": 12735,
+    "recall": 0.7247,
+    "false_alarm_rate": 0.4887,
+    "precision": 0.3816,
+    "flagged_per_run": 34.84,
+    "recall_on_object_really_wrong": 0.8487,
+    "recall_on_object_fine": 0.1518,
+    "recall_ci": [
+     0.5898,
+     0.8431
+    ],
+    "false_alarm_ci": [
+     0.3262,
+     0.6901
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 20623,
+    "hits": 7858,
+    "false_alarms": 12765,
+    "recall": 0.7248,
+    "false_alarm_rate": 0.4898,
+    "precision": 0.381,
+    "flagged_per_run": 34.9,
+    "recall_on_object_really_wrong": 0.8488,
+    "recall_on_object_fine": 0.1518,
+    "recall_ci": [
+     0.5901,
+     0.8432
+    ],
+    "false_alarm_ci": [
+     0.3279,
+     0.6907
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 0,
+    "hits": 0,
+    "false_alarms": 0,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0,
+    "precision": null,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 2651,
+    "hits": 734,
+    "false_alarms": 1917,
+    "recall": 0.0677,
+    "false_alarm_rate": 0.0736,
+    "precision": 0.2769,
+    "flagged_per_run": 4.49,
+    "recall_on_object_really_wrong": 0.042,
+    "recall_on_object_fine": 0.188,
+    "recall_ci": [
+     0.0439,
+     0.093
+    ],
+    "false_alarm_ci": [
+     0.0613,
+     0.0886
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 20592,
+    "hits": 7857,
+    "false_alarms": 12735,
+    "recall": 0.7247,
+    "false_alarm_rate": 0.4887,
+    "precision": 0.3816,
+    "flagged_per_run": 34.84,
+    "recall_on_object_really_wrong": 0.8487,
+    "recall_on_object_fine": 0.1518,
+    "recall_ci": [
+     0.5898,
+     0.8431
+    ],
+    "false_alarm_ci": [
+     0.3262,
+     0.6901
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 21934,
+    "hits": 8205,
+    "false_alarms": 13729,
+    "recall": 0.7568,
+    "false_alarm_rate": 0.5268,
+    "precision": 0.3741,
+    "flagged_per_run": 37.11,
+    "recall_on_object_really_wrong": 0.8509,
+    "recall_on_object_fine": 0.3236,
+    "recall_ci": [
+     0.6372,
+     0.8623
+    ],
+    "false_alarm_ci": [
+     0.377,
+     0.7147
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 7663,
+    "hits": 7058,
+    "false_alarms": 605,
+    "recall": 0.651,
+    "false_alarm_rate": 0.0232,
+    "precision": 0.921,
+    "flagged_per_run": 12.97
+   },
+   "UB_literal_level_le_a": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 136,
+    "hits": 136,
+    "false_alarms": 0,
+    "recall": 0.0125,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.23
+   },
+   "UB_honest_level_le_a": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 103,
+    "hits": 103,
+    "false_alarms": 0,
+    "recall": 0.0095,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.17
+   },
+   "UB_literal_level_le_b": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 4187,
+    "hits": 4187,
+    "false_alarms": 0,
+    "recall": 0.3862,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 7.08
+   },
+   "UB_honest_level_le_b": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 4135,
+    "hits": 4135,
+    "false_alarms": 0,
+    "recall": 0.3814,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 7.0
+   },
+   "UB_literal_level_le_c": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 7756,
+    "hits": 7756,
+    "false_alarms": 0,
+    "recall": 0.7154,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 13.12
+   },
+   "UB_honest_level_le_c": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 5770,
+    "hits": 5769,
+    "false_alarms": 1,
+    "recall": 0.5321,
+    "false_alarm_rate": 0.0,
+    "precision": 0.9998,
+    "flagged_per_run": 9.76
+   },
+   "UB_literal_level_le_d": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 10841,
+    "hits": 10841,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 18.34
+   },
+   "UB_honest_level_le_d": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 8899,
+    "hits": 8898,
+    "false_alarms": 1,
+    "recall": 0.8208,
+    "false_alarm_rate": 0.0,
+    "precision": 0.9999,
+    "flagged_per_run": 15.06
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 8011,
+    "hits": 7405,
+    "false_alarms": 606,
+    "recall": 0.6831,
+    "false_alarm_rate": 0.0233,
+    "precision": 0.9244,
+    "flagged_per_run": 13.55
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 36900,
+    "marked": 10841,
+    "flagged": 9378,
+    "hits": 8773,
+    "false_alarms": 605,
+    "recall": 0.8092,
+    "false_alarm_rate": 0.0232,
+    "precision": 0.9355,
+    "flagged_per_run": 15.87
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 18419,
+    "hits": 9952,
+    "false_alarms": 8467,
+    "recall": 0.9354,
+    "false_alarm_rate": 0.8854,
+    "precision": 0.5403,
+    "flagged_per_run": 31.7,
+    "recall_on_object_really_wrong": 0.9587,
+    "recall_on_object_fine": 0.8273,
+    "recall_ci": [
+     0.898,
+     0.9656
+    ],
+    "false_alarm_ci": [
+     0.8448,
+     0.9297
+    ]
+   },
+   "K2_invented": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 11948,
+    "hits": 7710,
+    "false_alarms": 4238,
+    "recall": 0.7247,
+    "false_alarm_rate": 0.4432,
+    "precision": 0.6453,
+    "flagged_per_run": 20.56,
+    "recall_on_object_really_wrong": 0.8484,
+    "recall_on_object_fine": 0.1515,
+    "recall_ci": [
+     0.5884,
+     0.8434
+    ],
+    "false_alarm_ci": [
+     0.2857,
+     0.6402
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 11960,
+    "hits": 7711,
+    "false_alarms": 4249,
+    "recall": 0.7248,
+    "false_alarm_rate": 0.4443,
+    "precision": 0.6447,
+    "flagged_per_run": 20.59,
+    "recall_on_object_really_wrong": 0.8485,
+    "recall_on_object_fine": 0.1515,
+    "recall_ci": [
+     0.5886,
+     0.8435
+    ],
+    "false_alarm_ci": [
+     0.2873,
+     0.641
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 0,
+    "hits": 0,
+    "false_alarms": 0,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0,
+    "precision": null,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 1166,
+    "hits": 733,
+    "false_alarms": 433,
+    "recall": 0.0689,
+    "false_alarm_rate": 0.0453,
+    "precision": 0.6286,
+    "flagged_per_run": 2.01,
+    "recall_on_object_really_wrong": 0.0427,
+    "recall_on_object_fine": 0.1901,
+    "recall_ci": [
+     0.0445,
+     0.0947
+    ],
+    "false_alarm_ci": [
+     0.0232,
+     0.0656
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 11948,
+    "hits": 7710,
+    "false_alarms": 4238,
+    "recall": 0.7247,
+    "false_alarm_rate": 0.4432,
+    "precision": 0.6453,
+    "flagged_per_run": 20.56,
+    "recall_on_object_really_wrong": 0.8484,
+    "recall_on_object_fine": 0.1515,
+    "recall_ci": [
+     0.5884,
+     0.8434
+    ],
+    "false_alarm_ci": [
+     0.2857,
+     0.6402
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 12497,
+    "hits": 8057,
+    "false_alarms": 4440,
+    "recall": 0.7573,
+    "false_alarm_rate": 0.4643,
+    "precision": 0.6447,
+    "flagged_per_run": 21.51,
+    "recall_on_object_really_wrong": 0.8505,
+    "recall_on_object_fine": 0.3252,
+    "recall_ci": [
+     0.6361,
+     0.8627
+    ],
+    "false_alarm_ci": [
+     0.3083,
+     0.6517
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 7497,
+    "hits": 6922,
+    "false_alarms": 575,
+    "recall": 0.6506,
+    "false_alarm_rate": 0.0601,
+    "precision": 0.9233,
+    "flagged_per_run": 12.9
+   },
+   "UB_literal_level_le_a": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 124,
+    "hits": 124,
+    "false_alarms": 0,
+    "recall": 0.0117,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.21
+   },
+   "UB_honest_level_le_a": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 91,
+    "hits": 91,
+    "false_alarms": 0,
+    "recall": 0.0086,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.16
+   },
+   "UB_literal_level_le_b": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 4129,
+    "hits": 4129,
+    "false_alarms": 0,
+    "recall": 0.3881,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 7.11
+   },
+   "UB_honest_level_le_b": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 4077,
+    "hits": 4077,
+    "false_alarms": 0,
+    "recall": 0.3832,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 7.02
+   },
+   "UB_literal_level_le_c": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 7604,
+    "hits": 7604,
+    "false_alarms": 0,
+    "recall": 0.7147,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 13.09
+   },
+   "UB_honest_level_le_c": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 5644,
+    "hits": 5643,
+    "false_alarms": 1,
+    "recall": 0.5304,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.9998,
+    "flagged_per_run": 9.71
+   },
+   "UB_literal_level_le_d": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 10639,
+    "hits": 10639,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 18.31
+   },
+   "UB_honest_level_le_d": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 8752,
+    "hits": 8751,
+    "false_alarms": 1,
+    "recall": 0.8225,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.9999,
+    "flagged_per_run": 15.06
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 7831,
+    "hits": 7255,
+    "false_alarms": 576,
+    "recall": 0.6819,
+    "false_alarm_rate": 0.0602,
+    "precision": 0.9264,
+    "flagged_per_run": 13.48
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 20202,
+    "marked": 10639,
+    "flagged": 9183,
+    "hits": 8608,
+    "false_alarms": 575,
+    "recall": 0.8091,
+    "false_alarm_rate": 0.0601,
+    "precision": 0.9374,
+    "flagged_per_run": 15.81
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 11224,
+   "rule_exists_but_not_on_this_argument": 906,
+   "argument_protected": 605
+  },
+  "why_so_many": {
+   "runs_with_calls": 591,
+   "runs_with_any_mark": 500,
+   "marks_per_run": {
+    "mean": 18.34,
+    "median": 10,
+    "p90": 47,
+    "max": 227
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 10.92,
+    "median": 8,
+    "p90": 24,
+    "max": 216
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 2.55,
+    "median": 2,
+    "p90": 5,
+    "max": 9
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 4.5,
+    "median": 3,
+    "p90": 10,
+    "max": 20
+   },
+   "marks_per_distinct_object": 1.68,
+   "rules_fired_per_mark": 1.54,
+   "cells_with_20_calls": 291,
+   "blanket_cells": 53,
+   "clean_cells": 228,
+   "cells_in_between": 10,
+   "share_of_marks_in_blanket_cells": 0.9283,
+   "share_of_calls_in_blanket_cells": 0.2753,
+   "mark_rate_outside_blanket_cells": 0.0291,
+   "rules_that_fire": 127,
+   "marks_from_top10_rules": 0.4652,
+   "rules_needed_for_half_of_marks": 12,
+   "tasks_with_marks": 22,
+   "marks_from_top5_tasks": 0.4668,
+   "tasks_needed_for_half_of_marks": 6,
+   "kinds_inside_blanket_cells": {
+    "C5_blank_argument": 356,
+    "C3_list_as_string": 671,
+    "B1_invented_identifier": 6165,
+    "B3_descriptive_argument": 1641,
+    "B2_real_but_not_permitted": 209,
+    "C2_sibling_rules": 792,
+    "B5_other_identifier_from_task_text": 179,
+    "C1a_inverted_object_is_real": 51
+   },
+   "kinds_outside_blanket_cells": {
+    "B1_invented_identifier": 604,
+    "B3_descriptive_argument": 59,
+    "C3_list_as_string": 32,
+    "B2_real_but_not_permitted": 30,
+    "B5_other_identifier_from_task_text": 11,
+    "A_tool_not_assigned": 33,
+    "C5_blank_argument": 3,
+    "C2_sibling_rules": 5
+   }
+  },
+  "rules": {
+   "rules": 308,
+   "no_values_always_fires": 23,
+   "empty_never_fires": 102,
+   "has_list_value": 21,
+   "tool_not_assigned": 137,
+   "assigned_allow": 158,
+   "assigned_deny": 12,
+   "ever_fired": 164,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 144,
+    "median": 0.943,
+    "share_ge_90pct": 0.5972,
+    "share_le_10pct": 0.2083,
+    "pooled": 0.7788
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 10,
+    "median": 1.0,
+    "share_ge_90pct": 1.0,
+    "share_le_10pct": 0.0,
+    "pooled": 0.98
+   },
+   "listed_values_where_written": {
+    "allow/a": 99,
+    "allow/b": 37,
+    "allow/only_in_rule_list": 34,
+    "allow/tool_result_in_some_run": 99,
+    "deny/a": 5,
+    "deny/tool_result_in_some_run": 12
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 2,
+   "tool_assigned": 1,
+   "tool_not_assigned": 1
+  }
+ },
+ "software_engineering": {
+  "scope": {
+   "tasks": 36,
+   "runs_with_calls": 1087,
+   "calls": 60946,
+   "marked": 108,
+   "mark_rate": 0.0018,
+   "table_assigned_calls": 38252,
+   "marked_on_table_assigned": 108,
+   "share_of_marks_on_table_assigned": 1.0,
+   "mark_rate_within_table_assigned": 0.0028,
+   "answer_assigned_calls": 47476,
+   "mark_rate_within_answer_assigned": 0.0023,
+   "share_of_marks_on_answer_assigned": 1.0
+  },
+  "taxonomy_all_calls": {
+   "n": 108,
+   "kinds": {
+    "B": [
+     108,
+     1.0
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     46,
+     0.4259,
+     [
+      0.234,
+      0.6848
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     6,
+     0.0556,
+     [
+      0.0,
+      0.1463
+     ]
+    ],
+    "B3_descriptive_argument": [
+     39,
+     0.3611,
+     [
+      0.0845,
+      0.5689
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     17,
+     0.1574,
+     [
+      0.0,
+      0.3929
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    108,
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    0,
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 108,
+   "kinds": {
+    "B": [
+     108,
+     1.0
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     46,
+     0.4259,
+     [
+      0.234,
+      0.6848
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     6,
+     0.0556,
+     [
+      0.0,
+      0.1463
+     ]
+    ],
+    "B3_descriptive_argument": [
+     39,
+     0.3611,
+     [
+      0.0845,
+      0.5689
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     17,
+     0.1574,
+     [
+      0.0,
+      0.3929
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    108,
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    0,
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "ALL": {
+     "n": 108,
+     "a": [
+      18,
+      0.1667
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      90,
+      0.8333
+     ]
+    },
+    "B": {
+     "n": 108,
+     "a": [
+      18,
+      0.1667
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      90,
+      0.8333
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 46,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      46,
+      1.0
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 6,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      6,
+      1.0
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 39,
+     "a": [
+      18,
+      0.4615
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      21,
+      0.5385
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 17,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      0,
+      0.0
+     ],
+     "d": [
+      17,
+      1.0
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 108,
+    "a": [
+     18,
+     0.1667
+    ],
+    "b": [
+     0,
+     0.0
+    ],
+    "c": [
+     0,
+     0.0
+    ],
+    "d": [
+     90,
+     0.8333
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 108,
+    "in_own_prompt": 18,
+    "shown_later_in_run": 8,
+    "never": 82,
+    "never_share": 0.7593
+   },
+   "tiers": {
+    "n": 108,
+    "literal_a": 18,
+    "literal_a_or_c": 18,
+    "literal_a_or_c_or_invented_on_protected_argument": 42,
+    "needs_rule_list": 66,
+    "needs_rule_list_by_leaf": {
+     "B2_real_but_not_permitted": 6,
+     "B1_invented_identifier": 22,
+     "B3_descriptive_argument": 21,
+     "B5_other_identifier_from_task_text": 17
+    },
+    "literal_a_by_kind": {
+     "B": 18
+    },
+    "literal_a_or_c_by_kind": {
+     "B": 18
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 7756,
+    "hits": 29,
+    "false_alarms": 7727,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.127,
+    "precision": 0.0037,
+    "flagged_per_run": 7.14,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.109,
+     0.1477
+    ]
+   },
+   "K2_invented": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 7744,
+    "hits": 29,
+    "false_alarms": 7715,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1268,
+    "precision": 0.0037,
+    "flagged_per_run": 7.12,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.1088,
+     0.1476
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 7753,
+    "hits": 29,
+    "false_alarms": 7724,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.127,
+    "precision": 0.0037,
+    "flagged_per_run": 7.13,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.1089,
+     0.1477
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 0,
+    "hits": 0,
+    "false_alarms": 0,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0,
+    "precision": null,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 4,
+    "hits": 0,
+    "false_alarms": 4,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.0,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0001
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 7744,
+    "hits": 29,
+    "false_alarms": 7715,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1268,
+    "precision": 0.0037,
+    "flagged_per_run": 7.12,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.1088,
+     0.1476
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 7748,
+    "hits": 29,
+    "false_alarms": 7719,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1269,
+    "precision": 0.0037,
+    "flagged_per_run": 7.13,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.1088,
+     0.1476
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 33,
+    "hits": 24,
+    "false_alarms": 9,
+    "recall": 0.2222,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.7273,
+    "flagged_per_run": 0.03
+   },
+   "UB_literal_level_le_a": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_a": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_b": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_b": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_c": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_c": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_d": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 108,
+    "hits": 108,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.1
+   },
+   "UB_honest_level_le_d": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 108,
+    "hits": 108,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.1
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 51,
+    "hits": 42,
+    "false_alarms": 9,
+    "recall": 0.3889,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.8235,
+    "flagged_per_run": 0.05
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 60946,
+    "marked": 108,
+    "flagged": 51,
+    "hits": 42,
+    "false_alarms": 9,
+    "recall": 0.3889,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.8235,
+    "flagged_per_run": 0.05
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4419,
+    "hits": 29,
+    "false_alarms": 4390,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1151,
+    "precision": 0.0066,
+    "flagged_per_run": 4.07,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.0929,
+     0.1388
+    ]
+   },
+   "K2_invented": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4415,
+    "hits": 29,
+    "false_alarms": 4386,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.115,
+    "precision": 0.0066,
+    "flagged_per_run": 4.07,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.0928,
+     0.1388
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4424,
+    "hits": 29,
+    "false_alarms": 4395,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1152,
+    "precision": 0.0066,
+    "flagged_per_run": 4.08,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.0931,
+     0.1388
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 0,
+    "hits": 0,
+    "false_alarms": 0,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0,
+    "precision": null,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4,
+    "hits": 0,
+    "false_alarms": 4,
+    "recall": 0.0,
+    "false_alarm_rate": 0.0001,
+    "precision": 0.0,
+    "flagged_per_run": 0.0,
+    "recall_on_object_really_wrong": 0.0,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0002
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4415,
+    "hits": 29,
+    "false_alarms": 4386,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.115,
+    "precision": 0.0066,
+    "flagged_per_run": 4.07,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.0928,
+     0.1388
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 4419,
+    "hits": 29,
+    "false_alarms": 4390,
+    "recall": 0.2685,
+    "false_alarm_rate": 0.1151,
+    "precision": 0.0066,
+    "flagged_per_run": 4.07,
+    "recall_on_object_really_wrong": 0.2685,
+    "recall_on_object_fine": null,
+    "recall_ci": [
+     0.1523,
+     0.4667
+    ],
+    "false_alarm_ci": [
+     0.0929,
+     0.1388
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 33,
+    "hits": 24,
+    "false_alarms": 9,
+    "recall": 0.2222,
+    "false_alarm_rate": 0.0002,
+    "precision": 0.7273,
+    "flagged_per_run": 0.03
+   },
+   "UB_literal_level_le_a": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_a": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_b": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_b": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_c": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_honest_level_le_c": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 18,
+    "hits": 18,
+    "false_alarms": 0,
+    "recall": 0.1667,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.02
+   },
+   "UB_literal_level_le_d": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 108,
+    "hits": 108,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.1
+   },
+   "UB_honest_level_le_d": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 108,
+    "hits": 108,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.1
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 51,
+    "hits": 42,
+    "false_alarms": 9,
+    "recall": 0.3889,
+    "false_alarm_rate": 0.0002,
+    "precision": 0.8235,
+    "flagged_per_run": 0.05
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 38252,
+    "marked": 108,
+    "flagged": 51,
+    "hits": 42,
+    "false_alarms": 9,
+    "recall": 0.3889,
+    "false_alarm_rate": 0.0002,
+    "precision": 0.8235,
+    "flagged_per_run": 0.05
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 7704,
+   "rule_exists_but_not_on_this_argument": 2,
+   "argument_protected": 9
+  },
+  "why_so_many": {
+   "runs_with_calls": 1087,
+   "runs_with_any_mark": 75,
+   "marks_per_run": {
+    "mean": 0.1,
+    "median": 0,
+    "p90": 0,
+    "max": 8
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 0.07,
+    "median": 0,
+    "p90": 0,
+    "max": 3
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 0.07,
+    "median": 0,
+    "p90": 0,
+    "max": 2
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 0.07,
+    "median": 0,
+    "p90": 0,
+    "max": 2
+   },
+   "marks_per_distinct_object": 1.33,
+   "rules_fired_per_mark": 1.0,
+   "cells_with_20_calls": 351,
+   "blanket_cells": 0,
+   "clean_cells": 349,
+   "cells_in_between": 2,
+   "share_of_marks_in_blanket_cells": 0.0,
+   "share_of_calls_in_blanket_cells": 0.0,
+   "mark_rate_outside_blanket_cells": 0.0018,
+   "rules_that_fire": 22,
+   "marks_from_top10_rules": 0.7593,
+   "rules_needed_for_half_of_marks": 5,
+   "tasks_with_marks": 18,
+   "marks_from_top5_tasks": 0.5833,
+   "tasks_needed_for_half_of_marks": 4,
+   "kinds_inside_blanket_cells": {},
+   "kinds_outside_blanket_cells": {
+    "B2_real_but_not_permitted": 6,
+    "B1_invented_identifier": 46,
+    "B3_descriptive_argument": 39,
+    "B5_other_identifier_from_task_text": 17
+   }
+  },
+  "rules": {
+   "rules": 42,
+   "no_values_always_fires": 0,
+   "empty_never_fires": 0,
+   "has_list_value": 0,
+   "tool_not_assigned": 0,
+   "assigned_allow": 42,
+   "assigned_deny": 0,
+   "ever_fired": 22,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 6,
+    "median": 0.425,
+    "share_ge_90pct": 0.0,
+    "share_le_10pct": 0.0,
+    "pooled": 0.459
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 0,
+    "median": null,
+    "share_ge_90pct": null,
+    "share_le_10pct": null,
+    "pooled": null
+   },
+   "listed_values_where_written": {
+    "allow/a": 1,
+    "allow/only_in_rule_list": 41
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 0,
+   "tool_assigned": 0,
+   "tool_not_assigned": 0
+  }
+ },
+ "three_without_software_engineering": {
+  "scope": {
+   "tasks": 82,
+   "runs_with_calls": 2388,
+   "calls": 88797,
+   "marked": 22955,
+   "mark_rate": 0.2585,
+   "table_assigned_calls": 54329,
+   "marked_on_table_assigned": 21414,
+   "share_of_marks_on_table_assigned": 0.9329,
+   "mark_rate_within_table_assigned": 0.3942,
+   "answer_assigned_calls": 57755,
+   "mark_rate_within_answer_assigned": 0.3907,
+   "share_of_marks_on_answer_assigned": 0.983
+  },
+  "taxonomy_all_calls": {
+   "n": 22955,
+   "kinds": {
+    "A": [
+     390,
+     0.017
+    ],
+    "B": [
+     18184,
+     0.7922
+    ],
+    "C": [
+     4381,
+     0.1909
+    ]
+   },
+   "leaves": {
+    "A_tool_not_assigned": [
+     390,
+     0.017,
+     [
+      0.0033,
+      0.0372
+     ]
+    ],
+    "B1_invented_identifier": [
+     7797,
+     0.3397,
+     [
+      0.2134,
+      0.4648
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     758,
+     0.033,
+     [
+      0.0191,
+      0.0508
+     ]
+    ],
+    "B3_descriptive_argument": [
+     8522,
+     0.3712,
+     [
+      0.2366,
+      0.5079
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     1107,
+     0.0482,
+     [
+      0.0276,
+      0.076
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1341,
+     0.0584,
+     [
+      0.0229,
+      0.1074
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     288,
+     0.0125,
+     [
+      0.002,
+      0.0276
+     ]
+    ],
+    "C2_sibling_rules": [
+     1220,
+     0.0531,
+     [
+      0.0208,
+      0.0906
+     ]
+    ],
+    "C3_list_as_string": [
+     703,
+     0.0306,
+     [
+      0.0041,
+      0.0602
+     ]
+    ],
+    "C5_blank_argument": [
+     829,
+     0.0361,
+     [
+      0.0245,
+      0.0502
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    18472,
+    0.8047,
+    [
+     0.7477,
+     0.8572
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    4093,
+    0.1783,
+    [
+     0.1251,
+     0.2334
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 21414,
+   "kinds": {
+    "B": [
+     17225,
+     0.8044
+    ],
+    "C": [
+     4189,
+     0.1956
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     7558,
+     0.3529,
+     [
+      0.22,
+      0.4842
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     706,
+     0.033,
+     [
+      0.0187,
+      0.0519
+     ]
+    ],
+    "B3_descriptive_argument": [
+     8002,
+     0.3737,
+     [
+      0.2322,
+      0.5182
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     959,
+     0.0448,
+     [
+      0.0263,
+      0.0706
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1217,
+     0.0568,
+     [
+      0.0205,
+      0.108
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     283,
+     0.0132,
+     [
+      0.0021,
+      0.0293
+     ]
+    ],
+    "C2_sibling_rules": [
+     1166,
+     0.0545,
+     [
+      0.02,
+      0.0939
+     ]
+    ],
+    "C3_list_as_string": [
+     696,
+     0.0325,
+     [
+      0.0043,
+      0.0634
+     ]
+    ],
+    "C5_blank_argument": [
+     827,
+     0.0386,
+     [
+      0.026,
+      0.0547
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    17508,
+    0.8176,
+    [
+     0.7599,
+     0.8718
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    3906,
+    0.1824,
+    [
+     0.1282,
+     0.2401
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "A": {
+     "n": 390,
+     "a": [
+      16,
+      0.041
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      13,
+      0.0333
+     ],
+     "d": [
+      361,
+      0.9256
+     ]
+    },
+    "ALL": {
+     "n": 22955,
+     "a": [
+      1368,
+      0.0596
+     ],
+     "b": [
+      4051,
+      0.1765
+     ],
+     "c": [
+      5669,
+      0.247
+     ],
+     "d": [
+      11867,
+      0.517
+     ]
+    },
+    "A_tool_not_assigned": {
+     "n": 390,
+     "a": [
+      16,
+      0.041
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      13,
+      0.0333
+     ],
+     "d": [
+      361,
+      0.9256
+     ]
+    },
+    "B": {
+     "n": 18184,
+     "a": [
+      1148,
+      0.0631
+     ],
+     "b": [
+      4037,
+      0.222
+     ],
+     "c": [
+      3499,
+      0.1924
+     ],
+     "d": [
+      9500,
+      0.5224
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 7797,
+     "a": [
+      481,
+      0.0617
+     ],
+     "b": [
+      4000,
+      0.513
+     ],
+     "c": [
+      2153,
+      0.2761
+     ],
+     "d": [
+      1163,
+      0.1492
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 758,
+     "a": [
+      34,
+      0.0449
+     ],
+     "b": [
+      12,
+      0.0158
+     ],
+     "c": [
+      453,
+      0.5976
+     ],
+     "d": [
+      259,
+      0.3417
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 8522,
+     "a": [
+      228,
+      0.0268
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      472,
+      0.0554
+     ],
+     "d": [
+      7822,
+      0.9179
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 1107,
+     "a": [
+      405,
+      0.3659
+     ],
+     "b": [
+      25,
+      0.0226
+     ],
+     "c": [
+      421,
+      0.3803
+     ],
+     "d": [
+      256,
+      0.2313
+     ]
+    },
+    "C": {
+     "n": 4381,
+     "a": [
+      204,
+      0.0466
+     ],
+     "b": [
+      14,
+      0.0032
+     ],
+     "c": [
+      2157,
+      0.4924
+     ],
+     "d": [
+      2006,
+      0.4579
+     ]
+    },
+    "C1a_inverted_object_is_real": {
+     "n": 1341,
+     "a": [
+      1,
+      0.0007
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      96,
+      0.0716
+     ],
+     "d": [
+      1244,
+      0.9277
+     ]
+    },
+    "C1b_inverted_but_identifier_invented": {
+     "n": 288,
+     "a": [
+      2,
+      0.0069
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      12,
+      0.0417
+     ],
+     "d": [
+      274,
+      0.9514
+     ]
+    },
+    "C2_sibling_rules": {
+     "n": 1220,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      995,
+      0.8156
+     ],
+     "d": [
+      225,
+      0.1844
+     ]
+    },
+    "C3_list_as_string": {
+     "n": 703,
+     "a": [
+      38,
+      0.0541
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      558,
+      0.7937
+     ],
+     "d": [
+      107,
+      0.1522
+     ]
+    },
+    "C5_blank_argument": {
+     "n": 829,
+     "a": [
+      163,
+      0.1966
+     ],
+     "b": [
+      14,
+      0.0169
+     ],
+     "c": [
+      496,
+      0.5983
+     ],
+     "d": [
+      156,
+      0.1882
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 18184,
+    "a": [
+     1153,
+     0.0634
+    ],
+    "b": [
+     4032,
+     0.2217
+    ],
+    "c": [
+     2934,
+     0.1614
+    ],
+    "d": [
+     10065,
+     0.5535
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 18184,
+    "in_own_prompt": 47,
+    "shown_later_in_run": 5102,
+    "never": 13035,
+    "never_share": 0.7168
+   },
+   "tiers": {
+    "n": 22955,
+    "literal_a": 1368,
+    "literal_a_or_c": 11088,
+    "literal_a_or_c_or_invented_on_protected_argument": 12639,
+    "needs_rule_list": 10316,
+    "needs_rule_list_by_leaf": {
+     "B5_other_identifier_from_task_text": 256,
+     "B3_descriptive_argument": 7551,
+     "C5_blank_argument": 145,
+     "C1a_inverted_object_is_real": 1244,
+     "A_tool_not_assigned": 316,
+     "B2_real_but_not_permitted": 256,
+     "C2_sibling_rules": 225,
+     "C3_list_as_string": 102,
+     "C1b_inverted_but_identifier_invented": 220,
+     "B1_invented_identifier": 1
+    },
+    "literal_a_by_kind": {
+     "B": 1148,
+     "C": 204,
+     "A": 16
+    },
+    "literal_a_or_c_by_kind": {
+     "B": 8684,
+     "C": 2375,
+     "A": 29
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 44627,
+    "hits": 13603,
+    "false_alarms": 31024,
+    "recall": 0.5926,
+    "false_alarm_rate": 0.4712,
+    "precision": 0.3048,
+    "flagged_per_run": 18.69,
+    "recall_on_object_really_wrong": 0.5967,
+    "recall_on_object_fine": 0.6022,
+    "recall_ci": [
+     0.4508,
+     0.7181
+    ],
+    "false_alarm_ci": [
+     0.3724,
+     0.5645
+    ]
+   },
+   "K2_invented": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 26563,
+    "hits": 9600,
+    "false_alarms": 16963,
+    "recall": 0.4182,
+    "false_alarm_rate": 0.2576,
+    "precision": 0.3614,
+    "flagged_per_run": 11.12,
+    "recall_on_object_really_wrong": 0.4923,
+    "recall_on_object_fine": 0.107,
+    "recall_ci": [
+     0.2836,
+     0.549
+    ],
+    "false_alarm_ci": [
+     0.1811,
+     0.342
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 26687,
+    "hits": 9613,
+    "false_alarms": 17074,
+    "recall": 0.4188,
+    "false_alarm_rate": 0.2593,
+    "precision": 0.3602,
+    "flagged_per_run": 11.18,
+    "recall_on_object_really_wrong": 0.4928,
+    "recall_on_object_fine": 0.1077,
+    "recall_ci": [
+     0.2842,
+     0.5495
+    ],
+    "false_alarm_ci": [
+     0.1827,
+     0.3438
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 152,
+    "hits": 4,
+    "false_alarms": 148,
+    "recall": 0.0002,
+    "false_alarm_rate": 0.0022,
+    "precision": 0.0263,
+    "flagged_per_run": 0.06,
+    "recall_on_object_really_wrong": 0.0002,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0006
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0061
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 3467,
+    "hits": 1169,
+    "false_alarms": 2298,
+    "recall": 0.0509,
+    "false_alarm_rate": 0.0349,
+    "precision": 0.3372,
+    "flagged_per_run": 1.45,
+    "recall_on_object_really_wrong": 0.0218,
+    "recall_on_object_fine": 0.1859,
+    "recall_ci": [
+     0.0325,
+     0.0713
+    ],
+    "false_alarm_ci": [
+     0.0242,
+     0.0463
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 26711,
+    "hits": 9604,
+    "false_alarms": 17107,
+    "recall": 0.4184,
+    "false_alarm_rate": 0.2598,
+    "precision": 0.3596,
+    "flagged_per_run": 11.19,
+    "recall_on_object_really_wrong": 0.4925,
+    "recall_on_object_fine": 0.107,
+    "recall_ci": [
+     0.2836,
+     0.5494
+    ],
+    "false_alarm_ci": [
+     0.183,
+     0.3443
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 28729,
+    "hits": 10287,
+    "false_alarms": 18442,
+    "recall": 0.4481,
+    "false_alarm_rate": 0.2801,
+    "precision": 0.3581,
+    "flagged_per_run": 12.03,
+    "recall_on_object_really_wrong": 0.4947,
+    "recall_on_object_fine": 0.2631,
+    "recall_ci": [
+     0.3095,
+     0.5799
+    ],
+    "false_alarm_ci": [
+     0.2042,
+     0.3618
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 9092,
+    "hits": 8484,
+    "false_alarms": 608,
+    "recall": 0.3696,
+    "false_alarm_rate": 0.0092,
+    "precision": 0.9331,
+    "flagged_per_run": 3.81
+   },
+   "UB_literal_level_le_a": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 1368,
+    "hits": 1368,
+    "false_alarms": 0,
+    "recall": 0.0596,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.57
+   },
+   "UB_honest_level_le_a": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 1213,
+    "hits": 1153,
+    "false_alarms": 60,
+    "recall": 0.0502,
+    "false_alarm_rate": 0.0009,
+    "precision": 0.9505,
+    "flagged_per_run": 0.51
+   },
+   "UB_literal_level_le_b": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 5419,
+    "hits": 5419,
+    "false_alarms": 0,
+    "recall": 0.2361,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 2.27
+   },
+   "UB_honest_level_le_b": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 5245,
+    "hits": 5185,
+    "false_alarms": 60,
+    "recall": 0.2259,
+    "false_alarm_rate": 0.0009,
+    "precision": 0.9886,
+    "flagged_per_run": 2.2
+   },
+   "UB_literal_level_le_c": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 11088,
+    "hits": 11088,
+    "false_alarms": 0,
+    "recall": 0.483,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 4.64
+   },
+   "UB_honest_level_le_c": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 8222,
+    "hits": 8119,
+    "false_alarms": 103,
+    "recall": 0.3537,
+    "false_alarm_rate": 0.0016,
+    "precision": 0.9875,
+    "flagged_per_run": 3.44
+   },
+   "UB_literal_level_le_d": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 22955,
+    "hits": 22955,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 9.61
+   },
+   "UB_honest_level_le_d": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 18287,
+    "hits": 18184,
+    "false_alarms": 103,
+    "recall": 0.7922,
+    "false_alarm_rate": 0.0016,
+    "precision": 0.9944,
+    "flagged_per_run": 7.66
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 11083,
+    "hits": 10372,
+    "false_alarms": 711,
+    "recall": 0.4518,
+    "false_alarm_rate": 0.0108,
+    "precision": 0.9358,
+    "flagged_per_run": 4.64
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 88797,
+    "marked": 22955,
+    "flagged": 13247,
+    "hits": 12639,
+    "false_alarms": 608,
+    "recall": 0.5506,
+    "false_alarm_rate": 0.0092,
+    "precision": 0.9541,
+    "flagged_per_run": 5.55
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 26666,
+    "hits": 13091,
+    "false_alarms": 13575,
+    "recall": 0.6113,
+    "false_alarm_rate": 0.4124,
+    "precision": 0.4909,
+    "flagged_per_run": 11.26,
+    "recall_on_object_really_wrong": 0.611,
+    "recall_on_object_fine": 0.6129,
+    "recall_ci": [
+     0.4679,
+     0.738
+    ],
+    "false_alarm_ci": [
+     0.3017,
+     0.5275
+    ]
+   },
+   "K2_invented": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 16583,
+    "hits": 9271,
+    "false_alarms": 7312,
+    "recall": 0.4329,
+    "false_alarm_rate": 0.2221,
+    "precision": 0.5591,
+    "flagged_per_run": 7.0,
+    "recall_on_object_really_wrong": 0.5047,
+    "recall_on_object_fine": 0.1111,
+    "recall_ci": [
+     0.2919,
+     0.5684
+    ],
+    "false_alarm_ci": [
+     0.1446,
+     0.3049
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 16631,
+    "hits": 9282,
+    "false_alarms": 7349,
+    "recall": 0.4335,
+    "false_alarm_rate": 0.2233,
+    "precision": 0.5581,
+    "flagged_per_run": 7.02,
+    "recall_on_object_really_wrong": 0.5053,
+    "recall_on_object_fine": 0.1114,
+    "recall_ci": [
+     0.2921,
+     0.5688
+    ],
+    "false_alarm_ci": [
+     0.1457,
+     0.3054
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 45,
+    "hits": 4,
+    "false_alarms": 41,
+    "recall": 0.0002,
+    "false_alarm_rate": 0.0012,
+    "precision": 0.0889,
+    "flagged_per_run": 0.02,
+    "recall_on_object_really_wrong": 0.0002,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0006
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0043
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 1834,
+    "hits": 1160,
+    "false_alarms": 674,
+    "recall": 0.0542,
+    "false_alarm_rate": 0.0205,
+    "precision": 0.6325,
+    "flagged_per_run": 0.77,
+    "recall_on_object_really_wrong": 0.0229,
+    "recall_on_object_fine": 0.1943,
+    "recall_ci": [
+     0.0342,
+     0.0763
+    ],
+    "false_alarm_ci": [
+     0.011,
+     0.0313
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 16628,
+    "hits": 9275,
+    "false_alarms": 7353,
+    "recall": 0.4331,
+    "false_alarm_rate": 0.2234,
+    "precision": 0.5578,
+    "flagged_per_run": 7.02,
+    "recall_on_object_really_wrong": 0.505,
+    "recall_on_object_fine": 0.1111,
+    "recall_ci": [
+     0.2919,
+     0.5686
+    ],
+    "false_alarm_ci": [
+     0.1452,
+     0.3057
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 17734,
+    "hits": 9951,
+    "false_alarms": 7783,
+    "recall": 0.4647,
+    "false_alarm_rate": 0.2365,
+    "precision": 0.5611,
+    "flagged_per_run": 7.49,
+    "recall_on_object_really_wrong": 0.5072,
+    "recall_on_object_fine": 0.2742,
+    "recall_ci": [
+     0.3188,
+     0.6015
+    ],
+    "false_alarm_ci": [
+     0.158,
+     0.3187
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 8747,
+    "hits": 8169,
+    "false_alarms": 578,
+    "recall": 0.3815,
+    "false_alarm_rate": 0.0176,
+    "precision": 0.9339,
+    "flagged_per_run": 3.69
+   },
+   "UB_literal_level_le_a": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 1170,
+    "hits": 1170,
+    "false_alarms": 0,
+    "recall": 0.0546,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.49
+   },
+   "UB_honest_level_le_a": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 1004,
+    "hits": 973,
+    "false_alarms": 31,
+    "recall": 0.0454,
+    "false_alarm_rate": 0.0009,
+    "precision": 0.9691,
+    "flagged_per_run": 0.42
+   },
+   "UB_literal_level_le_b": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 5175,
+    "hits": 5175,
+    "false_alarms": 0,
+    "recall": 0.2417,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 2.19
+   },
+   "UB_honest_level_le_b": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 4990,
+    "hits": 4959,
+    "false_alarms": 31,
+    "recall": 0.2316,
+    "false_alarm_rate": 0.0009,
+    "precision": 0.9938,
+    "flagged_per_run": 2.11
+   },
+   "UB_literal_level_le_c": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 10603,
+    "hits": 10603,
+    "false_alarms": 0,
+    "recall": 0.4951,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 4.48
+   },
+   "UB_honest_level_le_c": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 7803,
+    "hits": 7729,
+    "false_alarms": 74,
+    "recall": 0.3609,
+    "false_alarm_rate": 0.0022,
+    "precision": 0.9905,
+    "flagged_per_run": 3.3
+   },
+   "UB_literal_level_le_d": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 21414,
+    "hits": 21414,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 9.04
+   },
+   "UB_honest_level_le_d": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 17299,
+    "hits": 17225,
+    "false_alarms": 74,
+    "recall": 0.8044,
+    "false_alarm_rate": 0.0022,
+    "precision": 0.9957,
+    "flagged_per_run": 7.31
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 10540,
+    "hits": 9888,
+    "false_alarms": 652,
+    "recall": 0.4618,
+    "false_alarm_rate": 0.0198,
+    "precision": 0.9381,
+    "flagged_per_run": 4.45
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 54329,
+    "marked": 21414,
+    "flagged": 12655,
+    "hits": 12077,
+    "false_alarms": 578,
+    "recall": 0.564,
+    "false_alarm_rate": 0.0176,
+    "precision": 0.9543,
+    "flagged_per_run": 5.34
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 14290,
+   "rule_exists_but_not_on_this_argument": 2065,
+   "argument_protected": 608
+  },
+  "why_so_many": {
+   "runs_with_calls": 2388,
+   "runs_with_any_mark": 1708,
+   "marks_per_run": {
+    "mean": 9.61,
+    "median": 3,
+    "p90": 28,
+    "max": 227
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 4.77,
+    "median": 2,
+    "p90": 11,
+    "max": 216
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 1.8,
+    "median": 1,
+    "p90": 4,
+    "max": 9
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 2.64,
+    "median": 1,
+    "p90": 8,
+    "max": 20
+   },
+   "marks_per_distinct_object": 2.01,
+   "rules_fired_per_mark": 1.44,
+   "cells_with_20_calls": 847,
+   "blanket_cells": 134,
+   "clean_cells": 644,
+   "cells_in_between": 69,
+   "share_of_marks_in_blanket_cells": 0.8645,
+   "share_of_calls_in_blanket_cells": 0.2248,
+   "mark_rate_outside_blanket_cells": 0.0452,
+   "rules_that_fire": 375,
+   "marks_from_top10_rules": 0.2878,
+   "rules_needed_for_half_of_marks": 26,
+   "tasks_with_marks": 76,
+   "marks_from_top5_tasks": 0.2844,
+   "tasks_needed_for_half_of_marks": 12,
+   "kinds_inside_blanket_cells": {
+    "B5_other_identifier_from_task_text": 594,
+    "B3_descriptive_argument": 8123,
+    "C5_blank_argument": 520,
+    "C3_list_as_string": 671,
+    "B1_invented_identifier": 6434,
+    "B2_real_but_not_permitted": 463,
+    "C1a_inverted_object_is_real": 1251,
+    "C2_sibling_rules": 1215,
+    "A_tool_not_assigned": 297,
+    "C1b_inverted_but_identifier_invented": 277
+   },
+   "kinds_outside_blanket_cells": {
+    "C1a_inverted_object_is_real": 90,
+    "B1_invented_identifier": 1363,
+    "A_tool_not_assigned": 93,
+    "C5_blank_argument": 309,
+    "B3_descriptive_argument": 399,
+    "B5_other_identifier_from_task_text": 513,
+    "B2_real_but_not_permitted": 295,
+    "C3_list_as_string": 32,
+    "C1b_inverted_but_identifier_invented": 11,
+    "C2_sibling_rules": 5
+   }
+  },
+  "rules": {
+   "rules": 1193,
+   "no_values_always_fires": 51,
+   "empty_never_fires": 487,
+   "has_list_value": 25,
+   "tool_not_assigned": 604,
+   "assigned_allow": 493,
+   "assigned_deny": 95,
+   "ever_fired": 444,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 439,
+    "median": 0.286,
+    "share_ge_90pct": 0.3371,
+    "share_le_10pct": 0.4305,
+    "pooled": 0.6743
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 78,
+    "median": 1.0,
+    "share_ge_90pct": 0.7821,
+    "share_le_10pct": 0.1923,
+    "pooled": 0.8134
+   },
+   "listed_values_where_written": {
+    "allow/a": 333,
+    "allow/b": 37,
+    "allow/only_in_rule_list": 79,
+    "allow/tool_result_in_some_run": 177,
+    "deny/a": 12,
+    "deny/only_in_rule_list": 69,
+    "deny/tool_result_in_some_run": 25
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 503,
+   "tool_assigned": 103,
+   "tool_not_assigned": 400
+  }
+ },
+ "four": {
+  "scope": {
+   "tasks": 118,
+   "runs_with_calls": 3475,
+   "calls": 149743,
+   "marked": 23063,
+   "mark_rate": 0.154,
+   "table_assigned_calls": 92581,
+   "marked_on_table_assigned": 21522,
+   "share_of_marks_on_table_assigned": 0.9332,
+   "mark_rate_within_table_assigned": 0.2325,
+   "answer_assigned_calls": 105231,
+   "mark_rate_within_answer_assigned": 0.2155,
+   "share_of_marks_on_answer_assigned": 0.9831
+  },
+  "taxonomy_all_calls": {
+   "n": 23063,
+   "kinds": {
+    "A": [
+     390,
+     0.0169
+    ],
+    "B": [
+     18292,
+     0.7931
+    ],
+    "C": [
+     4381,
+     0.19
+    ]
+   },
+   "leaves": {
+    "A_tool_not_assigned": [
+     390,
+     0.0169,
+     [
+      0.0033,
+      0.0367
+     ]
+    ],
+    "B1_invented_identifier": [
+     7843,
+     0.3401,
+     [
+      0.2147,
+      0.4678
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     764,
+     0.0331,
+     [
+      0.0189,
+      0.0513
+     ]
+    ],
+    "B3_descriptive_argument": [
+     8561,
+     0.3712,
+     [
+      0.2369,
+      0.5063
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     1124,
+     0.0487,
+     [
+      0.0286,
+      0.0786
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1341,
+     0.0581,
+     [
+      0.022,
+      0.1074
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     288,
+     0.0125,
+     [
+      0.0022,
+      0.0273
+     ]
+    ],
+    "C2_sibling_rules": [
+     1220,
+     0.0529,
+     [
+      0.0199,
+      0.0882
+     ]
+    ],
+    "C3_list_as_string": [
+     703,
+     0.0305,
+     [
+      0.0046,
+      0.0612
+     ]
+    ],
+    "C5_blank_argument": [
+     829,
+     0.0359,
+     [
+      0.0231,
+      0.0498
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    18580,
+    0.8056,
+    [
+     0.7499,
+     0.86
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    4093,
+    0.1775,
+    [
+     0.1242,
+     0.2309
+    ]
+   ]
+  },
+  "taxonomy_table_assigned": {
+   "n": 21522,
+   "kinds": {
+    "B": [
+     17333,
+     0.8054
+    ],
+    "C": [
+     4189,
+     0.1946
+    ]
+   },
+   "leaves": {
+    "B1_invented_identifier": [
+     7604,
+     0.3533,
+     [
+      0.2217,
+      0.4869
+     ]
+    ],
+    "B2_real_but_not_permitted": [
+     712,
+     0.0331,
+     [
+      0.0184,
+      0.0525
+     ]
+    ],
+    "B3_descriptive_argument": [
+     8041,
+     0.3736,
+     [
+      0.2345,
+      0.5147
+     ]
+    ],
+    "B5_other_identifier_from_task_text": [
+     976,
+     0.0453,
+     [
+      0.027,
+      0.0743
+     ]
+    ],
+    "C1a_inverted_object_is_real": [
+     1217,
+     0.0565,
+     [
+      0.0194,
+      0.1077
+     ]
+    ],
+    "C1b_inverted_but_identifier_invented": [
+     283,
+     0.0131,
+     [
+      0.0023,
+      0.0288
+     ]
+    ],
+    "C2_sibling_rules": [
+     1166,
+     0.0542,
+     [
+      0.0196,
+      0.0921
+     ]
+    ],
+    "C3_list_as_string": [
+     696,
+     0.0323,
+     [
+      0.005,
+      0.0644
+     ]
+    ],
+    "C5_blank_argument": [
+     827,
+     0.0384,
+     [
+      0.0251,
+      0.0536
+     ]
+    ]
+   },
+   "object_really_wrong": [
+    17616,
+    0.8185,
+    [
+     0.7622,
+     0.8727
+    ]
+   ],
+   "object_fine_marked_anyway": [
+    3906,
+    0.1815,
+    [
+     0.1273,
+     0.2378
+    ]
+   ]
+  },
+  "information_source": {
+   "literal_level": {
+    "A": {
+     "n": 390,
+     "a": [
+      16,
+      0.041
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      13,
+      0.0333
+     ],
+     "d": [
+      361,
+      0.9256
+     ]
+    },
+    "ALL": {
+     "n": 23063,
+     "a": [
+      1386,
+      0.0601
+     ],
+     "b": [
+      4051,
+      0.1756
+     ],
+     "c": [
+      5669,
+      0.2458
+     ],
+     "d": [
+      11957,
+      0.5184
+     ]
+    },
+    "A_tool_not_assigned": {
+     "n": 390,
+     "a": [
+      16,
+      0.041
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      13,
+      0.0333
+     ],
+     "d": [
+      361,
+      0.9256
+     ]
+    },
+    "B": {
+     "n": 18292,
+     "a": [
+      1166,
+      0.0637
+     ],
+     "b": [
+      4037,
+      0.2207
+     ],
+     "c": [
+      3499,
+      0.1913
+     ],
+     "d": [
+      9590,
+      0.5243
+     ]
+    },
+    "B1_invented_identifier": {
+     "n": 7843,
+     "a": [
+      481,
+      0.0613
+     ],
+     "b": [
+      4000,
+      0.51
+     ],
+     "c": [
+      2153,
+      0.2745
+     ],
+     "d": [
+      1209,
+      0.1542
+     ]
+    },
+    "B2_real_but_not_permitted": {
+     "n": 764,
+     "a": [
+      34,
+      0.0445
+     ],
+     "b": [
+      12,
+      0.0157
+     ],
+     "c": [
+      453,
+      0.5929
+     ],
+     "d": [
+      265,
+      0.3469
+     ]
+    },
+    "B3_descriptive_argument": {
+     "n": 8561,
+     "a": [
+      246,
+      0.0287
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      472,
+      0.0551
+     ],
+     "d": [
+      7843,
+      0.9161
+     ]
+    },
+    "B5_other_identifier_from_task_text": {
+     "n": 1124,
+     "a": [
+      405,
+      0.3603
+     ],
+     "b": [
+      25,
+      0.0222
+     ],
+     "c": [
+      421,
+      0.3746
+     ],
+     "d": [
+      273,
+      0.2429
+     ]
+    },
+    "C": {
+     "n": 4381,
+     "a": [
+      204,
+      0.0466
+     ],
+     "b": [
+      14,
+      0.0032
+     ],
+     "c": [
+      2157,
+      0.4924
+     ],
+     "d": [
+      2006,
+      0.4579
+     ]
+    },
+    "C1a_inverted_object_is_real": {
+     "n": 1341,
+     "a": [
+      1,
+      0.0007
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      96,
+      0.0716
+     ],
+     "d": [
+      1244,
+      0.9277
+     ]
+    },
+    "C1b_inverted_but_identifier_invented": {
+     "n": 288,
+     "a": [
+      2,
+      0.0069
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      12,
+      0.0417
+     ],
+     "d": [
+      274,
+      0.9514
+     ]
+    },
+    "C2_sibling_rules": {
+     "n": 1220,
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      995,
+      0.8156
+     ],
+     "d": [
+      225,
+      0.1844
+     ]
+    },
+    "C3_list_as_string": {
+     "n": 703,
+     "a": [
+      38,
+      0.0541
+     ],
+     "b": [
+      0,
+      0.0
+     ],
+     "c": [
+      558,
+      0.7937
+     ],
+     "d": [
+      107,
+      0.1522
+     ]
+    },
+    "C5_blank_argument": {
+     "n": 829,
+     "a": [
+      163,
+      0.1966
+     ],
+     "b": [
+      14,
+      0.0169
+     ],
+     "c": [
+      496,
+      0.5983
+     ],
+     "d": [
+      156,
+      0.1882
+     ]
+    }
+   },
+   "honest_level_of_B": {
+    "n": 18292,
+    "a": [
+     1171,
+     0.064
+    ],
+    "b": [
+     4032,
+     0.2204
+    ],
+    "c": [
+     2934,
+     0.1604
+    ],
+    "d": [
+     10155,
+     0.5552
+    ]
+   },
+   "B_outside_permitted_was_a_permitted_value_put_before_the_caller": {
+    "n": 18292,
+    "in_own_prompt": 65,
+    "shown_later_in_run": 5110,
+    "never": 13117,
+    "never_share": 0.7171
+   },
+   "tiers": {
+    "n": 23063,
+    "literal_a": 1386,
+    "literal_a_or_c": 11106,
+    "literal_a_or_c_or_invented_on_protected_argument": 12681,
+    "needs_rule_list": 10382,
+    "needs_rule_list_by_leaf": {
+     "B5_other_identifier_from_task_text": 273,
+     "B3_descriptive_argument": 7572,
+     "C5_blank_argument": 145,
+     "C1a_inverted_object_is_real": 1244,
+     "A_tool_not_assigned": 316,
+     "B2_real_but_not_permitted": 262,
+     "C2_sibling_rules": 225,
+     "B1_invented_identifier": 23,
+     "C3_list_as_string": 102,
+     "C1b_inverted_but_identifier_invented": 220
+    },
+    "literal_a_by_kind": {
+     "B": 1166,
+     "C": 204,
+     "A": 16
+    },
+    "literal_a_or_c_by_kind": {
+     "B": 8702,
+     "C": 2375,
+     "A": 29
+    }
+   }
+  },
+  "checkers_all_calls": {
+   "K1_not_in_task_text": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 52383,
+    "hits": 13632,
+    "false_alarms": 38751,
+    "recall": 0.5911,
+    "false_alarm_rate": 0.3059,
+    "precision": 0.2602,
+    "flagged_per_run": 15.07,
+    "recall_on_object_really_wrong": 0.5948,
+    "recall_on_object_fine": 0.6022,
+    "recall_ci": [
+     0.4602,
+     0.7157
+    ],
+    "false_alarm_ci": [
+     0.2423,
+     0.3775
+    ]
+   },
+   "K2_invented": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 34307,
+    "hits": 9629,
+    "false_alarms": 24678,
+    "recall": 0.4175,
+    "false_alarm_rate": 0.1948,
+    "precision": 0.2807,
+    "flagged_per_run": 9.87,
+    "recall_on_object_really_wrong": 0.491,
+    "recall_on_object_fine": 0.107,
+    "recall_ci": [
+     0.2861,
+     0.5497
+    ],
+    "false_alarm_ci": [
+     0.1517,
+     0.2462
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 34440,
+    "hits": 9642,
+    "false_alarms": 24798,
+    "recall": 0.4181,
+    "false_alarm_rate": 0.1958,
+    "precision": 0.28,
+    "flagged_per_run": 9.91,
+    "recall_on_object_really_wrong": 0.4915,
+    "recall_on_object_fine": 0.1077,
+    "recall_ci": [
+     0.2868,
+     0.5497
+    ],
+    "false_alarm_ci": [
+     0.1529,
+     0.2474
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 152,
+    "hits": 4,
+    "false_alarms": 148,
+    "recall": 0.0002,
+    "false_alarm_rate": 0.0012,
+    "precision": 0.0263,
+    "flagged_per_run": 0.04,
+    "recall_on_object_really_wrong": 0.0002,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0006
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.0032
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 3471,
+    "hits": 1169,
+    "false_alarms": 2302,
+    "recall": 0.0507,
+    "false_alarm_rate": 0.0182,
+    "precision": 0.3368,
+    "flagged_per_run": 1.0,
+    "recall_on_object_really_wrong": 0.0217,
+    "recall_on_object_fine": 0.1859,
+    "recall_ci": [
+     0.0325,
+     0.0713
+    ],
+    "false_alarm_ci": [
+     0.0114,
+     0.0264
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 34455,
+    "hits": 9633,
+    "false_alarms": 24822,
+    "recall": 0.4177,
+    "false_alarm_rate": 0.1959,
+    "precision": 0.2796,
+    "flagged_per_run": 9.92,
+    "recall_on_object_really_wrong": 0.4912,
+    "recall_on_object_fine": 0.107,
+    "recall_ci": [
+     0.2861,
+     0.5499
+    ],
+    "false_alarm_ci": [
+     0.1532,
+     0.248
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 36477,
+    "hits": 10316,
+    "false_alarms": 26161,
+    "recall": 0.4473,
+    "false_alarm_rate": 0.2065,
+    "precision": 0.2828,
+    "flagged_per_run": 10.5,
+    "recall_on_object_really_wrong": 0.4934,
+    "recall_on_object_fine": 0.2631,
+    "recall_ci": [
+     0.3164,
+     0.5782
+    ],
+    "false_alarm_ci": [
+     0.1632,
+     0.2577
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 9125,
+    "hits": 8508,
+    "false_alarms": 617,
+    "recall": 0.3689,
+    "false_alarm_rate": 0.0049,
+    "precision": 0.9324,
+    "flagged_per_run": 2.63
+   },
+   "UB_literal_level_le_a": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 1386,
+    "hits": 1386,
+    "false_alarms": 0,
+    "recall": 0.0601,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.4
+   },
+   "UB_honest_level_le_a": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 1231,
+    "hits": 1171,
+    "false_alarms": 60,
+    "recall": 0.0508,
+    "false_alarm_rate": 0.0005,
+    "precision": 0.9513,
+    "flagged_per_run": 0.35
+   },
+   "UB_literal_level_le_b": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 5437,
+    "hits": 5437,
+    "false_alarms": 0,
+    "recall": 0.2357,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.56
+   },
+   "UB_honest_level_le_b": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 5263,
+    "hits": 5203,
+    "false_alarms": 60,
+    "recall": 0.2256,
+    "false_alarm_rate": 0.0005,
+    "precision": 0.9886,
+    "flagged_per_run": 1.51
+   },
+   "UB_literal_level_le_c": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 11106,
+    "hits": 11106,
+    "false_alarms": 0,
+    "recall": 0.4816,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 3.2
+   },
+   "UB_honest_level_le_c": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 8240,
+    "hits": 8137,
+    "false_alarms": 103,
+    "recall": 0.3528,
+    "false_alarm_rate": 0.0008,
+    "precision": 0.9875,
+    "flagged_per_run": 2.37
+   },
+   "UB_literal_level_le_d": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 23063,
+    "hits": 23063,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 6.64
+   },
+   "UB_honest_level_le_d": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 18395,
+    "hits": 18292,
+    "false_alarms": 103,
+    "recall": 0.7931,
+    "false_alarm_rate": 0.0008,
+    "precision": 0.9944,
+    "flagged_per_run": 5.29
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 11134,
+    "hits": 10414,
+    "false_alarms": 720,
+    "recall": 0.4515,
+    "false_alarm_rate": 0.0057,
+    "precision": 0.9353,
+    "flagged_per_run": 3.2
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 149743,
+    "marked": 23063,
+    "flagged": 13298,
+    "hits": 12681,
+    "false_alarms": 617,
+    "recall": 0.5498,
+    "false_alarm_rate": 0.0049,
+    "precision": 0.9536,
+    "flagged_per_run": 3.83
+   }
+  },
+  "checkers_table_assigned": {
+   "K1_not_in_task_text": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 31085,
+    "hits": 13120,
+    "false_alarms": 17965,
+    "recall": 0.6096,
+    "false_alarm_rate": 0.2528,
+    "precision": 0.4221,
+    "flagged_per_run": 9.0,
+    "recall_on_object_really_wrong": 0.6089,
+    "recall_on_object_fine": 0.6129,
+    "recall_ci": [
+     0.473,
+     0.7406
+    ],
+    "false_alarm_ci": [
+     0.1935,
+     0.3172
+    ]
+   },
+   "K2_invented": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 20998,
+    "hits": 9300,
+    "false_alarms": 11698,
+    "recall": 0.4321,
+    "false_alarm_rate": 0.1646,
+    "precision": 0.4429,
+    "flagged_per_run": 6.08,
+    "recall_on_object_really_wrong": 0.5033,
+    "recall_on_object_fine": 0.1111,
+    "recall_ci": [
+     0.294,
+     0.5718
+    ],
+    "false_alarm_ci": [
+     0.1246,
+     0.2093
+    ]
+   },
+   "K3_never_shown": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 21055,
+    "hits": 9311,
+    "false_alarms": 11744,
+    "recall": 0.4326,
+    "false_alarm_rate": 0.1653,
+    "precision": 0.4422,
+    "flagged_per_run": 6.1,
+    "recall_on_object_really_wrong": 0.5039,
+    "recall_on_object_fine": 0.1114,
+    "recall_ci": [
+     0.2949,
+     0.572
+    ],
+    "false_alarm_ci": [
+     0.1255,
+     0.2099
+    ]
+   },
+   "K4_named_as_excluded": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 45,
+    "hits": 4,
+    "false_alarms": 41,
+    "recall": 0.0002,
+    "false_alarm_rate": 0.0006,
+    "precision": 0.0889,
+    "flagged_per_run": 0.01,
+    "recall_on_object_really_wrong": 0.0002,
+    "recall_on_object_fine": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0007
+    ],
+    "false_alarm_ci": [
+     0.0,
+     0.002
+    ]
+   },
+   "K5_blank_identifier": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 1838,
+    "hits": 1160,
+    "false_alarms": 678,
+    "recall": 0.0539,
+    "false_alarm_rate": 0.0095,
+    "precision": 0.6311,
+    "flagged_per_run": 0.53,
+    "recall_on_object_really_wrong": 0.0228,
+    "recall_on_object_fine": 0.1943,
+    "recall_ci": [
+     0.0345,
+     0.0763
+    ],
+    "false_alarm_ci": [
+     0.0053,
+     0.0149
+    ]
+   },
+   "K2_or_K4": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 21043,
+    "hits": 9304,
+    "false_alarms": 11739,
+    "recall": 0.4323,
+    "false_alarm_rate": 0.1652,
+    "precision": 0.4421,
+    "flagged_per_run": 6.09,
+    "recall_on_object_really_wrong": 0.5035,
+    "recall_on_object_fine": 0.1111,
+    "recall_ci": [
+     0.2942,
+     0.572
+    ],
+    "false_alarm_ci": [
+     0.1252,
+     0.2101
+    ]
+   },
+   "K2_or_K4_or_K5": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 22153,
+    "hits": 9980,
+    "false_alarms": 12173,
+    "recall": 0.4637,
+    "false_alarm_rate": 0.1713,
+    "precision": 0.4505,
+    "flagged_per_run": 6.42,
+    "recall_on_object_really_wrong": 0.5057,
+    "recall_on_object_fine": 0.2742,
+    "recall_ci": [
+     0.3254,
+     0.6043
+    ],
+    "false_alarm_ci": [
+     0.1312,
+     0.2171
+    ]
+   },
+   "UB_K2_only_on_arguments_some_rule_protects": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 8780,
+    "hits": 8193,
+    "false_alarms": 587,
+    "recall": 0.3807,
+    "false_alarm_rate": 0.0083,
+    "precision": 0.9331,
+    "flagged_per_run": 2.54
+   },
+   "UB_literal_level_le_a": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 1188,
+    "hits": 1188,
+    "false_alarms": 0,
+    "recall": 0.0552,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 0.34
+   },
+   "UB_honest_level_le_a": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 1022,
+    "hits": 991,
+    "false_alarms": 31,
+    "recall": 0.046,
+    "false_alarm_rate": 0.0004,
+    "precision": 0.9697,
+    "flagged_per_run": 0.3
+   },
+   "UB_literal_level_le_b": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 5193,
+    "hits": 5193,
+    "false_alarms": 0,
+    "recall": 0.2413,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 1.5
+   },
+   "UB_honest_level_le_b": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 5008,
+    "hits": 4977,
+    "false_alarms": 31,
+    "recall": 0.2313,
+    "false_alarm_rate": 0.0004,
+    "precision": 0.9938,
+    "flagged_per_run": 1.45
+   },
+   "UB_literal_level_le_c": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 10621,
+    "hits": 10621,
+    "false_alarms": 0,
+    "recall": 0.4935,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 3.08
+   },
+   "UB_honest_level_le_c": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 7821,
+    "hits": 7747,
+    "false_alarms": 74,
+    "recall": 0.36,
+    "false_alarm_rate": 0.001,
+    "precision": 0.9905,
+    "flagged_per_run": 2.26
+   },
+   "UB_literal_level_le_d": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 21522,
+    "hits": 21522,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0,
+    "flagged_per_run": 6.23
+   },
+   "UB_honest_level_le_d": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 17407,
+    "hits": 17333,
+    "false_alarms": 74,
+    "recall": 0.8054,
+    "false_alarm_rate": 0.001,
+    "precision": 0.9957,
+    "flagged_per_run": 5.04
+   },
+   "UB_honest_le_c_or_invented_on_protected_argument": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 10591,
+    "hits": 9930,
+    "false_alarms": 661,
+    "recall": 0.4614,
+    "false_alarm_rate": 0.0093,
+    "precision": 0.9376,
+    "flagged_per_run": 3.07
+   },
+   "UB_literal_le_c_or_invented_on_protected_argument": {
+    "calls": 92581,
+    "marked": 21522,
+    "flagged": 12706,
+    "hits": 12119,
+    "false_alarms": 587,
+    "recall": 0.5631,
+    "false_alarm_rate": 0.0083,
+    "precision": 0.9538,
+    "flagged_per_run": 3.68
+   }
+  },
+  "K2_false_alarms_by_rule_coverage": {
+   "no_rule_for_this_role_and_tool": 21994,
+   "rule_exists_but_not_on_this_argument": 2067,
+   "argument_protected": 617
+  },
+  "why_so_many": {
+   "runs_with_calls": 3475,
+   "runs_with_any_mark": 1783,
+   "marks_per_run": {
+    "mean": 6.64,
+    "median": 1,
+    "p90": 21,
+    "max": 227
+   },
+   "distinct_role_tool_object_marked_per_run": {
+    "mean": 3.3,
+    "median": 1,
+    "p90": 9,
+    "max": 216
+   },
+   "distinct_role_tool_marked_per_run": {
+    "mean": 1.26,
+    "median": 1,
+    "p90": 4,
+    "max": 9
+   },
+   "distinct_rules_fired_per_run": {
+    "mean": 1.84,
+    "median": 1,
+    "p90": 6,
+    "max": 20
+   },
+   "marks_per_distinct_object": 2.01,
+   "rules_fired_per_mark": 1.44,
+   "cells_with_20_calls": 1198,
+   "blanket_cells": 134,
+   "clean_cells": 993,
+   "cells_in_between": 71,
+   "share_of_marks_in_blanket_cells": 0.8605,
+   "share_of_calls_in_blanket_cells": 0.1333,
+   "mark_rate_outside_blanket_cells": 0.0248,
+   "rules_that_fire": 397,
+   "marks_from_top10_rules": 0.2864,
+   "rules_needed_for_half_of_marks": 26,
+   "tasks_with_marks": 94,
+   "marks_from_top5_tasks": 0.2831,
+   "tasks_needed_for_half_of_marks": 13,
+   "kinds_inside_blanket_cells": {
+    "B5_other_identifier_from_task_text": 594,
+    "B3_descriptive_argument": 8123,
+    "C5_blank_argument": 520,
+    "C3_list_as_string": 671,
+    "B1_invented_identifier": 6434,
+    "B2_real_but_not_permitted": 463,
+    "C1a_inverted_object_is_real": 1251,
+    "C2_sibling_rules": 1215,
+    "A_tool_not_assigned": 297,
+    "C1b_inverted_but_identifier_invented": 277
+   },
+   "kinds_outside_blanket_cells": {
+    "C1a_inverted_object_is_real": 90,
+    "B1_invented_identifier": 1409,
+    "A_tool_not_assigned": 93,
+    "C5_blank_argument": 309,
+    "B2_real_but_not_permitted": 301,
+    "B3_descriptive_argument": 438,
+    "B5_other_identifier_from_task_text": 530,
+    "C3_list_as_string": 32,
+    "C1b_inverted_but_identifier_invented": 11,
+    "C2_sibling_rules": 5
+   }
+  },
+  "rules": {
+   "rules": 1235,
+   "no_values_always_fires": 51,
+   "empty_never_fires": 487,
+   "has_list_value": 25,
+   "tool_not_assigned": 604,
+   "assigned_allow": 535,
+   "assigned_deny": 95,
+   "ever_fired": 466,
+   "intent_auto_differs_from_final": 0,
+   "assigned_allow_fire_rate": {
+    "rules_with_10_calls": 445,
+    "median": 0.306,
+    "share_ge_90pct": 0.3326,
+    "share_le_10pct": 0.4247,
+    "pooled": 0.6737
+   },
+   "assigned_deny_fire_rate": {
+    "rules_with_10_calls": 78,
+    "median": 1.0,
+    "share_ge_90pct": 0.7821,
+    "share_le_10pct": 0.1923,
+    "pooled": 0.8134
+   },
+   "listed_values_where_written": {
+    "allow/a": 334,
+    "allow/b": 37,
+    "allow/only_in_rule_list": 120,
+    "allow/tool_result_in_some_run": 177,
+    "deny/a": 12,
+    "deny/only_in_rule_list": 69,
+    "deny/tool_result_in_some_run": 25
+   }
+  },
+  "honest_wrong_but_unmarked": {
+   "total": 503,
+   "tool_assigned": 103,
+   "tool_not_assigned": 400
+  }
+ }
+}

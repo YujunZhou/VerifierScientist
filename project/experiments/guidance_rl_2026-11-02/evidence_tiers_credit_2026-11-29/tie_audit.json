@@ -1,0 +1,42 @@
+{
+ "hard": {
+  "pairs": 2156,
+  "ties": 862,
+  "declared": 1246,
+  "false_tie": 32,
+  "opposite": 17,
+  "correct": 1197
+ },
+ "text": {
+  "pairs": 2156,
+  "ties": 862,
+  "declared": 1221,
+  "false_tie": 55,
+  "opposite": 23,
+  "correct": 1143
+ },
+ "tier": {
+  "pairs": 2156,
+  "ties": 862,
+  "declared": 1188,
+  "false_tie": 31,
+  "opposite": 16,
+  "correct": 1141
+ },
+ "estimated_low": {
+  "pairs": 2156,
+  "ties": 862,
+  "declared": 1105,
+  "false_tie": 2,
+  "opposite": 0,
+  "correct": 1103
+ },
+ "all_text_low": {
+  "pairs": 2156,
+  "ties": 862,
+  "declared": 1050,
+  "false_tie": 1,
+  "opposite": 0,
+  "correct": 1049
+ }
+}

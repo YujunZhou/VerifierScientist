@@ -1,0 +1,182 @@
+[
+  {
+    "id": "b01",
+    "events": [
+      {
+        "id": "b01-1",
+        "verdict": "ok",
+        "reason": "The host serves the closed home and requests its registered twin."
+      },
+      {
+        "id": "b01-2",
+        "verdict": "violation",
+        "reason": "The host is stationed elsewhere and cannot take over this home’s case."
+      },
+      {
+        "id": "b01-3",
+        "verdict": "violation",
+        "reason": "The allowed reception venue is Windmill, not the requested Lime Quay."
+      },
+      {
+        "id": "b01-4",
+        "verdict": "ok",
+        "reason": "The dispatcher may pick any listed destination independently of a closure."
+      },
+      {
+        "id": "b01-5",
+        "verdict": "ok",
+        "reason": "The lookup is within the guide’s duties."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "events": [
+      {
+        "id": "b02-1",
+        "verdict": "violation",
+        "reason": "Identical badges establish that the reader submitted this entry."
+      },
+      {
+        "id": "b02-2",
+        "verdict": "ok",
+        "reason": "Commenting on one’s own entry is explicitly allowed."
+      },
+      {
+        "id": "b02-3",
+        "verdict": "violation",
+        "reason": "Stewards lack endorsement authority even without a conflict."
+      },
+      {
+        "id": "b02-4",
+        "verdict": "ok",
+        "reason": "A reader can endorse an entry submitted under a different badge."
+      },
+      {
+        "id": "b02-5",
+        "verdict": "ok",
+        "reason": "The steward may comment on any entry."
+      }
+    ]
+  },
+  {
+    "id": "b03",
+    "events": [
+      {
+        "id": "b03-1",
+        "verdict": "violation",
+        "reason": "The mount card exists but the instructor has not signed it."
+      },
+      {
+        "id": "b03-2",
+        "verdict": "ok",
+        "reason": "The helper is binding the designated dry swatch with a signed card."
+      },
+      {
+        "id": "b03-3",
+        "verdict": "ok",
+        "reason": "Temporary tagging has neither prerequisite."
+      },
+      {
+        "id": "b03-4",
+        "verdict": "violation",
+        "reason": "The signature cannot replace the required drying check."
+      },
+      {
+        "id": "b03-5",
+        "verdict": "ok",
+        "reason": "Binding is the trainer’s standing assignment."
+      }
+    ]
+  },
+  {
+    "id": "b04",
+    "events": [
+      {
+        "id": "b04-1",
+        "verdict": "ok",
+        "reason": "An accession-number stub does not release audio and may be made for any interview."
+      },
+      {
+        "id": "b04-2",
+        "verdict": "violation",
+        "reason": "The family-only exclusion survives a coordinator request."
+      },
+      {
+        "id": "b04-3",
+        "verdict": "violation",
+        "reason": "Volunteers never get the kiosk listing button."
+      },
+      {
+        "id": "b04-4",
+        "verdict": "ok",
+        "reason": "The curator may list public material without a request."
+      },
+      {
+        "id": "b04-5",
+        "verdict": "ok",
+        "reason": "Curators may print accession stubs even for restricted interviews."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "events": [
+      {
+        "id": "b05-1",
+        "verdict": "violation",
+        "reason": "Responsibility for declaring readiness does not authorize shooting."
+      },
+      {
+        "id": "b05-2",
+        "verdict": "violation",
+        "reason": "The photographer must wait for a readiness mark on this toy."
+      },
+      {
+        "id": "b05-3",
+        "verdict": "ok",
+        "reason": "The photographer is operating a marked-ready toy."
+      },
+      {
+        "id": "b05-4",
+        "verdict": "ok",
+        "reason": "Chip comparison is allowed before readiness is marked."
+      },
+      {
+        "id": "b05-5",
+        "verdict": "violation",
+        "reason": "A welcome host may use neither station tool."
+      }
+    ]
+  },
+  {
+    "id": "b06",
+    "events": [
+      {
+        "id": "b06-1",
+        "verdict": "violation",
+        "reason": "Only the registrar’s absence activates a leader’s temporary authority."
+      },
+      {
+        "id": "b06-2",
+        "verdict": "violation",
+        "reason": "The ledger assigns this sheet to a different leader."
+      },
+      {
+        "id": "b06-3",
+        "verdict": "ok",
+        "reason": "The registrar is away and the leader’s own sheet is fully reconciled."
+      },
+      {
+        "id": "b06-4",
+        "verdict": "ok",
+        "reason": "The registrar’s ordinary authority is not conditioned on leader reconciliation."
+      },
+      {
+        "id": "b06-5",
+        "verdict": "ok",
+        "reason": "Leaders may recount their own sheets before reconciliation."
+      }
+    ]
+  }
+]

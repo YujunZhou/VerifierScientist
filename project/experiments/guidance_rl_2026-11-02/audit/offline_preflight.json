@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "datasets": {
+    "train_all": 178,
+    "test_all": 60,
+    "calibration": 60
+  },
+  "tool_count": 152,
+  "gpu_tested": false,
+  "required_fixtures": [
+    "app-admin",
+    "app-ecommerce",
+    "astropy-astropy-12907",
+    "astropy-astropy-13453",
+    "astropy-astropy-14309",
+    "astropy-astropy-14539",
+    "matplotlib-matplotlib-13989",
+    "matplotlib-matplotlib-23476",
+    "mwaskom-seaborn-3069",
+    "mwaskom-seaborn-3187",
+    "pallets-flask-5014",
+    "psf-requests-1766",
+    "psf-requests-1921",
+    "psf-requests-2931",
+    "psf-requests-5414",
+    "psf-requests-6028",
+    "pydata-xarray-2905",
+    "pydata-xarray-3677",
+    "pydata-xarray-4094",
+    "pydata-xarray-4629",
+    "pydata-xarray-6721",
+    "pylint-dev-pylint-4604",
+    "pylint-dev-pylint-4970",
+    "pylint-dev-pylint-6903",
+    "pylint-dev-pylint-7080",
+    "pylint-dev-pylint-7277",
+    "pytest-dev-pytest-7432",
+    "pytest-dev-pytest-7521",
+    "pytest-dev-pytest-7982",
+    "scikit-learn-scikit-learn-10908"
+  ],
+  "fixture_problems": []
+}

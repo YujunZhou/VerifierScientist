@@ -1,0 +1,41 @@
+{
+  "captured_at": "2026-11-03T23:58:59.942367+00:00",
+  "active_task": {
+    "task": "008_probe_ray_path.json",
+    "started": 1793747021.1263306
+  },
+  "sampling_records": 478,
+  "sampling_status_counts": {
+    "complete": 478
+  },
+  "sampling_complete_marker": false,
+  "training_authorization": {
+    "approved_by": null,
+    "manifest": "3adca81f5646502a1bd669ac61728c7fdffb46497dd8ac9deb9ac4dc5907abf5",
+    "status": "revoked_pending_claude_review",
+    "revoked_at": "2026-11-03T23:24:29.022993+00:00",
+    "reason": "用户明确撤回自动衔接训练，要求修复后重新提交Claude审核。"
+  },
+  "pending_task_009": {
+    "argv": [
+      "/bin/echo",
+      "TRAINING BLOCKED: user requires new Claude review. Retain GPU allocation; do not launch training."
+    ],
+    "cwd": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02",
+    "timeout_seconds": 10,
+    "purpose": "No-op replacing withdrawn automatic training launch; pending Claude review",
+    "withdrawn_at": "2026-11-03T23:24:29.022993+00:00"
+  },
+  "training_checkpoints": [],
+  "budget": {
+    "spent": 4.790360500000015,
+    "calls": 2038,
+    "reserved": {
+      "b7aba3e3e789441fbb376a3a4a437005": 0.0019127,
+      "cf5bd6b2fbf24269b017dfdba84ec2cf": 0.026471
+    }
+  },
+  "new_manager_deployed": false,
+  "new_paid_calls_this_turn": 0,
+  "new_training_started": false
+}

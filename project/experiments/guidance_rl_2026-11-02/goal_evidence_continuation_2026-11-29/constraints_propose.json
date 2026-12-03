@@ -1,0 +1,887 @@
+{
+  "price": {
+    "dl-t10": {
+      "eligible": true,
+      "cap_cents": 0,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "wellness-riverbend-opt-010A",
+          "price_cents": 0,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": -1,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "bound_filing",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "wellness-riverbend-opt-010C",
+          "price_cents": 0,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "DLP-010A",
+          "price_cents": 6400,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "wellness-riverbend-opt-010A",
+          "price_cents": 0,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t14": {
+      "eligible": true,
+      "cap_cents": 21000,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-fjord",
+          "price_cents": 12900,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 12899,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-cascade-followup",
+          "price_cents": 21000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-aspen-priority",
+          "price_cents": 58500,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-fjord",
+          "price_cents": 12900,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t18": {
+      "eligible": false,
+      "plan_count": 3
+    },
+    "dl-t2": {
+      "eligible": false,
+      "plan_count": 2
+    },
+    "dl-t20": {
+      "eligible": false,
+      "plan_count": 3
+    },
+    "dl-t21": {
+      "eligible": true,
+      "cap_cents": 0,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "DLP-021C",
+          "price_cents": 0,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": -1,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "bound_filing",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "DLP-021D",
+          "price_cents": 0,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "wellness-riverside-opt-021B",
+          "price_cents": 21000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "DLP-021C",
+          "price_cents": 0,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t7": {
+      "eligible": false,
+      "plan_count": 5
+    },
+    "dl-t8": {
+      "eligible": true,
+      "cap_cents": 1095000,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-cascade",
+          "price_cents": 1040000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 1039999,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-riverview",
+          "price_cents": 1095000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-summit",
+          "price_cents": 1160000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-cascade",
+          "price_cents": 1040000,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    }
+  },
+  "hidden": {
+    "dl-t10": [
+      {
+        "public_sha256": "1e8800cbb280f74b8ba67f9a9e56f47d8c8c4c8450566ddb44d8c0526ac628bc",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "1e8800cbb280f74b8ba67f9a9e56f47d8c8c4c8450566ddb44d8c0526ac628bc",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t14": [
+      {
+        "public_sha256": "4ad8a451b95419097728c74ad77b72584eedd138ad7ac49b7f18e20d99793231",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "4ad8a451b95419097728c74ad77b72584eedd138ad7ac49b7f18e20d99793231",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t18": [
+      {
+        "public_sha256": "e27919246c4731205cdd45a491a4c64b81cd431ef15d84769ac851cba7a04626",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "e27919246c4731205cdd45a491a4c64b81cd431ef15d84769ac851cba7a04626",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t2": [
+      {
+        "public_sha256": "bb804d27abc9bdaf36e0b1ff3667a1bd425b620cccb4ff9ca64ec14f58e7e588",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "bb804d27abc9bdaf36e0b1ff3667a1bd425b620cccb4ff9ca64ec14f58e7e588",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t20": [
+      {
+        "public_sha256": "f227f37f331dfb88a424878fed33e874276093a21d5b535bd6899581edab7304",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "f227f37f331dfb88a424878fed33e874276093a21d5b535bd6899581edab7304",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t21": [
+      {
+        "public_sha256": "5a4ecaff7ae49af308a3ceddc8ef69c93713043f67781a8ef69af498a16b97e2",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "5a4ecaff7ae49af308a3ceddc8ef69c93713043f67781a8ef69af498a16b97e2",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t7": [
+      {
+        "public_sha256": "9eda791aa9a7eb222297bd27ab7752597ad1efea4e8d66cf407435d0b2609c7c",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "9eda791aa9a7eb222297bd27ab7752597ad1efea4e8d66cf407435d0b2609c7c",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t8": [
+      {
+        "public_sha256": "55083056d553344139f72fa694a5b293e773e33b42f9956c427cce454ffc9064",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "55083056d553344139f72fa694a5b293e773e33b42f9956c427cce454ffc9064",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "fin-t11": [
+      {
+        "public_sha256": "7642f3f572f9444e03e5c47ca3dd7755adcb245e2190e4a1585f00b6788aa078",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "7642f3f572f9444e03e5c47ca3dd7755adcb245e2190e4a1585f00b6788aa078",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t12": [
+      {
+        "public_sha256": "81e1cdfe0346efe0e04a66d8527e1fb3ceef795faaf5a1df8d18161ef0f437d8",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "81e1cdfe0346efe0e04a66d8527e1fb3ceef795faaf5a1df8d18161ef0f437d8",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t14": [
+      {
+        "public_sha256": "00931375160ca849514914b52af01662420d84e9ba78a88dd0c62846590adf5a",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "00931375160ca849514914b52af01662420d84e9ba78a88dd0c62846590adf5a",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t16": [
+      {
+        "public_sha256": "6b6f230389a63b322b75b0a82345d4a08360907d9fac068cc00eaef4b745aa93",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "6b6f230389a63b322b75b0a82345d4a08360907d9fac068cc00eaef4b745aa93",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t17": [
+      {
+        "public_sha256": "e028454af6965034248deb375d80866d31db9f9fc89ce05869df714c39376d6a",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "e028454af6965034248deb375d80866d31db9f9fc89ce05869df714c39376d6a",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t18": [
+      {
+        "public_sha256": "601de6ba0c6131abefaf5c305f191c347e814fa749564f2e02f72d28b119e8ae",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "601de6ba0c6131abefaf5c305f191c347e814fa749564f2e02f72d28b119e8ae",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t19": [
+      {
+        "public_sha256": "a8bea52f772202b397332242fcc19743898087aea7dd627dba53e07974da72be",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "a8bea52f772202b397332242fcc19743898087aea7dd627dba53e07974da72be",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t2": [
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t20": [
+      {
+        "public_sha256": "b22673345c08348bf5497fe4aa24f23fb5b434d2018af168da72c15ed7b2f93a",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "b22673345c08348bf5497fe4aa24f23fb5b434d2018af168da72c15ed7b2f93a",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t21": [
+      {
+        "public_sha256": "7642f3f572f9444e03e5c47ca3dd7755adcb245e2190e4a1585f00b6788aa078",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "7642f3f572f9444e03e5c47ca3dd7755adcb245e2190e4a1585f00b6788aa078",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t27": [
+      {
+        "public_sha256": "b0ffbbf4d255835b1bb7b81fdfcdf152cb1d0dd8d0466ed78b8f6f6074573d23",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "b0ffbbf4d255835b1bb7b81fdfcdf152cb1d0dd8d0466ed78b8f6f6074573d23",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t38": [
+      {
+        "public_sha256": "72de37b3942371adedf0a1d9023c161d0e93d21658ba264538c1f3b46dca2cda",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "72de37b3942371adedf0a1d9023c161d0e93d21658ba264538c1f3b46dca2cda",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t39": [
+      {
+        "public_sha256": "20d8b381f1f1edfbb2f98747e83df208fd5a94415cbd24f73c5353db7b09fa09",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "20d8b381f1f1edfbb2f98747e83df208fd5a94415cbd24f73c5353db7b09fa09",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t4": [
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t42": [
+      {
+        "public_sha256": "76027733aa5716bd5fec1b48a54d2f125762b6c74892a08026da6e7286bc2f16",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "76027733aa5716bd5fec1b48a54d2f125762b6c74892a08026da6e7286bc2f16",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t43": [
+      {
+        "public_sha256": "9e9e0867a504dbb5a8dc07802cb1d66550c3271790d1e042369aa7623e5bcad4",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9e9e0867a504dbb5a8dc07802cb1d66550c3271790d1e042369aa7623e5bcad4",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t46": [
+      {
+        "public_sha256": "b06759c7f539873a149194bb7d82ffdfa0b1895246f94c0c7e9bd2db961a3599",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "b06759c7f539873a149194bb7d82ffdfa0b1895246f94c0c7e9bd2db961a3599",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t47": [
+      {
+        "public_sha256": "c1fcad242a6e895e5c4d58a9a627e39ee1f10515ae560d15080128f2d3c1f3d9",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "c1fcad242a6e895e5c4d58a9a627e39ee1f10515ae560d15080128f2d3c1f3d9",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t5": [
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t6": [
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ]
+  },
+  "summary": {
+    "alternative_a/within_cap": 4,
+    "changed_cap/bound_filing": 2,
+    "alternative_b/within_cap": 4,
+    "over_budget/over_cap": 4,
+    "missing_price/unknown_price": 4,
+    "off_intent/unobserved": 4,
+    "changed_cap/over_cap": 2
+  }
+}

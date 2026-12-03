@@ -1,0 +1,128 @@
+% Figure 2: method overview.
+% Two kinds of tasks, two roles:
+%   labeled tasks   (green, solid)  -> scored by BOTH the human verifier and V_k;
+%                                      their disagreements are the verifier errors;
+%   unlabeled tasks (gray, dashed)  -> scored by V_k only, which supplies the behavior penalty.
+\begin{tikzpicture}[
+    font=\sffamily\fontsize{8}{9.5}\selectfont,
+    >={Stealth[length=2.2mm]},
+    box/.style={draw=gray!60, fill=stdfill, rounded corners=2pt, align=center,
+                text width=#1, inner sep=3pt, minimum height=0.95cm},
+    box/.default=4.0cm,
+    ours/.style={box=#1, draw=oursline, fill=oursfill, line width=0.7pt},
+    ours/.default=4.0cm,
+    anchorbox/.style={box=#1, draw=anchorline, fill=anchorfill, line width=0.7pt},
+    anchorbox/.default=4.0cm,
+    unlab/.style={box=#1, draw=gray!60, fill=white, dashed, line width=0.7pt},
+    unlab/.default=4.0cm,
+    ttl/.style={font=\sffamily\fontsize{9}{11}\selectfont\bfseries},
+    sub/.style={font=\sffamily\fontsize{7}{8.5}\selectfont, text=gray!80!black},
+    flow/.style={->, line width=0.7pt, draw=gray!75!black},
+    labflow/.style={->, line width=0.9pt, draw=anchorline},
+    unlflow/.style={->, line width=0.9pt, draw=gray!60, dashed},
+    xfer/.style={->, line width=0.9pt, draw=oursline, dashed},
+    lbl/.style={font=\sffamily\fontsize{7}{8.5}\selectfont, text=gray!80!black, fill=white, inner sep=1pt},
+    tag/.style={font=\sffamily\fontsize{7}{8.5}\selectfont},
+    delta/.style={font=\sffamily\fontsize{7}{8.5}\selectfont\bfseries, text=oursline},
+]
+\newcommand{\g}[1]{\textcolor{gray!80!black}{#1}}
+
+% ---------------- panel frames ----------------
+\node[draw=gray!50, rounded corners=4pt, minimum width=11.3cm, minimum height=7.1cm,
+      anchor=north west, line width=0.6pt] (A) at (0,0) {};
+\node[draw=oursline, rounded corners=4pt, minimum width=6.3cm, minimum height=7.1cm,
+      anchor=north west, line width=1.0pt] (B) at (12.2,0) {};
+
+\node[ttl, anchor=north west] at (0.2,-0.15) {Agentic RL Training};
+\node[sub, anchor=north east] at (11.1,-0.22) {verifier frozen};
+\node[ttl, anchor=north west, text=oursline!80!black] at (12.4,-0.15) {Verifier Research Loop};
+\node[sub, anchor=north east] at (18.3,-0.22) {router frozen};
+
+% ---------------- (a) agentic RL training ----------------
+\node[anchorbox=4.3cm, minimum height=0.8cm] (lab) at (2.55,-1.35)
+  {\textbf{Labeled Tasks}\\ \g{rules annotated by humans}};
+\node[unlab=4.3cm, minimum height=0.8cm] (unl) at (8.4,-1.35)
+  {\textbf{Unlabeled Tasks}\\ \g{open world: no rules, new tools}};
+\node[delta, anchor=north east] at (unl.north east) {$\Delta$1\,};
+
+\node[ours=4.3cm] (router) at (2.55,-3.15)
+  {\textbf{Router} $\pi_\theta$\\ \g{who acts, with what context \& tools}};
+\node[delta, anchor=north east] at (router.north east) {$\Delta$2\,};
+
+\node[box=4.3cm] (exec) at (8.4,-3.15)
+  {\textbf{Agents \& Tools}\\ \g{execute and log events}};
+
+\draw[labflow] (lab.south) -- (router.north);
+\draw[unlflow] (unl.south) -- ++(0,-0.35) -| ([xshift=1.3cm]router.north);
+\draw[flow] (router.east) -- node[lbl, above=2pt] {route} (exec.west);
+
+% two behavior verifiers
+\node[anchorbox=2.45cm] (hum) at (6.6,-5.05)
+  {\textbf{Human Verifier}\\ \g{annotated rules}};
+\node[ours=2.45cm] (ver) at (9.45,-5.05)
+  {\textbf{Behavior Verifier} $V_k$\\ \g{induced}};
+\node[delta, anchor=north east] at (ver.south east) {$\Delta$3};
+\node[draw=gray!55, dashed, rounded corners=3pt, fit=(hum)(ver), inner sep=4pt] (rwd) {};
+
+% traces: labeled -> both verifiers (green); unlabeled -> V_k only (gray dashed)
+\draw[labflow] (exec.south -| hum.north) -- (hum.north);
+\draw[labflow] ([xshift=-0.75cm]exec.south -| ver.north) -- ([xshift=-0.75cm]ver.north);
+\draw[unlflow] ([xshift=0.75cm]exec.south -| ver.north) -- ([xshift=0.75cm]ver.north);
+\node[tag, text=anchorline!80!black, anchor=east] at ($([xshift=-0.75cm]exec.south -| ver.north)+(-0.08,-0.42)$) {labeled};
+\node[tag, text=gray!70!black, anchor=west] at ($([xshift=0.75cm]exec.south -| ver.north)+(0.06,-0.42)$) {unlabeled};
+
+\node[box=4.3cm] (rl) at (2.55,-5.05)
+  {\textbf{RL Trainer}\\ \g{success $-\,\lambda\cdot$ behavior penalty}};
+\draw[flow] (rwd.west) -- (rl.east);
+\draw[flow] (rl.north) -- node[lbl, left=2pt] {update} (router.south);
+
+% comparison on labeled tasks: human vs induced
+\coordinate (hb) at (hum.south);
+\coordinate (vb) at ([xshift=-0.75cm]ver.south);
+\draw[line width=0.9pt, draw=oursline] (hb) -- ++(0,-0.45) coordinate (h2);
+\draw[line width=0.9pt, draw=oursline] (vb) -- (vb |- h2) coordinate (v2);
+\draw[line width=0.9pt, draw=oursline] (h2) -- (v2);
+\coordinate (m) at ($(h2)!0.5!(v2)$);
+\node[font=\sffamily\fontsize{10}{12}\selectfont\bfseries, text=oursline, fill=white, inner sep=1.5pt] at (m) {$\neq$};
+\draw[line width=0.9pt, draw=oursline, dashed] (m) -- ++(0,-0.5) coordinate (m2) -- (m2 -| 11.9,0) coordinate (ve);
+\node[lbl, text=oursline!80!black, anchor=south] at ($(m2)!0.55!(ve)$) {verifier errors};
+
+% ---------------- (b) verifier research loop (flows upward) ----------------
+\node[anchorbox=4.4cm, minimum height=0.8cm] (lh) at (15.35,-1.3)
+  {\textbf{Held-out Labeled Tasks}\\ \g{rules hidden from the scientist}};
+\node[anchorbox=4.4cm] (gate) at (15.35,-2.85)
+  {\textbf{Gate}\\ \g{recovers held-out rules?}\\ \g{no false alarms?}};
+\node[delta, anchor=north east] at (gate.north east) {$\Delta$5\,};
+\node[ours=4.4cm] (sci) at (15.35,-4.65)
+  {\textbf{Verifier Scientist} (LLM)\\ \g{proposes general rules}};
+\node[delta, anchor=north east] at (sci.north east) {$\Delta$4\,};
+\node[anchorbox=4.4cm, minimum height=0.8cm] (ls) at (15.35,-6.4)
+  {\textbf{Seed Labeled Tasks}\\ \g{rules visible to the scientist}};
+
+\draw[->, line width=0.8pt, draw=anchorline] (lh) -- node[lbl, right=2pt, text=anchorline!80!black] {objective} (gate);
+\draw[flow] (sci) -- node[lbl, right=2pt] {candidate} (gate);
+\draw[->, line width=0.8pt, draw=anchorline] (ls) -- node[lbl, right=2pt, text=anchorline!80!black] {seeds} (sci);
+
+% refinement loop (right side)
+\draw[->, line width=1.1pt, draw=badred] (gate.east) -- ++(0.35,0) coordinate (rf) |- (sci.east);
+\node[rotate=90, anchor=north, font=\sffamily\fontsize{7}{8.5}\selectfont, text=badred, inner sep=2pt]
+  at ($(rf)!0.5!(rf |- sci.east)$) {\ding{55}\ refine};
+
+% ---------------- cross-system messages ----------------
+\draw[xfer] (ve) |- (sci.west);
+\coordinate (d1) at (11.55,0 |- gate.west);
+\draw[xfer] (gate.west) -- (d1) |- (ver.east);
+\node[lbl, text=oursline!80!black, anchor=south] at ($(d1)!0.5!(gate.west)$) {\ding{51}\ deploy $V_{k+1}$};
+
+% ---------------- legend ----------------
+\node[draw=gray!60, fill=stdfill, minimum width=0.35cm, minimum height=0.22cm] (l1) at (0.35,-7.5) {};
+\node[anchor=west, tag] at (l1.east) {standard agentic RL};
+\node[draw=oursline, fill=oursfill, minimum width=0.35cm, minimum height=0.22cm, line width=0.7pt] (l2) at (3.3,-7.5) {};
+\node[anchor=west, tag] at (l2.east) {ours};
+\draw[labflow] (4.5,-7.5) -- (5.2,-7.5);
+\node[anchor=west, tag] at (5.25,-7.5) {labeled};
+\draw[unlflow] (6.6,-7.5) -- (7.3,-7.5);
+\node[anchor=west, tag] at (7.35,-7.5) {unlabeled};
+\draw[xfer] (9.0,-7.5) -- (9.7,-7.5);
+\node[anchor=west, tag] at (9.75,-7.5) {between the two systems};
+\end{tikzpicture}

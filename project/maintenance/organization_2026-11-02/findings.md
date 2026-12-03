@@ -1,0 +1,7 @@
+# 盘点发现
+
+相关材料散落在docs/VerifierScientist、slides、auditharness_paper/VerifierScientist_For_TrustAgent_RL、harnessaudit_verl、ha_runs、HarnessAudit-main。工作区同时包含多个不相关研究项目和依赖，不能将整个工作区视为本项目。
+
+slides目录仅包含本项目4个交付/参考文件及周报制作目录，适合整体迁移。文档已有01–04编号，继续沿用。code/common.py硬编码工作区和旧用户目录；原始结果和代码不做物理搬迁。外部notes有01/02历史副本，参考PPT在另一个项目目录；只挂入口，不改原件。
+
+归拢完成后入口为VerifierScientist/README.md。既有docs的目录层数不变，复核脚本无需修改；slides多一层，仅调整3个当前制作脚本的ROOT定位。历史快照不改。后续文档从05编号，新资料统一放入docs或slides并更新索引。

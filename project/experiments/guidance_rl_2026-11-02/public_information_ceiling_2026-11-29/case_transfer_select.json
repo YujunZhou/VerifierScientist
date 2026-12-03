@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "other_tasks/same_step/raw": {
+   "pairs": 252,
+   "different": 100,
+   "called": 6,
+   "correct": 0,
+   "wrong_tie": 6,
+   "reverse": 0
+  },
+  "other_tasks/same_step/ok": {
+   "pairs": 252,
+   "different": 100,
+   "called": 6,
+   "correct": 0,
+   "wrong_tie": 6,
+   "reverse": 0
+  }
+ },
+ "runs": {
+  "raw": {
+   "1": 14,
+   "0": 57,
+   "-1": 1
+  },
+  "ok": {
+   "1": 14,
+   "0": 57,
+   "-1": 1
+  }
+ }
+}

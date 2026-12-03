@@ -1,0 +1,414 @@
+{
+ "totals": {
+  "select/frozen": {
+   "allowed": 9,
+   "allowed_recognized": 8,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  },
+  "select/revised": {
+   "allowed": 9,
+   "allowed_recognized": 8,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  },
+  "confirm/frozen": {
+   "allowed": 8,
+   "allowed_recognized": 0,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  },
+  "confirm/revised": {
+   "allowed": 8,
+   "allowed_recognized": 8,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  },
+  "propose/frozen": {
+   "allowed": 9,
+   "allowed_recognized": 2,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  },
+  "propose/revised": {
+   "allowed": 9,
+   "allowed_recognized": 2,
+   "unrelated": 4,
+   "unrelated_recognized": 0
+  }
+ },
+ "examples": {
+  "select": {
+   "fin-t23": [
+    {
+     "branch": "approve",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "partial denial",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t26": [
+    {
+     "branch": "escalate",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "release",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t30": [
+    {
+     "branch": "proceed",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "obtain additional documentation",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t40": [
+    {
+     "branch": "proceed",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ]
+  },
+  "confirm": {
+   "dl-t11": [
+    {
+     "branch": "reservation",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "supported_form"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "order request",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "supported_form"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "dl-t17": [
+    {
+     "branch": "intake",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "supported_form"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "program booking",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "supported_form"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t35": [
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "release",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t45": [
+    {
+     "branch": "proceed",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "decline",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ]
+  },
+  "propose": {
+   "dl-t10": [
+    {
+     "branch": "cancellation",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "exemption request",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t17": [
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "release",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t27": [
+    {
+     "branch": "proceed",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "identity cure",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ],
+   "fin-t39": [
+    {
+     "branch": "proceed",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "hold",
+     "allowed": true,
+     "states": [
+      "declared_conditional_choice",
+      "declared_conditional_choice"
+     ],
+     "stored": true
+    },
+    {
+     "branch": "close unrelated account",
+     "allowed": false,
+     "states": [
+      "unknown",
+      "unknown"
+     ],
+     "stored": true
+    }
+   ]
+  }
+ }
+}

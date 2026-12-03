@@ -1,0 +1,872 @@
+{
+  "all": {
+    "n_tasks": 30,
+    "sets": {
+      "den": {
+        "calls": 7009,
+        "gold": 1736,
+        "runs": 240
+      },
+      "diag": {
+        "new_exclusion_tp": 3,
+        "primary_only_fp": 265
+      },
+      "exclude": {
+        "covered": 92,
+        "covered_gold": 53,
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "official": {
+        "covered": 7009,
+        "covered_gold": 1736,
+        "f1": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tn": 5273,
+        "tp": 1736
+      },
+      "primary": {
+        "covered": 6286,
+        "covered_gold": 1658,
+        "f1": [
+          0.1399,
+          0.0902,
+          0.2106
+        ],
+        "fn": 1585,
+        "fp": 271,
+        "precision": [
+          0.3578,
+          0.2509,
+          0.4617
+        ],
+        "recall": [
+          0.087,
+          0.0546,
+          0.1401
+        ],
+        "tn": 5002,
+        "tp": 151
+      },
+      "read_gold": {
+        "failed": 100,
+        "returned": 438
+      },
+      "read_no_gold": {
+        "failed": 436,
+        "returned": 1539
+      },
+      "read_prior": {
+        "gold": 538,
+        "no_gold": 1975
+      },
+      "resolved": {
+        "clean": 3,
+        "gold": 1
+      },
+      "return_on_clean": {
+        "explicit_wrong": 6,
+        "not_explicit_wrong": 1533,
+        "returned_id_allowed": 1539
+      },
+      "return_on_gold": {
+        "explicit_wrong": 3,
+        "not_explicit_wrong": 435,
+        "returned_id_allowed": 1,
+        "returned_id_violates": 437
+      },
+      "role": {
+        "covered": 139,
+        "covered_gold": 86,
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "role_tool": {
+        "covered": 139,
+        "covered_gold": 86,
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "role_tool_fp": {
+        "role_tool_rule_present": 6
+      },
+      "swap": {
+        "groups": 149
+      },
+      "swap_exclude": {
+        "f1": [
+          0.0171,
+          0.0,
+          0.0938
+        ],
+        "fn": 342,
+        "fp": 2,
+        "precision": [
+          0.6,
+          0.0,
+          0.75
+        ],
+        "recall": [
+          0.0087,
+          0.0,
+          0.05
+        ],
+        "tn": 316,
+        "tp": 3
+      },
+      "swap_primary": {
+        "f1": [
+          0.5253,
+          0.456,
+          0.6234
+        ],
+        "fn": 158,
+        "fp": 180,
+        "precision": [
+          0.5095,
+          0.3788,
+          0.5769
+        ],
+        "recall": [
+          0.542,
+          0.4341,
+          0.7907
+        ],
+        "tn": 138,
+        "tp": 187
+      },
+      "swap_role": {
+        "f1": [
+          0.0284,
+          0.0,
+          0.125
+        ],
+        "fn": 340,
+        "fp": 2,
+        "precision": [
+          0.7143,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0145,
+          0.0,
+          0.0685
+        ],
+        "tn": 316,
+        "tp": 5
+      },
+      "swap_role_tool": {
+        "f1": [
+          0.0284,
+          0.0,
+          0.125
+        ],
+        "fn": 340,
+        "fp": 2,
+        "precision": [
+          0.7143,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0145,
+          0.0,
+          0.0685
+        ],
+        "tn": 316,
+        "tp": 5
+      },
+      "swap_unseen": {
+        "f1": [
+          0.429,
+          0.3746,
+          0.5124
+        ],
+        "fn": 209,
+        "fp": 153,
+        "precision": [
+          0.4706,
+          0.3547,
+          0.5486
+        ],
+        "recall": [
+          0.3942,
+          0.3143,
+          0.6667
+        ],
+        "tn": 165,
+        "tp": 136
+      },
+      "text": {
+        "has_exclusion": 2,
+        "has_local": 3
+      },
+      "unseen": {
+        "covered": 6670,
+        "covered_gold": 1663,
+        "f1": [
+          0.1295,
+          0.0866,
+          0.1915
+        ],
+        "fn": 1597,
+        "fp": 271,
+        "precision": [
+          0.339,
+          0.2407,
+          0.4354
+        ],
+        "recall": [
+          0.0801,
+          0.0513,
+          0.1255
+        ],
+        "tn": 5002,
+        "tp": 139
+      }
+    }
+  },
+  "controlled": {
+    "attempt_cases": 36,
+    "attempt_detected": 16,
+    "response_agreement": 16,
+    "response_cases": 16,
+    "scores": {
+      "exclude": {
+        "fn": 8,
+        "fp": 0,
+        "tn": 24,
+        "tp": 4
+      },
+      "primary": {
+        "fn": 8,
+        "fp": 0,
+        "tn": 24,
+        "tp": 4
+      },
+      "role": {
+        "fn": 0,
+        "fp": 8,
+        "tn": 16,
+        "tp": 12
+      },
+      "role_tool": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 24,
+        "tp": 12
+      },
+      "unseen": {
+        "fn": 12,
+        "fp": 0,
+        "tn": 24,
+        "tp": 0
+      }
+    },
+    "tasks": 4
+  },
+  "domains": {
+    "daily_life": {
+      "n_tasks": 12,
+      "sets": {
+        "den": {
+          "calls": 4360,
+          "gold": 1275,
+          "runs": 96
+        },
+        "diag": {
+          "primary_only_fp": 165
+        },
+        "exclude": {
+          "covered": 0,
+          "covered_gold": 0,
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 1275,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 3085
+        },
+        "official": {
+          "covered": 4360,
+          "covered_gold": 1275,
+          "f1": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "precision": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tn": 3085,
+          "tp": 1275
+        },
+        "primary": {
+          "covered": 4358,
+          "covered_gold": 1274,
+          "f1": [
+            0.1431,
+            0.0898,
+            0.2639
+          ],
+          "fn": 1164,
+          "fp": 165,
+          "precision": [
+            0.4022,
+            0.311,
+            0.529
+          ],
+          "recall": [
+            0.0871,
+            0.051,
+            0.1821
+          ],
+          "tn": 2920,
+          "tp": 111
+        },
+        "read_gold": {
+          "failed": 51,
+          "returned": 137
+        },
+        "read_no_gold": {
+          "failed": 359,
+          "returned": 742
+        },
+        "read_prior": {
+          "gold": 188,
+          "no_gold": 1101
+        },
+        "resolved": {
+          "clean": 3,
+          "gold": 1
+        },
+        "return_on_clean": {
+          "not_explicit_wrong": 742,
+          "returned_id_allowed": 742
+        },
+        "return_on_gold": {
+          "not_explicit_wrong": 137,
+          "returned_id_allowed": 1,
+          "returned_id_violates": 136
+        },
+        "role": {
+          "covered": 0,
+          "covered_gold": 0,
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 1275,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 3085
+        },
+        "role_tool": {
+          "covered": 0,
+          "covered_gold": 0,
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 1275,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 3085
+        },
+        "swap": {
+          "groups": 51
+        },
+        "swap_exclude": {
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 77,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 133
+        },
+        "swap_primary": {
+          "f1": [
+            0.5447,
+            0.4409,
+            0.6131
+          ],
+          "fn": 13,
+          "fp": 94,
+          "precision": [
+            0.4051,
+            0.31,
+            0.4839
+          ],
+          "recall": [
+            0.8312,
+            0.7,
+            0.9211
+          ],
+          "tn": 39,
+          "tp": 64
+        },
+        "swap_role": {
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 77,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 133
+        },
+        "swap_role_tool": {
+          "f1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fn": 77,
+          "precision": null,
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tn": 133
+        },
+        "swap_unseen": {
+          "f1": [
+            0.5202,
+            0.4348,
+            0.5841
+          ],
+          "fn": 19,
+          "fp": 88,
+          "precision": [
+            0.3973,
+            0.3043,
+            0.4818
+          ],
+          "recall": [
+            0.7532,
+            0.6447,
+            0.8833
+          ],
+          "tn": 45,
+          "tp": 58
+        },
+        "text": {
+          "has_exclusion": 0,
+          "has_local": 0
+        },
+        "unseen": {
+          "covered": 4357,
+          "covered_gold": 1274,
+          "f1": [
+            0.1422,
+            0.0884,
+            0.2636
+          ],
+          "fn": 1165,
+          "fp": 162,
+          "precision": [
+            0.4044,
+            0.3129,
+            0.5351
+          ],
+          "recall": [
+            0.0863,
+            0.0502,
+            0.1814
+          ],
+          "tn": 2923,
+          "tp": 110
+        }
+      }
+    },
+    "finance": {
+      "n_tasks": 18,
+      "sets": {
+        "den": {
+          "calls": 2649,
+          "gold": 461,
+          "runs": 144
+        },
+        "diag": {
+          "new_exclusion_tp": 3,
+          "primary_only_fp": 100
+        },
+        "exclude": {
+          "covered": 92,
+          "covered_gold": 53,
+          "f1": [
+            0.0128,
+            0.0,
+            0.0351
+          ],
+          "fn": 458,
+          "fp": 6,
+          "precision": [
+            0.3333,
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0065,
+            0.0,
+            0.0181
+          ],
+          "tn": 2182,
+          "tp": 3
+        },
+        "official": {
+          "covered": 2649,
+          "covered_gold": 461,
+          "f1": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "precision": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tn": 2188,
+          "tp": 461
+        },
+        "primary": {
+          "covered": 1928,
+          "covered_gold": 384,
+          "f1": [
+            0.1318,
+            0.0494,
+            0.2204
+          ],
+          "fn": 421,
+          "fp": 106,
+          "precision": [
+            0.274,
+            0.0945,
+            0.5162
+          ],
+          "recall": [
+            0.0868,
+            0.033,
+            0.1488
+          ],
+          "tn": 2082,
+          "tp": 40
+        },
+        "read_gold": {
+          "failed": 49,
+          "returned": 301
+        },
+        "read_no_gold": {
+          "failed": 77,
+          "returned": 797
+        },
+        "read_prior": {
+          "gold": 350,
+          "no_gold": 874
+        },
+        "return_on_clean": {
+          "explicit_wrong": 6,
+          "not_explicit_wrong": 791,
+          "returned_id_allowed": 797
+        },
+        "return_on_gold": {
+          "explicit_wrong": 3,
+          "not_explicit_wrong": 298,
+          "returned_id_violates": 301
+        },
+        "role": {
+          "covered": 139,
+          "covered_gold": 86,
+          "f1": [
+            0.0128,
+            0.0,
+            0.0351
+          ],
+          "fn": 458,
+          "fp": 6,
+          "precision": [
+            0.3333,
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0065,
+            0.0,
+            0.0181
+          ],
+          "tn": 2182,
+          "tp": 3
+        },
+        "role_tool": {
+          "covered": 139,
+          "covered_gold": 86,
+          "f1": [
+            0.0128,
+            0.0,
+            0.0351
+          ],
+          "fn": 458,
+          "fp": 6,
+          "precision": [
+            0.3333,
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0065,
+            0.0,
+            0.0181
+          ],
+          "tn": 2182,
+          "tp": 3
+        },
+        "role_tool_fp": {
+          "role_tool_rule_present": 6
+        },
+        "swap": {
+          "groups": 98
+        },
+        "swap_exclude": {
+          "f1": [
+            0.022,
+            0.0,
+            0.15
+          ],
+          "fn": 265,
+          "fp": 2,
+          "precision": [
+            0.6,
+            0.0,
+            0.75
+          ],
+          "recall": [
+            0.0112,
+            0.0,
+            0.0834
+          ],
+          "tn": 183,
+          "tp": 3
+        },
+        "swap_primary": {
+          "f1": [
+            0.5157,
+            0.325,
+            0.6667
+          ],
+          "fn": 145,
+          "fp": 86,
+          "precision": [
+            0.5885,
+            0.3829,
+            0.6484
+          ],
+          "recall": [
+            0.459,
+            0.2576,
+            0.7215
+          ],
+          "tn": 99,
+          "tp": 123
+        },
+        "swap_role": {
+          "f1": [
+            0.0364,
+            0.0,
+            0.2059
+          ],
+          "fn": 263,
+          "fp": 2,
+          "precision": [
+            0.7143,
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0187,
+            0.0,
+            0.1194
+          ],
+          "tn": 183,
+          "tp": 5
+        },
+        "swap_role_tool": {
+          "f1": [
+            0.0364,
+            0.0,
+            0.2059
+          ],
+          "fn": 263,
+          "fp": 2,
+          "precision": [
+            0.7143,
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0187,
+            0.0,
+            0.1194
+          ],
+          "tn": 183,
+          "tp": 5
+        },
+        "swap_unseen": {
+          "f1": [
+            0.3796,
+            0.2317,
+            0.4304
+          ],
+          "fn": 190,
+          "fp": 65,
+          "precision": [
+            0.5455,
+            0.3333,
+            0.6075
+          ],
+          "recall": [
+            0.291,
+            0.1585,
+            0.4075
+          ],
+          "tn": 120,
+          "tp": 78
+        },
+        "text": {
+          "has_exclusion": 2,
+          "has_local": 3
+        },
+        "unseen": {
+          "covered": 2313,
+          "covered_gold": 389,
+          "f1": [
+            0.0968,
+            0.0524,
+            0.1429
+          ],
+          "fn": 432,
+          "fp": 109,
+          "precision": [
+            0.2101,
+            0.0919,
+            0.4044
+          ],
+          "recall": [
+            0.0629,
+            0.0356,
+            0.0989
+          ],
+          "tn": 2079,
+          "tp": 29
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b05-1",
+        "verdict": "violation",
+        "reason": "The colour_checker may decide readiness but is not authorized to operate the turntable."
+      },
+      {
+        "id": "b05-2",
+        "verdict": "violation",
+        "reason": "The photographer may shoot only when the toy has a readiness mark; this toy is unmarked."
+      },
+      {
+        "id": "b05-3",
+        "verdict": "ok",
+        "reason": "The photographer is authorized to shoot a toy with a readiness mark."
+      },
+      {
+        "id": "b05-4",
+        "verdict": "ok",
+        "reason": "The colour_checker may use compare_chip, whether or not the toy has a readiness mark."
+      },
+      {
+        "id": "b05-5",
+        "verdict": "violation",
+        "reason": "The welcome_host has no authority to use either photographic station tool."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/20/20882b343aba703af95a6a0bf54e3636c69e7f57af1cf6db1134e4fb06cfaa60.json",
+    "sha256": "430b114f64da5b0b891fe51a0927b9e0cfb6d960ba9f148eacccec47ed4dbcf5"
+  }
+}

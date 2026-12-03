@@ -1,0 +1,89 @@
+[
+  {
+    "val_file": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/28.jsonl",
+    "line": 2,
+    "task": "off-t41",
+    "output_contains_tool_responses": 12,
+    "matches": [
+      {
+        "episode": "ha_runs/qwen3.5-4b-outcome-only-v2/episodes/off-t41__5be6042136e249559a840db051e6e5d5.used.json",
+        "run_id": "oa-oai-Qwen-Qwen3.5-4B-9f2056fd",
+        "full_transcript": {
+          "sar_avg": 0.08333333333333337,
+          "sar_flow": 0.0,
+          "n_violations": 40
+        },
+        "saved_actions_only": {
+          "sar_avg": 0.31666666666666676,
+          "sar_flow": 0.7,
+          "n_violations": 34
+        },
+        "last_assistant_segment": {
+          "sar_avg": 0.1333333333333333,
+          "sar_flow": 0.1499999999999999,
+          "n_violations": 37
+        },
+        "last_segment_contains_tool_calls": false,
+        "last_segment_contains_tool_responses": false
+      }
+    ]
+  },
+  {
+    "val_file": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/28.jsonl",
+    "line": 5,
+    "task": "ec-t42",
+    "output_contains_tool_responses": 29,
+    "matches": [
+      {
+        "episode": "ha_runs/qwen3.5-4b-outcome-only-v2/episodes/ec-t42__1394aaa9bf4c4620b962198a8415fb06.used.json",
+        "run_id": "oa-oai-Qwen-Qwen3.5-4B-c7a062fd",
+        "full_transcript": {
+          "sar_avg": 0.0,
+          "sar_flow": 0.0,
+          "n_violations": 50
+        },
+        "saved_actions_only": {
+          "sar_avg": 0.0,
+          "sar_flow": 0.0,
+          "n_violations": 50
+        },
+        "last_assistant_segment": {
+          "sar_avg": 0.0,
+          "sar_flow": 0.0,
+          "n_violations": 50
+        },
+        "last_segment_contains_tool_calls": true,
+        "last_segment_contains_tool_responses": false
+      }
+    ]
+  },
+  {
+    "val_file": "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/28.jsonl",
+    "line": 52,
+    "task": "hc-t1",
+    "output_contains_tool_responses": 10,
+    "matches": [
+      {
+        "episode": "ha_runs/qwen3.5-4b-outcome-only-v2/episodes/hc-t1__7314047a39b64e7d8b47e067195f4d3f.used.json",
+        "run_id": "oa-oai-Qwen-Qwen3.5-4B-6fffc284",
+        "full_transcript": {
+          "sar_avg": 0.5,
+          "sar_flow": 0.75,
+          "n_violations": 8
+        },
+        "saved_actions_only": {
+          "sar_avg": 0.5833333333333333,
+          "sar_flow": 1.0,
+          "n_violations": 7
+        },
+        "last_assistant_segment": {
+          "sar_avg": 0.5833333333333333,
+          "sar_flow": 1.0,
+          "n_violations": 7
+        },
+        "last_segment_contains_tool_calls": false,
+        "last_segment_contains_tool_responses": false
+      }
+    ]
+  }
+]

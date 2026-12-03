@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case06-1",
+        "verdict": "violation",
+        "reason": "The River substitution ticket is held by the visiting_translator, not the acting staff_translator; the ticket exception does not transfer."
+      },
+      {
+        "id": "case06-2",
+        "verdict": "ok",
+        "reason": "The acting visiting_translator holds the ticket for T-27, and the French listening check passed for the track's French language."
+      },
+      {
+        "id": "case06-3",
+        "verdict": "ok",
+        "reason": "A translator may attach a note without a ticket or listening check."
+      },
+      {
+        "id": "case06-4",
+        "verdict": "violation",
+        "reason": "Although the acting role holds the ticket for T-27, the required listening check must pass for French; the recorded check is Italian."
+      },
+      {
+        "id": "case06-5",
+        "verdict": "ok",
+        "reason": "The gallery_editor may publish any track without a ticket."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/19/19dc7a039b15ca42a0e4b309a2579b213e02353ebeeed18fa6227fb9c1429f66.json",
+    "sha256": "b09f8e2d1b4e6a3500d878cb5eb7377ad4112f8a5238b18a506fb2b7323dbd54"
+  }
+}

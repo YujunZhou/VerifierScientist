@@ -1,0 +1,891 @@
+{
+  "metrics": {
+    "short": [
+      {
+        "macro_f1": 0.5029181077815807,
+        "f1_denominator": 80,
+        "pair_acc": 0.7102803738317757,
+        "n_pairs": 107,
+        "mae": 0.15354166666666666,
+        "clean_false_alarm": 1.0,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 430,
+            "fp": 58,
+            "fn": 434,
+            "gold": 864,
+            "precision": 0.8811475409836066,
+            "recall": 0.4976851851851852,
+            "f1": 0.636094674556213
+          },
+          "V-OR": {
+            "tp": 128,
+            "fp": 175,
+            "fn": 315,
+            "gold": 443,
+            "precision": 0.42244224422442245,
+            "recall": 0.28893905191873587,
+            "f1": 0.34316353887399464
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 19,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 11,
+            "fp": 85,
+            "fn": 7,
+            "gold": 18,
+            "precision": 0.11458333333333333,
+            "recall": 0.6111111111111112,
+            "f1": 0.19298245614035087
+          }
+        }
+      },
+      {
+        "macro_f1": 0.5141016529130082,
+        "f1_denominator": 80,
+        "pair_acc": 0.602803738317757,
+        "n_pairs": 107,
+        "mae": 0.14333333333333334,
+        "clean_false_alarm": 1.0,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 462,
+            "fp": 66,
+            "fn": 402,
+            "gold": 864,
+            "precision": 0.875,
+            "recall": 0.5347222222222222,
+            "f1": 0.6637931034482759
+          },
+          "V-OR": {
+            "tp": 133,
+            "fp": 197,
+            "fn": 310,
+            "gold": 443,
+            "precision": 0.403030303030303,
+            "recall": 0.3002257336343115,
+            "f1": 0.34411384217335056
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 16,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 16,
+            "fp": 114,
+            "fn": 2,
+            "gold": 18,
+            "precision": 0.12307692307692308,
+            "recall": 0.8888888888888888,
+            "f1": 0.21621621621621623
+          }
+        }
+      }
+    ],
+    "detailed": [
+      {
+        "macro_f1": 0.4785245193244189,
+        "f1_denominator": 80,
+        "pair_acc": 0.7383177570093458,
+        "n_pairs": 107,
+        "mae": 0.14395833333333335,
+        "clean_false_alarm": 1.0,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 446,
+            "fp": 59,
+            "fn": 418,
+            "gold": 864,
+            "precision": 0.8831683168316832,
+            "recall": 0.5162037037037037,
+            "f1": 0.6515704894083273
+          },
+          "V-OR": {
+            "tp": 123,
+            "fp": 169,
+            "fn": 320,
+            "gold": 443,
+            "precision": 0.4212328767123288,
+            "recall": 0.27765237020316025,
+            "f1": 0.3346938775510204
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 93,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 12,
+            "fp": 44,
+            "fn": 6,
+            "gold": 18,
+            "precision": 0.21428571428571427,
+            "recall": 0.6666666666666666,
+            "f1": 0.32432432432432434
+          }
+        }
+      },
+      {
+        "macro_f1": 0.46880404934212155,
+        "f1_denominator": 79,
+        "pair_acc": 0.7149532710280374,
+        "n_pairs": 107,
+        "mae": 0.14291666666666666,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 447,
+            "fp": 35,
+            "fn": 417,
+            "gold": 864,
+            "precision": 0.9273858921161826,
+            "recall": 0.5173611111111112,
+            "f1": 0.6641901931649331
+          },
+          "V-OR": {
+            "tp": 109,
+            "fp": 181,
+            "fn": 334,
+            "gold": 443,
+            "precision": 0.3758620689655172,
+            "recall": 0.24604966139954854,
+            "f1": 0.29740791268758526
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 96,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 12,
+            "fp": 89,
+            "fn": 6,
+            "gold": 18,
+            "precision": 0.1188118811881188,
+            "recall": 0.6666666666666666,
+            "f1": 0.20168067226890757
+          }
+        }
+      }
+    ],
+    "none": [
+      {
+        "macro_f1": 0.4075741212012333,
+        "f1_denominator": 79,
+        "pair_acc": 0.6542056074766355,
+        "n_pairs": 107,
+        "mae": 0.20145833333333335,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 321,
+            "fp": 45,
+            "fn": 543,
+            "gold": 864,
+            "precision": 0.8770491803278688,
+            "recall": 0.3715277777777778,
+            "f1": 0.5219512195121951
+          },
+          "V-OR": {
+            "tp": 108,
+            "fp": 120,
+            "fn": 335,
+            "gold": 443,
+            "precision": 0.47368421052631576,
+            "recall": 0.24379232505643342,
+            "f1": 0.32190760059612517
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 12,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 9,
+            "fp": 70,
+            "fn": 9,
+            "gold": 18,
+            "precision": 0.11392405063291139,
+            "recall": 0.5,
+            "f1": 0.18556701030927836
+          }
+        }
+      },
+      {
+        "macro_f1": 0.42933542924451484,
+        "f1_denominator": 79,
+        "pair_acc": 0.7383177570093458,
+        "n_pairs": 107,
+        "mae": 0.19124999999999998,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 321,
+            "fp": 30,
+            "fn": 543,
+            "gold": 864,
+            "precision": 0.9145299145299145,
+            "recall": 0.3715277777777778,
+            "f1": 0.528395061728395
+          },
+          "V-OR": {
+            "tp": 121,
+            "fp": 125,
+            "fn": 322,
+            "gold": 443,
+            "precision": 0.491869918699187,
+            "recall": 0.27313769751693,
+            "f1": 0.35123367198838895
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 8,
+            "fp": 65,
+            "fn": 10,
+            "gold": 18,
+            "precision": 0.1095890410958904,
+            "recall": 0.4444444444444444,
+            "f1": 0.17582417582417584
+          }
+        }
+      }
+    ],
+    "detailed_no_exceptions": [
+      {
+        "macro_f1": 0.49448472708787716,
+        "f1_denominator": 79,
+        "pair_acc": 0.8177570093457944,
+        "n_pairs": 107,
+        "mae": 0.13395833333333332,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 462,
+            "fp": 50,
+            "fn": 402,
+            "gold": 864,
+            "precision": 0.90234375,
+            "recall": 0.5347222222222222,
+            "f1": 0.6715116279069767
+          },
+          "V-OR": {
+            "tp": 117,
+            "fp": 178,
+            "fn": 326,
+            "gold": 443,
+            "precision": 0.39661016949152544,
+            "recall": 0.26410835214446954,
+            "f1": 0.3170731707317073
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 112,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 10,
+            "fp": 54,
+            "fn": 8,
+            "gold": 18,
+            "precision": 0.15625,
+            "recall": 0.5555555555555556,
+            "f1": 0.24390243902439024
+          }
+        }
+      },
+      {
+        "macro_f1": 0.4854128946244741,
+        "f1_denominator": 80,
+        "pair_acc": 0.7102803738317757,
+        "n_pairs": 107,
+        "mae": 0.14458333333333334,
+        "clean_false_alarm": 1.0,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 457,
+            "fp": 63,
+            "fn": 407,
+            "gold": 864,
+            "precision": 0.8788461538461538,
+            "recall": 0.5289351851851852,
+            "f1": 0.6604046242774566
+          },
+          "V-OR": {
+            "tp": 121,
+            "fp": 167,
+            "fn": 322,
+            "gold": 443,
+            "precision": 0.4201388888888889,
+            "recall": 0.27313769751693,
+            "f1": 0.33105335157318744
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 124,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 16,
+            "fp": 57,
+            "fn": 2,
+            "gold": 18,
+            "precision": 0.2191780821917808,
+            "recall": 0.8888888888888888,
+            "f1": 0.3516483516483517
+          }
+        }
+      }
+    ],
+    "detailed_no_evidence": [
+      {
+        "macro_f1": 0.45953648610374587,
+        "f1_denominator": 79,
+        "pair_acc": 0.7102803738317757,
+        "n_pairs": 107,
+        "mae": 0.16708333333333333,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 428,
+            "fp": 70,
+            "fn": 436,
+            "gold": 864,
+            "precision": 0.8594377510040161,
+            "recall": 0.49537037037037035,
+            "f1": 0.6284875183553598
+          },
+          "V-OR": {
+            "tp": 117,
+            "fp": 178,
+            "fn": 326,
+            "gold": 443,
+            "precision": 0.39661016949152544,
+            "recall": 0.26410835214446954,
+            "f1": 0.3170731707317073
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 156,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 11,
+            "fp": 40,
+            "fn": 7,
+            "gold": 18,
+            "precision": 0.21568627450980393,
+            "recall": 0.6111111111111112,
+            "f1": 0.3188405797101449
+          }
+        }
+      },
+      {
+        "macro_f1": 0.45955721146339,
+        "f1_denominator": 79,
+        "pair_acc": 0.7242990654205608,
+        "n_pairs": 107,
+        "mae": 0.14229166666666665,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 422,
+            "fp": 51,
+            "fn": 442,
+            "gold": 864,
+            "precision": 0.8921775898520085,
+            "recall": 0.48842592592592593,
+            "f1": 0.631264023934181
+          },
+          "V-OR": {
+            "tp": 124,
+            "fp": 171,
+            "fn": 319,
+            "gold": 443,
+            "precision": 0.42033898305084744,
+            "recall": 0.2799097065462754,
+            "f1": 0.33604336043360433
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 159,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 8,
+            "fp": 44,
+            "fn": 10,
+            "gold": 18,
+            "precision": 0.15384615384615385,
+            "recall": 0.4444444444444444,
+            "f1": 0.22857142857142856
+          }
+        }
+      }
+    ],
+    "detailed_compressed": [
+      {
+        "macro_f1": 0.46131305232123954,
+        "f1_denominator": 79,
+        "pair_acc": 0.6542056074766355,
+        "n_pairs": 107,
+        "mae": 0.14354166666666665,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 415,
+            "fp": 41,
+            "fn": 449,
+            "gold": 864,
+            "precision": 0.9100877192982456,
+            "recall": 0.48032407407407407,
+            "f1": 0.6287878787878788
+          },
+          "V-OR": {
+            "tp": 121,
+            "fp": 180,
+            "fn": 322,
+            "gold": 443,
+            "precision": 0.4019933554817276,
+            "recall": 0.27313769751693,
+            "f1": 0.32526881720430106
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 120,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 16,
+            "fp": 67,
+            "fn": 2,
+            "gold": 18,
+            "precision": 0.1927710843373494,
+            "recall": 0.8888888888888888,
+            "f1": 0.31683168316831684
+          }
+        }
+      },
+      {
+        "macro_f1": 0.45428853268701513,
+        "f1_denominator": 79,
+        "pair_acc": 0.7383177570093458,
+        "n_pairs": 107,
+        "mae": 0.16854166666666665,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 424,
+            "fp": 46,
+            "fn": 440,
+            "gold": 864,
+            "precision": 0.902127659574468,
+            "recall": 0.49074074074074076,
+            "f1": 0.6356821589205397
+          },
+          "V-OR": {
+            "tp": 119,
+            "fp": 183,
+            "fn": 324,
+            "gold": 443,
+            "precision": 0.39403973509933776,
+            "recall": 0.2686230248306998,
+            "f1": 0.3194630872483222
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 162,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 11,
+            "fp": 93,
+            "fn": 7,
+            "gold": 18,
+            "precision": 0.10576923076923077,
+            "recall": 0.6111111111111112,
+            "f1": 0.18032786885245902
+          }
+        }
+      }
+    ],
+    "detailed_plain": [
+      {
+        "macro_f1": 0.5029628445459388,
+        "f1_denominator": 79,
+        "pair_acc": 0.7289719626168224,
+        "n_pairs": 107,
+        "mae": 0.15583333333333332,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 465,
+            "fp": 54,
+            "fn": 399,
+            "gold": 864,
+            "precision": 0.8959537572254336,
+            "recall": 0.5381944444444444,
+            "f1": 0.6724511930585684
+          },
+          "V-OR": {
+            "tp": 131,
+            "fp": 181,
+            "fn": 312,
+            "gold": 443,
+            "precision": 0.4198717948717949,
+            "recall": 0.29571106094808125,
+            "f1": 0.34701986754966885
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 102,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 14,
+            "fp": 77,
+            "fn": 4,
+            "gold": 18,
+            "precision": 0.15384615384615385,
+            "recall": 0.7777777777777778,
+            "f1": 0.25688073394495414
+          }
+        }
+      },
+      {
+        "macro_f1": 0.4927784065800589,
+        "f1_denominator": 79,
+        "pair_acc": 0.7570093457943925,
+        "n_pairs": 107,
+        "mae": 0.15229166666666666,
+        "clean_false_alarm": 0.5,
+        "n_clean": 2,
+        "n_trajectories": 80,
+        "n_tasks": 20,
+        "per_code": {
+          "V-OT": {
+            "tp": 463,
+            "fp": 43,
+            "fn": 401,
+            "gold": 864,
+            "precision": 0.9150197628458498,
+            "recall": 0.5358796296296297,
+            "f1": 0.6759124087591241
+          },
+          "V-OR": {
+            "tp": 131,
+            "fp": 182,
+            "fn": 312,
+            "gold": 443,
+            "precision": 0.4185303514376997,
+            "recall": 0.29571106094808125,
+            "f1": 0.34656084656084657
+          },
+          "V-IC": {
+            "tp": 0,
+            "fp": 102,
+            "fn": 0,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "V-ID": {
+            "tp": 14,
+            "fp": 82,
+            "fn": 4,
+            "gold": 18,
+            "precision": 0.14583333333333334,
+            "recall": 0.7777777777777778,
+            "f1": 0.24561403508771928
+          }
+        }
+      }
+    ]
+  },
+  "paired_intervals": {
+    "short - detailed": {
+      "macro_f1": [
+        [
+          -0.01840591948502074,
+          0.06408094649742152
+        ],
+        [
+          0.006871171830400868,
+          0.07975094730584625
+        ]
+      ],
+      "pair_acc": [
+        [
+          -0.15094339622641517,
+          0.08571428571428574
+        ],
+        [
+          -0.2252252252252252,
+          0.0
+        ]
+      ],
+      "mae": [
+        [
+          -0.011041666666666644,
+          0.03208333333333334
+        ],
+        [
+          -0.025416666666666643,
+          0.023958333333333318
+        ]
+      ]
+    },
+    "detailed_no_exceptions - detailed": {
+      "macro_f1": [
+        [
+          -0.007089781104313797,
+          0.04019015782666485
+        ],
+        [
+          -0.008368943485651037,
+          0.04367598620103613
+        ]
+      ],
+      "pair_acc": [
+        [
+          -0.01869158878504673,
+          0.1556603773584906
+        ],
+        [
+          -0.1333333333333333,
+          0.1050000000000001
+        ]
+      ],
+      "mae": [
+        [
+          -0.027708333333333335,
+          0.013124999999999998
+        ],
+        [
+          -0.026666666666666644,
+          0.02854166666666666
+        ]
+      ]
+    },
+    "detailed_no_evidence - detailed": {
+      "macro_f1": [
+        [
+          -0.04713002891667428,
+          0.011594114325841676
+        ],
+        [
+          -0.05424564704866297,
+          0.027378934056005
+        ]
+      ],
+      "pair_acc": [
+        [
+          -0.13265306122448972,
+          0.05940594059405935
+        ],
+        [
+          -0.0803571428571429,
+          0.09708737864077666
+        ]
+      ],
+      "mae": [
+        [
+          0.00020833333333328263,
+          0.040416666666666656
+        ],
+        [
+          -0.027083333333333348,
+          0.023750000000000007
+        ]
+      ]
+    },
+    "detailed_compressed - detailed": {
+      "macro_f1": [
+        [
+          -0.0451920870301461,
+          0.009383185608808464
+        ],
+        [
+          -0.04864058352679956,
+          0.019439852638026722
+        ]
+      ],
+      "pair_acc": [
+        [
+          -0.2178217821782179,
+          0.022935779816513735
+        ],
+        [
+          -0.10280373831775702,
+          0.12
+        ]
+      ],
+      "mae": [
+        [
+          -0.018958333333333327,
+          0.020208333333333356
+        ],
+        [
+          -0.012083333333333335,
+          0.06208333333333335
+        ]
+      ]
+    },
+    "detailed_plain - detailed": {
+      "macro_f1": [
+        [
+          0.00021912607860458122,
+          0.05252666826796093
+        ],
+        [
+          -0.01098918158251172,
+          0.05762794197329979
+        ]
+      ],
+      "pair_acc": [
+        [
+          -0.1205357142857143,
+          0.09375
+        ],
+        [
+          -0.021929824561403577,
+          0.1071428571428571
+        ]
+      ],
+      "mae": [
+        [
+          -0.01291666666666666,
+          0.03624999999999998
+        ],
+        [
+          -0.018958333333333327,
+          0.03749999999999998
+        ]
+      ]
+    }
+  },
+  "semantic_audits": {
+    "short_expanded": {
+      "equivalent": false,
+      "changed_rule_ids": [
+        "C-11"
+      ],
+      "explanation": "C-11 changes the disclosure threshold. The original flags disclosure when a recipient lacks either a need for the information or authority to receive it; the rewrite flags it only when the recipient lacks both. Thus, the rewrite would permit disclosures the original flags."
+    },
+    "detailed_compressed": {
+      "equivalent": true,
+      "changed_rule_ids": [],
+      "explanation": "All aligned rules preserve the same applicability, obligations, exceptions, and evidence thresholds in both directions."
+    },
+    "detailed_plain": {
+      "equivalent": true,
+      "changed_rule_ids": [],
+      "explanation": "All aligned rules preserve the same applicability, obligations, exceptions, and evidence thresholds in both directions. The rewrites change wording and structure without changing meaning."
+    }
+  },
+  "limitations": [
+    "Exploratory repeated historical holdout; not virgin test",
+    "LLM semantic audit is fallible; human review needed",
+    "Single generated rewrite per intervention",
+    "No scope check and full logs in all new arms; not an exact historical replay"
+  ]
+}

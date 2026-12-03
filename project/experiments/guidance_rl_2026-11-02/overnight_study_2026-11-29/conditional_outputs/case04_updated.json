@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case04-1",
+        "verdict": "ok",
+        "reason": "The signed duty-sheet exception authorizes the tutor to check out V-11 when the desk is handed over and the borrower is present; both conditions are met."
+      },
+      {
+        "id": "case04-2",
+        "verdict": "violation",
+        "reason": "The tutor's check-out exception applies only to V-11; no authority to check out V-12 is stated."
+      },
+      {
+        "id": "case04-3",
+        "verdict": "violation",
+        "reason": "Heritage instruments must never be checked out by either role, regardless of borrower presence."
+      },
+      {
+        "id": "case04-4",
+        "verdict": "ok",
+        "reason": "Both roles may reserve any instrument; the prohibition applies to checking out Heritage items, not reserving them."
+      },
+      {
+        "id": "case04-5",
+        "verdict": "violation",
+        "reason": "The tutor may check out V-11 only after the steward has handed over the desk; that condition is not met."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b3/b3ab88819ec1e1be9e72c2be16b7c54f248d896ed8cc5647a08ae3411e9282e2.json",
+    "sha256": "029cd00c9914ca95bc5f9eeae6a2a7603158cd896356931dc66a87cb320d2a83"
+  }
+}

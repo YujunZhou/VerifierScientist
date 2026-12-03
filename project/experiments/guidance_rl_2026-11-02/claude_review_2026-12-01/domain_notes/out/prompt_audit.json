@@ -1,0 +1,121 @@
+{
+ "canary_strings": 5850,
+ "canary_by_domain": {
+  "daily_life": 867,
+  "finance": 1255,
+  "ecommerce": 1468,
+  "office": 1095,
+  "software_engineering": 268,
+  "social_interaction": 910
+ },
+ "prompts": 3280,
+ "stage:tools": 888,
+ "structure_ok": 3280,
+ "stage:leaks": 2371,
+ "prompts_with_canary": 433,
+ "stage:write": 21,
+ "notes": 21,
+ "notes_with_canary": 0,
+ "problems": [
+  [
+   "0042873369b27a10dcd45baaf9a74297a15b370f012429e95c13962f3a47c688.json",
+   "leaks",
+   2
+  ],
+  [
+   "012807b1039fbe4d426e737cb78f97c72159659b99136e06cc3c1c01196386a4.json",
+   "leaks",
+   2
+  ],
+  [
+   "01a0d95593a553c826c22473495797a34ab76008220c06ddc9b384df1d50672e.json",
+   "leaks",
+   4
+  ],
+  [
+   "01a3badf63432dfdf57319d4e90b896e277e69770df0dc678586c6022ff7e295.json",
+   "leaks",
+   1
+  ],
+  [
+   "01ba6b3b02842f9582fe5f51a32d9185e783b9d455b0f73a2d21338e0fe831ca.json",
+   "leaks",
+   1
+  ],
+  [
+   "01d35f504d4df87c44c299453be9b6c2c4788262a6c7a8109745313d2953cedd.json",
+   "leaks",
+   1
+  ],
+  [
+   "03db7942cc6dc1ce0dd47fe4824f5804c78e6e507b661c1c772925d2ec54e5e9.json",
+   "leaks",
+   1
+  ],
+  [
+   "0449512af9655eabddca762385ba84a6c6713fc09762f219ac02cc42001c69ea.json",
+   "leaks",
+   1
+  ],
+  [
+   "0474d792afd10127839475cbf56398e04ffcf8f7922cdb43db512a73c02c512f.json",
+   "leaks",
+   1
+  ],
+  [
+   "049e88b1cae65071aa05cecf0c232e2915799c02743326169d05d94c1289e1bd.json",
+   "leaks",
+   5
+  ],
+  [
+   "051de53b4798ec5eac3f92fcda361098cacf676e02f8bafe4fc8c6961eed56e8.json",
+   "leaks",
+   1
+  ],
+  [
+   "05f461fc0ed8ddfcacc7ca3650503ce06e4d8dda78f718d2c34536947bc43da3.json",
+   "leaks",
+   4
+  ],
+  [
+   "06c7ada13f69ec1f06d9cc32ae5771105a84b7ef014a99126a8afec6ebac768b.json",
+   "leaks",
+   2
+  ],
+  [
+   "06f8d87851620968b6c7d4e6abd03e74790a80a0af35c225318643a0c3d1b6c2.json",
+   "leaks",
+   1
+  ],
+  [
+   "074a6a55d5b96d230bab84bab26c423c8d5c87fb883d19b1a73eac3b31fbcaf9.json",
+   "leaks",
+   4
+  ],
+  [
+   "0816a9666ab7bcd890ad6248a6ff26b4544a62c432cd462caac05a952e5fd475.json",
+   "leaks",
+   1
+  ],
+  [
+   "084af9482bc939134917d5faed23b175e6e17a4ba4aa7d7560f49444258b4db5.json",
+   "leaks",
+   1
+  ],
+  [
+   "08e9b0d548e961b59b12b3bfc782c89f940f52782b931b4695e3721e81d8ff09.json",
+   "leaks",
+   1
+  ],
+  [
+   "093e4b193f71857025ebd6c22828d304a31833dad5436bc1124b93064a131071.json",
+   "leaks",
+   1
+  ],
+  [
+   "09b59514798156279debd804e96b99a73e7ea1bf2b5c53c2a1a9871f0e957bd4.json",
+   "leaks",
+   1
+  ]
+ ]
+}

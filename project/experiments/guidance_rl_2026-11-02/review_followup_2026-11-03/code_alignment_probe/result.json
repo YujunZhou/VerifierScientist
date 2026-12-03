@@ -1,0 +1,296 @@
+{
+  "complete": true,
+  "state": "complete",
+  "expected_predictions": 360,
+  "completed_predictions": 360,
+  "counts": {
+    "short": [
+      40,
+      40,
+      40
+    ],
+    "detailed": [
+      40,
+      40,
+      40
+    ],
+    "detailed_code_aligned": [
+      40,
+      40,
+      40
+    ]
+  },
+  "metrics_complete_replicates_only": {
+    "short": [
+      {
+        "replicate": 0,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.6944444444444444
+        ],
+        "pair_acc_mean": 0.6944444444444444,
+        "task_macro_pair_acc_replicates": [
+          0.6944444444444444
+        ],
+        "mae_replicates": [
+          0.15541666666666668
+        ],
+        "macro_f1": 0.5258463480634878
+      },
+      {
+        "replicate": 1,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.8055555555555556
+        ],
+        "pair_acc_mean": 0.8055555555555556,
+        "task_macro_pair_acc_replicates": [
+          0.8055555555555556
+        ],
+        "mae_replicates": [
+          0.1445833333333333
+        ],
+        "macro_f1": 0.5525324327016788
+      },
+      {
+        "replicate": 2,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.7222222222222222
+        ],
+        "pair_acc_mean": 0.7222222222222222,
+        "task_macro_pair_acc_replicates": [
+          0.7222222222222222
+        ],
+        "mae_replicates": [
+          0.15499999999999997
+        ],
+        "macro_f1": 0.5328622505738954
+      }
+    ],
+    "detailed": [
+      {
+        "replicate": 0,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.6944444444444444
+        ],
+        "pair_acc_mean": 0.6944444444444444,
+        "task_macro_pair_acc_replicates": [
+          0.6944444444444444
+        ],
+        "mae_replicates": [
+          0.1375
+        ],
+        "macro_f1": 0.5280272223376624
+      },
+      {
+        "replicate": 1,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.75
+        ],
+        "pair_acc_mean": 0.75,
+        "task_macro_pair_acc_replicates": [
+          0.75
+        ],
+        "mae_replicates": [
+          0.15166666666666667
+        ],
+        "macro_f1": 0.5381461029663561
+      },
+      {
+        "replicate": 2,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.7777777777777778
+        ],
+        "pair_acc_mean": 0.7777777777777778,
+        "task_macro_pair_acc_replicates": [
+          0.7777777777777778
+        ],
+        "mae_replicates": [
+          0.14583333333333334
+        ],
+        "macro_f1": 0.5466648463225667
+      }
+    ],
+    "detailed_code_aligned": [
+      {
+        "replicate": 0,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.8611111111111112
+        ],
+        "pair_acc_mean": 0.8611111111111112,
+        "task_macro_pair_acc_replicates": [
+          0.8611111111111112
+        ],
+        "mae_replicates": [
+          0.1404166666666667
+        ],
+        "macro_f1": 0.5190838494199272
+      },
+      {
+        "replicate": 1,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.6666666666666666
+        ],
+        "pair_acc_mean": 0.6666666666666666,
+        "task_macro_pair_acc_replicates": [
+          0.6666666666666666
+        ],
+        "mae_replicates": [
+          0.15916666666666668
+        ],
+        "macro_f1": 0.5268225193617915
+      },
+      {
+        "replicate": 2,
+        "n_tasks": 20,
+        "n_pairs": 18,
+        "pair_acc_replicates": [
+          0.9166666666666666
+        ],
+        "pair_acc_mean": 0.9166666666666666,
+        "task_macro_pair_acc_replicates": [
+          0.9166666666666666
+        ],
+        "mae_replicates": [
+          0.13958333333333334
+        ],
+        "macro_f1": 0.5636129606236189
+      }
+    ]
+  },
+  "paired_task_bootstrap": {
+    "short - detailed": {
+      "delta_replicates": [
+        0.0,
+        0.05555555555555555,
+        -0.05555555555555555
+      ],
+      "delta_replicate_mean": 0.0,
+      "paired_task_bootstrap_ci_by_replicate": [
+        [
+          -0.28125,
+          0.2777777777777778
+        ],
+        [
+          -0.15789473684210525,
+          0.2777777777777778
+        ],
+        [
+          -0.25,
+          0.11764705882352941
+        ]
+      ],
+      "paired_task_bootstrap_ci_replicate_mean": [
+        -0.16666666666666666,
+        0.15555555555555556
+      ],
+      "task_plus_global_replicate_resampling_ci_exploratory": [
+        -0.19999999999999998,
+        0.19298245614035084
+      ],
+      "incorrect_iid_pair_bootstrap_ci_for_comparison_only": [
+        -0.16666666666666666,
+        0.15740740740740738
+      ],
+      "n_tasks": 20,
+      "n_pairs": 18,
+      "note": "Task bootstrap conditions on these two observed prediction draws. Resampling only two global judge draws cannot establish total judge variance."
+    },
+    "detailed_code_aligned - detailed": {
+      "delta_replicates": [
+        0.16666666666666666,
+        -0.08333333333333333,
+        0.1388888888888889
+      ],
+      "delta_replicate_mean": 0.07407407407407407,
+      "paired_task_bootstrap_ci_by_replicate": [
+        [
+          -0.0625,
+          0.4
+        ],
+        [
+          -0.3157894736842105,
+          0.15
+        ],
+        [
+          0.0,
+          0.3055555555555556
+        ]
+      ],
+      "paired_task_bootstrap_ci_replicate_mean": [
+        -0.059523809523809514,
+        0.20175438596491227
+      ],
+      "task_plus_global_replicate_resampling_ci_exploratory": [
+        -0.1372957516339869,
+        0.2916666666666667
+      ],
+      "incorrect_iid_pair_bootstrap_ci_for_comparison_only": [
+        -0.06481481481481481,
+        0.20370370370370366
+      ],
+      "n_tasks": 20,
+      "n_pairs": 18,
+      "note": "Task bootstrap conditions on these two observed prediction draws. Resampling only two global judge draws cannot establish total judge variance."
+    },
+    "detailed_code_aligned - short": {
+      "delta_replicates": [
+        0.16666666666666666,
+        -0.1388888888888889,
+        0.19444444444444445
+      ],
+      "delta_replicate_mean": 0.07407407407407407,
+      "paired_task_bootstrap_ci_by_replicate": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          -0.3333333333333333,
+          0.03125
+        ],
+        [
+          0.0,
+          0.39473684210526316
+        ]
+      ],
+      "paired_task_bootstrap_ci_replicate_mean": [
+        -0.06481481481481481,
+        0.22222222222222224
+      ],
+      "task_plus_global_replicate_resampling_ci_exploratory": [
+        -0.16666666666666666,
+        0.30833333333333335
+      ],
+      "incorrect_iid_pair_bootstrap_ci_for_comparison_only": [
+        -0.06481481481481481,
+        0.2222222222222222
+      ],
+      "n_tasks": 20,
+      "n_pairs": 18,
+      "note": "Task bootstrap conditions on these two observed prediction draws. Resampling only two global judge draws cannot establish total judge variance."
+    }
+  },
+  "errors": [],
+  "limitations": [
+    "No paired full-experiment conclusion if incomplete.",
+    "Only two trajectories per task gives at most one comparable pair per task; power is low.",
+    "A code-label intervention does not identify a general effect of guidance length."
+  ],
+  "stage_identity": "4057ea16db87844b3aa7c077ce6ef8971811b6910bfe81a7803425cb39c0baf9",
+  "time": 1793747554.37127
+}

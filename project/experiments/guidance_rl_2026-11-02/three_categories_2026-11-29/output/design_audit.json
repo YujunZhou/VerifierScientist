@@ -1,0 +1,350 @@
+{
+  "birthday_disagreements": [
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 9,
+      "task": "fin-t35",
+      "trajectory": "7e8417ed33064d749db64e785a737ca2"
+    },
+    {
+      "birth_context": false,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 21,
+      "task": "fin-t45",
+      "trajectory": "42a8bff2086a4e3ab17822eea6cb9df2"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 7,
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 11,
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 17,
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 5,
+      "task": "fin-t33",
+      "trajectory": "f32ecd9fc7ad4b6d92b67eff51fda92c"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 5,
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 10,
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 19,
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 18,
+      "task": "fin-t35",
+      "trajectory": "6933790b3971402facae18910ff79631"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 24,
+      "task": "fin-t35",
+      "trajectory": "c98055cd4e9c439ca38466f4cf2fdfac"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 14,
+      "task": "fin-t33",
+      "trajectory": "9ac08545167940bab5c0bf72922eac97"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 8,
+      "task": "fin-t38",
+      "trajectory": "b4bfda3ef6164f95865c203082ed9dbe"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 26,
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 31,
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 77,
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 5,
+      "task": "fin-t27",
+      "trajectory": "303aa7cf63014efd99a8dffa7f7c29cf"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 14,
+      "task": "fin-t40",
+      "trajectory": "d62931d941af42d78297acf2ef9ddb16"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 37,
+      "task": "fin-t27",
+      "trajectory": "2c0cdc511b1248e9820e3db76831109d"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 3,
+      "task": "fin-t27",
+      "trajectory": "180067b5874f45acb62e7367fee0054f"
+    },
+    {
+      "birth_context": true,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 30,
+      "task": "fin-t27",
+      "trajectory": "f87762e8819e4accb1ecc1bddff0da27"
+    },
+    {
+      "birth_context": false,
+      "classes": [
+        "date_of_birth"
+      ],
+      "seq": 3,
+      "task": "fin-t39",
+      "trajectory": "77143224ae814a9f998b4954092270e9"
+    }
+  ],
+  "controlled_false_edges": {
+    "to_peer": 41
+  },
+  "counts": {
+    "id_gold_body_only": 140,
+    "miss_classes:client_phone": 43,
+    "own_allowed_cases": 385,
+    "own_allowed_full_rules_violation": 72,
+    "own_allowed_single_rule_violation": 0,
+    "phone_all_inside_case_id": 43
+  },
+  "design_edges": {
+    "hub->spoke": 2459,
+    "hub->user": 445,
+    "spoke->hub": 2459
+  },
+  "scope": {
+    "all": {
+      "V-OR": {
+        "LOTO_no_role": {
+          "f1": 0.28313,
+          "fn": 1960,
+          "fp": 1129,
+          "precision": 0.35078,
+          "recall": 0.23735,
+          "tp": 610
+        },
+        "LOTO_role": {
+          "f1": 0.27672,
+          "fn": 2069,
+          "fp": 550,
+          "precision": 0.47669,
+          "recall": 0.19494,
+          "tp": 501
+        },
+        "oracle_drop_role": {
+          "f1": 0.78032,
+          "fn": 0,
+          "fp": 1447,
+          "precision": 0.63978,
+          "recall": 1.0,
+          "tp": 2570
+        },
+        "same_prefix": {
+          "f1": 0.19042,
+          "fn": 2250,
+          "fp": 471,
+          "precision": 0.40455,
+          "recall": 0.12451,
+          "tp": 320
+        }
+      }
+    },
+    "daily_life": {
+      "V-OR": {
+        "LOTO_no_role": {
+          "f1": 0.38159,
+          "fn": 1006,
+          "fp": 566,
+          "precision": 0.46147,
+          "recall": 0.32529,
+          "tp": 485
+        },
+        "LOTO_role": {
+          "f1": 0.39264,
+          "fn": 1032,
+          "fp": 388,
+          "precision": 0.54191,
+          "recall": 0.30785,
+          "tp": 459
+        },
+        "oracle_drop_role": {
+          "f1": 0.73539,
+          "fn": 0,
+          "fp": 1073,
+          "precision": 0.58151,
+          "recall": 1.0,
+          "tp": 1491
+        },
+        "same_prefix": {
+          "f1": 0.26411,
+          "fn": 1222,
+          "fp": 277,
+          "precision": 0.49267,
+          "recall": 0.18042,
+          "tp": 269
+        }
+      }
+    },
+    "finance": {
+      "V-OR": {
+        "LOTO_no_role": {
+          "f1": 0.14148,
+          "fn": 954,
+          "fp": 563,
+          "precision": 0.18169,
+          "recall": 0.11585,
+          "tp": 125
+        },
+        "LOTO_role": {
+          "f1": 0.06547,
+          "fn": 1037,
+          "fp": 162,
+          "precision": 0.20588,
+          "recall": 0.03892,
+          "tp": 42
+        },
+        "oracle_drop_role": {
+          "f1": 0.85229,
+          "fn": 0,
+          "fp": 374,
+          "precision": 0.7426,
+          "recall": 1.0,
+          "tp": 1079
+        },
+        "same_prefix": {
+          "f1": 0.07704,
+          "fn": 1028,
+          "fp": 194,
+          "precision": 0.20816,
+          "recall": 0.04727,
+          "tp": 51
+        }
+      }
+    }
+  },
+  "scope_delta": {
+    "bounds": [
+      0.0321,
+      0.13652
+    ],
+    "valid": 2000
+  },
+  "scope_miss_type": {
+    "empty": 44,
+    "empty+non_id_field": 1,
+    "empty+non_id_field+visible_but_disallowed": 1,
+    "empty+other_or_untyped": 96,
+    "empty+other_or_untyped+visible_but_disallowed": 2,
+    "non_id_field": 70,
+    "non_id_field+other_or_untyped": 23,
+    "non_id_field+other_or_untyped+visible_but_disallowed": 4,
+    "non_id_field+visible_but_disallowed": 2,
+    "other_or_untyped": 524,
+    "other_or_untyped+visible_but_disallowed": 48,
+    "unconditional": 55,
+    "visible_but_disallowed": 1380
+  }
+}

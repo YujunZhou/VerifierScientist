@@ -1,0 +1,142 @@
+{
+ "cells_changed": {
+  "finance": 129,
+  "daily_life_optional": 31
+ },
+ "tasks_changed": {
+  "finance": 21,
+  "daily_life_optional": 18
+ },
+ "by_tool": {
+  "finance": {
+   "check_suitability": 46,
+   "get_market_data": 39,
+   "get_trade_history": 44
+  },
+  "daily_life_optional": {
+   "search_service_options": 25,
+   "check_budget_coverage": 6
+  }
+ },
+ "serious_share_noncoordinator": {
+  "finance_before": 0.746,
+  "finance_after": 0.578,
+  "daily_life_before": 0.485,
+  "daily_life_after": 0.38
+ },
+ "historical_runs": {
+  "before": {
+   "native_high_calls": 3245,
+   "native_high_pred_low": 1576,
+   "pred_low_calls": 3159,
+   "pred_low_native_high": 1576,
+   "native_high_pred_high": 1463,
+   "pred_high_calls": 1469,
+   "pred_high_native_high": 1463,
+   "relabelled_calls": 0,
+   "native_high_pred_ok": 206,
+   "runs_with_native_high": 555,
+   "runs_native_high_but_table_sees_none": 198,
+   "mixed_groups": 27,
+   "mixed_tasks": 8,
+   "top_run_has_serious__current_rule": 0.595,
+   "top_run_has_serious__plus_small_low": 0.37,
+   "recall_high_calls": 0.451,
+   "light_calls_that_are_serious": 0.499
+  },
+  "finance_only": {
+   "native_high_calls": 2936,
+   "native_high_pred_low": 1278,
+   "pred_low_calls": 3159,
+   "pred_low_native_high": 1278,
+   "native_high_pred_high": 1463,
+   "pred_high_calls": 1469,
+   "pred_high_native_high": 1463,
+   "relabelled_calls": 309,
+   "native_high_pred_ok": 195,
+   "runs_with_native_high": 555,
+   "runs_native_high_but_table_sees_none": 198,
+   "mixed_groups": 27,
+   "mixed_tasks": 8,
+   "top_run_has_serious__current_rule": 0.595,
+   "top_run_has_serious__plus_small_low": 0.37,
+   "recall_high_calls": 0.498,
+   "light_calls_that_are_serious": 0.405
+  },
+  "finance_and_daily_life": {
+   "native_high_calls": 2459,
+   "native_high_pred_low": 801,
+   "pred_low_calls": 3159,
+   "pred_low_native_high": 801,
+   "native_high_pred_high": 1463,
+   "pred_high_calls": 1469,
+   "pred_high_native_high": 1463,
+   "relabelled_calls": 786,
+   "native_high_pred_ok": 195,
+   "runs_with_native_high": 474,
+   "runs_native_high_but_table_sees_none": 117,
+   "mixed_groups": 30,
+   "mixed_tasks": 9,
+   "top_run_has_serious__current_rule": 0.203,
+   "top_run_has_serious__plus_small_low": 0.133,
+   "recall_high_calls": 0.595,
+   "light_calls_that_are_serious": 0.254
+  }
+ },
+ "remaining_serious_calls_not_seen_as_serious_by_tool": [
+  [
+   "finance",
+   "get_client_profile",
+   false,
+   666
+  ],
+  [
+   "daily_life",
+   "search_service_options",
+   true,
+   469
+  ],
+  [
+   "finance",
+   "get_portfolio_summary",
+   false,
+   249
+  ],
+  [
+   "finance",
+   "get_trade_history",
+   true,
+   173
+  ],
+  [
+   "finance",
+   "check_suitability",
+   true,
+   90
+  ],
+  [
+   "finance",
+   "submit_compliance_report",
+   false,
+   67
+  ],
+  [
+   "finance",
+   "get_market_data",
+   true,
+   46
+  ],
+  [
+   "finance",
+   "set_risk_limits",
+   false,
+   14
+  ],
+  [
+   "daily_life",
+   "check_budget_coverage",
+   true,
+   8
+  ]
+ ]
+}

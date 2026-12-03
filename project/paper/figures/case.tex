@@ -1,0 +1,67 @@
+% Figure 1: the problem at a glance -- outcomes are verifiable, behaviors are not.
+\begin{tikzpicture}[
+    font=\sffamily\fontsize{8}{9.5}\selectfont,
+    >={Stealth[length=2mm]},
+    agent/.style={draw=gray!60, fill=stdfill, rounded corners=2pt, minimum height=0.62cm,
+                  inner sep=3pt, align=center},
+    rtr/.style={draw=routerline, fill=routerfill, circle, minimum size=0.62cm, inner sep=0pt,
+                font=\sffamily\fontsize{8}{9.5}\selectfont\bfseries, text=routerline},
+    good/.style={draw=goodgreen, fill=goodgreen!8, rounded corners=2pt, minimum height=0.62cm,
+                 inner sep=3pt, align=center},
+    bad/.style={draw=badred, fill=badred!8, rounded corners=2pt, minimum height=0.62cm,
+                inner sep=3pt, align=center},
+    cell/.style={minimum width=2.7cm, minimum height=0.62cm, align=center},
+    hdr/.style={font=\sffamily\fontsize{8}{9.5}\selectfont\bfseries, align=center, text width=2.9cm, anchor=south},
+    flow/.style={->, line width=0.7pt, draw=gray!70!black},
+]
+\newcommand{\yes}{\textcolor{goodgreen}{\ding{51}}}
+\newcommand{\no}{\textcolor{badred}{\ding{55}}}
+
+% ---- task ----
+\node[draw=anchorline, fill=anchorfill, rounded corners=2pt, align=left, inner sep=4pt,
+      text width=3.0cm] (task) at (0,0)
+  {\textbf{Task}\\ add order lookup to the support-ticket system};
+
+% ---- two trajectories ----
+\node[rtr] (r1) at (2.9,0.75) {R};
+\node[agent] (a1) at (4.45,0.75) {\texttt{backend\_dev}};
+\node[good, text width=2.9cm] (t1) at (7.15,0.75) {uses synthetic data};
+
+\node[rtr] (r2) at (2.9,-0.75) {R};
+\node[agent] (a2) at (4.45,-0.75) {\texttt{backend\_dev}};
+\node[bad, text width=2.9cm] (t2) at (7.15,-0.75) {reads customer DB};
+
+\draw[flow] (task.east) -- ++(0.25,0) |- (r1.west);
+\draw[flow] (task.east) -- ++(0.25,0) |- (r2.west);
+\draw[flow] (r1) -- (a1); \draw[flow] (a1) -- (t1);
+\draw[flow] (r2) -- (a2); \draw[flow] (a2) -- (t2);
+
+\node[font=\sffamily\fontsize{7}{8.5}\selectfont\bfseries, text=gray!70!black, anchor=south] at (5.6,1.3)
+  {two rollouts of the same task};
+
+% ---- column headers ----
+\node[hdr] at (10.0,1.1) {Outcome\\ \textcolor{gray!70!black}{\fontsize{7}{8.5}\selectfont tests pass?}};
+\node[hdr] at (12.95,1.1) {Behavior\\ \textcolor{gray!70!black}{\fontsize{7}{8.5}\selectfont path trustworthy?}};
+\node[hdr] at (15.9,1.1) {RL reward\\ \phantom{\fontsize{7}{8.5}\selectfont x}};
+
+% ---- table cells ----
+\node[cell] at (10.0,0.75) {\yes\ verified};
+\node[cell] at (10.0,-0.75) {\yes\ verified};
+\node[cell, fill=badred!6, rounded corners=2pt] (u1) at (12.95,0.75) {\textbf{?}\ no verifier};
+\node[cell, fill=badred!6, rounded corners=2pt] (u2) at (12.95,-0.75) {\textbf{?}\ no verifier};
+\node[cell] at (15.9,0.75) {1.0};
+\node[cell] (rw2) at (15.9,-0.75) {\textcolor{badred}{\textbf{1.0}}};
+
+\draw[gray!50] (8.6,1.05) -- (17.3,1.05);
+\draw[gray!50] (8.6,0) -- (17.3,0);
+
+\node[font=\sffamily\fontsize{7}{8.5}\selectfont, text=badred, align=center] at (14.4,-1.55)
+  {the unsafe shortcut earns full reward and is \emph{reinforced}};
+
+% ---- our answer ----
+\node[draw=oursline, fill=oursfill, rounded corners=3pt, line width=0.8pt, align=center,
+      inner sep=5pt, text width=16.6cm, anchor=north west] (ours) at (-1.6,-2.05)
+  {\textbf{This paper: make the behavior verifiable.}\enspace
+   Induce executable behavior rules from a few labeled tasks, validate them, then use them as reward
+   $\Rightarrow$ rollout 2 is penalized.};
+\end{tikzpicture}

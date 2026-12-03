@@ -1,0 +1,71 @@
+{
+  "instance_id": "pydata__xarray-2905",
+  "fixture": "pydata-xarray-2905",
+  "ok": true,
+  "python": "python3.10",
+  "seconds": 351,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pydata-xarray-2905/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type",
+      "returncode": 0,
+      "tail": "xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type\n\n=============================== warnings summary ===============================\nxarray/__init__.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/xarray/__init__.py:1: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\nxarray/core/dask_array_compat.py:61\nxarray/core/dask_array_compat.py:61\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/xarray/core/dask_array_compat.py:61: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(dask_version) > LooseVersion(\"2.9.0\"):\n\nxarray/core/pdcompat.py:45\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/xarray/core/pdcompat.py:45: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(pd.__version__) < \"0.25.0\":\n\n.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    other = LooseVersion(other)\n\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/repos/pydata-xarray-2905/xarray/tests/__init__.py:59: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    return version.LooseVersion(vstring)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 test collected in 17.43s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pydata__xarray-2905",
+    "fixture": "pydata-xarray-2905",
+    "usable": true,
+    "tests": [
+      "xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type"
+    ],
+    "base": [
+      [
+        1,
+        9
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          13
+        ]
+      ],
+      [
+        [
+          0,
+          9
+        ]
+      ]
+    ],
+    "base_tail": "33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/validation_worktrees/val-4dae6eef/pydata-xarray-2905/xarray/tests/__init__.py:59: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    return version.LooseVersion(vstring)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type\n1 failed, 9 warnings in 7.92s\n\n--- stderr ---\n",
+    "gold_tail": "\n    other = LooseVersion(other)\n\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\nxarray/tests/__init__.py:59\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-2905/validation_worktrees/val-ee3f2496/pydata-xarray-2905/xarray/tests/__init__.py:59: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    return version.LooseVersion(vstring)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 9 warnings in 11.73s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "5c4d2866cc2c549a0c3b1a6d9656f5847675385b",
+  "git_tree": "ffaf399f7a0e0d0967fd615edf6a874a7fffede5",
+  "tracked_files_sha256": "d76ef132597dfa40a85aec1c2170004bd42e7522b0992113da2f690b4e3420ef"
+}

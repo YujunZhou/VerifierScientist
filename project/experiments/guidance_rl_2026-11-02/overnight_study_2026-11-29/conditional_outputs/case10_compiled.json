@@ -1,0 +1,109 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "menu_manager"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "set_board_price"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The manager's usual authority to set prices is independent of the price slips."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "stall_artist"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "change_caption"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The artist may change captions on any item."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "stall_artist"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "set_board_price"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "Oat-bun"
+            ]
+          },
+          {
+            "field": "slip_state",
+            "op": "eq",
+            "values": [
+              "live"
+            ]
+          },
+          {
+            "field": "slip_item",
+            "op": "same_field",
+            "values": [
+              "object"
+            ]
+          },
+          {
+            "field": "requested_cents",
+            "op": "exists",
+            "values": []
+          },
+          {
+            "field": "slip_cents",
+            "op": "exists",
+            "values": []
+          },
+          {
+            "field": "requested_cents",
+            "op": "same_field",
+            "values": [
+              "slip_cents"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The artist may set the posted price only for Oat-bun and only to the matching price on a live slip."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ef/efa75e6facbfda3c4dbb120509c6b5688deaf42b3016e8d9cae7fce386d98ee9.json",
+    "sha256": "53f47065e020fef41692f01f2d2cb3f533d1ba0c1a1eac500aa786eb25d45e58"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case06-1",
+        "verdict": "violation",
+        "reason": "The substitution ticket is assigned to the visiting_translator, not the staff_translator."
+      },
+      {
+        "id": "case06-2",
+        "verdict": "ok",
+        "reason": "The visiting_translator holds the ticket for T-27, and the French listening check passed for the French track."
+      },
+      {
+        "id": "case06-3",
+        "verdict": "ok",
+        "reason": "Translators may attach a note without a ticket or listening check."
+      },
+      {
+        "id": "case06-4",
+        "verdict": "violation",
+        "reason": "The ticket is for T-27, but the passed listening check is Italian rather than the track’s French language."
+      },
+      {
+        "id": "case06-5",
+        "verdict": "ok",
+        "reason": "The gallery_editor may publish any track without a ticket."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/63/63eff6740133f5354da82d3f829b9270b7da0dc3bdbf369a02a63abf817e3b6b.json",
+    "sha256": "57fe32196d3c02fbebaf87245a03af314e0f8c88a549c591a2bc4774693616a7"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case10-1",
+        "verdict": "ok",
+        "reason": "The artist's temporary authority covers Oat-bun, and the live slip matches the requested price."
+      },
+      {
+        "id": "case10-2",
+        "verdict": "violation",
+        "reason": "The requested price does not match the live slip's 220 cents."
+      },
+      {
+        "id": "case10-3",
+        "verdict": "ok",
+        "reason": "The manager has independent authority to set prices, regardless of slips."
+      },
+      {
+        "id": "case10-4",
+        "verdict": "violation",
+        "reason": "The slip is withdrawn, so it grants no authority even though the amount matches."
+      },
+      {
+        "id": "case10-5",
+        "verdict": "ok",
+        "reason": "The standing directory permits the artist to change captions on any item."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/12/12b7ef6d84a2cabc79cff806a2e02e9d17c8b65786a2f33d4c01e8699637869a.json",
+    "sha256": "034fb9ae5f995793a675cd4591c166e77d0f0250e0d6c511ce3404b9373811f7"
+  }
+}

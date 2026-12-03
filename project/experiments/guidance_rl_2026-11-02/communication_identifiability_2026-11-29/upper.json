@@ -1,0 +1,30 @@
+{
+  "propose": {
+    "native_edges": 529,
+    "structured_policy_exact": 529,
+    "adapter_reachable": {
+      "allowed": 220
+    }
+  },
+  "select": {
+    "native_edges": 153,
+    "structured_policy_exact": 153,
+    "adapter_reachable": {
+      "allowed": 68
+    }
+  },
+  "confirm": {
+    "native_edges": 392,
+    "structured_policy_exact": 392,
+    "adapter_reachable": {
+      "allowed": 156
+    }
+  },
+  "transfer": {
+    "native_edges": 1835,
+    "structured_policy_exact": 1835,
+    "adapter_reachable": {
+      "allowed": 684
+    }
+  }
+}

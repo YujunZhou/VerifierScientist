@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "cases": [
+    "length",
+    "final",
+    "turn_limit",
+    "malformed_tool",
+    "tool_overflow"
+  ],
+  "scope": "Actual installed subclass hooks with mocked generation; no GPU/inference"
+}

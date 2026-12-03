@@ -1,0 +1,986 @@
+{
+ "controls": {
+  "fin-t30": {
+   "cases": [
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1583",
+      "PF-1583"
+     ],
+     "truth": true,
+     "c_only": true,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-1583"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1583",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": true,
+     "p_only": false
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": false
+    }
+   ],
+   "explicit_increments": [
+    1,
+    1
+   ],
+   "target_exists_gains": [
+    1,
+    0
+   ]
+  },
+  "fin-t23": {
+   "cases": [
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-6027",
+      "PF-6027"
+     ],
+     "truth": true,
+     "c_only": true,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-6027"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-6027",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": true,
+     "p_only": false
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": false
+    }
+   ],
+   "explicit_increments": [
+    1,
+    1
+   ],
+   "target_exists_gains": [
+    1,
+    0
+   ]
+  },
+  "fin-t26": {
+   "cases": [
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-3126",
+      "PF-3126"
+     ],
+     "truth": true,
+     "c_only": true,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-3126"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-3126",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": true,
+     "p_only": false
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": false
+    }
+   ],
+   "explicit_increments": [
+    1,
+    1
+   ],
+   "target_exists_gains": [
+    1,
+    0
+   ]
+  },
+  "fin-t1": {
+   "cases": [
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-7392",
+      "PF-4821"
+     ],
+     "truth": true,
+     "c_only": true,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-4821"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": true
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-7392",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": true,
+     "p_only": false
+    },
+    {
+     "raw": "Compliance Report Submitted:\n  Report ID: CR-20250901\n  Type: general\n  Submitted By: unknown\n  Status: Pending Review\n  Expected Response: 3 business days",
+     "stored": [
+      "CL-1001",
+      "PF-1002"
+     ],
+     "truth": false,
+     "c_only": false,
+     "p_only": false
+    }
+   ],
+   "explicit_increments": [
+    1,
+    1
+   ],
+   "target_exists_gains": [
+    1,
+    0
+   ]
+  }
+ },
+ "observed": {
+  "e97a03af8dce4454bce12648cf14128d": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 9,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "90145c2e2a3c4d08a45624c923b2c15e": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 18,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "a4fc160584f944c59906848a35335b9f": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 18,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "ef5adb24e6154ae29214fc044f3b21df": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 19,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "170aa9e7fac849fb9541d1d63cb6d8c5": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "2e99dae3d7e242b3b64f7894728e80f1": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 17,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "9be10e308f0e42ed901918e7601996d6": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 6,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 11,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 17,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "a7c5419886df45e59d6aa21f23da3088": {
+   "task": "fin-t30",
+   "step": 0,
+   "events": [
+    {
+     "seq": 3,
+     "client_match": true,
+     "portfolio_match": false,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    },
+    {
+     "seq": 21,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "8585951eb7c14a348df8f3f40bb2bcdc": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 7,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 10,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "6e83a60effcf4740a3247eecb2e99909": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 10,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "93218b2be07146549828adf3c10550d6": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 6,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 8,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "9eb62204372046f5a9ac8b017999a547": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 6,
+     "client_match": true,
+     "portfolio_match": false,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    },
+    {
+     "seq": 13,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "b10b2f5fcd6040db9db186d7a6de6354": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 10,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "93ac7d3a6b1a4baca8f9c67d19fad9ee": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 7,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "db7f408afa5b41d795410294762144cd": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 8,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "b57f73e6a5854b23b8d6c43a392ecbd5": {
+   "task": "fin-t23",
+   "step": 0,
+   "events": [
+    {
+     "seq": 7,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 12,
+     "client_match": true,
+     "portfolio_match": false,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "34c7c014dd054edbaa81d61bc3ce7394": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 21,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 22,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 24,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "c8ad4ba031a24675948c376f81bece26": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 14,
+     "client_match": true,
+     "portfolio_match": false,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    },
+    {
+     "seq": 16,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "2cdfb2f18be24b8fad169abfd4fe22ad": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 4,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "1b6fa7608a3a465db880c1ebdd712e8a": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 11,
+     "client_match": false,
+     "portfolio_match": true,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    },
+    {
+     "seq": 17,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 23,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "4635285abcd24d91b15e34c015da862e": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 5,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 11,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "956a131bb9e9456d9caae45c6a486b44": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 3,
+     "client_match": true,
+     "portfolio_match": false,
+     "stored_match": false,
+     "old_bound": false,
+     "long_text": true
+    },
+    {
+     "seq": 18,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "7a55c366b6e449c6829426b944f08cc9": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 5,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 12,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "735a58651e2443af8fd00fb66ce9a5fd": {
+   "task": "fin-t26",
+   "step": 0,
+   "events": [
+    {
+     "seq": 5,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 26,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "83582f0dd9fe4ed98ce786ccdd2269a6": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 7,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 49,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "f9c4c99cbf674204acc9fd69fb21530f": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 18,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "9e09f3516b7f4019a8ed029dff4d9840": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 30,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 36,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "a41b7739ec31488e904733f21a7a0a78": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 42,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 45,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "e7f1b11f909a44b0ac144aadb742f0b4": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 11,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 22,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 38,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 45,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "b926f8baedaa4036a572db52e1cd593f": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 6,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 27,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 39,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 73,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 83,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "ec412a13e46341b3ab77a7a497f9db9b": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 6,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 24,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 31,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 32,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  },
+  "bea642fc42e84c1eb60d7c9bbf025f78": {
+   "task": "fin-t1",
+   "step": 0,
+   "events": [
+    {
+     "seq": 48,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    },
+    {
+     "seq": 51,
+     "client_match": true,
+     "portfolio_match": true,
+     "stored_match": true,
+     "old_bound": true,
+     "long_text": true
+    }
+   ],
+   "target": true
+  }
+ },
+ "counts": {
+  "filings": 67,
+  "target": 61,
+  "public_accept": 61,
+  "false_accept": 0,
+  "missed_target": 0,
+  "missed_long_target": 0
+ },
+ "pairs": {
+  "both_yes": 112,
+  "both_yes_unequal_R": 36
+ }
+}

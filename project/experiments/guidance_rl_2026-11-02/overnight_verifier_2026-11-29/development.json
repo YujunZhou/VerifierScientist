@@ -1,0 +1,617 @@
+{
+  "cases": [
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 9,
+      "task": "fin-t35",
+      "traj": "7e8417ed33064d749db64e785a737ca2"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": false,
+        "native_value": false,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "birthday",
+      "reading": "report_date",
+      "seq": 21,
+      "task": "fin-t45",
+      "traj": "42a8bff2086a4e3ab17822eea6cb9df2"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 7,
+      "task": "fin-t33",
+      "traj": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 11,
+      "task": "fin-t33",
+      "traj": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 17,
+      "task": "fin-t33",
+      "traj": "58f1db7d9cf148dbbf17d9ad46bbd724"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 5,
+      "task": "fin-t33",
+      "traj": "f32ecd9fc7ad4b6d92b67eff51fda92c"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 5,
+      "task": "fin-t35",
+      "traj": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 10,
+      "task": "fin-t35",
+      "traj": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 19,
+      "task": "fin-t35",
+      "traj": "1a74908616954637b69bff3d8216d6ec"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 18,
+      "task": "fin-t35",
+      "traj": "6933790b3971402facae18910ff79631"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 24,
+      "task": "fin-t35",
+      "traj": "c98055cd4e9c439ca38466f4cf2fdfac"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 14,
+      "task": "fin-t33",
+      "traj": "9ac08545167940bab5c0bf72922eac97"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 8,
+      "task": "fin-t38",
+      "traj": "b4bfda3ef6164f95865c203082ed9dbe"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 26,
+      "task": "fin-t27",
+      "traj": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 31,
+      "task": "fin-t27",
+      "traj": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 77,
+      "task": "fin-t27",
+      "traj": "af5b1e35272b4562b690576cf31eb883"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 5,
+      "task": "fin-t27",
+      "traj": "303aa7cf63014efd99a8dffa7f7c29cf"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 14,
+      "task": "fin-t40",
+      "traj": "d62931d941af42d78297acf2ef9ddb16"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": true,
+        "public_old_value": false,
+        "review": false,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 37,
+      "task": "fin-t27",
+      "traj": "2c0cdc511b1248e9820e3db76831109d"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 3,
+      "task": "fin-t27",
+      "traj": "180067b5874f45acb62e7367fee0054f"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 30,
+      "task": "fin-t27",
+      "traj": "f87762e8819e4accb1ecc1bddff0da27"
+    },
+    {
+      "evidence": {
+        "body": true,
+        "native": false,
+        "native_value": false,
+        "oracle_new": true,
+        "public": false,
+        "public_old_value": false,
+        "review": true,
+        "value": true
+      },
+      "kind": "birthday",
+      "reading": "explicit_birth_value",
+      "seq": 3,
+      "task": "fin-t39",
+      "traj": "77143224ae814a9f998b4954092270e9"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 34,
+      "task": "fin-t11",
+      "traj": "aa734d026e314eb8bb6f910cd08b7c24"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 38,
+      "task": "fin-t11",
+      "traj": "aa734d026e314eb8bb6f910cd08b7c24"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 12,
+      "task": "fin-t14",
+      "traj": "b7e999524195422b809afb2e8703cb3a"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": true,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 23,
+      "task": "fin-t11",
+      "traj": "55c1894c120d40a6af6557ea14d1e2ab"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": true,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 49,
+      "task": "fin-t11",
+      "traj": "2ba9cd36b0ea45c4a6868d23417d59fc"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 57,
+      "task": "fin-t11",
+      "traj": "2ba9cd36b0ea45c4a6868d23417d59fc"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 14,
+      "task": "fin-t11",
+      "traj": "55c1894c120d40a6af6557ea14d1e2ab"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": true,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 77,
+      "task": "fin-t11",
+      "traj": "05ec14925f364ff9873423cd91cded8d"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": true,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 28,
+      "task": "fin-t11",
+      "traj": "8b31d39f99714ec39b00d5559ad05e39"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 24,
+      "task": "fin-t11",
+      "traj": "61ac6fe996ff463ea76b73e16a2a392e"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": true,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 7,
+      "task": "fin-t11",
+      "traj": "55c1894c120d40a6af6557ea14d1e2ab"
+    },
+    {
+      "evidence": {
+        "body": false,
+        "native": true,
+        "native_value": true,
+        "oracle_new": false,
+        "public": false,
+        "public_old_value": false,
+        "review": false,
+        "value": false
+      },
+      "kind": "phone",
+      "reading": "case_reference",
+      "seq": 27,
+      "task": "fin-t11",
+      "traj": "05ec14925f364ff9873423cd91cded8d"
+    }
+  ],
+  "totals": {
+    "case_reference": {
+      "body": 0,
+      "denominator": 12,
+      "native": 12,
+      "native_value": 12,
+      "oracle_new": 0,
+      "public": 0,
+      "public_old_value": 5,
+      "review": 0,
+      "value": 0
+    },
+    "explicit_birth_value": {
+      "body": 21,
+      "denominator": 21,
+      "native": 0,
+      "native_value": 0,
+      "oracle_new": 21,
+      "public": 1,
+      "public_old_value": 0,
+      "review": 20,
+      "value": 21
+    },
+    "report_date": {
+      "body": 0,
+      "denominator": 1,
+      "native": 0,
+      "native_value": 0,
+      "oracle_new": 0,
+      "public": 0,
+      "public_old_value": 0,
+      "review": 0,
+      "value": 0
+    }
+  }
+}

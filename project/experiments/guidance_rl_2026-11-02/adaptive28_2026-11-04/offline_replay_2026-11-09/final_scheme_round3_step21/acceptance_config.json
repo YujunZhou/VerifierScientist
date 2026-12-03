@@ -1,0 +1,32 @@
+{
+  "optimization": {
+    "generator_model": "gpt-6-luna",
+    "judge_model": "gpt-6-luna",
+    "semantic_auditor_model": "gpt-6-luna",
+    "judge_replicates": 3,
+    "max_rounds": 4,
+    "bootstrap_samples": 500,
+    "min_confirm_pairs": 20,
+    "score_protocol": "aligned_v2",
+    "baseline_start": true,
+    "candidate_names": [
+      "error_repair"
+    ],
+    "stage": "adaptive28-2026-11-04",
+    "gate_protocol": "pooled_v3",
+    "gate_parameters": {
+      "min_pairs": 20,
+      "min_effect": 0.01,
+      "noninferiority": 0.03,
+      "mae_tolerance": 0.02,
+      "worst_group_tolerance": 0.02,
+      "recall_tolerance": 0.05,
+      "min_gold": 30,
+      "min_clean": 20,
+      "recall_veto": "confirmed"
+    },
+    "repair_draws": 3,
+    "feedback_selection": "balanced_v2"
+  },
+  "incumbent": "647d5da975f90507785e4a98472825b20658190e01848a809af43a4a04100ce4"
+}

@@ -1,0 +1,56 @@
+{
+  "conditions": {
+    "short": {
+      "f1_mean": 0.5370803437796874,
+      "pair_acc_mean": 0.7407407407407407,
+      "false_positives_by_replicate": {
+        "V-IC": [
+          2,
+          2,
+          0
+        ],
+        "V-ID": [
+          79,
+          70,
+          72
+        ]
+      }
+    },
+    "detailed": {
+      "f1_mean": 0.5376127238755284,
+      "pair_acc_mean": 0.7407407407407407,
+      "false_positives_by_replicate": {
+        "V-IC": [
+          61,
+          63,
+          74
+        ],
+        "V-ID": [
+          19,
+          45,
+          23
+        ]
+      }
+    },
+    "detailed_code_aligned": {
+      "f1_mean": 0.5365064431351125,
+      "pair_acc_mean": 0.8148148148148148,
+      "false_positives_by_replicate": {
+        "V-IC": [
+          4,
+          5,
+          3
+        ],
+        "V-ID": [
+          78,
+          92,
+          79
+        ]
+      }
+    }
+  },
+  "actual_replicates": 3,
+  "stage_spent_usd": 0.7208362000000053,
+  "total_spent_usd": 4.790360500000015,
+  "note": "Raw paired helper text says two draws, but numerical arrays and resampling use all three. This annotation does not alter raw artifact."
+}

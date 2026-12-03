@@ -1,0 +1,15 @@
+{
+ "exhaustive_small_rank_checks": 36,
+ "select": {
+  "runs": 72,
+  "groups": 9,
+  "pairs": 252,
+  "field_control_tasks": 4
+ },
+ "confirm": {
+  "runs": 616,
+  "groups": 77,
+  "pairs": 2156,
+  "field_control_tasks": 10
+ }
+}

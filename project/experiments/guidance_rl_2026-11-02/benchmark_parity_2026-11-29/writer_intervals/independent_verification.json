@@ -1,0 +1,167 @@
+{
+ "digests_checked": 3,
+ "windows": {
+  "1": 11734,
+  "2": 3659,
+  "3": 7407,
+  "4": 7646
+ },
+ "changed": {
+  "debit_interval_changed": 0,
+  "retained_interval_changed": 1,
+  "cannot_explain_by_shifting_C": 0
+ },
+ "by_task": {
+  "dl-t22": {
+   "statuses": 199,
+   "rows_with_wrong": 2,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t23": {
+   "statuses": 313,
+   "rows_with_wrong": 1,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t8": {
+   "statuses": 1346,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t37": {
+   "statuses": 3812,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t19": {
+   "statuses": 395,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t3": {
+   "statuses": 386,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t44": {
+   "statuses": 1862,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t33": {
+   "statuses": 436,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t5": {
+   "statuses": 157,
+   "rows_with_wrong": 2,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t36": {
+   "statuses": 572,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t17": {
+   "statuses": 711,
+   "rows_with_wrong": 3,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t13": {
+   "statuses": 371,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t45": {
+   "statuses": 231,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t48": {
+   "statuses": 15162,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t35": {
+   "statuses": 928,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t41": {
+   "statuses": 1614,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t11": {
+   "statuses": 259,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t15": {
+   "statuses": 760,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "fin-t9": {
+   "statuses": 844,
+   "rows_with_wrong": 0,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  },
+  "dl-t9": {
+   "statuses": 88,
+   "rows_with_wrong": 2,
+   "runs_with_changed_checkpoint": 0,
+   "runs_with_changed_debit_mask": 0
+  }
+ },
+ "verified_against_original_616": true,
+ "comparisons": {
+  "official": {
+   "covered": 614,
+   "ranking": {
+    "correct": 1103,
+    "abstain_true_difference": 228,
+    "abstain_true_tie": 824,
+    "false_split": 1
+   }
+  },
+  "official_on_checked": {
+   "covered": 613,
+   "ranking": {
+    "correct": 1102,
+    "abstain_true_difference": 228,
+    "abstain_true_tie": 824,
+    "opposite": 1,
+    "false_split": 1
+   }
+  },
+  "checked": {
+   "covered": 614,
+   "ranking": {
+    "correct": 1103,
+    "abstain_true_difference": 228,
+    "abstain_true_tie": 824,
+    "false_split": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "counts": {
+  "select": {
+   "n": 4,
+   "mentioned_but_wrong_link": 2,
+   "mentioned_but_excluded": 2
+  },
+  "confirm": {
+   "n": 20,
+   "mentioned_but_wrong_link": 10,
+   "mentioned_but_excluded": 10
+  },
+  "propose": {
+   "n": 4,
+   "mentioned_but_wrong_link": 2,
+   "mentioned_but_excluded": 2
+  }
+ },
+ "rows": [
+  {
+   "task": "fin-t40",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t40",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t40",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t40",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t36",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t36",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t36",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t36",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t37",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t37",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t37",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t37",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t41",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t41",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t41",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t41",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t45",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t45",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t45",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t45",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t48",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t48",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t48",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t48",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t39",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t39",
+   "stored_match": true,
+   "mentioned": true,
+   "body_role": "excluded"
+  },
+  {
+   "task": "fin-t39",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "active"
+  },
+  {
+   "task": "fin-t39",
+   "stored_match": false,
+   "mentioned": true,
+   "body_role": "excluded"
+  }
+ ]
+}

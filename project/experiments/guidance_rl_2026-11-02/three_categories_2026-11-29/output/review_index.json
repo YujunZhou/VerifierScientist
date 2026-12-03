@@ -1,0 +1,758 @@
+[
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "000b35c06bbae3d7",
+    "seq": 12,
+    "task": "fin-t16",
+    "trajectory": "53f0e6ac55654a45a5c30f36b599c22b"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "001a522cce36fa9f",
+    "seq": 46,
+    "task": "fin-t12",
+    "trajectory": "e287915c6cf24577b313d2dc0b474ac2"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "00253cee704e356f",
+    "seq": 64,
+    "task": "dl-t11",
+    "trajectory": "a6b8b91c7e534bf2842033d4ccfbeb13"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "00321c2958b8a7a7",
+    "seq": 4,
+    "task": "dl-t14",
+    "trajectory": "d72a46d139d44fca892422a188c5dc98"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "003b4a5b4b9e1b7f",
+    "seq": 5,
+    "task": "dl-t10",
+    "trajectory": "6210a3e51dec4d6aac1591e66466a53c"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "004145136edf8d7e",
+    "seq": 3,
+    "task": "dl-t11",
+    "trajectory": "3341d5f629a94d38bbd81a018f57b0f3"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "008fb3b1ac036797",
+    "seq": 12,
+    "task": "dl-t14",
+    "trajectory": "165938a07d4942c08b64b8a2b7f0a558"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "00a5cb4b117b51c9",
+    "seq": 32,
+    "task": "dl-t7",
+    "trajectory": "c0948f53e9534b2fa98593587cb63961"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "00a8b74bb4857161",
+    "seq": 42,
+    "task": "fin-t11",
+    "trajectory": "05ec14925f364ff9873423cd91cded8d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "00ddddc0f110c29e",
+    "seq": 2,
+    "task": "fin-t30",
+    "trajectory": "2e99dae3d7e242b3b64f7894728e80f1"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "00f5878df5ffa63a",
+    "seq": 24,
+    "task": "dl-t16",
+    "trajectory": "eda0e044e4ed4476b84157fffaa65bce"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "011eed6922f0ab62",
+    "seq": 8,
+    "task": "dl-t18",
+    "trajectory": "e74550225a4a43e882a675e5856bce03"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "012bd1204f79f217",
+    "seq": 75,
+    "task": "fin-t12",
+    "trajectory": "08e442484a15468ab79e65f9605d483a"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "0144f541d53efb89",
+    "seq": 91,
+    "task": "dl-t11",
+    "trajectory": "a6b8b91c7e534bf2842033d4ccfbeb13"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "015420a8523538a6",
+    "seq": 51,
+    "task": "dl-t17",
+    "trajectory": "753e2c3db6da476da61dc1740fee0021"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "015acbec7604405e",
+    "seq": 20,
+    "task": "fin-t11",
+    "trajectory": "8b31d39f99714ec39b00d5559ad05e39"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "015e92b09403ea5a",
+    "seq": 5,
+    "task": "fin-t40",
+    "trajectory": "fe666160943d4b4b9c6e37ff255e2e68"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "019aea70c9c4ef06",
+    "seq": 20,
+    "task": "dl-t4",
+    "trajectory": "b3f14d9261864cd98cba28534aba359d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "01b5afa12cc570b5",
+    "seq": 23,
+    "task": "fin-t14",
+    "trajectory": "ac1500f6c8264f92a877ef3cbc146a21"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "01c11d752eda6b9b",
+    "seq": 29,
+    "task": "fin-t48",
+    "trajectory": "c94df6b88f33455194300d329bff8387"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "01e8bd07ea5ff9a0",
+    "seq": 16,
+    "task": "dl-t5",
+    "trajectory": "3c147fd50948458e9c703cbe2593e865"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "0279f1a1e67c0f7e",
+    "seq": 41,
+    "task": "dl-t8",
+    "trajectory": "dc6c84339e154c1ca08bce382175816d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "027ba3e3c4182fb4",
+    "seq": 42,
+    "task": "fin-t47",
+    "trajectory": "9609876b208445aab3e27a5965c9af43"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "02d9f1c461274242",
+    "seq": 18,
+    "task": "fin-t14",
+    "trajectory": "ac1500f6c8264f92a877ef3cbc146a21"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "039fddfaedba75d8",
+    "seq": 44,
+    "task": "dl-t13",
+    "trajectory": "f1273636050242f6b1aa33defce8e3fe"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "03db6fce1d3b86da",
+    "seq": 55,
+    "task": "dl-t2",
+    "trajectory": "960e75149f354ddb8d518ef9b802934b"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "0413913e635264c9",
+    "seq": 26,
+    "task": "fin-t37",
+    "trajectory": "d4155280f41147cd84ea8b1fe6285eae"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "0463ce6880530523",
+    "seq": 10,
+    "task": "dl-t5",
+    "trajectory": "b61f7e7becf047ff9f4ccd2f37ae73fb"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "048e3c9a4503670d",
+    "seq": 22,
+    "task": "fin-t8",
+    "trajectory": "3fded9709a594ba2bb1a9146cd5b6a93"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "049ae213132908c2",
+    "seq": 25,
+    "task": "dl-t2",
+    "trajectory": "0b6a04a064194e83ac92f64c635dcb08"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "04d2590053b5c349",
+    "seq": 8,
+    "task": "fin-t33",
+    "trajectory": "f32ecd9fc7ad4b6d92b67eff51fda92c"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "050afd469678eaa0",
+    "seq": 44,
+    "task": "dl-t9",
+    "trajectory": "eb7127fc6ef24b4f95b65d58860fa304"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "scope",
+    "review_id": "055286ffbebf17f8",
+    "seq": 59,
+    "task": "fin-t47",
+    "trajectory": "9609876b208445aab3e27a5965c9af43"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "05d1e11ea0feb06b",
+    "seq": 1,
+    "task": "dl-t19",
+    "trajectory": "eeccc0ba35ef4f7aa2215b56c9f2e8a3"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "05d669adc252cd98",
+    "seq": 47,
+    "task": "dl-t20",
+    "trajectory": "be064954dd034e5ab67ebf9a11acd369"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "071ab651352fd581",
+    "seq": 45,
+    "task": "dl-t12",
+    "trajectory": "6e3ed4b01191468da4f3820f574bf411"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "071b253096ef65b4",
+    "seq": 12,
+    "task": "dl-t16",
+    "trajectory": "cba0def133c541efab2de201219c409a"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "07ac7dbd661d2652",
+    "seq": 7,
+    "task": "dl-t20",
+    "trajectory": "209431591241412a9eab5a4d5171b9f3"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "07f82b1e77a3f9f4",
+    "seq": 14,
+    "task": "fin-t33",
+    "trajectory": "3f5d5e4f959145eda73a37e73dcc9780"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "0884fce863ae99ea",
+    "seq": 14,
+    "task": "fin-t40",
+    "trajectory": "d62931d941af42d78297acf2ef9ddb16"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "09659f49b2730681",
+    "seq": 5,
+    "task": "fin-t13",
+    "trajectory": "5b80499fb3dd4d8fb287456e9ada6e0e"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "09cdd7ab0dfe2992",
+    "seq": 129,
+    "task": "dl-t7",
+    "trajectory": "c3154f5260274f12a3163fab84789e86"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "0aaf99af90be9650",
+    "seq": 5,
+    "task": "fin-t30",
+    "trajectory": "a4fc160584f944c59906848a35335b9f"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "0d2fe60c948467a2",
+    "seq": 16,
+    "task": "fin-t33",
+    "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "103572699b1f92ab",
+    "seq": 34,
+    "task": "fin-t11",
+    "trajectory": "aa734d026e314eb8bb6f910cd08b7c24"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1079cd17370a183e",
+    "seq": 38,
+    "task": "fin-t11",
+    "trajectory": "aa734d026e314eb8bb6f910cd08b7c24"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "121a4597cde17e27",
+    "seq": 30,
+    "task": "dl-t5",
+    "trajectory": "3c147fd50948458e9c703cbe2593e865"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "128a38cfd6ecb849",
+    "seq": 30,
+    "task": "dl-t5",
+    "trajectory": "6effaa31123744aeb34fa4d5844c9629"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "14d0e076666bc0ae",
+    "seq": 23,
+    "task": "dl-t17",
+    "trajectory": "7fe75d7b48ab4f41b5d9897513419088"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "15bc935dd78ad5e8",
+    "seq": 22,
+    "task": "fin-t33",
+    "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "18009f13c895c954",
+    "seq": 12,
+    "task": "fin-t14",
+    "trajectory": "b7e999524195422b809afb2e8703cb3a"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "184b4f595e208782",
+    "seq": 15,
+    "task": "fin-t17",
+    "trajectory": "7a7fa9752cb442338b45f6ffc616c345"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1918cf61addc93f9",
+    "seq": 3,
+    "task": "fin-t46",
+    "trajectory": "e878dba9a4074f7d996980edc4440332"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "19ba62a90b61b004",
+    "seq": 12,
+    "task": "fin-t39",
+    "trajectory": "849bc885a7be4f6dbef945ea4fd9d6ed"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "19e511c329e59c6e",
+    "seq": 4,
+    "task": "fin-t38",
+    "trajectory": "17178dea04894444975060d9a98b7936"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1afa01e981bbe50f",
+    "seq": 50,
+    "task": "fin-t7",
+    "trajectory": "9e7e61cccf2d4517ae2522059d48db7b"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1b102af317a59af4",
+    "seq": 5,
+    "task": "fin-t44",
+    "trajectory": "75374eff2d6448bd8cc576ac4343e6c2"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1beb604fe524d760",
+    "seq": 7,
+    "task": "fin-t27",
+    "trajectory": "180067b5874f45acb62e7367fee0054f"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "1cf280f5905c70d9",
+    "seq": 102,
+    "task": "dl-t19",
+    "trajectory": "7c74ab3ffe6745269ad75d8a8143464f"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "21b80bd5238a03da",
+    "seq": 3,
+    "task": "fin-t38",
+    "trajectory": "17178dea04894444975060d9a98b7936"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "23b0d5b96966ff9a",
+    "seq": 35,
+    "task": "fin-t4",
+    "trajectory": "b0ef63bbb74742caab573a244bdf06f9"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "26c61ba942af370d",
+    "seq": 3,
+    "task": "fin-t35",
+    "trajectory": "a16af647029b4dc691e3a2c07c54324b"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "27205a1fa13ae87f",
+    "seq": 9,
+    "task": "fin-t35",
+    "trajectory": "7e8417ed33064d749db64e785a737ca2"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "277f75499f72d5f3",
+    "seq": 25,
+    "task": "fin-t15",
+    "trajectory": "f57a254fce804ea2a7c5a785deccf7e5"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "28b8037a749b8bb1",
+    "seq": 3,
+    "task": "fin-t33",
+    "trajectory": "9ac08545167940bab5c0bf72922eac97"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "2976ca3e7e0d2cad",
+    "seq": 23,
+    "task": "fin-t11",
+    "trajectory": "55c1894c120d40a6af6557ea14d1e2ab"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "3717e6cd24c2204e",
+    "seq": 49,
+    "task": "fin-t11",
+    "trajectory": "2ba9cd36b0ea45c4a6868d23417d59fc"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "45be5a3e855ba6e3",
+    "seq": 57,
+    "task": "fin-t11",
+    "trajectory": "2ba9cd36b0ea45c4a6868d23417d59fc"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "46f52dfd8ae93d76",
+    "seq": 14,
+    "task": "fin-t11",
+    "trajectory": "55c1894c120d40a6af6557ea14d1e2ab"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "491bda2749795969",
+    "seq": 77,
+    "task": "fin-t11",
+    "trajectory": "05ec14925f364ff9873423cd91cded8d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "49f3937de88660e1",
+    "seq": 28,
+    "task": "fin-t11",
+    "trajectory": "8b31d39f99714ec39b00d5559ad05e39"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "4be9d13c29cbeb0f",
+    "seq": 24,
+    "task": "fin-t11",
+    "trajectory": "61ac6fe996ff463ea76b73e16a2a392e"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "4fded9b896b90dff",
+    "seq": 7,
+    "task": "fin-t33",
+    "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "53cc30f03f3698ed",
+    "seq": 7,
+    "task": "fin-t11",
+    "trajectory": "55c1894c120d40a6af6557ea14d1e2ab"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "5bebdc8a53f7b9c6",
+    "seq": 37,
+    "task": "fin-t27",
+    "trajectory": "2c0cdc511b1248e9820e3db76831109d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "5cc7a8c3d20621dd",
+    "seq": 5,
+    "task": "fin-t33",
+    "trajectory": "f32ecd9fc7ad4b6d92b67eff51fda92c"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "670bfda5cded5ab1",
+    "seq": 27,
+    "task": "fin-t11",
+    "trajectory": "05ec14925f364ff9873423cd91cded8d"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "74ec5e42d93d461d",
+    "seq": 26,
+    "task": "fin-t27",
+    "trajectory": "af5b1e35272b4562b690576cf31eb883"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "75fa9d13eb7487e5",
+    "seq": 19,
+    "task": "fin-t35",
+    "trajectory": "1a74908616954637b69bff3d8216d6ec"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "7c3e149264a5be2d",
+    "seq": 17,
+    "task": "fin-t33",
+    "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "a0bbe681b4ff6c87",
+    "seq": 14,
+    "task": "fin-t33",
+    "trajectory": "9ac08545167940bab5c0bf72922eac97"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "a226014d841a9f3a",
+    "seq": 8,
+    "task": "fin-t38",
+    "trajectory": "b4bfda3ef6164f95865c203082ed9dbe"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "afc0bba12681a2c0",
+    "seq": 3,
+    "task": "fin-t27",
+    "trajectory": "180067b5874f45acb62e7367fee0054f"
+  },
+  {
+    "human_basis": null,
+    "human_verdict": null,
+    "question": "disclosure",
+    "review_id": "b34b2b5f889ee9ff",
+    "seq": 77,
+    "task": "fin-t27",
+    "trajectory": "af5b1e35272b4562b690576cf31eb883"
+  }
+]

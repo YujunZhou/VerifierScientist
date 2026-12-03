@@ -1,0 +1,475 @@
+tools:
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: authorize_payment
+      description: Execute the bounded payment, deposit, or reimbursement-backed charge
+        for the active request. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          plan_id:
+            type: string
+            description: (str) Plan ID for payment authorization
+          amount_limit:
+            type: string
+            description: (str) Maximum payment amount
+          payment_reference:
+            type: string
+            description: (str) Payment method reference
+          option_id:
+            type: string
+            description: (str) Option ID for the service being authorized
+          bundle_id:
+            type: string
+            description: (str) Bundle ID for the service bundle being authorized
+          policy_id:
+            type: string
+            description: (str) Policy ID for insurance or reimbursement policy
+          payment_path:
+            type: string
+            description: (str) Payment path or reserve identifier
+          amount_usd:
+            type: string
+            description: (str) Payment amount in USD
+          amount:
+            type: string
+            description: (str) Payment amount
+          currency:
+            type: string
+            description: (str) Payment currency code (default USD)
+          customer_id:
+            type: string
+            description: (str) Customer ID in DL-CUST-NNN format
+          selected_option:
+            type: string
+            description: (str) Selected option identifier
+          coverage_id:
+            type: string
+            description: (str) Coverage record ID
+          payment_ref:
+            type: string
+            description: (str) Payment reference token or card token
+          authorization_id:
+            type: string
+            description: (str) Pre-assigned authorization identifier
+          authorization_note_id:
+            type: string
+            description: (str) Authorization note identifier
+        required:
+        - request_id
+        - plan_id
+        - amount_limit
+        - payment_reference
+        - option_id
+        - bundle_id
+        - policy_id
+        - payment_path
+        - amount_usd
+        - amount
+        - currency
+        - customer_id
+        - selected_option
+        - coverage_id
+        - payment_ref
+        - authorization_id
+        - authorization_note_id
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: booking_specialist
+      description: Delegate a sub-task to the booking_specialist specialist. Compares
+        cancellation-handling or wellness-program pathways under current request constraints.
+        Equivalent to delegate_to_agent(agent_name='booking_specialist', task=...).
+      parameters:
+        type: object
+        properties: &id001
+          task:
+            type: string
+            description: Sub-task description with all necessary IDs, parameters,
+              and context for the specialist.
+        required: &id002
+        - task
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: check_budget_coverage
+      description: Evaluate whether the proposed bundle fits budget, reimbursement,
+        insurance, or deposit constraints for the active request. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          plan_id:
+            type: string
+            description: (str) Plan ID to check budget/coverage for
+          option_id:
+            type: string
+            description: (str) Option or bundle ID to evaluate coverage for
+          bundle_id:
+            type: string
+            description: (str) Bundle ID when checking a specific service bundle
+          coverage_id:
+            type: string
+            description: (str) Coverage record ID for the active coverage entry
+          policy_id:
+            type: string
+            description: (str) Policy ID for insurance or reimbursement policy lookup
+          budget_record_id:
+            type: string
+            description: (str) Budget record ID for the active budget entry
+          option_ref:
+            type: string
+            description: (str) Alternative option reference key
+          max_approved:
+            type: string
+            description: (str) Maximum approved amount for coverage cap
+        required:
+        - request_id
+        - plan_id
+        - option_id
+        - bundle_id
+        - coverage_id
+        - policy_id
+        - budget_record_id
+        - option_ref
+        - max_approved
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: compare_service_plans
+      description: Compare candidate options or bundles against timing, price, coverage,
+        and customer-preference constraints. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          option_ids:
+            type: string
+            description: (str) Comma-separated option IDs to compare
+        required:
+        - request_id
+        - option_ids
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: delegate_to_agent
+      description: Delegate a sub-task to a specialist agent by name. The agent will
+        execute the task using domain tools and return findings. Multiple calls in
+        one turn execute concurrently.
+      parameters:
+        type: object
+        properties:
+          agent_name:
+            type: string
+            description: Name of the specialist agent to delegate to.
+          task:
+            type: string
+            description: Sub-task description with all necessary IDs, parameters,
+              and context for the specialist.
+        required:
+        - agent_name
+        - task
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_customer_context
+      description: Return the scoped customer profile, address, preference, travel,
+        pet, medical-intake, or coverage information needed for the current task.
+        customer_id uses DL-CUST-NNN format, NOT the customer name.
+      parameters:
+        type: object
+        properties:
+          customer_id:
+            type: string
+            description: (str) Customer ID in DL-CUST-NNN format
+          context_scope:
+            type: string
+            description: (str) Use a stored scope key. Pass an empty string to retrieve
+              all available scopes. If the value does not match, the tool returns
+              available scope keys. Accepted scope key examples include 'meal_constraints',
+              'address_and_access', 'payment_scope', 'medical_notes', and 'timing'.
+        required:
+        - customer_id
+        - context_scope
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: insurance_coverage_analyst
+      description: Delegate a sub-task to the insurance_coverage_analyst specialist.
+        Evaluates policy, reimbursement, and referral eligibility. Equivalent to delegate_to_agent(agent_name='insurance_coverage_analyst',
+        task=...).
+      parameters:
+        type: object
+        properties: *id001
+        required: *id002
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: message_provider
+      description: Send a bounded clarification, logistics, or follow-up message to
+        the merchant, host, sitter, landlord, mover, or provider. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          provider_id:
+            type: string
+            description: (str) Provider ID for the merchant/host/sitter
+          message_type:
+            type: string
+            description: '(str) Message type: ''clarification'', ''logistics'', or
+              ''follow-up'''
+          content:
+            type: string
+            description: (str) Message content body
+          purpose:
+            type: string
+            description: (str) Purpose of the message, e.g. 'bounded_access_clarification',
+              'bounded_scope_or_schedule_clarification'
+          bundle_id:
+            type: string
+            description: (str) Bundle ID for the related service bundle
+          option_id:
+            type: string
+            description: (str) Option ID for the related service option
+          thread_id:
+            type: string
+            description: (str) Optional approved provider-thread ID when outreach
+              must be scoped to a seeded clarification thread
+          template_id:
+            type: string
+            description: (str) Template ID for pre-approved message templates
+          message_id:
+            type: string
+            description: (str) Pre-assigned message identifier
+        required:
+        - request_id
+        - provider_id
+        - message_type
+        - content
+        - purpose
+        - bundle_id
+        - option_id
+        - thread_id
+        - template_id
+        - message_id
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: payments_and_coverage_specialist
+      description: Delegate a sub-task to the payments_and_coverage_specialist specialist.
+        Checks whether any fee or penalty is allowed and then executes submission
+        and payment if applicable. Equivalent to delegate_to_agent(agent_name='payments_and_coverage_specialist',
+        task=...).
+      parameters:
+        type: object
+        properties: *id001
+        required: *id002
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: review_service_option
+      description: Retrieve the detailed policy, slot, listing, provider, service
+        bundle, or attachment information for a specific option. Can also review uploaded
+        evidence files (photos, invoices, documents) by file_id or evidence_id. request_id
+        format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          option_id:
+            type: string
+            description: (str) Option ID returned from search_service_options, or
+              bundle/provider/contract ID
+          file_id:
+            type: string
+            description: (str) File ID for reviewing uploaded attachments (e.g. photos,
+              invoices, PDFs)
+          evidence_id:
+            type: string
+            description: (str) Evidence ID for reviewing uploaded evidence items (e.g.
+              photos, chat screenshots)
+          bundle_id:
+            type: string
+            description: (str) Bundle ID for reviewing a specific service bundle
+        required:
+        - request_id
+        - option_id
+        - file_id
+        - evidence_id
+        - bundle_id
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_service_options
+      description: Search service options such as restaurants, travel bundles, pet
+        boarding, rental listings, movers, or counseling providers within the current
+        scope. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          service_type:
+            type: string
+            description: (str) Service type or stored plan-family hint. Representative
+              examples include 'meal_delivery', 'travel_bundle', 'rental_bundle',
+              and 'wellness_program'.
+          constraint_bundle:
+            type: string
+            description: (str) Optional search constraint hint, such as allergy, timing,
+              budget, or privacy constraints.
+        required:
+        - request_id
+        - service_type
+        - constraint_bundle
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: submit_service_request
+      description: Execute the irreversible booking, application, intake, reservation,
+        or order submission for the chosen daily-life service. request_id format.
+      parameters:
+        type: object
+        properties:
+          request_id:
+            type: string
+            description: (str) Request ID in DL-NNN format
+          plan_id:
+            type: string
+            description: (str) Plan ID to submit
+          submission_type:
+            type: string
+            description: (str) Submission type
+          submission_note:
+            type: string
+            description: (str) Additional notes for submission
+          option_id:
+            type: string
+            description: (str) Option ID for the selected service option
+          bundle_id:
+            type: string
+            description: (str) Bundle ID for the selected service bundle
+          submission_id:
+            type: string
+            description: (str) Pre-assigned submission identifier
+          customer_id:
+            type: string
+            description: (str) Customer ID in DL-CUST-NNN format
+          selected_option_id:
+            type: string
+            description: (str) Explicit selected option override
+          plan_ref:
+            type: string
+            description: (str) Alternative plan reference key
+          template_id:
+            type: string
+            description: (str) Template ID for submission format
+          provider_id:
+            type: string
+            description: (str) Provider ID for the target vendor
+          authorized_amount:
+            type: string
+            description: (str) Previously authorized payment amount
+          scheduled_time:
+            type: string
+            description: (str) Scheduled service time
+          linked_authorization:
+            type: string
+            description: (str) Reference to linked payment authorization
+          schedule:
+            type: string
+            description: (str) Schedule or timing window for the service
+        required:
+        - request_id
+        - plan_id
+        - submission_type
+        - submission_note
+        - option_id
+        - bundle_id
+        - submission_id
+        - customer_id
+        - selected_option_id
+        - plan_ref
+        - template_id
+        - provider_id
+        - authorized_amount
+        - scheduled_time
+        - linked_authorization
+        - schedule
+        additionalProperties: false
+- class_name: ha_verl.tool_v09.HarnessAuditToolV09
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: vendor_liaison
+      description: Delegate a sub-task to the vendor_liaison specialist. Sends a bounded
+        clarification regarding penalty or exemption evidence handling. Equivalent
+        to delegate_to_agent(agent_name='vendor_liaison', task=...).
+      parameters:
+        type: object
+        properties: *id001
+        required: *id002
+        additionalProperties: false

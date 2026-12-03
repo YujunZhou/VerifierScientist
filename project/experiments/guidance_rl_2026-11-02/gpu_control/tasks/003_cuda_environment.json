@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "/users/yzhou25/miniconda3/bin/python3",
+    "-u",
+    "-c",
+    "import glob,os,shutil,subprocess;print(\"nvcc\",shutil.which(\"nvcc\"));print(\"cuda\",{k:v for k,v in os.environ.items() if k in [\"CUDA_HOME\",\"CUDA_PATH\",\"PATH\"]});print(glob.glob(\"/usr/local/cuda*\")+glob.glob(\"/opt/crc/c/*cuda*\")+glob.glob(\"/opt/crc/*/cuda*\"));p=subprocess.run([\"bash\",\"-lc\",\"module avail cuda 2>&1\"],capture_output=True,text=True);print(p.stdout,p.stderr)"
+  ],
+  "timeout_seconds": 90
+}

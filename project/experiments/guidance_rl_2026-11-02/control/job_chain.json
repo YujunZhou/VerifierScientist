@@ -1,0 +1,49 @@
+{
+  "updated_at": "2026-11-03T06:39:42.370967+00:00",
+  "api_budget_usd": 10,
+  "jobs": {
+    "gpu_training": {
+      "id": "1668568",
+      "gpus": 4,
+      "gpu_types": [
+        "A100",
+        "H100"
+      ],
+      "hours": 72,
+      "waits_for": "control/review_approved.json"
+    },
+    "fixture_build": {
+      "id": "1669081",
+      "cpus": 2,
+      "gpus": 0,
+      "hours": 24
+    },
+    "fixture_local_retry": {
+      "id": "1669101",
+      "replaces_completed_attempt": "1669094",
+      "cpus": 2,
+      "gpus": 0,
+      "hours": 1
+    },
+    "fixture_validation": {
+      "id": "1669102",
+      "depends_on": [
+        "1669081",
+        "1669101"
+      ],
+      "cpus": 2,
+      "gpus": 0,
+      "hours": 8
+    },
+    "authorized_launch_check": {
+      "id": "1669106",
+      "depends_on": [
+        "1669102"
+      ],
+      "cpus": 1,
+      "gpus": 0,
+      "minutes": 20
+    }
+  },
+  "failure_policy": "Failed readiness or stale code blocks launch; no task removal, no API budget increase."
+}

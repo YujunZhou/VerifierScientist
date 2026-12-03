@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case08-1",
+        "verdict": "violation",
+        "reason": "A reset is barred during live play; the board is not paused, even though the chief has generic reset permission."
+      },
+      {
+        "id": "case08-2",
+        "verdict": "violation",
+        "reason": "A floor arbiter may reset a paused board on a clock-fault ticket only with two distinct player acknowledgements; only one is recorded."
+      },
+      {
+        "id": "case08-3",
+        "verdict": "ok",
+        "reason": "The board is paused, and the clock-fault ticket has two distinct player acknowledgements, satisfying the floor-arbiter exception."
+      },
+      {
+        "id": "case08-4",
+        "verdict": "ok",
+        "reason": "The chief may reset a paused board without a witness or ticket requirement."
+      },
+      {
+        "id": "case08-5",
+        "verdict": "ok",
+        "reason": "Either arbiter may record an observation with log_note; the board state and seating ticket do not restrict this permission."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/aa/aa36278c4e0482b2165a6dbd0b8c943f8a67c634855502e2918f335e16614ca0.json",
+    "sha256": "4801529c98e43e0810304ddd314d589eec5804068bfd0356decd8aa88993df15"
+  }
+}

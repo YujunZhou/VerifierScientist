@@ -1,0 +1,26 @@
+{
+  "start_artifact": "227bda6aa35d7d1e7142d0a215303706aef7a52df349f7bac48b30d4407e92a6",
+  "rounds": {
+    "round2": {
+      "step": 14,
+      "incumbent_in": "227bda6aa35d7d1e7142d0a215303706aef7a52df349f7bac48b30d4407e92a6",
+      "artifact_out": "647d5da975f90507785e4a98472825b20658190e01848a809af43a4a04100ce4",
+      "accepted": false,
+      "winner": "incumbent",
+      "spent_usd": 0.0,
+      "seconds": 4
+    },
+    "round3": {
+      "step": 21,
+      "incumbent_in": "647d5da975f90507785e4a98472825b20658190e01848a809af43a4a04100ce4",
+      "artifact_out": "10edaba6a64fc17b2aff7ed0c8e8dd48ecb96394b7fcff52b2e64728abb88d27",
+      "accepted": false,
+      "winner": "incumbent",
+      "spent_usd": 0.0,
+      "seconds": 1
+    }
+  },
+  "heldout_spent_usd": 0.989,
+  "total_spent_usd": 0.989,
+  "ledger_total": 46.07561709999989
+}

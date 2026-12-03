@@ -1,0 +1,260 @@
+{
+ "dev_tasks": {
+  "finance": 22,
+  "daily_life": 8
+ },
+ "cell_support": {
+  "catalog_cells": 704,
+  "catalog_without_prior": 0,
+  "catalog_miss": 125,
+  "catalog_miss_prior_high": 125,
+  "natural_used_cells": 404,
+  "natural_used_without_prior": 0,
+  "natural_used_miss": 79,
+  "natural_used_miss_prior_high": 79
+ },
+ "weighted_development_subsample": {
+  "1": {
+   "mean": [
+    0.8458755349443462,
+    0.4881888195430981
+   ],
+   "draw_95pct_range": [
+    [
+     0.7596551423401957,
+     0.07373250295256582
+    ],
+    [
+     0.970453545610231,
+     0.732247071332148
+    ]
+   ]
+  },
+  "2": {
+   "mean": [
+    0.7686422371726485,
+    0.6977141874328521
+   ],
+   "draw_95pct_range": [
+    [
+     0.6878953241033837,
+     0.4387465487577823
+    ],
+    [
+     0.8720711509474972,
+     0.855808190407004
+    ]
+   ]
+  },
+  "4": {
+   "mean": [
+    0.7099615749542685,
+    0.8217447348145427
+   ],
+   "draw_95pct_range": [
+    [
+     0.6482755768003824,
+     0.6526369706507411
+    ],
+    [
+     0.797675236107368,
+     0.9207040500369826
+    ]
+   ]
+  },
+  "8": {
+   "mean": [
+    0.6534372577701093,
+    0.9190255601537807
+   ],
+   "draw_95pct_range": [
+    [
+     0.6016743207445225,
+     0.8459705961268316
+    ],
+    [
+     0.7088646654104738,
+     0.9985881454443603
+    ]
+   ]
+  },
+  "999": {
+   "mean": [
+    0.5797556859685048,
+    1.0
+   ],
+   "draw_95pct_range": [
+    [
+     0.5797556859685048,
+     1.0
+    ],
+    [
+     0.5797556859685048,
+     1.0
+    ]
+   ]
+  }
+ },
+ "run_gates": {
+  "('original', 'weak')": {
+   "runs": 160,
+   "kept": 2,
+   "positive": 21,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 137
+  },
+  "('original', 'low')": {
+   "runs": 160,
+   "kept": 8,
+   "positive": 21,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 131
+  },
+  "('original', 'prior_high')": {
+   "runs": 160,
+   "kept": 5,
+   "positive": 21,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 134
+  },
+  "('original', 'both')": {
+   "runs": 160,
+   "kept": 78,
+   "positive": 21,
+   "kept_positive": 4,
+   "kept_hits": 4,
+   "held_without_positive": 65
+  },
+  "('uniform', 'weak')": {
+   "runs": 640,
+   "kept": 21,
+   "positive": 544,
+   "kept_positive": 15,
+   "kept_hits": 15,
+   "held_without_positive": 90
+  },
+  "('uniform', 'low')": {
+   "runs": 640,
+   "kept": 71,
+   "positive": 544,
+   "kept_positive": 58,
+   "kept_hits": 56,
+   "held_without_positive": 83
+  },
+  "('uniform', 'prior_high')": {
+   "runs": 640,
+   "kept": 85,
+   "positive": 544,
+   "kept_positive": 63,
+   "kept_hits": 63,
+   "held_without_positive": 74
+  },
+  "('uniform', 'both')": {
+   "runs": 640,
+   "kept": 185,
+   "positive": 544,
+   "kept_positive": 155,
+   "kept_hits": 148,
+   "held_without_positive": 66
+  },
+  "('cautious', 'weak')": {
+   "runs": 640,
+   "kept": 8,
+   "positive": 52,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 580
+  },
+  "('cautious', 'low')": {
+   "runs": 640,
+   "kept": 92,
+   "positive": 52,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 496
+  },
+  "('cautious', 'prior_high')": {
+   "runs": 640,
+   "kept": 220,
+   "positive": 52,
+   "kept_positive": 0,
+   "kept_hits": 0,
+   "held_without_positive": 368
+  },
+  "('cautious', 'both')": {
+   "runs": 640,
+   "kept": 364,
+   "positive": 52,
+   "kept_positive": 12,
+   "kept_hits": 12,
+   "held_without_positive": 236
+  },
+  "('weighted', 'weak')": {
+   "runs": 640,
+   "kept": 13,
+   "positive": 444,
+   "kept_positive": 5,
+   "kept_hits": 5,
+   "held_without_positive": 188
+  },
+  "('weighted', 'low')": {
+   "runs": 640,
+   "kept": 92,
+   "positive": 444,
+   "kept_positive": 53,
+   "kept_hits": 49,
+   "held_without_positive": 157
+  },
+  "('weighted', 'prior_high')": {
+   "runs": 640,
+   "kept": 88,
+   "positive": 444,
+   "kept_positive": 47,
+   "kept_hits": 47,
+   "held_without_positive": 155
+  },
+  "('weighted', 'both')": {
+   "runs": 640,
+   "kept": 194,
+   "positive": 444,
+   "kept_positive": 122,
+   "kept_hits": 106,
+   "held_without_positive": 124
+  },
+  "('permuted', 'weak')": {
+   "runs": 640,
+   "kept": 25,
+   "positive": 553,
+   "kept_positive": 19,
+   "kept_hits": 19,
+   "held_without_positive": 81
+  },
+  "('permuted', 'low')": {
+   "runs": 640,
+   "kept": 76,
+   "positive": 553,
+   "kept_positive": 61,
+   "kept_hits": 61,
+   "held_without_positive": 72
+  },
+  "('permuted', 'prior_high')": {
+   "runs": 640,
+   "kept": 77,
+   "positive": 553,
+   "kept_positive": 50,
+   "kept_hits": 50,
+   "held_without_positive": 60
+  },
+  "('permuted', 'both')": {
+   "runs": 640,
+   "kept": 193,
+   "positive": 553,
+   "kept_positive": 161,
+   "kept_hits": 153,
+   "held_without_positive": 55
+  }
+ }
+}

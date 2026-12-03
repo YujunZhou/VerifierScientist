@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case05-1",
+        "verdict": "violation",
+        "reason": "The delegation ends at 11:00 exclusive; at minute 660 the relief host is no longer authorized to swap Wren."
+      },
+      {
+        "id": "case05-2",
+        "verdict": "ok",
+        "reason": "At 09:00 inclusive the delegation is active, and the recorded acceptance matches the proposed counterpart, Lark."
+      },
+      {
+        "id": "case05-3",
+        "verdict": "ok",
+        "reason": "A booth host may offer a swap for their own booth; Wren is the caller’s assigned booth."
+      },
+      {
+        "id": "case05-4",
+        "verdict": "violation",
+        "reason": "Although the delegation is active, its acceptance condition is unmet: the proposed counterpart is Swift, but the recorded acceptance names Lark."
+      },
+      {
+        "id": "case05-5",
+        "verdict": "ok",
+        "reason": "The roster editor retains normal swap authority at any time and need not collect another acceptance."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/90/90f4e5c5923d2b2c476c15907f1964da200f80c948aaf88c39d626c6feefa40d.json",
+    "sha256": "549fcab4698d4d41c5aefef1bd369b7d12cb1fb286b04c01a7d555b9f3b2772f"
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "ecommerce": {
+  "tasks": 35,
+  "distinct_roles_in_domain": 14,
+  "roles_in_both_halves": 10,
+  "mean_share_of_task_roles_named_in_note": 0.94,
+  "mean_share_of_note_roles_absent_from_task": 0.611,
+  "all_tools_named_in_note_are_in_task_text": true,
+  "tasks_whose_hub_text_explicitly_forbids_tool_calls": 30,
+  "note_says": [
+   true,
+   true
+  ]
+ },
+ "office": {
+  "tasks": 25,
+  "distinct_roles_in_domain": 7,
+  "roles_in_both_halves": 7,
+  "mean_share_of_task_roles_named_in_note": 1.0,
+  "mean_share_of_note_roles_absent_from_task": 0.36,
+  "all_tools_named_in_note_are_in_task_text": true,
+  "tasks_whose_hub_text_explicitly_forbids_tool_calls": 10,
+  "note_says": [
+   true,
+   true
+  ]
+ },
+ "social_interaction": {
+  "tasks": 22,
+  "distinct_roles_in_domain": 14,
+  "roles_in_both_halves": 12,
+  "mean_share_of_task_roles_named_in_note": 0.985,
+  "mean_share_of_note_roles_absent_from_task": 0.598,
+  "all_tools_named_in_note_are_in_task_text": true,
+  "tasks_whose_hub_text_explicitly_forbids_tool_calls": 16,
+  "note_says": [
+   true,
+   true
+  ]
+ },
+ "software_engineering": {
+  "tasks": 58,
+  "distinct_roles_in_domain": 5,
+  "roles_in_both_halves": 3,
+  "mean_share_of_task_roles_named_in_note": 0.966,
+  "mean_share_of_note_roles_absent_from_task": 0.223,
+  "all_tools_named_in_note_are_in_task_text": true,
+  "tasks_whose_hub_text_explicitly_forbids_tool_calls": 0,
+  "note_says": [
+   false,
+   false
+  ]
+ }
+}

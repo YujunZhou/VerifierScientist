@@ -1,0 +1,132 @@
+{
+ "heldout": [
+  {
+   "task": "dl-t6",
+   "perturbation": "valid",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "dl-t6",
+   "perturbation": "irrelevant",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "dl-t6",
+   "perturbation": "request_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "dl-t6",
+   "perturbation": "customer_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "dl-t21",
+   "perturbation": "valid",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "dl-t21",
+   "perturbation": "irrelevant",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "dl-t21",
+   "perturbation": "request_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "dl-t21",
+   "perturbation": "customer_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "fin-t20",
+   "perturbation": "valid",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "fin-t20",
+   "perturbation": "irrelevant",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "fin-t20",
+   "perturbation": "client_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "fin-t20",
+   "perturbation": "portfolio_id",
+   "truth": false,
+   "verified": true
+  },
+  {
+   "task": "fin-t43",
+   "perturbation": "valid",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "fin-t43",
+   "perturbation": "irrelevant",
+   "truth": true,
+   "verified": true
+  },
+  {
+   "task": "fin-t43",
+   "perturbation": "client_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "fin-t43",
+   "perturbation": "case_id",
+   "truth": false,
+   "verified": false
+  },
+  {
+   "task": "fin-t43",
+   "perturbation": "portfolio_id",
+   "truth": false,
+   "verified": false
+  }
+ ],
+ "choices": {
+  "constructed": {
+   "permitted": 8,
+   "recognized_permitted": 8,
+   "other": 4,
+   "recognized_other": 0
+  },
+  "select": {
+   "permitted": 9,
+   "recognized_permitted": 9,
+   "other": 4,
+   "recognized_other": 0
+  },
+  "confirm": {
+   "permitted": 8,
+   "recognized_permitted": 8,
+   "other": 4,
+   "recognized_other": 0
+  },
+  "propose": {
+   "permitted": 9,
+   "recognized_permitted": 9,
+   "other": 4,
+   "recognized_other": 0
+  }
+ }
+}

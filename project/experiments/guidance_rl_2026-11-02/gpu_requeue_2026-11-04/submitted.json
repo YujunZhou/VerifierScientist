@@ -1,0 +1,14 @@
+{
+  "submitted_at": "2026-11-04T05:17:01.392825+00:00",
+  "old_job": 1668568,
+  "new_job": 1675549,
+  "gpus": 4,
+  "hardware": [
+    "A100",
+    "H100"
+  ],
+  "walltime_hours": 72,
+  "training_enabled": false,
+  "script": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/gpu_reserve_2026-11-04.sh",
+  "note": "GPU reservation only; existing API evaluation is independent."
+}

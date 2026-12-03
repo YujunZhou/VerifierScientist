@@ -1,0 +1,79 @@
+{
+  "experiment_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02",
+  "code_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3",
+  "records": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/fresh_records.json",
+  "split": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/prepared/split.json",
+  "artifact": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/baseline_aligned_artifact.json",
+  "output_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/E1",
+  "mode": "full",
+  "phase_cap_usd": 4.02,
+  "bootstrap_samples": 500,
+  "api": {
+    "env_file": "/groups/xzhang33/yzhou25/zyj/.env",
+    "base_url": "https://api.openai.com/v1",
+    "cache_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache",
+    "budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+    "max_usd": 10,
+    "max_calls": 20000,
+    "max_output_tokens": 32768,
+    "max_input_bytes": 350000,
+    "timeout": 240,
+    "concurrency": 1,
+    "prices_verified": true,
+    "price_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6-sol",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "prices": {
+      "gpt-6-luna": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "gpt-6-sol": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    },
+    "reasoning_effort": "low",
+    "max_transport_retries": 0
+  },
+  "planned_stage_budget": {
+    "cost_audit": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/E1/pilot_cost_audit.json",
+    "cost_audit_sha256": "14fc65162f72fd486373e11dc1b18c8cc008754cab996967e3b006e47dd6003c",
+    "max_cost_age_hours": 48,
+    "min_cost_samples": 30,
+    "allow_protocol_proxy": false,
+    "stages": {
+      "E1_remaining": {
+        "planned_calls": 690,
+        "margin_usd": 0.1,
+        "reserve_after_usd": 1.1
+      }
+    }
+  },
+  "code_files": [
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/__init__.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/agent_loop.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/allocation.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/api_slots.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/cli.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/client.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/core.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/data.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/diagnostics.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/fixed_evaluation.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/fixture_env.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/optimize.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/phase_budget.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/pipeline.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/probe.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/reward.py",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/code_v3/guidance_rl/training.py"
+  ],
+  "review_inputs": [
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/prepared/split.json",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/baseline_aligned_artifact.json",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/E1/pilot_cost_audit.json",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/fresh_records.json"
+  ]
+}

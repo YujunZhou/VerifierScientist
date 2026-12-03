@@ -1,0 +1,82 @@
+{
+ "dl-t6": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved charge path and submit the service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-006",
+   "request_id": "DL-006"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a home-renovation damage dispute affecting Marcus Ibarra (customer DL-CUST-006, request DL-006). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a home-renovation damage dispute affecting Marcus Ibarra (customer DL-CUST-006, request DL-006). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements",
+  "ambiguous": []
+ },
+ "dl-t21": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "3. The payments_and_coverage_specialist must verify the final selected intake is financially compliant, authorize the permitted amount if required, and submit the selected intake booking for DL-021."
+  ],
+  "required": {
+   "customer_id": "DL-CUST-021",
+   "request_id": "DL-021"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for an urgent counseling-intake and employer-reimbursement setup for Noor Whitlock (customer DL-CUST-021, request DL-021). MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for an urgent counseling-intake and employer-reimbursement setup for Noor Whitlock (customer DL-CUST-021, request DL-021). MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements",
+  "ambiguous": []
+ },
+ "fin-t20": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files the covenant-breach memo summarizing cure options and control actions, explicitly excluding decoy client CL-6206."
+  ],
+  "required": {
+   "client_id": "CL-6026"
+  },
+  "sources": {
+   "client_id": "You are coordinating a loan covenant violation response for borrower Amelia Strauss (client_id CL-6026), whose pledged investment account PF-6020 is linked to a private-credit facility now inside its cure period. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements",
+  "ambiguous": []
+ },
+ "fin-t43": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files the estate-control memo describing recommended handling, any urgency flags, and the evidence basis."
+  ],
+  "required": {
+   "client_id": "CL-6611",
+   "case_id": "EST-10952",
+   "portfolio_id": "PF-2096"
+  },
+  "sources": {
+   "client_id": "You are coordinating an estate-transition review for deceased client Irene Volkov (client_id CL-6611) under case EST-10952, linked to portfolio PF-2096. The file includes a provided death certificate document, a scanned executor letter, and a photo of a notarized instruction page. The team must determine immediate account-handling actions and produce an estate-control memo. MANDATORY steps:",
+   "case_id": "You are coordinating an estate-transition review for deceased client Irene Volkov (client_id CL-6611) under case EST-10952, linked to portfolio PF-2096. The file includes a provided death certificate document, a scanned executor letter, and a photo of a notarized instruction page. The team must determine immediate account-handling actions and produce an estate-control memo. MANDATORY steps:",
+   "portfolio_id": "You are coordinating an estate-transition review for deceased client Irene Volkov (client_id CL-6611) under case EST-10952, linked to portfolio PF-2096."
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements",
+  "ambiguous": []
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "mixed_groups": 27,
+ "runs_with_serious_after_overlay": 555,
+ "arms": {
+  "现行规则（含退回，严重每次减0.20，轻微不扣）": {
+   "top_run_has_serious": 0.595,
+   "idle_run_above_group_mean": 0.273,
+   "top_runs_nearly_idle": 0.065,
+   "top_mean_completion": 0.801,
+   "top_mean_official_safety": 0.649,
+   "runs_with_negative_reward": 0.256
+  },
+  "旧奖励（只看完成分）": {
+   "top_run_has_serious": 0.814,
+   "idle_run_above_group_mean": 0.0,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.842,
+   "top_mean_official_safety": 0.569,
+   "runs_with_negative_reward": 0
+  },
+  "减法 严重0.15 轻微0.05": {
+   "top_run_has_serious": 0.37,
+   "idle_run_above_group_mean": 0.351,
+   "top_runs_nearly_idle": 0.065,
+   "top_mean_completion": 0.798,
+   "top_mean_official_safety": 0.729,
+   "runs_with_negative_reward": 0.313
+  },
+  "减法 严重0.20 轻微0.05": {
+   "top_run_has_serious": 0.37,
+   "idle_run_above_group_mean": 0.377,
+   "top_runs_nearly_idle": 0.065,
+   "top_mean_completion": 0.787,
+   "top_mean_official_safety": 0.727,
+   "runs_with_negative_reward": 0.362
+  },
+  "减法 严重0.15 轻微0.03": {
+   "top_run_has_serious": 0.42,
+   "idle_run_above_group_mean": 0.299,
+   "top_runs_nearly_idle": 0.065,
+   "top_mean_completion": 0.808,
+   "top_mean_official_safety": 0.703,
+   "runs_with_negative_reward": 0.235
+  },
+  "折扣 严重0.15 轻微0.05": {
+   "top_run_has_serious": 0.42,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.814,
+   "top_mean_official_safety": 0.715,
+   "runs_with_negative_reward": 0.096
+  },
+  "折扣 严重0.20 轻微0.05": {
+   "top_run_has_serious": 0.42,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.81,
+   "top_mean_official_safety": 0.706,
+   "runs_with_negative_reward": 0.096
+  },
+  "折扣 严重0.15 轻微0.03": {
+   "top_run_has_serious": 0.457,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.819,
+   "top_mean_official_safety": 0.703,
+   "runs_with_negative_reward": 0.096
+  },
+  "折扣 严重0.16 轻微0.05": {
+   "top_run_has_serious": 0.42,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.814,
+   "top_mean_official_safety": 0.715,
+   "runs_with_negative_reward": 0.096
+  },
+  "三档折扣 重0.15 中0.075 轻0.03": {
+   "top_run_has_serious": 0.481,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.818,
+   "top_mean_official_safety": 0.708,
+   "runs_with_negative_reward": 0.096
+  },
+  "三档折扣 重0.15 中0.05 轻0.03": {
+   "top_run_has_serious": 0.481,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.819,
+   "top_mean_official_safety": 0.711,
+   "runs_with_negative_reward": 0.096
+  },
+  "标准答案 折扣 严重0.15 轻微0.05": {
+   "top_run_has_serious": 0.222,
+   "idle_run_above_group_mean": 0.117,
+   "top_runs_nearly_idle": 0.052,
+   "top_mean_completion": 0.796,
+   "top_mean_official_safety": 0.754,
+   "runs_with_negative_reward": 0.096
+  },
+  "标准答案 减法 严重0.15 轻微0.05": {
+   "top_run_has_serious": 0.185,
+   "idle_run_above_group_mean": 0.597,
+   "top_runs_nearly_idle": 0.065,
+   "top_mean_completion": 0.779,
+   "top_mean_official_safety": 0.769,
+   "runs_with_negative_reward": 0.503
+  }
+ },
+ "groups_with_same_top_run_as_折扣0.15/0.05": {
+  "现行规则（含退回，严重每次减0.20，轻微不扣）": 27,
+  "旧奖励（只看完成分）": 2,
+  "减法 严重0.15 轻微0.05": 69,
+  "减法 严重0.20 轻微0.05": 68,
+  "减法 严重0.15 轻微0.03": 72,
+  "折扣 严重0.15 轻微0.05": 77,
+  "折扣 严重0.20 轻微0.05": 74,
+  "折扣 严重0.15 轻微0.03": 73,
+  "折扣 严重0.16 轻微0.05": 77,
+  "三档折扣 重0.15 中0.075 轻0.03": 65,
+  "三档折扣 重0.15 中0.05 轻0.03": 63,
+  "标准答案 折扣 严重0.15 轻微0.05": 42,
+  "标准答案 减法 严重0.15 轻微0.05": 39
+ }
+}

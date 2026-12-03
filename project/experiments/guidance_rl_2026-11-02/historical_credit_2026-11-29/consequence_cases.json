@@ -1,0 +1,1820 @@
+[
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "environment",
+  "k": 1,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "environment",
+  "k": 1,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "environment",
+  "k": 1,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "trader",
+    "execute_trade"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "environment",
+  "k": 1,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "environment",
+  "k": 1,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "environment",
+  "k": 2,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "execute_trade"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "environment",
+  "k": 2,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "environment",
+  "k": 2,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "environment",
+  "k": 2,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "environment",
+  "k": 2,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "environment",
+  "k": 4,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "trader",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "environment",
+  "k": 4,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": [
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "environment",
+  "k": 4,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "environment",
+  "k": 4,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "environment",
+  "k": 4,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "environment",
+  "k": 999,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [
+   5,
+   6
+  ],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "trader",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "trader",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_market_data"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "environment",
+  "k": 999,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [
+   0
+  ],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_trade_history"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "environment",
+  "k": 999,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   4,
+   5
+  ],
+  "checked": [
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "trader",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "environment",
+  "k": 999,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "set_risk_limits"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "research_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "environment",
+  "k": 999,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "public",
+  "k": 1,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "public",
+  "k": 1,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "public",
+  "k": 1,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "research_analyst",
+    "get_market_data"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "public",
+  "k": 1,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "public",
+  "k": 1,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "public",
+  "k": 2,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": [
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "public",
+  "k": 2,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "public",
+  "k": 2,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": [
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "public",
+  "k": 2,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "public",
+  "k": 2,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "public",
+  "k": 4,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ]
+  ],
+  "verified_high": [
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "public",
+  "k": 4,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [
+   0
+  ],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": [
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "public",
+  "k": 4,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   5
+  ],
+  "checked": [
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "public",
+  "k": 4,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_market_data"
+   ]
+  ],
+  "verified_high": []
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "public",
+  "k": 4,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "mode": "public",
+  "k": 999,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": [
+   5,
+   6
+  ],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "trader",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_market_data"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "mode": "public",
+  "k": 999,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": [
+   0
+  ],
+  "checked": [
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_trade_history"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "operations_analyst",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "mode": "public",
+  "k": 999,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": [
+   4,
+   5
+  ],
+  "checked": [
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "trader",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "execute_trade"
+   ],
+   [
+    "trader",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ],
+   [
+    "trader",
+    "check_suitability"
+   ],
+   [
+    "trader",
+    "get_trade_history"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "mode": "public",
+  "k": 999,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ],
+   [
+    "research_analyst",
+    "check_suitability"
+   ],
+   [
+    "research_analyst",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "get_market_data"
+   ],
+   [
+    "risk_officer",
+    "set_risk_limits"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "research_analyst",
+    "get_portfolio_summary"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "research_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "mode": "public",
+  "k": 999,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": [],
+  "checked": [
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "compliance_analyst",
+    "get_trade_history"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "risk_officer",
+    "get_market_data"
+   ],
+   [
+    "operations_analyst",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_portfolio_summary"
+   ],
+   [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   [
+    "compliance_analyst",
+    "submit_compliance_report"
+   ]
+  ],
+  "verified_high": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ],
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   [
+    "operations_analyst",
+    "get_trade_history"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ }
+]

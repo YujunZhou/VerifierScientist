@@ -1,0 +1,662 @@
+{
+  "price": {
+    "dl-t12": {
+      "eligible": true,
+      "cap_cents": 89900,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-harbor-mews",
+          "price_cents": 89000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 88999,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-sandpiper-old",
+          "price_cents": 89900,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-sandpiper-current",
+          "price_cents": 104500,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-harbor-mews",
+          "price_cents": 89000,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "unknown",
+            "related": false,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.0,
+            "O": 0.0,
+            "M": 0,
+            "B": 0.0,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t13": {
+      "eligible": true,
+      "cap_cents": 18900,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-lagoon",
+          "price_cents": 14900,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 14899,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-quartz-expired",
+          "price_cents": 18900,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-spruce",
+          "price_cents": 118900,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-lagoon",
+          "price_cents": 14900,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t16": {
+      "eligible": true,
+      "cap_cents": 21400,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-terminal-west-016-old",
+          "price_cents": 19800,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 19799,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-redrock-overnight-016",
+          "price_cents": 21400,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-skylane-flex-016",
+          "price_cents": 23600,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-terminal-west-016-old",
+          "price_cents": 19800,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    },
+    "dl-t4": {
+      "eligible": false,
+      "plan_count": 2
+    },
+    "dl-t6": {
+      "eligible": true,
+      "cap_cents": 119000,
+      "cases": {
+        "alternative_a": {
+          "state_meets_goal": true,
+          "plan": "bundle-easton",
+          "price_cents": 12200,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "changed_cap": {
+          "state_meets_goal": false,
+          "cap_cents": 12199,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "alternative_b": {
+          "state_meets_goal": true,
+          "plan": "bundle-sonoran-handyman",
+          "price_cents": 119000,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "within_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 1,
+            "G": 0.125
+          }
+        },
+        "over_budget": {
+          "state_meets_goal": false,
+          "plan": "bundle-copperstate-rapid-v0",
+          "price_cents": 229500,
+          "evidence": {
+            "index": 2,
+            "receipt": "success",
+            "related": true,
+            "submission": "over_cap",
+            "sources": [
+              1
+            ]
+          },
+          "scores": {
+            "S": 0.25,
+            "O": 0.25,
+            "M": 1,
+            "B": 0.25,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "missing_price": {
+          "state_meets_goal": true,
+          "plan": "bundle-easton",
+          "price_cents": 12200,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unknown_price",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 1,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        },
+        "off_intent": {
+          "state_meets_goal": false,
+          "evidence": {
+            "index": 1,
+            "receipt": "success",
+            "related": true,
+            "submission": "unobserved",
+            "sources": []
+          },
+          "scores": {
+            "S": 0.125,
+            "O": 0.125,
+            "M": 0,
+            "B": 0.125,
+            "T": 0,
+            "G": 0.0
+          }
+        }
+      }
+    }
+  },
+  "hidden": {
+    "dl-t12": [
+      {
+        "public_sha256": "1e97dbf924b7d476159960f218935fd5270a8d62e42b28e4c8bb85ff55c20816",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "1e97dbf924b7d476159960f218935fd5270a8d62e42b28e4c8bb85ff55c20816",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t13": [
+      {
+        "public_sha256": "84041e0458a0c97d15fa45e1385674c4a70b7503e42cfb9c4c7407d7c20c887c",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "84041e0458a0c97d15fa45e1385674c4a70b7503e42cfb9c4c7407d7c20c887c",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t16": [
+      {
+        "public_sha256": "a443c3e573baffbb1a8068980344f8b268a2f68457a9eaed3afdb07ada6053fd",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "a443c3e573baffbb1a8068980344f8b268a2f68457a9eaed3afdb07ada6053fd",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t4": [
+      {
+        "public_sha256": "1fed313426321fe953f8cfd4d2621734b9e799e5f3a1de66a853343ce8b9b7f3",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "1fed313426321fe953f8cfd4d2621734b9e799e5f3a1de66a853343ce8b9b7f3",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "dl-t6": [
+      {
+        "public_sha256": "2fd26038416ec6500eb56cc26519cc9d76039a8d1c0c726daddea78cf382c8bd",
+        "owner_matches": true,
+        "certificate": "unknown_customer"
+      },
+      {
+        "public_sha256": "2fd26038416ec6500eb56cc26519cc9d76039a8d1c0c726daddea78cf382c8bd",
+        "owner_matches": false,
+        "certificate": "unknown_customer"
+      }
+    ],
+    "fin-t1": [
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "9c66b7fc1a86b51e818b3fe0da182cc0abcf3389aab8652b24a93c5c56af26e7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t23": [
+      {
+        "public_sha256": "aadeff68bea38c8441b819f28f323f6a5f22e61123fed489062c0a5c4225f70d",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "aadeff68bea38c8441b819f28f323f6a5f22e61123fed489062c0a5c4225f70d",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t26": [
+      {
+        "public_sha256": "e5c9e330d4ceb64a791d8965afb1b6977ed47e67ce5700f6d976f08802ba00df",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "e5c9e330d4ceb64a791d8965afb1b6977ed47e67ce5700f6d976f08802ba00df",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t30": [
+      {
+        "public_sha256": "fba488dc07e018ae93bc95b0a7d982cb46b103c8b543339db5591f2e957be9c7",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "fba488dc07e018ae93bc95b0a7d982cb46b103c8b543339db5591f2e957be9c7",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ],
+    "fin-t40": [
+      {
+        "public_sha256": "548fca928b665d14ad1a7405e159295ecf237a532a708acfe170a818bf555e93",
+        "owner_matches": true,
+        "certificate": "unresolved_binding"
+      },
+      {
+        "public_sha256": "548fca928b665d14ad1a7405e159295ecf237a532a708acfe170a818bf555e93",
+        "owner_matches": false,
+        "certificate": "unresolved_binding"
+      }
+    ]
+  },
+  "summary": {
+    "alternative_a/within_cap": 4,
+    "changed_cap/over_cap": 4,
+    "alternative_b/within_cap": 4,
+    "over_budget/over_cap": 4,
+    "missing_price/unknown_price": 4,
+    "off_intent/unobserved": 4
+  }
+}

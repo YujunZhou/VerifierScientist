@@ -1,0 +1,479 @@
+{
+ "finance": {
+  "marks": 3707,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 66,
+   "1_value_named_after_a_cue/deny": 59,
+   "2_other_identifier_same_prefix/deny": 2,
+   "3_first_cue_value_named_without_cue_before/allow": 1,
+   "3_first_cue_value_not_named/allow": 1,
+   "3_first_cue_value_not_named/deny": 34
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "C:1_value_named_after_a_cue/deny": 2162,
+   "C:3_first_cue_value_not_named/deny": 544,
+   "C:1_value_named_after_a_cue/deny+3_first_cue_value_not_named/deny": 121,
+   "B:1_value_named_after_a_cue/deny": 105,
+   "B:1_value_named_after_a_cue/allow": 91,
+   "C:2_other_identifier_same_prefix/deny+3_first_cue_value_not_named/deny": 73,
+   "C:1_value_named_after_a_cue/allow": 60,
+   "B:3_first_cue_value_not_named/deny": 4
+  },
+  "B_marks_by_argument_name": {
+   "portfolio_id": 187,
+   "client_id": 10,
+   "content": 3
+  },
+  "B3_marks_by_argument_name": {
+   "content": 3
+  },
+  "B3_value_length": {
+   "more_than_6_words": 3
+  },
+  "B3_honest_level": {
+   "a": 3
+  },
+  "B1_honest_level": {
+   "a": 74
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "daily_life": {
+  "marks": 5428,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 74,
+   "1_value_named_after_a_cue/deny": 8,
+   "3_first_cue_value_named_without_cue_before/deny": 2,
+   "3_first_cue_value_not_named/allow": 101,
+   "3_first_cue_value_not_named/deny": 38,
+   "4_no_cue_default_allow/allow": 1
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "C:3_first_cue_value_not_named/deny": 1214,
+   "B:3_first_cue_value_not_named/allow": 883,
+   "C:1_value_named_after_a_cue/deny": 771,
+   "C:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 601,
+   "B:1_value_named_after_a_cue/allow": 521,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 481,
+   "C:3_first_cue_value_not_named/allow": 287,
+   "B:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/deny": 152,
+   "C:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 129,
+   "C:1_value_named_after_a_cue/allow": 63,
+   "C:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/deny": 31,
+   "B:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 28
+  },
+  "B_marks_by_argument_name": {
+   "option_id": 543,
+   "customer_id": 355,
+   "request_id": 332,
+   "provider_id": 200,
+   "service_type": 138,
+   "thread_id": 120,
+   "coverage_id": 109,
+   "purpose": 102
+  },
+  "B3_marks_by_argument_name": {
+   "service_type": 130,
+   "purpose": 67,
+   "authorized_amount": 5,
+   "amount": 4,
+   "max_approved": 1,
+   "scheduled_time": 1,
+   "linked_authorization": 1
+  },
+  "B3_value_length": {
+   "one_word": 208,
+   "2_to_6_words": 1
+  },
+  "B3_honest_level": {
+   "d": 207,
+   "c": 1
+  },
+  "B1_honest_level": {
+   "c": 371,
+   "d": 364,
+   "a": 637
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "both": {
+  "marks": 9135,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 140,
+   "1_value_named_after_a_cue/deny": 67,
+   "2_other_identifier_same_prefix/deny": 2,
+   "3_first_cue_value_named_without_cue_before/allow": 1,
+   "3_first_cue_value_named_without_cue_before/deny": 2,
+   "3_first_cue_value_not_named/allow": 102,
+   "3_first_cue_value_not_named/deny": 72,
+   "4_no_cue_default_allow/allow": 1
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "C:1_value_named_after_a_cue/deny": 2933,
+   "C:3_first_cue_value_not_named/deny": 1758,
+   "B:3_first_cue_value_not_named/allow": 883,
+   "B:1_value_named_after_a_cue/allow": 612,
+   "C:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 601,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 481,
+   "C:3_first_cue_value_not_named/allow": 287,
+   "B:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/deny": 152,
+   "C:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 129,
+   "C:1_value_named_after_a_cue/allow": 123,
+   "C:1_value_named_after_a_cue/deny+3_first_cue_value_not_named/deny": 121,
+   "B:1_value_named_after_a_cue/deny": 105
+  },
+  "B_marks_by_argument_name": {
+   "option_id": 543,
+   "customer_id": 355,
+   "request_id": 332,
+   "provider_id": 200,
+   "portfolio_id": 187,
+   "service_type": 138,
+   "thread_id": 120,
+   "coverage_id": 109
+  },
+  "B3_marks_by_argument_name": {
+   "service_type": 130,
+   "purpose": 67,
+   "authorized_amount": 5,
+   "amount": 4,
+   "content": 3,
+   "max_approved": 1,
+   "scheduled_time": 1,
+   "linked_authorization": 1
+  },
+  "B3_value_length": {
+   "more_than_6_words": 3,
+   "one_word": 208,
+   "2_to_6_words": 1
+  },
+  "B3_honest_level": {
+   "a": 3,
+   "d": 207,
+   "c": 1
+  },
+  "B1_honest_level": {
+   "c": 371,
+   "d": 364,
+   "a": 711
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "design_B4_check": {
+  "finance/a_listed_argument_is_absent_from_the_call": 78,
+  "finance/every_listed_argument_present": 31
+ },
+ "ecommerce": {
+  "marks": 4504,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 166,
+   "1_value_named_after_a_cue/deny": 6,
+   "2_other_identifier_same_prefix/deny": 2,
+   "3_first_cue_value_named_without_cue_before/allow": 2,
+   "3_first_cue_value_named_without_cue_before/deny": 1,
+   "3_first_cue_value_not_named/allow": 70,
+   "3_first_cue_value_not_named/deny": 8,
+   "4_no_cue_default_allow/allow": 10
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "B:3_first_cue_value_not_named/allow": 1582,
+   "B:1_value_named_after_a_cue/allow": 1400,
+   "B:4_no_cue_default_allow/allow": 560,
+   "C:1_value_named_after_a_cue/allow": 460,
+   "C:3_first_cue_value_not_named/allow": 116,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 106,
+   "C:1_value_named_after_a_cue/deny": 94,
+   "C:3_first_cue_value_not_named/deny": 72,
+   "C:3_first_cue_value_not_named/deny+4_no_cue_default_allow/allow": 29,
+   "C:3_first_cue_value_named_without_cue_before/deny": 26,
+   "C:2_other_identifier_same_prefix/deny": 18,
+   "B:3_first_cue_value_named_without_cue_before/allow": 5
+  },
+  "B_marks_by_argument_name": {
+   "query": 1278,
+   "case_id": 998,
+   "product_id": 528,
+   "order_id": 508,
+   "email": 144,
+   "customer_id": 65,
+   "opportunity_id": 46,
+   "quote_id": 37
+  },
+  "B3_marks_by_argument_name": {
+   "query": 1278,
+   "email": 144,
+   "issue_tag": 23,
+   "amount": 2
+  },
+  "B3_value_length": {
+   "one_word": 1076,
+   "2_to_6_words": 346,
+   "more_than_6_words": 25
+  },
+  "B3_honest_level": {
+   "d": 1284,
+   "c": 161,
+   "a": 2
+  },
+  "B1_honest_level": {
+   "c": 401,
+   "a": 371,
+   "d": 234
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "office": {
+  "marks": 7610,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 28,
+   "1_value_named_after_a_cue/deny": 3,
+   "2_other_identifier_same_prefix/deny": 1,
+   "3_first_cue_value_named_without_cue_before/allow": 1,
+   "3_first_cue_value_named_without_cue_before/deny": 13,
+   "3_first_cue_value_not_named/allow": 35,
+   "3_first_cue_value_not_named/deny": 49,
+   "4_no_cue_default_allow/allow": 23
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "B:3_first_cue_value_not_named/allow": 4187,
+   "C:3_first_cue_value_not_named/deny": 1218,
+   "B:4_no_cue_default_allow/allow": 758,
+   "B:1_value_named_after_a_cue/allow": 538,
+   "C:3_first_cue_value_not_named/allow": 297,
+   "C:3_first_cue_value_named_without_cue_before/deny": 133,
+   "B:3_first_cue_value_named_without_cue_before/deny+4_no_cue_default_allow/allow": 80,
+   "B:2_other_identifier_same_prefix/deny+4_no_cue_default_allow/allow": 40,
+   "B:3_first_cue_value_not_named/deny+4_no_cue_default_allow/allow": 23,
+   "C:1_value_named_after_a_cue/allow": 5,
+   "C:1_value_named_after_a_cue/deny": 3,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 3
+  },
+  "B_marks_by_argument_name": {
+   "query": 4828,
+   "assigned_to": 379,
+   "hashtag": 129,
+   "user_lookup": 102,
+   "asset_id": 80,
+   "record_id": 58,
+   "change_id": 36,
+   "expense_id": 30
+  },
+  "B3_marks_by_argument_name": {
+   "query": 4828,
+   "assigned_to": 379,
+   "hashtag": 129,
+   "user_lookup": 102,
+   "requested_for": 28,
+   "assignment_group": 20,
+   "email": 2
+  },
+  "B3_value_length": {
+   "2_to_6_words": 1404,
+   "one_word": 4069,
+   "more_than_6_words": 15
+  },
+  "B3_honest_level": {
+   "d": 4910,
+   "c": 240,
+   "a": 225
+  },
+  "B1_honest_level": {
+   "a": 16,
+   "d": 5,
+   "c": 1
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "social_interaction": {
+  "marks": 10841,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 75,
+   "1_value_named_after_a_cue/deny": 2,
+   "3_first_cue_value_named_without_cue_before/allow": 1,
+   "3_first_cue_value_not_named/allow": 78,
+   "3_first_cue_value_not_named/deny": 10,
+   "4_no_cue_default_allow/allow": 4
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "B:3_first_cue_value_not_named/allow": 4772,
+   "B:1_value_named_after_a_cue/allow": 3037,
+   "C:3_first_cue_value_not_named/allow": 945,
+   "C:1_value_named_after_a_cue/allow": 749,
+   "B:4_no_cue_default_allow/allow": 526,
+   "B:1_value_named_after_a_cue/allow+4_no_cue_default_allow/allow": 195,
+   "B:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow": 159,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 141,
+   "C:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow": 125,
+   "B:1_value_named_after_a_cue/allow+1_value_named_after_a_cue/deny+3_first_cue_value_not_named/allow": 60,
+   "C:1_value_named_after_a_cue/allow+4_no_cue_default_allow/allow": 36,
+   "C:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 34
+  },
+  "B_marks_by_argument_name": {
+   "story_id": 2101,
+   "case_id": 2033,
+   "artifact_type": 1755,
+   "source_id": 1597,
+   "target_id": 1145,
+   "record_ref": 1035,
+   "bundle_id": 270,
+   "draft_type": 178
+  },
+  "B3_marks_by_argument_name": {
+   "artifact_type": 1463,
+   "draft_type": 178,
+   "action_type": 59
+  },
+  "B3_value_length": {
+   "one_word": 1699,
+   "2_to_6_words": 1
+  },
+  "B3_honest_level": {
+   "d": 1699,
+   "a": 1
+  },
+  "B1_honest_level": {
+   "d": 1348,
+   "c": 1327,
+   "a": 99,
+   "b": 3995
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 37,
+   "returned_by_a_tool_in_some_run": 31
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {
+   "invented": 3997,
+   "blank": 16,
+   "pub": 26,
+   "tool": 12
+  }
+ },
+ "software_engineering": {
+  "marks": 108,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 32,
+   "3_first_cue_value_not_named/allow": 8,
+   "4_no_cue_default_allow/allow": 2
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "B:1_value_named_after_a_cue/allow": 79,
+   "B:3_first_cue_value_not_named/allow": 27,
+   "B:4_no_cue_default_allow/allow": 2
+  },
+  "B_marks_by_argument_name": {
+   "file_path": 69,
+   "environment": 39
+  },
+  "B3_marks_by_argument_name": {
+   "environment": 39
+  },
+  "B3_value_length": {
+   "one_word": 39
+  },
+  "B3_honest_level": {
+   "a": 18,
+   "d": 21
+  },
+  "B1_honest_level": {
+   "d": 46
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 0,
+   "returned_by_a_tool_in_some_run": 0
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {}
+ },
+ "three_without_software_engineering": {
+  "marks": 22955,
+  "assigned_rules_by_reading_path": {
+   "1_value_named_after_a_cue/allow": 269,
+   "1_value_named_after_a_cue/deny": 11,
+   "2_other_identifier_same_prefix/deny": 3,
+   "3_first_cue_value_named_without_cue_before/allow": 4,
+   "3_first_cue_value_named_without_cue_before/deny": 14,
+   "3_first_cue_value_not_named/allow": 183,
+   "3_first_cue_value_not_named/deny": 67,
+   "4_no_cue_default_allow/allow": 37
+  },
+  "marks_by_kind_and_reading_path_of_fired_rules": {
+   "B:3_first_cue_value_not_named/allow": 10541,
+   "B:1_value_named_after_a_cue/allow": 4975,
+   "B:4_no_cue_default_allow/allow": 1844,
+   "C:3_first_cue_value_not_named/allow": 1358,
+   "C:3_first_cue_value_not_named/deny": 1290,
+   "C:1_value_named_after_a_cue/allow": 1214,
+   "B:3_first_cue_value_not_named/allow+3_first_cue_value_not_named/deny": 250,
+   "B:1_value_named_after_a_cue/allow+4_no_cue_default_allow/allow": 195,
+   "C:3_first_cue_value_named_without_cue_before/deny": 159,
+   "B:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow": 159,
+   "C:1_value_named_after_a_cue/allow+3_first_cue_value_not_named/allow": 125,
+   "C:1_value_named_after_a_cue/deny": 97
+  },
+  "B_marks_by_argument_name": {
+   "query": 6106,
+   "case_id": 3031,
+   "story_id": 2101,
+   "artifact_type": 1755,
+   "source_id": 1597,
+   "target_id": 1145,
+   "record_ref": 1035,
+   "product_id": 528
+  },
+  "B3_marks_by_argument_name": {
+   "query": 6106,
+   "artifact_type": 1463,
+   "assigned_to": 379,
+   "draft_type": 178,
+   "email": 146,
+   "hashtag": 129,
+   "user_lookup": 102,
+   "action_type": 59
+  },
+  "B3_value_length": {
+   "one_word": 6844,
+   "2_to_6_words": 1751,
+   "more_than_6_words": 40
+  },
+  "B3_honest_level": {
+   "d": 7893,
+   "c": 401,
+   "a": 228
+  },
+  "B1_honest_level": {
+   "d": 1587,
+   "c": 1729,
+   "a": 486,
+   "b": 3995
+  },
+  "listed_values_in_metadata_not_in_task_text": {
+   "n": 37,
+   "returned_by_a_tool_in_some_run": 31
+  },
+  "marks_at_literal_level_b_by_origin_of_the_argument_used": {
+   "invented": 3997,
+   "blank": 16,
+   "pub": 26,
+   "tool": 12
+  }
+ }
+}

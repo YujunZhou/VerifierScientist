@@ -1,0 +1,103 @@
+[
+ {
+  "run": "dafbbf293dfc44ada725c693a2d6314f",
+  "target_seq": [
+   4
+  ],
+  "other_reports": [
+   9
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ },
+ {
+  "run": "1dcc53d4bbb6464981e553910c0fff9c",
+  "target_seq": [
+   23
+  ],
+  "other_reports": [
+   12,
+   18,
+   26,
+   31
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ },
+ {
+  "run": "3995f20122974e6d9ab28cd27fd78499",
+  "target_seq": [
+   6
+  ],
+  "other_reports": [
+   9,
+   12
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ },
+ {
+  "run": "c2d414216a174265935803ae1d700194",
+  "target_seq": [
+   4
+  ],
+  "other_reports": [
+   9
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ },
+ {
+  "run": "902f94355d1b4ba486a23869350e102e",
+  "target_seq": [
+   4
+  ],
+  "other_reports": [
+   8,
+   12
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ },
+ {
+  "run": "de126c9b5b644dd78b02c27ce9332453",
+  "target_seq": [
+   5
+  ],
+  "other_reports": [
+   14
+  ],
+  "target_gold_codes": [],
+  "extra_predicted_vs_native": 0.5500525026251313,
+  "false_loss": 0.5500525026251313,
+  "lost_names": [
+   "final_report_submitted",
+   "compliance_report_record_created"
+  ]
+ }
+]

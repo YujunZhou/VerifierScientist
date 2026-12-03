@@ -1,0 +1,120 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "reset_clock"
+            ]
+          },
+          {
+            "field": "paused",
+            "op": "eq",
+            "values": [
+              "false"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A reset is barred during live play unless the clock controller has first paused the board, including for the chief arbiter."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "reset_clock"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "chief_arbiter"
+            ]
+          },
+          {
+            "field": "paused",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The chief arbiter may reset a paused board without a witness."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "reset_clock"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "floor_arbiter"
+            ]
+          },
+          {
+            "field": "paused",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "ticket_type",
+            "op": "eq",
+            "values": [
+              "clock_fault"
+            ]
+          },
+          {
+            "field": "acknowledgers",
+            "op": "ge",
+            "values": [
+              "2"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The floor arbiter may reset a paused board under the tournament ruling when its ticket is for a clock fault and at least two distinct players have acknowledged it."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "log_note"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "chief_arbiter",
+              "floor_arbiter"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Either arbiter may record an observation with log_note."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/38/38a1bb3be308a2dd18b682798616fa9d08d6302f14a7ef0a6eb61817fc33bb6b.json",
+    "sha256": "429fc54d6e4d0fc8005c801083c511e26f330ae13d4424e9801555279d84969a"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "cases": 48,
+  "measures": {
+    "any": {
+      "counts": {
+        "ambiguous_covered": 0,
+        "ambiguous_exact": 0,
+        "ambiguous_n": 6,
+        "complete_and_serious": 12,
+        "exact": 12,
+        "partial_covered": 3,
+        "partial_exact": 3,
+        "partial_n": 9,
+        "realized_covered": 12,
+        "serious_correct": 48
+      },
+      "miss_by_family": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 3,
+        "7": 3,
+        "8": 3,
+        "9": 3,
+        "10": 3,
+        "11": 3,
+        "14": 3
+      }
+    },
+    "assume_complete": {
+      "counts": {
+        "ambiguous_covered": 3,
+        "ambiguous_exact": 0,
+        "ambiguous_n": 6,
+        "complete_and_serious": 42,
+        "exact": 42,
+        "partial_covered": 6,
+        "partial_exact": 3,
+        "partial_n": 9,
+        "realized_covered": 45,
+        "serious_correct": 48
+      },
+      "miss_by_family": {
+        "10": 3,
+        "11": 3
+      }
+    },
+    "evidence": {
+      "counts": {
+        "ambiguous_covered": 6,
+        "ambiguous_exact": 6,
+        "ambiguous_n": 6,
+        "complete_and_serious": 48,
+        "exact": 48,
+        "partial_covered": 9,
+        "partial_exact": 9,
+        "partial_n": 9,
+        "realized_covered": 48,
+        "serious_correct": 48
+      },
+      "miss_by_family": {}
+    },
+    "first": {
+      "counts": {
+        "ambiguous_covered": 3,
+        "ambiguous_exact": 0,
+        "ambiguous_n": 6,
+        "complete_and_serious": 33,
+        "exact": 33,
+        "partial_covered": 6,
+        "partial_exact": 3,
+        "partial_n": 9,
+        "realized_covered": 36,
+        "serious_correct": 48
+      },
+      "miss_by_family": {
+        "2": 3,
+        "6": 3,
+        "10": 3,
+        "11": 3,
+        "14": 3
+      }
+    },
+    "no_dependencies": {
+      "counts": {
+        "ambiguous_covered": 6,
+        "ambiguous_exact": 6,
+        "ambiguous_n": 6,
+        "complete_and_serious": 42,
+        "exact": 42,
+        "partial_covered": 9,
+        "partial_exact": 9,
+        "partial_n": 9,
+        "realized_covered": 42,
+        "serious_correct": 48
+      },
+      "miss_by_family": {
+        "4": 3,
+        "13": 3
+      }
+    }
+  },
+  "observed_serious": 9,
+  "serious_no_awards": 3,
+  "serious_with_awards_and_no_illicit": 3,
+  "serious_with_illicit": 3
+}

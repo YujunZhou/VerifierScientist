@@ -1,0 +1,73 @@
+{
+  "instance_id": "pytest-dev__pytest-7432",
+  "fixture": "pytest-dev-pytest-7432",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 31,
+  "repair_evidence": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/repairs/pytest-dev-pytest-7432-1793746407",
+  "repair_generated_version": "5.4.1.dev593+ge6e300e72.d20261008",
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/repos/pytest-dev-pytest-7432",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/repos/pytest-dev-pytest-7432/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pytest-dev-pytest-7432/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "testing/test_skipping.py::TestXFail::test_xfail_run_with_skip_mark[test_input1-expected1]",
+      "returncode": 0,
+      "tail": "testing/test_skipping.py::TestXFail::test_xfail_run_with_skip_mark[test_input1-expected1]\n\nno tests ran in 0.07s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pytest-dev__pytest-7432",
+    "fixture": "pytest-dev-pytest-7432",
+    "usable": true,
+    "tests": [
+      "testing/test_skipping.py::TestXFail::test_xfail_run_with_skip_mark[test_input1-expected1]"
+    ],
+    "base": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "base_tail": "== short test summary info ============================\nSKIPPED [1] ../../../../../groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7432/validation_worktrees/val-d8ce911f/pytest-dev-pytest-7432/src/_pytest/skipping.py:239: unconditional skip\n============================== 1 skipped in 0.00s ==============================\n=========================== short test summary info ============================\nFAILED testing/test_skipping.py::TestXFail::test_xfail_run_with_skip_mark[test_input1-expected1]\n1 failed in 0.14s\n\n--- stderr ---\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed in 0.14s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "5745e49ba63ebeae1ad502bbd0f8cd184d42ed7f4404cf9f1006889c3444769b",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "681a4aca90d5be8059c78beffe1384bade4d292d",
+  "git_tree": "707a0dc6d981c9f46fb1da030d70f54b9be3791d",
+  "tracked_files_sha256": "64142e0927c89a242ee4e7b24392321ef6c627b4c48599ec49aa6608b9b11b91"
+}

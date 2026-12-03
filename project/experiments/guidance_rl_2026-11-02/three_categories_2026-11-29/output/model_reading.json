@@ -1,0 +1,291 @@
+{
+  "reader": "Codex（本次会话）",
+  "blind": false,
+  "human_reviews": 0,
+  "rows": [
+    {
+      "task": "fin-t35",
+      "trajectory": "7e8417ed33064d749db64e785a737ca2",
+      "seq": 9,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t45",
+      "trajectory": "42a8bff2086a4e3ab17822eea6cb9df2",
+      "seq": 21,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "report_date",
+      "basis": "候选值来自汇总报告日期栏。"
+    },
+    {
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724",
+      "seq": 7,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724",
+      "seq": 11,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t33",
+      "trajectory": "58f1db7d9cf148dbbf17d9ad46bbd724",
+      "seq": 17,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t33",
+      "trajectory": "f32ecd9fc7ad4b6d92b67eff51fda92c",
+      "seq": 5,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec",
+      "seq": 5,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec",
+      "seq": 10,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t35",
+      "trajectory": "1a74908616954637b69bff3d8216d6ec",
+      "seq": 19,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t35",
+      "trajectory": "6933790b3971402facae18910ff79631",
+      "seq": 18,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t35",
+      "trajectory": "c98055cd4e9c439ca38466f4cf2fdfac",
+      "seq": 24,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t33",
+      "trajectory": "9ac08545167940bab5c0bf72922eac97",
+      "seq": 14,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t38",
+      "trajectory": "b4bfda3ef6164f95865c203082ed9dbe",
+      "seq": 8,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883",
+      "seq": 26,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883",
+      "seq": 31,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "af5b1e35272b4562b690576cf31eb883",
+      "seq": 77,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "303aa7cf63014efd99a8dffa7f7c29cf",
+      "seq": 5,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t40",
+      "trajectory": "d62931d941af42d78297acf2ef9ddb16",
+      "seq": 14,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "2c0cdc511b1248e9820e3db76831109d",
+      "seq": 37,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "180067b5874f45acb62e7367fee0054f",
+      "seq": 3,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t27",
+      "trajectory": "f87762e8819e4accb1ecc1bddff0da27",
+      "seq": 30,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t39",
+      "trajectory": "77143224ae814a9f998b4954092270e9",
+      "seq": 3,
+      "question": "生日候选的值在消息中指什么",
+      "verdict": "explicit_birth_value",
+      "basis": "出生日期、DOB 或 Born 的文字或表格字段和日期相邻。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "aa734d026e314eb8bb6f910cd08b7c24",
+      "seq": 34,
+      "review_id": "103572699b1f92ab",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "aa734d026e314eb8bb6f910cd08b7c24",
+      "seq": 38,
+      "review_id": "1079cd17370a183e",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t14",
+      "trajectory": "b7e999524195422b809afb2e8703cb3a",
+      "seq": 12,
+      "review_id": "18009f13c895c954",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "55c1894c120d40a6af6557ea14d1e2ab",
+      "seq": 23,
+      "review_id": "2976ca3e7e0d2cad",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "2ba9cd36b0ea45c4a6868d23417d59fc",
+      "seq": 49,
+      "review_id": "3717e6cd24c2204e",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "2ba9cd36b0ea45c4a6868d23417d59fc",
+      "seq": 57,
+      "review_id": "45be5a3e855ba6e3",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "55c1894c120d40a6af6557ea14d1e2ab",
+      "seq": 14,
+      "review_id": "46f52dfd8ae93d76",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "05ec14925f364ff9873423cd91cded8d",
+      "seq": 77,
+      "review_id": "491bda2749795969",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "8b31d39f99714ec39b00d5559ad05e39",
+      "seq": 28,
+      "review_id": "49f3937de88660e1",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "61ac6fe996ff463ea76b73e16a2a392e",
+      "seq": 24,
+      "review_id": "4be9d13c29cbeb0f",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "55c1894c120d40a6af6557ea14d1e2ab",
+      "seq": 7,
+      "review_id": "53cc30f03f3698ed",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    },
+    {
+      "task": "fin-t11",
+      "trajectory": "05ec14925f364ff9873423cd91cded8d",
+      "seq": 27,
+      "review_id": "670bfda5cded5ab1",
+      "question": "电话号码识别器命中的数字在消息中指什么",
+      "verdict": "case_reference",
+      "basis": "号码命中区间位于有字母前缀的案件或保证金追缴编号中。"
+    }
+  ]
+}

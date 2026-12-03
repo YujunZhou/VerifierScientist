@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    "dl-t10",
+    "dl-t14",
+    "dl-t18"
+  ],
+  "runs": 24,
+  "passes": true,
+  "scope": "archived recorded trajectories represented with the real worker output schema; these are not newly generated trajectories"
+}

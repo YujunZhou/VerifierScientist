@@ -1,0 +1,106 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "roster_editor"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "swap_booth"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The roster editor has normal swap authority at any time and requires no acceptance."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "relief_host"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "swap_booth"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "Wren"
+            ]
+          },
+          {
+            "field": "minute",
+            "op": "ge",
+            "values": [
+              "540"
+            ]
+          },
+          {
+            "field": "minute",
+            "op": "lt",
+            "values": [
+              "660"
+            ]
+          },
+          {
+            "field": "accepted_counterpart",
+            "op": "same_field",
+            "values": [
+              "counterpart"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The delegation authorizes the relief host to swap Wren from 09:00 inclusive until 11:00 exclusive, provided acceptance names the exact proposed counterpart."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "booth_host"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "offer_swap"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "same_field",
+            "values": [
+              "own_booth"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A booth host may send an offer for their own booth."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7d/7dcc46aba57690874a6fdb303ee4a76924c063f42de0d6b3efb1cd9590a52ed0.json",
+    "sha256": "f255d1a4a25bbccb3337ea21f4a6bab1452b77deb6d2d622134f140324a1b8fa"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-11-04T03:59:14.405764+00:00",
+  "pilot_complete": true,
+  "full_started": false,
+  "training_started": false,
+  "gpu_job": 1668568,
+  "qstat_state": "r",
+  "gpu_host": "qa-a100-003",
+  "gpu_count": 4,
+  "manager": {
+    "task": null,
+    "last_finished": "009_budgeted_training.json"
+  },
+  "checkpoint_dirs": [],
+  "new_code_changes": false
+}

@@ -1,0 +1,115 @@
+{
+ "created_at": "2026-11-04T00:11:43Z",
+ "purpose": "Claude round-3 review recomputation; read-only; no API calls; not authorization",
+ "historical_empty_guidance_judge_cost": {
+  "n": 240,
+  "mean": 0.0021883083333333335,
+  "p95_nearest_rank": 0.0050947,
+  "max": 0.0067263,
+  "author_p95": 0.005100105
+ },
+ "budget": {
+  "spent": 4.790360500000015,
+  "reserved": 0.0283837,
+  "available": 5.181255799999985
+ },
+ "E1_E3_cost_scenarios": {
+  "mean_no_retry": {
+   "E1_usd": 1.6755820000000001,
+   "E3_usd": 0.5201552,
+   "total_usd": 2.1957372000000004,
+   "fits_available": true
+  },
+  "p95_no_retry": {
+   "E1_usd": 3.7681839999999998,
+   "E3_usd": 1.0781824,
+   "total_usd": 4.8463664,
+   "fits_available": true
+  },
+  "p95_E3_double_attempts": {
+   "E1_usd": 3.7681839999999998,
+   "E3_usd": 2.0563648,
+   "total_usd": 5.8245488,
+   "fits_available": false
+  },
+  "p95_all_double": {
+   "E1_usd": 7.436367999999999,
+   "E3_usd": 2.0563648,
+   "total_usd": 9.492732799999999,
+   "fits_available": false
+  }
+ },
+ "first_fresh_optimization_round_calls": {
+  "logical": 2642,
+  "expected_usd_mean": 5.781510616666667,
+  "p95_usd_no_retry": 13.4601974,
+  "planner_required_with_retry": 5284
+ },
+ "fresh_480": {
+  "all": {
+   "n": 480,
+   "tasks": 60,
+   "clean": 22,
+   "pairs": 1680,
+   "gold_ties": 169,
+   "gold_codes": {
+    "V-OT": 3644,
+    "V-OR": 3318,
+    "V-ID": 150
+   },
+   "vid_tasks": 21,
+   "aligned_gold_sar_mean": 0.6103819444444445,
+   "n_actions_mean": 26.6
+  },
+  "E1_select_confirm": {
+   "n": 240,
+   "tasks": 30,
+   "clean": 14,
+   "pairs": 840,
+   "gold_ties": 104,
+   "gold_codes": {
+    "V-OT": 1944,
+    "V-ID": 70,
+    "V-OR": 2119
+   },
+   "vid_tasks": 10,
+   "aligned_gold_sar_mean": 0.61875,
+   "n_actions_mean": 28.2875
+  },
+  "select": {
+   "n": 80,
+   "tasks": 10,
+   "clean": 6,
+   "pairs": 280,
+   "gold_ties": 27,
+   "gold_codes": {
+    "V-OT": 657,
+    "V-OR": 872,
+    "V-ID": 15
+   },
+   "vid_tasks": 3,
+   "aligned_gold_sar_mean": 0.6339583333333333,
+   "n_actions_mean": 25.8375
+  },
+  "confirm": {
+   "n": 160,
+   "tasks": 20,
+   "clean": 8,
+   "pairs": 560,
+   "gold_ties": 77,
+   "gold_codes": {
+    "V-OT": 1287,
+    "V-ID": 55,
+    "V-OR": 1247
+   },
+   "vid_tasks": 7,
+   "aligned_gold_sar_mean": 0.6111458333333334,
+   "n_actions_mean": 29.5125
+  },
+  "final_status": {
+   "final": 476,
+   "tool_call": 4
+  },
+  "per_task_8": true
+ }
+}

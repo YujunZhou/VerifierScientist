@@ -1,0 +1,12 @@
+{
+  "job": "1851679",
+  "queue": "long",
+  "cpu_slots": 4,
+  "h_rt": "12:00:00",
+  "gpu_slots": 0,
+  "api_usd": 0,
+  "paired_episodes": 20,
+  "seed_count": 2,
+  "source": "qsub -terse stdout",
+  "report": "结果.md"
+}

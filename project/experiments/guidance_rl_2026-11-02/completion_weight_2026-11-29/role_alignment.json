@@ -1,0 +1,33 @@
+{
+ "pairs": {
+  "C": {
+   "different_new": 1112,
+   "different_old": 1037,
+   "0.1_from_official": 1105,
+   "0.25_from_official": 1084,
+   "0.5_from_official": 821,
+   "0.1_old_matches_guaranteed": 1014,
+   "0.25_old_matches_guaranteed": 1003,
+   "0.5_old_matches_guaranteed": 755,
+   "1.0_from_official": 337,
+   "1.0_old_matches_guaranteed": 326
+  },
+  "T": {
+   "different_new": 1331,
+   "different_old": 1294,
+   "0.1_from_official": 1319,
+   "0.1_old_matches_guaranteed": 1262,
+   "0.25_from_official": 1286,
+   "0.25_old_matches_guaranteed": 1238,
+   "0.5_from_official": 1037,
+   "0.5_old_matches_guaranteed": 996,
+   "1.0_from_official": 473,
+   "1.0_old_matches_guaranteed": 464
+  }
+ },
+ "pruning": {
+  "possible": 527,
+  "all_eight": 40,
+  "one": 0
+ }
+}

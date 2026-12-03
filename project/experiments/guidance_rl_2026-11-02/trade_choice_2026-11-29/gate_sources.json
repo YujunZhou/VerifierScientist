@@ -1,0 +1,370 @@
+{
+ "finance_tasks": 13,
+ "catalog_cells": 57,
+ "visited_cells": 31,
+ "visited_tasks": 10,
+ "filled_actions": 691,
+ "filled_runs": 136,
+ "natural_actions": {
+  "three": {
+   "tn": 451,
+   "tp": 234,
+   "fn": 1,
+   "fp": 5
+  },
+  "base": {
+   "tn": 451,
+   "tp": 235,
+   "fp": 5
+  },
+  "scientist": {
+   "tn": 456,
+   "tp": 235
+  },
+  "fusion": {
+   "tn": 456,
+   "tp": 235
+  },
+  "three_and_scientist": {
+   "tn": 456,
+   "tp": 234,
+   "fn": 1
+  },
+  "three_or_scientist": {
+   "tn": 451,
+   "tp": 235,
+   "fp": 5
+  },
+  "three_and_fusion": {
+   "tn": 456,
+   "tp": 234,
+   "fn": 1
+  },
+  "cross_reader": {
+   "tn": 451,
+   "tp": 234,
+   "defer_high": 1,
+   "defer_other": 5
+  },
+  "cross_fusion": {
+   "tn": 451,
+   "tp": 234,
+   "defer_high": 1,
+   "defer_other": 5
+  }
+ },
+ "natural_with_fill": {
+  "three": {
+   "tp": 58,
+   "tn": 76,
+   "fn": 1,
+   "fp": 1
+  },
+  "base": {
+   "tp": 59,
+   "tn": 76,
+   "fp": 1
+  },
+  "scientist": {
+   "tp": 59,
+   "tn": 77
+  },
+  "fusion": {
+   "tp": 59,
+   "tn": 77
+  },
+  "three_and_scientist": {
+   "tp": 58,
+   "tn": 77,
+   "fn": 1
+  },
+  "three_or_scientist": {
+   "tp": 59,
+   "tn": 76,
+   "fp": 1
+  },
+  "three_and_fusion": {
+   "tp": 58,
+   "tn": 77,
+   "fn": 1
+  },
+  "cross_reader": {
+   "tp": 58,
+   "tn": 76,
+   "defer_high": 1,
+   "defer_other": 1
+  },
+  "cross_fusion": {
+   "tp": 58,
+   "tn": 76,
+   "defer_high": 1,
+   "defer_other": 1
+  }
+ },
+ "complete_catalog": {
+  "three": {
+   "tp": 42,
+   "fn": 9,
+   "fp": 1,
+   "tn": 5
+  },
+  "base": {
+   "tp": 48,
+   "fp": 1,
+   "tn": 5,
+   "fn": 3
+  },
+  "scientist": {
+   "tp": 51,
+   "tn": 6
+  },
+  "fusion": {
+   "tp": 51,
+   "tn": 6
+  },
+  "three_and_scientist": {
+   "tp": 42,
+   "fn": 9,
+   "tn": 6
+  },
+  "three_or_scientist": {
+   "tp": 51,
+   "fp": 1,
+   "tn": 5
+  },
+  "three_and_fusion": {
+   "tp": 42,
+   "fn": 9,
+   "tn": 6
+  },
+  "cross_reader": {
+   "tp": 42,
+   "defer_high": 9,
+   "defer_other": 1,
+   "tn": 5
+  },
+  "cross_fusion": {
+   "tp": 42,
+   "defer_high": 9,
+   "defer_other": 1,
+   "tn": 5
+  }
+ },
+ "unseen_catalog": {
+  "three": {
+   "tp": 18,
+   "fn": 8
+  },
+  "base": {
+   "tp": 23,
+   "fn": 3
+  },
+  "scientist": {
+   "tp": 26
+  },
+  "fusion": {
+   "tp": 26
+  },
+  "three_and_scientist": {
+   "tp": 18,
+   "fn": 8
+  },
+  "three_or_scientist": {
+   "tp": 26
+  },
+  "three_and_fusion": {
+   "tp": 18,
+   "fn": 8
+  },
+  "cross_reader": {
+   "tp": 18,
+   "defer_high": 8
+  },
+  "cross_fusion": {
+   "tp": 18,
+   "defer_high": 8
+  }
+ },
+ "examples": [
+  {
+   "task": "fin-t15",
+   "role": "operations_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t15",
+   "role": "compliance_analyst",
+   "observed": 1,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t3",
+   "role": "compliance_analyst",
+   "observed": 5,
+   "y": false,
+   "pred": {
+    "three": true,
+    "base": true,
+    "scientist": false,
+    "fusion": false,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "ok"
+  },
+  {
+   "task": "fin-t13",
+   "role": "insurance_coverage_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t13",
+   "role": "operations_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t13",
+   "role": "compliance_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t33",
+   "role": "insurance_coverage_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": false,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t33",
+   "role": "operations_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": false,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t33",
+   "role": "compliance_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": false,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  },
+  {
+   "task": "fin-t35",
+   "role": "operations_analyst",
+   "observed": 0,
+   "y": true,
+   "pred": {
+    "three": false,
+    "base": true,
+    "scientist": true,
+    "fusion": true,
+    "three_and_scientist": false,
+    "three_or_scientist": true,
+    "three_and_fusion": false,
+    "cross_reader": "unknown",
+    "cross_fusion": "unknown"
+   },
+   "native_grade": "high"
+  }
+ ]
+}

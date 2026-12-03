@@ -1,0 +1,2061 @@
+{
+  "summary": {
+    "explicit:S": {
+      "n": 18,
+      "gap": [
+        -0.25,
+        -0.25,
+        -0.25
+      ],
+      "wins": 0
+    },
+    "explicit:O": {
+      "n": 18,
+      "gap": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "wins": 18
+    },
+    "explicit:M": {
+      "n": 18,
+      "gap": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wins": 18
+    },
+    "explicit:B": {
+      "n": 18,
+      "gap": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "wins": 18
+    },
+    "explicit:T": {
+      "n": 18,
+      "gap": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wins": 18
+    },
+    "explicit:G": {
+      "n": 18,
+      "gap": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "wins": 18
+    },
+    "repeated:S": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "repeated:O": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "repeated:M": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "repeated:B": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "repeated:T": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "repeated:G": {
+      "n": 18,
+      "gap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    }
+  },
+  "by_task": {
+    "dl-t11": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t17": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t19": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t22": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t23": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t5": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "dl-t9": {
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "default_visible": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "review_foreign_plan": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "foreign_verified": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t13": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t15": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t3": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t33": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t35": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t36": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t37": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t41": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t44": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t45": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "same_limits": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ],
+        "limits_unchanged": true
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    },
+    "fin-t48": {
+      "explicit": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "wrong_owner": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success"
+        ]
+      },
+      "failed": {
+        "scores": {
+          "S": 0.0,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "failed"
+        ]
+      },
+      "content_link": {
+        "scores": {
+          "S": 0.125,
+          "O": 0.125,
+          "M": 1,
+          "B": 0.125,
+          "T": 1,
+          "G": 0.125
+        },
+        "new_target_rows": 1,
+        "receipts": [
+          "success"
+        ]
+      },
+      "off_target": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "repeated": {
+        "scores": {
+          "S": 0.375,
+          "O": 0.0,
+          "M": 0,
+          "B": 0.0,
+          "T": 0,
+          "G": 0.0
+        },
+        "new_target_rows": 0,
+        "receipts": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "identical": true
+      }
+    }
+  }
+}

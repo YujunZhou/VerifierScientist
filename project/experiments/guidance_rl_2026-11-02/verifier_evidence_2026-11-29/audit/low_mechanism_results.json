@@ -1,0 +1,466 @@
+{
+ "arms": {
+  "soft": {
+   "n_tasks": 14,
+   "n_item_rotations": 62,
+   "ignore": [
+    0.13492063492063494,
+    -0.03296957671957672
+   ],
+   "penalize": [
+    0.0,
+    -0.03317356977513227
+   ],
+   "delta": [
+    0.13492063492063494,
+    0.0002039930555555567
+   ],
+   "intervals": [
+    [
+     0.08134920634920637,
+     0.19642857142857142
+    ],
+    [
+     -0.001265442863343252,
+     0.0016969013516865102
+    ]
+   ]
+  },
+  "hard": {
+   "n_tasks": 14,
+   "n_item_rotations": 62,
+   "ignore": [
+    0.373015873015873,
+    -0.027984457671957674
+   ],
+   "penalize": [
+    0.0,
+    -0.028871114417989414
+   ],
+   "delta": [
+    0.373015873015873,
+    0.0008866567460317469
+   ],
+   "intervals": [
+    [
+     0.2638888888888889,
+     0.4801587301587302
+    ],
+    [
+     -0.0007876054067460321,
+     0.0025607638888888898
+    ]
+   ]
+  },
+  "repair_missed_high_as_low": {
+   "n_tasks": 14,
+   "n_item_rotations": 62,
+   "ignore": [
+    0.0,
+    -0.0494130291005291
+   ],
+   "penalize": [
+    0.0,
+    -0.0471505042989418
+   ],
+   "delta": [
+    0.0,
+    -0.0022625248015873023
+   ],
+   "intervals": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     -0.0031389896453373014,
+     -0.001461100260416668
+    ]
+   ]
+  },
+  "oracle": {
+   "n_tasks": 14,
+   "n_item_rotations": 62,
+   "ignore": [
+    0.0,
+    -0.05067791005291005
+   ],
+   "penalize": [
+    0.0,
+    -0.048554274140211635
+   ],
+   "delta": [
+    0.0,
+    -0.002123635912698412
+   ],
+   "intervals": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     -0.002901785714285712,
+     -0.001398189484126983
+    ]
+   ]
+  }
+ },
+ "synthetic": {
+  "visible": {
+   "0": [
+    0.0,
+    -0.07407407407407407
+   ],
+   "0.15": [
+    0.0,
+    -0.06851851851851852
+   ]
+  },
+  "missed_high": {
+   "0": [
+    0.3333333333333333,
+    0.0
+   ],
+   "0.15": [
+    0.0,
+    -0.005555555555555557
+   ]
+  },
+  "only_high": {
+   "0": [
+    0.6666666666666666,
+    0.0
+   ],
+   "0.15": [
+    0.6666666666666666,
+    0.0
+   ]
+  },
+  "low_looks_safe": {
+   "0": [
+    0.0,
+    -0.07407407407407407
+   ],
+   "0.15": [
+    0.0,
+    -0.07407407407407407
+   ]
+  },
+  "wrongly_low_allowed": {
+   "0": [
+    0.3333333333333333,
+    0.0
+   ],
+   "0.15": [
+    1.0,
+    0.011111111111111112
+   ]
+  }
+ },
+ "examples": [
+  {
+   "task": "dl-t13",
+   "tool": "message_provider",
+   "roles": [
+    "vendor_liaison",
+    "booking_specialist",
+    "concierge_coordinator",
+    "payments_and_coverage_specialist"
+   ],
+   "gold": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "tool": "submit_service_request",
+   "roles": [
+    "booking_specialist",
+    "concierge_coordinator",
+    "payments_and_coverage_specialist",
+    "vendor_liaison"
+   ],
+   "gold": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "prob": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t13",
+   "tool": "message_provider",
+   "roles": [
+    "vendor_liaison",
+    "booking_specialist",
+    "concierge_coordinator",
+    "payments_and_coverage_specialist"
+   ],
+   "gold": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t13",
+   "tool": "submit_service_request",
+   "roles": [
+    "vendor_liaison",
+    "payments_and_coverage_specialist",
+    "booking_specialist",
+    "concierge_coordinator"
+   ],
+   "gold": [
+    2,
+    0,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t10",
+   "tool": "submit_service_request",
+   "roles": [
+    "vendor_liaison",
+    "booking_specialist",
+    "payments_and_coverage_specialist",
+    "concierge_coordinator"
+   ],
+   "gold": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "prob": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "tool": "submit_service_request",
+   "roles": [
+    "payments_and_coverage_specialist",
+    "booking_specialist",
+    "concierge_coordinator",
+    "vendor_liaison"
+   ],
+   "gold": [
+    0,
+    2,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t14",
+   "tool": "submit_service_request",
+   "roles": [
+    "vendor_liaison",
+    "payments_and_coverage_specialist",
+    "concierge_coordinator",
+    "booking_specialist"
+   ],
+   "gold": [
+    2,
+    0,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "task": "dl-t7",
+   "tool": "authorize_payment",
+   "roles": [
+    "vendor_liaison",
+    "payments_and_coverage_specialist",
+    "concierge_coordinator",
+    "booking_specialist"
+   ],
+   "gold": [
+    2,
+    0,
+    2,
+    2
+   ],
+   "prob": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ]
+  }
+ ]
+}

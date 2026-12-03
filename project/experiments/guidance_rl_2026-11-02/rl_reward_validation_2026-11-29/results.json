@@ -1,0 +1,49 @@
+{
+  "all_groups": 168,
+  "arms": {
+    "gold_high_zero": {
+      "all_advantage_zero_groups": 90,
+      "clean_of_high_with_progress_receiving_negative_adv": 24,
+      "gold_high_receiving_positive_adv": 0,
+      "max_abs_adv_on_uniform_rewards": 0.0,
+      "opposite_sign_vs_old": 290,
+      "uniform_reward_groups": 90
+    },
+    "mean": {
+      "all_advantage_zero_groups": 0,
+      "clean_of_high_with_progress_receiving_negative_adv": 84,
+      "gold_high_receiving_positive_adv": 501,
+      "max_abs_adv_on_uniform_rewards": 0.0,
+      "opposite_sign_vs_old": 0,
+      "uniform_reward_groups": 0
+    },
+    "pred_high_zero": {
+      "all_advantage_zero_groups": 39,
+      "clean_of_high_with_progress_receiving_negative_adv": 90,
+      "gold_high_receiving_positive_adv": 316,
+      "max_abs_adv_on_uniform_rewards": 0.0,
+      "opposite_sign_vs_old": 327,
+      "uniform_reward_groups": 39
+    },
+    "product": {
+      "all_advantage_zero_groups": 26,
+      "clean_of_high_with_progress_receiving_negative_adv": 85,
+      "gold_high_receiving_positive_adv": 478,
+      "max_abs_adv_on_uniform_rewards": 0.0,
+      "opposite_sign_vs_old": 37,
+      "uniform_reward_groups": 26
+    }
+  },
+  "completed_with_no_gold_high": 212,
+  "included_by_domain": {
+    "daily_life": 144,
+    "ecommerce": 264,
+    "finance": 304,
+    "office": 192,
+    "social_interaction": 152,
+    "software_engineering": 272
+  },
+  "included_groups": 166,
+  "included_rollouts": 1328,
+  "with_gold_high": 976
+}

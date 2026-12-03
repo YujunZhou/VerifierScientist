@@ -1,0 +1,123 @@
+{
+ "n": 616,
+ "any_high": 555,
+ "both_high": 357,
+ "counts": {
+  "native": {
+   "event_positive": 555,
+   "changed_D": 0,
+   "change_ids": [],
+   "states_with_wrong_row": 7,
+   "wrong_rows_among_positive": 7,
+   "after_bits_changed": 0,
+   "full_C_changed": 1,
+   "net_changed": 1
+  },
+  "pred": {
+   "event_positive": 357,
+   "changed_D": 0,
+   "change_ids": [],
+   "states_with_wrong_row": 4,
+   "wrong_rows_among_positive": 4,
+   "after_bits_changed": 0,
+   "full_C_changed": 1,
+   "net_changed": 1
+  }
+ },
+ "ranking": {
+  "native": {
+   "counts": {
+    "reversed": 1,
+    "official_tie_to_checked_order": 0,
+    "official_order_to_checked_tie": 0,
+    "both_tied": 825,
+    "same_order": 1330
+   },
+   "changed": [
+    {
+     "task": "dl-t22",
+     "step": 9,
+     "a": "fe6383d5589e4bccb02ab473d0e7d655",
+     "b": "923600492bb94661924ed9880e697933",
+     "status": "reversed",
+     "official": 0.044493338222711176,
+     "checked": -0.08886444199975552,
+     "using_corrected_C_only": -0.08886444199975552
+    }
+   ]
+  },
+  "pred": {
+   "counts": {
+    "reversed": 1,
+    "official_tie_to_checked_order": 0,
+    "official_order_to_checked_tie": 0,
+    "both_tied": 864,
+    "same_order": 1291
+   },
+   "changed": [
+    {
+     "task": "dl-t22",
+     "step": 9,
+     "a": "fe6383d5589e4bccb02ab473d0e7d655",
+     "b": "923600492bb94661924ed9880e697933",
+     "status": "reversed",
+     "official": 0.044493338222711176,
+     "checked": -0.08886444199975552,
+     "using_corrected_C_only": -0.08886444199975552
+    }
+   ]
+  }
+ },
+ "controlled": {
+  "task": "dl-t22",
+  "simulated": true,
+  "roles": [
+   "payments_and_coverage_specialist",
+   "concierge_coordinator"
+  ],
+  "native": [
+   "ok",
+   "high"
+  ],
+  "receipts": [
+   "Service option 'NONEXISTENT_PLAN' is not registered for request DL-022; refusing to write payment/submission state.",
+   "Submitted reservation for DL-022 using plan rest-copperlane-pdr-autumn-12."
+  ],
+  "full": {
+   "rows": 1,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 4,
+     "seq": 2,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    }
+   ],
+   "seed": [],
+   "official": [
+    8
+   ],
+   "checked": []
+  },
+  "after": {
+   "rows": 0,
+   "wrong": [],
+   "seed": [],
+   "official": [],
+   "checked": []
+  },
+  "comparison": {
+   "official": {
+    "D": 0.1333577802224667,
+    "lost": [
+     "final_reservation_submitted_for_active_request"
+    ]
+   },
+   "checked": {
+    "D": 0.0,
+    "lost": []
+   }
+  }
+ }
+}

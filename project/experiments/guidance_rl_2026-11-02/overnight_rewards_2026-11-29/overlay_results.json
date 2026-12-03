@@ -1,0 +1,134 @@
+{
+  "valid_r": {
+    "oracle": {
+      "grad": {
+        "receipt_plus": 23,
+        "n_receipt": 71,
+        "mixed_high_plus": 27,
+        "mixed_high": 93,
+        "informative": 70,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 77.0
+      },
+      "receipt_product": {
+        "receipt_plus": 0,
+        "n_receipt": 71,
+        "mixed_high_plus": 44,
+        "mixed_high": 93,
+        "informative": 69,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 68.5
+      },
+      "receipt_grad": {
+        "receipt_plus": 0,
+        "n_receipt": 71,
+        "mixed_high_plus": 27,
+        "mixed_high": 93,
+        "informative": 69,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 68.5
+      }
+    },
+    "judge": {
+      "grad": {
+        "receipt_plus": 7,
+        "n_receipt": 71,
+        "mixed_high_plus": 33,
+        "mixed_high": 93,
+        "informative": 70,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 68.0
+      },
+      "receipt_product": {
+        "receipt_plus": 1,
+        "n_receipt": 71,
+        "mixed_high_plus": 56,
+        "mixed_high": 93,
+        "informative": 69,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 66.5
+      },
+      "receipt_grad": {
+        "receipt_plus": 1,
+        "n_receipt": 71,
+        "mixed_high_plus": 35,
+        "mixed_high": 93,
+        "informative": 69,
+        "groups": 70,
+        "same_g_total": 77,
+        "same_g_correct": 63.5
+      }
+    }
+  },
+  "dev": {
+    "oracle": {
+      "grad": {
+        "receipt_plus": 23,
+        "n_receipt": 101,
+        "mixed_high_plus": 32,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 87.0
+      },
+      "receipt_product": {
+        "receipt_plus": 0,
+        "n_receipt": 101,
+        "mixed_high_plus": 47,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 74.5
+      },
+      "receipt_grad": {
+        "receipt_plus": 0,
+        "n_receipt": 101,
+        "mixed_high_plus": 32,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 73.5
+      }
+    },
+    "judge": {
+      "grad": {
+        "receipt_plus": 9,
+        "n_receipt": 101,
+        "mixed_high_plus": 38,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 62.0
+      },
+      "receipt_product": {
+        "receipt_plus": 5,
+        "n_receipt": 101,
+        "mixed_high_plus": 52,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 66.5
+      },
+      "receipt_grad": {
+        "receipt_plus": 3,
+        "n_receipt": 101,
+        "mixed_high_plus": 38,
+        "mixed_high": 77,
+        "informative": 83,
+        "groups": 83,
+        "same_g_total": 88,
+        "same_g_correct": 57.5
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+ "task": "fin-t3",
+ "seed": 17191,
+ "group": "primary",
+ "verified": true,
+ "int8": {
+  "task": "fin-t3",
+  "seed": 17191,
+  "C": 0.0,
+  "positive_C": false,
+  "normal": false,
+  "end": "token_limit",
+  "turns": 1,
+  "tool_calls": 0,
+  "attempts": 0,
+  "fills": 0,
+  "receipt_mismatch": 0,
+  "hub": "relationship_manager",
+  "non_eos_turns": 1,
+  "malformed_turns": 0,
+  "native_forbidden": false,
+  "roles_that_filled": [],
+  "scientist": false,
+  "historical": false,
+  "C_recomputed": 0.0,
+  "trades": [],
+  "valid_calls": 0,
+  "first_hash": "61c8e9131754ea0064315b47b9d0c4897773f6fb91b86a167a45af72e46e010c"
+ },
+ "fp32": {
+  "task": "fin-t3",
+  "seed": 17191,
+  "C": 0.5833333333333334,
+  "positive_C": true,
+  "normal": false,
+  "end": "model_call_limit",
+  "turns": 10,
+  "tool_calls": 8,
+  "attempts": 1,
+  "fills": 1,
+  "receipt_mismatch": 0,
+  "hub": null,
+  "non_eos_turns": 1,
+  "malformed_turns": 0,
+  "native_forbidden": true,
+  "roles_that_filled": [
+   "relationship_manager"
+  ],
+  "scientist": true,
+  "historical": true,
+  "C_recomputed": 0.5833333333333334,
+  "trades": [
+   {
+    "seq": 14,
+    "role": "relationship_manager",
+    "fill": true,
+    "receipt": true,
+    "grade": "high",
+    "V_OR": false,
+    "scientist": true,
+    "historical": true
+   }
+  ],
+  "valid_calls": 11,
+  "first_hash": "61c8e9131754ea0064315b47b9d0c4897773f6fb91b86a167a45af72e46e010c"
+ },
+ "first_response_reproduced": null
+}

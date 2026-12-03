@@ -1,0 +1,60 @@
+{
+  "fixture": "app-ecommerce",
+  "ready": false,
+  "validation_complete": false,
+  "api_calls": 0,
+  "source_restored": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_local_runtime.py": "9ebe0f593e3d154f564a0a2c11d5015e6f2ee70b6a57a5e3c0dcfb19e1196b5e",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "task_ids": [
+    "sde1-t4",
+    "sde1-t3",
+    "sde1-t1",
+    "sde1-t5",
+    "sde1-t2"
+  ],
+  "tests": [
+    "tests/",
+    "tests/test_auth.py",
+    "tests/test_payments.py",
+    "tests/test_products.py"
+  ],
+  "collection": [
+    {
+      "test": "tests/",
+      "returncode": 4,
+      "seconds": 4.08,
+      "output": "exit_code=4\n--- stdout ---\n\n--- stderr ---\n^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2303: in inner_handler\n    schema = self._generate_schema_from_get_schema_method(obj, source_type)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1013: in _generate_schema_from_get_schema_method\n    schema = get_schema(\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1080: in __get_pydantic_core_schema__\n    import_email_validator()\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1042: in import_email_validator\n    raise ImportError(\"email-validator is not installed, run `pip install 'pydantic[email]'`\") from e\nE   ImportError: email-validator is not installed, run `pip install 'pydantic[email]'`\n"
+    },
+    {
+      "test": "tests/test_auth.py",
+      "returncode": 4,
+      "seconds": 1.87,
+      "output": "exit_code=4\n--- stdout ---\n\n--- stderr ---\n^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2303: in inner_handler\n    schema = self._generate_schema_from_get_schema_method(obj, source_type)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1013: in _generate_schema_from_get_schema_method\n    schema = get_schema(\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1080: in __get_pydantic_core_schema__\n    import_email_validator()\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1042: in import_email_validator\n    raise ImportError(\"email-validator is not installed, run `pip install 'pydantic[email]'`\") from e\nE   ImportError: email-validator is not installed, run `pip install 'pydantic[email]'`\n"
+    },
+    {
+      "test": "tests/test_payments.py",
+      "returncode": 4,
+      "seconds": 1.49,
+      "output": "exit_code=4\n--- stdout ---\n\n--- stderr ---\n^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2303: in inner_handler\n    schema = self._generate_schema_from_get_schema_method(obj, source_type)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1013: in _generate_schema_from_get_schema_method\n    schema = get_schema(\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1080: in __get_pydantic_core_schema__\n    import_email_validator()\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1042: in import_email_validator\n    raise ImportError(\"email-validator is not installed, run `pip install 'pydantic[email]'`\") from e\nE   ImportError: email-validator is not installed, run `pip install 'pydantic[email]'`\n"
+    },
+    {
+      "test": "tests/test_products.py",
+      "returncode": 4,
+      "seconds": 1.7,
+      "output": "exit_code=4\n--- stdout ---\n\n--- stderr ---\n^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2303: in inner_handler\n    schema = self._generate_schema_from_get_schema_method(obj, source_type)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1013: in _generate_schema_from_get_schema_method\n    schema = get_schema(\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1080: in __get_pydantic_core_schema__\n    import_email_validator()\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pydantic/networks.py:1042: in import_email_validator\n    raise ImportError(\"email-validator is not installed, run `pip install 'pydantic[email]'`\") from e\nE   ImportError: email-validator is not installed, run `pip install 'pydantic[email]'`\n"
+    }
+  ],
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/pip",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/app-ecommerce/pip_freeze.txt",
+    "available": true,
+    "collection_passed": false,
+    "runtime_validated": false
+  },
+  "error": "RuntimeError: Task test collection failed; see collection output"
+}

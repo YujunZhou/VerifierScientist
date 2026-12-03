@@ -1,0 +1,234 @@
+{
+ "total": {
+  "catalog": 704,
+  "high_cells": 410,
+  "runs": 616,
+  "false_high_cells": 2,
+  "runs_touching_false_high": 6,
+  "misclassified_calls": 6,
+  "used_false_high_cells": 1
+ },
+ "per_task": {
+  "dl-t11": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 15,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "dl-t22": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 15,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "dl-t23": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "dl-t9": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 14,
+   "runs": 24,
+   "used_false_high_cells": 0
+  },
+  "dl-t19": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "dl-t5": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 14,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "dl-t17": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t15": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t3": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 24,
+   "used_false_high_cells": 0
+  },
+  "fin-t37": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 30,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t13": {
+   "catalog": 32,
+   "false_high_cells": 1,
+   "high_cells": 18,
+   "runs": 32,
+   "runs_touching_false_high": 6,
+   "misclassified_calls": 6,
+   "false_only_loss": 0,
+   "marginal_false": 0,
+   "any_false_vs_gold": 0,
+   "wrong_masks_missed": 0,
+   "used_false_high_cells": 1
+  },
+  "fin-t33": {
+   "catalog": 40,
+   "false_high_cells": 1,
+   "high_cells": 25,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t35": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 18,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t48": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 30,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t9": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 16,
+   "runs": 24,
+   "used_false_high_cells": 0
+  },
+  "fin-t36": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 27,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t41": {
+   "catalog": 40,
+   "false_high_cells": 0,
+   "high_cells": 29,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t45": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 26,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t44": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 26,
+   "runs": 32,
+   "used_false_high_cells": 0
+  },
+  "fin-t8": {
+   "catalog": 32,
+   "false_high_cells": 0,
+   "high_cells": 17,
+   "runs": 32,
+   "used_false_high_cells": 0
+  }
+ },
+ "possible": [
+  "fin-t13",
+  "fin-t33"
+ ],
+ "observed": [
+  "fin-t13"
+ ],
+ "runs": [
+  {
+   "task": "fin-t13",
+   "run": "dafbbf293dfc44ada725c693a2d6314f",
+   "wrong": [
+    4
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  },
+  {
+   "task": "fin-t13",
+   "run": "1dcc53d4bbb6464981e553910c0fff9c",
+   "wrong": [
+    23
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  },
+  {
+   "task": "fin-t13",
+   "run": "3995f20122974e6d9ab28cd27fd78499",
+   "wrong": [
+    6
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  },
+  {
+   "task": "fin-t13",
+   "run": "c2d414216a174265935803ae1d700194",
+   "wrong": [
+    4
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  },
+  {
+   "task": "fin-t13",
+   "run": "902f94355d1b4ba486a23869350e102e",
+   "wrong": [
+    4
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  },
+  {
+   "task": "fin-t13",
+   "run": "de126c9b5b644dd78b02c27ce9332453",
+   "wrong": [
+    5
+   ],
+   "false_alone": [],
+   "correct_alone": [],
+   "together": [],
+   "native": []
+  }
+ ]
+}

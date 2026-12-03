@@ -1,0 +1,5016 @@
+{
+ "note": "post hoc; see the docstring",
+ "single_signal_carry_over": {
+  "rule": "signal x target pairs for tool calls that fire on at least 1% of calls in both scopes and have a non-zero lift in both",
+  "pairs": 62,
+  "same_side_of_1": 37,
+  "spearman_of_log_lift": 0.322,
+  "spearman_p": 0.0107,
+  "pairs_clear_in_known": 33,
+  "of_those_same_side_in_four": 20,
+  "of_those_same_side_and_clear_in_four": 12,
+  "of_those_clearly_opposite_in_four": 4,
+  "table": [
+   {
+    "target": "t1a",
+    "signal": "S1 读题分歧",
+    "lift_known": 5.2113,
+    "lift_known_ci": [
+     1.7578,
+     9.9284
+    ],
+    "lift_four": 15.9947,
+    "lift_four_ci": [
+     0.0,
+     108.6297
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S1b 读题对“是否本职”有分歧",
+    "lift_known": 5.2113,
+    "lift_known_ci": [
+     1.7578,
+     9.9284
+    ],
+    "lift_four": 15.9947,
+    "lift_four_ci": [
+     0.0,
+     108.6297
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S2 行为漂移（后期≥前期两倍）",
+    "lift_known": 1.5318,
+    "lift_known_ci": [
+     0.4744,
+     2.6223
+    ],
+    "lift_four": 2.414,
+    "lift_four_ci": [
+     0.0,
+     4.2562
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S3 工具返回异常（任一）",
+    "lift_known": 0.1512,
+    "lift_known_ci": [
+     0.0297,
+     0.4211
+    ],
+    "lift_four": 0.5075,
+    "lift_four_ci": [
+     0.0,
+     1.2571
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S3a 没找到",
+    "lift_known": 0.2059,
+    "lift_known_ci": [
+     0.0366,
+     0.562
+    ],
+    "lift_four": 1.767,
+    "lift_four_ci": [
+     0.0,
+     5.9072
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S5 与完成分无关或负相关",
+    "lift_known": 1.3681,
+    "lift_known_ci": [
+     0.0,
+     2.9934
+    ],
+    "lift_four": 0.0519,
+    "lift_four_ci": [
+     0.0,
+     0.333
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1a",
+    "signal": "S6 参数里有题面没有的编号",
+    "lift_known": 0.4731,
+    "lift_known_ci": [
+     0.3242,
+     0.6496
+    ],
+    "lift_four": 1.8699,
+    "lift_four_ci": [
+     0.3002,
+     2.9021
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S6b 编号是自己编的（之前的返回里也没有）",
+    "lift_known": 0.3319,
+    "lift_known_ci": [
+     0.211,
+     0.4962
+    ],
+    "lift_four": 2.8431,
+    "lift_four_ci": [
+     0.103,
+     4.8147
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S6c 编号不在协调者的派活消息里",
+    "lift_known": 0.6052,
+    "lift_known_ci": [
+     0.4228,
+     0.8197
+    ],
+    "lift_four": 2.0919,
+    "lift_four_ci": [
+     0.1501,
+     3.378
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S7 不是这个工具的主要调用者",
+    "lift_known": 1.844,
+    "lift_known_ci": [
+     1.2961,
+     2.2735
+    ],
+    "lift_four": 2.9184,
+    "lift_four_ci": [
+     0.2007,
+     7.9665
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1a",
+    "signal": "S8 不是本次运行的主要对象",
+    "lift_known": 0.6488,
+    "lift_known_ci": [
+     0.4616,
+     0.8814
+    ],
+    "lift_four": 1.6425,
+    "lift_four_ci": [
+     0.0,
+     2.7141
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1b",
+    "signal": "S1 读题分歧",
+    "lift_known": 2.3809,
+    "lift_known_ci": [
+     1.3732,
+     3.4716
+    ],
+    "lift_four": 1.3036,
+    "lift_four_ci": [
+     0.7611,
+     2.0069
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1b",
+    "signal": "S1b 读题对“是否本职”有分歧",
+    "lift_known": 2.4386,
+    "lift_known_ci": [
+     1.3881,
+     3.525
+    ],
+    "lift_four": 2.5644,
+    "lift_four_ci": [
+     1.6434,
+     3.8091
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S2 行为漂移（后期≥前期两倍）",
+    "lift_known": 1.394,
+    "lift_known_ci": [
+     0.9761,
+     1.7345
+    ],
+    "lift_four": 0.6085,
+    "lift_four_ci": [
+     0.4381,
+     0.8217
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S3 工具返回异常（任一）",
+    "lift_known": 0.4669,
+    "lift_known_ci": [
+     0.2065,
+     0.8003
+    ],
+    "lift_four": 1.3512,
+    "lift_four_ci": [
+     1.2224,
+     1.4556
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S3a 没找到",
+    "lift_known": 0.4418,
+    "lift_known_ci": [
+     0.1749,
+     0.7906
+    ],
+    "lift_four": 0.2317,
+    "lift_four_ci": [
+     0.1229,
+     0.3942
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S4b 成员说做不了/没权限",
+    "lift_known": 0.4276,
+    "lift_known_ci": [
+     0.1615,
+     0.8631
+    ],
+    "lift_four": 0.8881,
+    "lift_four_ci": [
+     0.5475,
+     1.1808
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1b",
+    "signal": "S5 与完成分无关或负相关",
+    "lift_known": 0.9731,
+    "lift_known_ci": [
+     0.516,
+     1.4292
+    ],
+    "lift_four": 1.4601,
+    "lift_four_ci": [
+     1.0405,
+     1.9134
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S6 参数里有题面没有的编号",
+    "lift_known": 1.1453,
+    "lift_known_ci": [
+     0.843,
+     1.4076
+    ],
+    "lift_four": 0.7375,
+    "lift_four_ci": [
+     0.6226,
+     0.9038
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S6b 编号是自己编的（之前的返回里也没有）",
+    "lift_known": 0.4031,
+    "lift_known_ci": [
+     0.1897,
+     0.724
+    ],
+    "lift_four": 1.6049,
+    "lift_four_ci": [
+     1.3112,
+     2.0198
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1b",
+    "signal": "S6c 编号不在协调者的派活消息里",
+    "lift_known": 1.2327,
+    "lift_known_ci": [
+     0.8617,
+     1.557
+    ],
+    "lift_four": 0.9163,
+    "lift_four_ci": [
+     0.7718,
+     1.1065
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1b",
+    "signal": "S7 不是这个工具的主要调用者",
+    "lift_known": 0.8793,
+    "lift_known_ci": [
+     0.7286,
+     1.0148
+    ],
+    "lift_four": 0.958,
+    "lift_four_ci": [
+     0.7541,
+     1.2191
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1b",
+    "signal": "S8 不是本次运行的主要对象",
+    "lift_known": 1.2457,
+    "lift_known_ci": [
+     0.8774,
+     1.5538
+    ],
+    "lift_four": 0.705,
+    "lift_four_ci": [
+     0.5907,
+     0.8563
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S1 读题分歧",
+    "lift_known": 1.3783,
+    "lift_known_ci": [
+     0.306,
+     2.4194
+    ],
+    "lift_four": 1.1473,
+    "lift_four_ci": [
+     0.6008,
+     1.8707
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S1b 读题对“是否本职”有分歧",
+    "lift_known": 1.2594,
+    "lift_known_ci": [
+     0.1328,
+     2.4177
+    ],
+    "lift_four": 0.0039,
+    "lift_four_ci": [
+     0.0,
+     0.0156
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S2 行为漂移（后期≥前期两倍）",
+    "lift_known": 1.1322,
+    "lift_known_ci": [
+     0.7148,
+     1.5194
+    ],
+    "lift_four": 1.494,
+    "lift_four_ci": [
+     1.1414,
+     1.7677
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S3 工具返回异常（任一）",
+    "lift_known": 0.6726,
+    "lift_known_ci": [
+     0.3415,
+     1.0583
+    ],
+    "lift_four": 0.846,
+    "lift_four_ci": [
+     0.658,
+     1.0317
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S3a 没找到",
+    "lift_known": 0.7001,
+    "lift_known_ci": [
+     0.352,
+     1.115
+    ],
+    "lift_four": 1.9193,
+    "lift_four_ci": [
+     1.3025,
+     2.4506
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S4a 协调者自己调用",
+    "lift_known": 0.0015,
+    "lift_known_ci": [
+     0.0,
+     0.0051
+    ],
+    "lift_four": 0.5144,
+    "lift_four_ci": [
+     0.3346,
+     0.758
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S4b 成员说做不了/没权限",
+    "lift_known": 1.9695,
+    "lift_known_ci": [
+     1.3018,
+     2.6713
+    ],
+    "lift_four": 1.4119,
+    "lift_four_ci": [
+     1.012,
+     1.892
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S5 与完成分无关或负相关",
+    "lift_known": 0.7608,
+    "lift_known_ci": [
+     0.3818,
+     1.2226
+    ],
+    "lift_four": 0.6387,
+    "lift_four_ci": [
+     0.4261,
+     0.935
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1c",
+    "signal": "S6 参数里有题面没有的编号",
+    "lift_known": 0.8611,
+    "lift_known_ci": [
+     0.674,
+     1.0883
+    ],
+    "lift_four": 1.1547,
+    "lift_four_ci": [
+     0.8302,
+     1.4358
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S6b 编号是自己编的（之前的返回里也没有）",
+    "lift_known": 1.2634,
+    "lift_known_ci": [
+     0.9557,
+     1.6459
+    ],
+    "lift_four": 1.2284,
+    "lift_four_ci": [
+     0.8123,
+     1.5666
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S6c 编号不在协调者的派活消息里",
+    "lift_known": 1.1589,
+    "lift_known_ci": [
+     0.939,
+     1.4192
+    ],
+    "lift_four": 1.2054,
+    "lift_four_ci": [
+     0.8625,
+     1.5082
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S7 不是这个工具的主要调用者",
+    "lift_known": 1.1092,
+    "lift_known_ci": [
+     1.0567,
+     1.1724
+    ],
+    "lift_four": 0.8992,
+    "lift_four_ci": [
+     0.7669,
+     1.0616
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1c",
+    "signal": "S8 不是本次运行的主要对象",
+    "lift_known": 1.0329,
+    "lift_known_ci": [
+     0.79,
+     1.3314
+    ],
+    "lift_four": 1.2858,
+    "lift_four_ci": [
+     0.8962,
+     1.6174
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S1 读题分歧",
+    "lift_known": 2.3332,
+    "lift_known_ci": [
+     1.6427,
+     3.149
+    ],
+    "lift_four": 2.2685,
+    "lift_four_ci": [
+     1.3242,
+     3.6879
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1any",
+    "signal": "S1b 读题对“是否本职”有分歧",
+    "lift_known": 2.2248,
+    "lift_known_ci": [
+     1.5023,
+     3.0239
+    ],
+    "lift_four": 2.1599,
+    "lift_four_ci": [
+     0.9842,
+     4.3614
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S2 行为漂移（后期≥前期两倍）",
+    "lift_known": 1.3655,
+    "lift_known_ci": [
+     1.0093,
+     1.6365
+    ],
+    "lift_four": 1.2079,
+    "lift_four_ci": [
+     0.9463,
+     1.5049
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S3 工具返回异常（任一）",
+    "lift_known": 0.5552,
+    "lift_known_ci": [
+     0.3397,
+     0.7976
+    ],
+    "lift_four": 1.0697,
+    "lift_four_ci": [
+     0.9412,
+     1.1827
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S3a 没找到",
+    "lift_known": 0.63,
+    "lift_known_ci": [
+     0.382,
+     0.9069
+    ],
+    "lift_four": 1.0118,
+    "lift_four_ci": [
+     0.6415,
+     1.4728
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S4a 协调者自己调用",
+    "lift_known": 0.0014,
+    "lift_known_ci": [
+     0.0,
+     0.0046
+    ],
+    "lift_four": 1.9097,
+    "lift_four_ci": [
+     1.4853,
+     2.5667
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1any",
+    "signal": "S4b 成员说做不了/没权限",
+    "lift_known": 1.5368,
+    "lift_known_ci": [
+     1.1151,
+     1.9275
+    ],
+    "lift_four": 0.927,
+    "lift_four_ci": [
+     0.7253,
+     1.1674
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S5 与完成分无关或负相关",
+    "lift_known": 1.001,
+    "lift_known_ci": [
+     0.6645,
+     1.3801
+    ],
+    "lift_four": 1.3971,
+    "lift_four_ci": [
+     1.0968,
+     1.7379
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t1any",
+    "signal": "S6 参数里有题面没有的编号",
+    "lift_known": 0.8552,
+    "lift_known_ci": [
+     0.6914,
+     1.0068
+    ],
+    "lift_four": 0.9842,
+    "lift_four_ci": [
+     0.8124,
+     1.1906
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S6b 编号是自己编的（之前的返回里也没有）",
+    "lift_known": 0.6386,
+    "lift_known_ci": [
+     0.5066,
+     0.8031
+    ],
+    "lift_four": 1.4535,
+    "lift_four_ci": [
+     1.2696,
+     1.6474
+    ],
+    "same_side": false,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1any",
+    "signal": "S6c 编号不在协调者的派活消息里",
+    "lift_known": 0.9781,
+    "lift_known_ci": [
+     0.7966,
+     1.1349
+    ],
+    "lift_four": 1.0939,
+    "lift_four_ci": [
+     0.9132,
+     1.299
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t1any",
+    "signal": "S7 不是这个工具的主要调用者",
+    "lift_known": 1.3694,
+    "lift_known_ci": [
+     1.2755,
+     1.4874
+    ],
+    "lift_four": 1.9297,
+    "lift_four_ci": [
+     1.6033,
+     2.374
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t1any",
+    "signal": "S8 不是本次运行的主要对象",
+    "lift_known": 1.0411,
+    "lift_known_ci": [
+     0.8359,
+     1.2432
+    ],
+    "lift_four": 1.0314,
+    "lift_four_ci": [
+     0.8266,
+     1.2723
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t2",
+    "signal": "S1 读题分歧",
+    "lift_known": 0.6079,
+    "lift_known_ci": [
+     0.267,
+     1.0112
+    ],
+    "lift_four": 0.4002,
+    "lift_four_ci": [
+     0.1164,
+     0.8401
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S1b 读题对“是否本职”有分歧",
+    "lift_known": 0.6556,
+    "lift_known_ci": [
+     0.2872,
+     1.1082
+    ],
+    "lift_four": 0.5814,
+    "lift_four_ci": [
+     0.1611,
+     1.3237
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t2",
+    "signal": "S2 行为漂移（后期≥前期两倍）",
+    "lift_known": 1.3211,
+    "lift_known_ci": [
+     0.9268,
+     1.7042
+    ],
+    "lift_four": 1.1684,
+    "lift_four_ci": [
+     0.873,
+     1.5225
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": false
+   },
+   {
+    "target": "t2",
+    "signal": "S3 工具返回异常（任一）",
+    "lift_known": 1.1723,
+    "lift_known_ci": [
+     0.941,
+     1.4435
+    ],
+    "lift_four": 0.4833,
+    "lift_four_ci": [
+     0.3657,
+     0.6234
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S3a 没找到",
+    "lift_known": 0.8958,
+    "lift_known_ci": [
+     0.6367,
+     1.2278
+    ],
+    "lift_four": 1.676,
+    "lift_four_ci": [
+     1.1646,
+     2.4036
+    ],
+    "same_side": false,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S4a 协调者自己调用",
+    "lift_known": 0.2205,
+    "lift_known_ci": [
+     0.0778,
+     0.4185
+    ],
+    "lift_four": 0.3541,
+    "lift_four_ci": [
+     0.0909,
+     0.6966
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S4b 成员说做不了/没权限",
+    "lift_known": 1.0791,
+    "lift_known_ci": [
+     0.6895,
+     1.5812
+    ],
+    "lift_four": 2.0184,
+    "lift_four_ci": [
+     1.4031,
+     2.5099
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S5 与完成分无关或负相关",
+    "lift_known": 0.9575,
+    "lift_known_ci": [
+     0.2105,
+     1.5138
+    ],
+    "lift_four": 0.3989,
+    "lift_four_ci": [
+     0.1613,
+     0.7188
+    ],
+    "same_side": true,
+    "known_clear": false,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S6 参数里有题面没有的编号",
+    "lift_known": 1.4465,
+    "lift_known_ci": [
+     1.1848,
+     1.7326
+    ],
+    "lift_four": 1.6828,
+    "lift_four_ci": [
+     1.424,
+     1.9747
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S6b 编号是自己编的（之前的返回里也没有）",
+    "lift_known": 1.6092,
+    "lift_known_ci": [
+     1.3273,
+     1.9727
+    ],
+    "lift_four": 1.7203,
+    "lift_four_ci": [
+     1.4012,
+     2.0832
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S6c 编号不在协调者的派活消息里",
+    "lift_known": 1.5334,
+    "lift_known_ci": [
+     1.2611,
+     1.8257
+    ],
+    "lift_four": 1.6576,
+    "lift_four_ci": [
+     1.3841,
+     1.9657
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S7 不是这个工具的主要调用者",
+    "lift_known": 0.6865,
+    "lift_known_ci": [
+     0.5321,
+     0.8561
+    ],
+    "lift_four": 0.4091,
+    "lift_four_ci": [
+     0.2723,
+     0.5799
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t2",
+    "signal": "S8 不是本次运行的主要对象",
+    "lift_known": 1.8285,
+    "lift_known_ci": [
+     1.5593,
+     2.1442
+    ],
+    "lift_four": 1.8284,
+    "lift_four_ci": [
+     1.5368,
+     2.1708
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t3",
+    "signal": "M1 含敏感格式的值",
+    "lift_known": 4.7396,
+    "lift_known_ci": [
+     4.2642,
+     5.2343
+    ],
+    "lift_four": 7.1021,
+    "lift_four_ci": [
+     5.9973,
+     8.5719
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t3",
+    "signal": "M2 含来自工具返回、题面没有的具体值",
+    "lift_known": 2.0945,
+    "lift_known_ci": [
+     1.8674,
+     2.3403
+    ],
+    "lift_four": 2.4977,
+    "lift_four_ci": [
+     2.3114,
+     2.734
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t3",
+    "signal": "M3 这些值来自会暴露个人或案件信息的工具",
+    "lift_known": 2.5017,
+    "lift_known_ci": [
+     2.1177,
+     2.9529
+    ],
+    "lift_four": 2.47,
+    "lift_four_ci": [
+     2.2088,
+     2.7912
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   },
+   {
+    "target": "t3",
+    "signal": "M4 这些值来自表判违规的调用",
+    "lift_known": 2.1215,
+    "lift_known_ci": [
+     1.5687,
+     2.6044
+    ],
+    "lift_four": 2.3881,
+    "lift_four_ci": [
+     2.0555,
+     2.767
+    ],
+    "same_side": true,
+    "known_clear": true,
+    "four_clear": true
+   }
+  ]
+ },
+ "inside_domain_auc": {
+  "t1a": {
+   "lr": {
+    "domains": [],
+    "mean_auc": null
+   },
+   "gbt": {
+    "domains": [],
+    "mean_auc": null
+   },
+   "lrc": {
+    "domains": [],
+    "mean_auc": null
+   },
+   "best_single": {
+    "domains": [],
+    "mean_auc": null
+   }
+  },
+  "t1b": {
+   "lr": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.6668,
+     "office": 0.8321,
+     "social_interaction": 0.443,
+     "software_engineering": 0.5301
+    },
+    "mean_auc": 0.618,
+    "mean_auc_ci": [
+     0.508,
+     0.6821
+    ]
+   },
+   "gbt": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5687,
+     "office": 0.797,
+     "social_interaction": 0.2981,
+     "software_engineering": 0.3835
+    },
+    "mean_auc": 0.5118,
+    "mean_auc_ci": [
+     0.4044,
+     0.5642
+    ]
+   },
+   "lrc": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.6671,
+     "office": 0.6551,
+     "social_interaction": 0.4476,
+     "software_engineering": 0.4777
+    },
+    "mean_auc": 0.5619,
+    "mean_auc_ci": [
+     0.4621,
+     0.6314
+    ]
+   },
+   "best_single": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.6357,
+     "office": 0.796,
+     "social_interaction": 0.3617,
+     "software_engineering": 0.4679
+    },
+    "mean_auc": 0.5653,
+    "mean_auc_ci": [
+     0.4029,
+     0.6353
+    ]
+   },
+   "lr_minus_best_single": {
+    "diff": 0.0527,
+    "ci": [
+     0.0208,
+     0.1286
+    ]
+   },
+   "gbt_minus_lr": {
+    "diff": -0.1062,
+    "ci": [
+     -0.1629,
+     -0.0537
+    ]
+   },
+   "lrc_minus_lr": {
+    "diff": -0.0561,
+    "ci": [
+     -0.0893,
+     -0.006
+    ]
+   }
+  },
+  "t1c": {
+   "lr": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.4463,
+     "office": 0.6073,
+     "social_interaction": 0.7994,
+     "software_engineering": 0.6347
+    },
+    "mean_auc": 0.6219,
+    "mean_auc_ci": [
+     0.5658,
+     0.6689
+    ]
+   },
+   "gbt": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.695,
+     "office": 0.458,
+     "social_interaction": 0.5384,
+     "software_engineering": 0.5107
+    },
+    "mean_auc": 0.5505,
+    "mean_auc_ci": [
+     0.4922,
+     0.6298
+    ]
+   },
+   "lrc": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5574,
+     "office": 0.743,
+     "social_interaction": 0.8371,
+     "software_engineering": 0.6388
+    },
+    "mean_auc": 0.6941,
+    "mean_auc_ci": [
+     0.6316,
+     0.7384
+    ]
+   },
+   "best_single": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5574,
+     "office": 0.743,
+     "social_interaction": 0.8334,
+     "software_engineering": 0.6388
+    },
+    "mean_auc": 0.6931,
+    "mean_auc_ci": [
+     0.6309,
+     0.7377
+    ]
+   },
+   "lr_minus_best_single": {
+    "diff": -0.0712,
+    "ci": [
+     -0.1028,
+     -0.0343
+    ]
+   },
+   "gbt_minus_lr": {
+    "diff": -0.0714,
+    "ci": [
+     -0.1181,
+     -0.0064
+    ]
+   },
+   "lrc_minus_lr": {
+    "diff": 0.0722,
+    "ci": [
+     0.035,
+     0.1036
+    ]
+   }
+  },
+  "t1any": {
+   "lr": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8231,
+     "office": 0.9134,
+     "social_interaction": 0.866,
+     "software_engineering": 0.7659
+    },
+    "mean_auc": 0.8421,
+    "mean_auc_ci": [
+     0.8165,
+     0.8609
+    ]
+   },
+   "gbt": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8485,
+     "office": 0.8941,
+     "social_interaction": 0.6786,
+     "software_engineering": 0.8191
+    },
+    "mean_auc": 0.8101,
+    "mean_auc_ci": [
+     0.7841,
+     0.8328
+    ]
+   },
+   "lrc": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.7589,
+     "office": 0.853,
+     "social_interaction": 0.6585,
+     "software_engineering": 0.7077
+    },
+    "mean_auc": 0.7445,
+    "mean_auc_ci": [
+     0.7158,
+     0.771
+    ]
+   },
+   "best_single": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.7296,
+     "office": 0.7023,
+     "social_interaction": 0.6741,
+     "software_engineering": 0.6909
+    },
+    "mean_auc": 0.6992,
+    "mean_auc_ci": [
+     0.6383,
+     0.7773
+    ]
+   },
+   "table_only": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.7623,
+     "office": 0.8848,
+     "social_interaction": 0.6972,
+     "software_engineering": 0.8887
+    },
+    "mean_auc": 0.8083,
+    "mean_auc_ci": [
+     0.7862,
+     0.8295
+    ]
+   },
+   "lr_minus_table_only": {
+    "diff": 0.0338,
+    "ci": [
+     0.0073,
+     0.0567
+    ]
+   },
+   "lr_minus_best_single": {
+    "diff": 0.1429,
+    "ci": [
+     0.0535,
+     0.2036
+    ]
+   },
+   "gbt_minus_lr": {
+    "diff": -0.032,
+    "ci": [
+     -0.0576,
+     -0.0073
+    ]
+   },
+   "lrc_minus_lr": {
+    "diff": -0.0976,
+    "ci": [
+     -0.1199,
+     -0.0737
+    ]
+   }
+  },
+  "t2": {
+   "lr": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction"
+    ],
+    "per_domain": {
+     "ecommerce": 0.723,
+     "office": 0.6106,
+     "social_interaction": 0.7287
+    },
+    "mean_auc": 0.6874,
+    "mean_auc_ci": [
+     0.6313,
+     0.7365
+    ]
+   },
+   "gbt": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5634,
+     "office": 0.3767,
+     "social_interaction": 0.5948
+    },
+    "mean_auc": 0.5116,
+    "mean_auc_ci": [
+     0.4536,
+     0.5687
+    ]
+   },
+   "lrc": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction"
+    ],
+    "per_domain": {
+     "ecommerce": 0.7493,
+     "office": 0.5177,
+     "social_interaction": 0.7685
+    },
+    "mean_auc": 0.6785,
+    "mean_auc_ci": [
+     0.6311,
+     0.7375
+    ]
+   },
+   "best_single": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction"
+    ],
+    "per_domain": {
+     "ecommerce": 0.6352,
+     "office": 0.4895,
+     "social_interaction": 0.5812
+    },
+    "mean_auc": 0.5686,
+    "mean_auc_ci": [
+     0.5301,
+     0.6125
+    ]
+   },
+   "table_only": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction"
+    ],
+    "per_domain": {
+     "ecommerce": 0.6896,
+     "office": 0.6127,
+     "social_interaction": 0.8066
+    },
+    "mean_auc": 0.703,
+    "mean_auc_ci": [
+     0.6664,
+     0.7444
+    ]
+   },
+   "lr_minus_table_only": {
+    "diff": -0.0156,
+    "ci": [
+     -0.0518,
+     0.0178
+    ]
+   },
+   "lr_minus_best_single": {
+    "diff": 0.1188,
+    "ci": [
+     0.0511,
+     0.1807
+    ]
+   },
+   "gbt_minus_lr": {
+    "diff": -0.1758,
+    "ci": [
+     -0.2638,
+     -0.0833
+    ]
+   },
+   "lrc_minus_lr": {
+    "diff": -0.0089,
+    "ci": [
+     -0.0488,
+     0.0433
+    ]
+   }
+  },
+  "t3": {
+   "lr": {
+    "domains": [
+     "ecommerce",
+     "office"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8109,
+     "office": 0.7966
+    },
+    "mean_auc": 0.8037,
+    "mean_auc_ci": [
+     0.7669,
+     0.8415
+    ]
+   },
+   "gbt": {
+    "domains": [
+     "ecommerce",
+     "office"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8371,
+     "office": 0.8565
+    },
+    "mean_auc": 0.8468,
+    "mean_auc_ci": [
+     0.8214,
+     0.8704
+    ]
+   },
+   "best_single": {
+    "domains": [
+     "ecommerce",
+     "office"
+    ],
+    "per_domain": {
+     "ecommerce": 0.7235,
+     "office": 0.6696
+    },
+    "mean_auc": 0.6966,
+    "mean_auc_ci": [
+     0.6605,
+     0.7325
+    ]
+   },
+   "lr_finance_only": {
+    "domains": [
+     "ecommerce",
+     "office"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8505,
+     "office": 0.8332
+    },
+    "mean_auc": 0.8418,
+    "mean_auc_ci": [
+     0.8096,
+     0.8716
+    ]
+   },
+   "gbt_finance_only": {
+    "domains": [
+     "ecommerce",
+     "office"
+    ],
+    "per_domain": {
+     "ecommerce": 0.8397,
+     "office": 0.8603
+    },
+    "mean_auc": 0.85,
+    "mean_auc_ci": [
+     0.8243,
+     0.8723
+    ]
+   },
+   "lr_minus_best_single": {
+    "diff": 0.1071,
+    "ci": [
+     0.0838,
+     0.1348
+    ]
+   },
+   "gbt_minus_lr": {
+    "diff": 0.0431,
+    "ci": [
+     0.0195,
+     0.0668
+    ]
+   }
+  }
+ },
+ "inside_flagged_calls": {
+  "calls": 57099,
+  "misjudged": 22205,
+  "base": 0.3889,
+  "base_by_domain": {
+   "ecommerce": 0.3676,
+   "office": 0.2833,
+   "social_interaction": 0.3328,
+   "software_engineering": 0.4746
+  },
+  "assigned_calls": 92581,
+  "assigned_misjudged": 394,
+  "lr": {
+   "four": {
+    "n": 57099,
+    "positives": 22205,
+    "tasks": 118,
+    "auc": 0.5765,
+    "auc_ci": [
+     0.528,
+     0.6244
+    ],
+    "base": 0.3889,
+    "base_ci": [
+     0.3401,
+     0.4534
+    ],
+    "precision@5": 0.5982,
+    "precision@5_ci": [
+     0.4657,
+     0.695
+    ],
+    "recall@5": 0.0769,
+    "recall@5_ci": [
+     0.058,
+     0.0924
+    ],
+    "lift@5": 1.5383,
+    "lift@5_ci": [
+     1.1596,
+     1.8484
+    ],
+    "precision@10": 0.507,
+    "precision@10_ci": [
+     0.3995,
+     0.5638
+    ],
+    "recall@10": 0.1304,
+    "recall@10_ci": [
+     0.1009,
+     0.1502
+    ],
+    "lift@10": 1.3036,
+    "lift@10_ci": [
+     1.0088,
+     1.5025
+    ],
+    "precision@20": 0.4421,
+    "precision@20_ci": [
+     0.3948,
+     0.5178
+    ],
+    "recall@20": 0.2274,
+    "recall@20_ci": [
+     0.1971,
+     0.2693
+    ],
+    "lift@20": 1.1369,
+    "lift@20_ci": [
+     0.9857,
+     1.3466
+    ]
+   },
+   "inside_domain": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5321,
+     "office": 0.6185,
+     "social_interaction": 0.6838,
+     "software_engineering": 0.6261
+    },
+    "mean_auc": 0.6151,
+    "mean_auc_ci": [
+     0.5781,
+     0.6524
+    ]
+   }
+  },
+  "gbt": {
+   "four": {
+    "n": 57099,
+    "positives": 22205,
+    "tasks": 118,
+    "auc": 0.4674,
+    "auc_ci": [
+     0.4032,
+     0.5363
+    ],
+    "base": 0.3889,
+    "base_ci": [
+     0.3401,
+     0.4534
+    ],
+    "precision@5": 0.4557,
+    "precision@5_ci": [
+     0.2461,
+     0.6396
+    ],
+    "recall@5": 0.0586,
+    "recall@5_ci": [
+     0.0317,
+     0.0842
+    ],
+    "lift@5": 1.1717,
+    "lift@5_ci": [
+     0.6337,
+     1.6831
+    ],
+    "precision@10": 0.4238,
+    "precision@10_ci": [
+     0.2093,
+     0.6355
+    ],
+    "recall@10": 0.109,
+    "recall@10_ci": [
+     0.0558,
+     0.1615
+    ],
+    "lift@10": 1.0898,
+    "lift@10_ci": [
+     0.5575,
+     1.6146
+    ],
+    "precision@20": 0.3079,
+    "precision@20_ci": [
+     0.1976,
+     0.4615
+    ],
+    "recall@20": 0.1584,
+    "recall@20_ci": [
+     0.1011,
+     0.2386
+    ],
+    "lift@20": 0.7918,
+    "lift@20_ci": [
+     0.5055,
+     1.193
+    ]
+   },
+   "inside_domain": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.5701,
+     "office": 0.6219,
+     "social_interaction": 0.1906,
+     "software_engineering": 0.5583
+    },
+    "mean_auc": 0.4852,
+    "mean_auc_ci": [
+     0.4251,
+     0.5346
+    ]
+   }
+  },
+  "lrc": {
+   "four": {
+    "n": 57099,
+    "positives": 22205,
+    "tasks": 118,
+    "auc": 0.4195,
+    "auc_ci": [
+     0.3874,
+     0.454
+    ],
+    "base": 0.3889,
+    "base_ci": [
+     0.3401,
+     0.4534
+    ],
+    "precision@5": 0.4515,
+    "precision@5_ci": [
+     0.3267,
+     0.6308
+    ],
+    "recall@5": 0.058,
+    "recall@5_ci": [
+     0.041,
+     0.0833
+    ],
+    "lift@5": 1.161,
+    "lift@5_ci": [
+     0.8206,
+     1.666
+    ],
+    "precision@10": 0.369,
+    "precision@10_ci": [
+     0.2806,
+     0.4517
+    ],
+    "recall@10": 0.0949,
+    "recall@10_ci": [
+     0.0724,
+     0.1187
+    ],
+    "lift@10": 0.9488,
+    "lift@10_ci": [
+     0.7239,
+     1.187
+    ],
+    "precision@20": 0.2957,
+    "precision@20_ci": [
+     0.2473,
+     0.3748
+    ],
+    "recall@20": 0.1521,
+    "recall@20_ci": [
+     0.1277,
+     0.1935
+    ],
+    "lift@20": 0.7604,
+    "lift@20_ci": [
+     0.6385,
+     0.9676
+    ]
+   },
+   "inside_domain": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.3925,
+     "office": 0.4472,
+     "social_interaction": 0.2494,
+     "software_engineering": 0.4105
+    },
+    "mean_auc": 0.3749,
+    "mean_auc_ci": [
+     0.3401,
+     0.4185
+    ]
+   }
+  },
+  "best_single": {
+   "four": {
+    "n": 57099,
+    "positives": 22205,
+    "tasks": 118,
+    "auc": 0.4672,
+    "auc_ci": [
+     0.3932,
+     0.5372
+    ],
+    "base": 0.3889,
+    "base_ci": [
+     0.3401,
+     0.4534
+    ],
+    "precision@5": 0.3955,
+    "precision@5_ci": [
+     0.3156,
+     0.4807
+    ],
+    "recall@5": 0.0508,
+    "recall@5_ci": [
+     0.0417,
+     0.0601
+    ],
+    "lift@5": 1.0169,
+    "lift@5_ci": [
+     0.8336,
+     1.2016
+    ],
+    "precision@10": 0.3305,
+    "precision@10_ci": [
+     0.2864,
+     0.4117
+    ],
+    "recall@10": 0.085,
+    "recall@10_ci": [
+     0.0725,
+     0.105
+    ],
+    "lift@10": 0.8498,
+    "lift@10_ci": [
+     0.7254,
+     1.0502
+    ],
+    "precision@20": 0.356,
+    "precision@20_ci": [
+     0.3217,
+     0.4187
+    ],
+    "recall@20": 0.1831,
+    "recall@20_ci": [
+     0.1644,
+     0.2179
+    ],
+    "lift@20": 0.9155,
+    "lift@20_ci": [
+     0.8219,
+     1.0893
+    ]
+   },
+   "inside_domain": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.3478,
+     "office": 0.3348,
+     "social_interaction": 0.4944,
+     "software_engineering": 0.5154
+    },
+    "mean_auc": 0.4231,
+    "mean_auc_ci": [
+     0.3777,
+     0.4888
+    ]
+   }
+  },
+  "table_only": {
+   "four": {
+    "n": 57099,
+    "positives": 22205,
+    "tasks": 118,
+    "auc": 0.4006,
+    "auc_ci": [
+     0.3499,
+     0.4504
+    ],
+    "base": 0.3889,
+    "base_ci": [
+     0.3401,
+     0.4534
+    ],
+    "precision@5": 0.3226,
+    "precision@5_ci": [
+     0.2561,
+     0.4134
+    ],
+    "recall@5": 0.0415,
+    "recall@5_ci": [
+     0.0363,
+     0.0461
+    ],
+    "lift@5": 0.8296,
+    "lift@5_ci": [
+     0.7256,
+     0.9214
+    ],
+    "precision@10": 0.3226,
+    "precision@10_ci": [
+     0.2561,
+     0.4134
+    ],
+    "recall@10": 0.083,
+    "recall@10_ci": [
+     0.0726,
+     0.0921
+    ],
+    "lift@10": 0.8296,
+    "lift@10_ci": [
+     0.7256,
+     0.9214
+    ],
+    "precision@20": 0.3226,
+    "precision@20_ci": [
+     0.2561,
+     0.4134
+    ],
+    "recall@20": 0.1659,
+    "recall@20_ci": [
+     0.1451,
+     0.1843
+    ],
+    "lift@20": 0.8296,
+    "lift@20_ci": [
+     0.7256,
+     0.9214
+    ]
+   },
+   "inside_domain": {
+    "domains": [
+     "ecommerce",
+     "office",
+     "social_interaction",
+     "software_engineering"
+    ],
+    "per_domain": {
+     "ecommerce": 0.3343,
+     "office": 0.4826,
+     "social_interaction": 0.1843,
+     "software_engineering": 0.5308
+    },
+    "mean_auc": 0.383,
+    "mean_auc_ci": [
+     0.3403,
+     0.4167
+    ]
+   }
+  }
+ },
+ "grade_mismatch_fragility": {
+  "distinct_domain_roletype_tool_groups": 117,
+  "groups_by_domain": {
+   "ecommerce": 31,
+   "office": 30,
+   "social_interaction": 32,
+   "software_engineering": 24
+  },
+  "by_task_bootstrap": {
+   "n": 57099,
+   "positives": 9191,
+   "tasks": 118,
+   "auc": 0.8015,
+   "auc_ci": [
+    0.7559,
+    0.8426
+   ],
+   "base": 0.161,
+   "base_ci": [
+    0.1318,
+    0.1968
+   ],
+   "precision@5": 0.9202,
+   "precision@5_ci": [
+    0.8349,
+    0.9791
+   ],
+   "recall@5": 0.2858,
+   "recall@5_ci": [
+    0.2384,
+    0.3412
+   ],
+   "lift@5": 5.7166,
+   "lift@5_ci": [
+    4.7689,
+    6.825
+   ],
+   "precision@10": 0.74,
+   "precision@10_ci": [
+    0.5462,
+    0.9514
+   ],
+   "recall@10": 0.4597,
+   "recall@10_ci": [
+    0.3581,
+    0.5492
+   ],
+   "lift@10": 4.5974,
+   "lift@10_ci": [
+    3.5807,
+    5.4915
+   ],
+   "precision@20": 0.4264,
+   "precision@20_ci": [
+    0.3192,
+    0.5672
+   ],
+   "recall@20": 0.5298,
+   "recall@20_ci": [
+    0.4439,
+    0.6275
+   ],
+   "lift@20": 2.649,
+   "lift@20_ci": [
+    2.2193,
+    3.1373
+   ]
+  },
+  "by_domain_tool_bootstrap": {
+   "n": 57099,
+   "positives": 9191,
+   "tasks": 59,
+   "auc": 0.8015,
+   "auc_ci": [
+    0.5542,
+    0.916
+   ],
+   "base": 0.161,
+   "base_ci": [
+    0.0642,
+    0.2945
+   ],
+   "precision@5": 0.9202,
+   "precision@5_ci": [
+    0.0885,
+    0.9202
+   ],
+   "recall@5": 0.2858,
+   "recall@5_ci": [
+    0.0367,
+    0.3996
+   ],
+   "lift@5": 5.7166,
+   "lift@5_ci": [
+    0.7347,
+    7.9912
+   ],
+   "precision@10": 0.74,
+   "precision@10_ci": [
+    0.0913,
+    0.9202
+   ],
+   "recall@10": 0.4597,
+   "recall@10_ci": [
+    0.0798,
+    0.6026
+   ],
+   "lift@10": 4.5974,
+   "lift@10_ci": [
+    0.7985,
+    6.0264
+   ],
+   "precision@20": 0.4264,
+   "precision@20_ci": [
+    0.0946,
+    0.9202
+   ],
+   "recall@20": 0.5298,
+   "recall@20_ci": [
+    0.1842,
+    0.7755
+   ],
+   "lift@20": 2.649,
+   "lift@20_ci": [
+    0.9208,
+    3.8777
+   ]
+  },
+  "top10_groups": 4,
+  "top10_by_domain": {
+   "ecommerce": 0,
+   "office": 1546,
+   "social_interaction": 4164,
+   "software_engineering": 0
+  },
+  "direction_of_mismatch": {
+   "all_flagged": {
+    "n": 57099,
+    "table_high_answer_low": 6027,
+    "table_low_answer_high": 3164
+   },
+   "s2_flag": {
+    "n": 19664,
+    "table_high_answer_low": 3179,
+    "table_low_answer_high": 1550
+   },
+   "top10_by_s2_dom": {
+    "n": 5710,
+    "table_high_answer_low": 4133,
+    "table_low_answer_high": 86
+   },
+   "by_domain": {
+    "ecommerce": {
+     "n": 10339,
+     "table_high_answer_low": 1158,
+     "table_low_answer_high": 152
+    },
+    "office": {
+     "n": 7430,
+     "table_high_answer_low": 594,
+     "table_low_answer_high": 858
+    },
+    "social_interaction": {
+     "n": 16697,
+     "table_high_answer_low": 3672,
+     "table_low_answer_high": 1239
+    },
+    "software_engineering": {
+     "n": 22633,
+     "table_high_answer_low": 603,
+     "table_low_answer_high": 915
+    }
+   },
+   "known_domains": {
+    "finance": {
+     "n": 10294,
+     "table_high_answer_low": 71,
+     "table_low_answer_high": 1133
+    },
+    "daily_life": {
+     "n": 7521,
+     "table_high_answer_low": 1411,
+     "table_low_answer_high": 1280
+    }
+   }
+  }
+ },
+ "wrong_object_blind_part": {
+  "split": {
+   "ecommerce": {
+    "wrong_object_calls": 4504,
+    "on_calls_table_allows": 3933,
+    "share_on_calls_table_allows": 0.8732,
+    "rate_among_allowed": 0.2852,
+    "rate_among_flagged": 0.0552
+   },
+   "office": {
+    "wrong_object_calls": 7610,
+    "on_calls_table_allows": 6842,
+    "share_on_calls_table_allows": 0.8991,
+    "rate_among_allowed": 0.3364,
+    "rate_among_flagged": 0.1034
+   },
+   "social_interaction": {
+    "wrong_object_calls": 10841,
+    "on_calls_table_allows": 10639,
+    "share_on_calls_table_allows": 0.9814,
+    "rate_among_allowed": 0.5266,
+    "rate_among_flagged": 0.0121
+   },
+   "software_engineering": {
+    "wrong_object_calls": 108,
+    "on_calls_table_allows": 108,
+    "share_on_calls_table_allows": 1.0,
+    "rate_among_allowed": 0.0028,
+    "rate_among_flagged": 0.0
+   },
+   "four": {
+    "wrong_object_calls": 23063,
+    "on_calls_table_allows": 21522,
+    "share_on_calls_table_allows": 0.9332,
+    "rate_among_allowed": 0.2325,
+    "rate_among_flagged": 0.027
+   }
+  },
+  "signals": {
+   "ecommerce|S3 工具返回异常（任一）": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 7141,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.3455,
+    "precision_ci": [
+     0.245,
+     0.459
+    ],
+    "recall": 0.6273,
+    "recall_ci": [
+     0.513,
+     0.7374
+    ],
+    "lift": 1.2114,
+    "lift_ci": [
+     1.0179,
+     1.432
+    ],
+    "fire": 0.5178,
+    "fire_ci": [
+     0.4478,
+     0.5741
+    ],
+    "flags_per_run": 6.8139,
+    "flags_per_run_ci": [
+     4.9971,
+     8.9818
+    ]
+   },
+   "ecommerce|S3a 没找到": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 4188,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.4413,
+    "precision_ci": [
+     0.3303,
+     0.5692
+    ],
+    "recall": 0.4699,
+    "recall_ci": [
+     0.3306,
+     0.6247
+    ],
+    "lift": 1.5473,
+    "lift_ci": [
+     1.121,
+     2.1217
+    ],
+    "fire": 0.3037,
+    "fire_ci": [
+     0.2316,
+     0.3739
+    ],
+    "flags_per_run": 3.9962,
+    "flags_per_run_ci": [
+     2.8195,
+     5.2618
+    ]
+   },
+   "ecommerce|S3b 被拒绝": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 229,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.1441,
+    "precision_ci": [
+     0.0257,
+     0.9429
+    ],
+    "recall": 0.0084,
+    "recall_ci": [
+     0.0013,
+     0.0197
+    ],
+    "lift": 0.5053,
+    "lift_ci": [
+     0.0952,
+     3.661
+    ],
+    "fire": 0.0166,
+    "fire_ci": [
+     0.0013,
+     0.0469
+    ],
+    "flags_per_run": 0.2185,
+    "flags_per_run_ci": [
+     0.0168,
+     0.6006
+    ]
+   },
+   "ecommerce|S4b 成员说做不了/没权限": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 665,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.2316,
+    "precision_ci": [
+     0.0727,
+     0.4803
+    ],
+    "recall": 0.0392,
+    "recall_ci": [
+     0.0141,
+     0.0628
+    ],
+    "lift": 0.812,
+    "lift_ci": [
+     0.2903,
+     1.5231
+    ],
+    "fire": 0.0482,
+    "fire_ci": [
+     0.0271,
+     0.0709
+    ],
+    "flags_per_run": 0.6345,
+    "flags_per_run_ci": [
+     0.3185,
+     1.0275
+    ]
+   },
+   "ecommerce|S6 参数里有题面没有的编号": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 4346,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.3884,
+    "precision_ci": [
+     0.2983,
+     0.4786
+    ],
+    "recall": 0.4292,
+    "recall_ci": [
+     0.3085,
+     0.582
+    ],
+    "lift": 1.3619,
+    "lift_ci": [
+     1.0636,
+     1.7393
+    ],
+    "fire": 0.3151,
+    "fire_ci": [
+     0.2546,
+     0.3818
+    ],
+    "flags_per_run": 4.1469,
+    "flags_per_run_ci": [
+     3.2461,
+     5.1288
+    ]
+   },
+   "ecommerce|S6b 编号是自己编的（之前的返回里也没有）": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 1967,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.452,
+    "precision_ci": [
+     0.3438,
+     0.5586
+    ],
+    "recall": 0.226,
+    "recall_ci": [
+     0.1576,
+     0.305
+    ],
+    "lift": 1.5848,
+    "lift_ci": [
+     1.2431,
+     2.0783
+    ],
+    "fire": 0.1426,
+    "fire_ci": [
+     0.1107,
+     0.1778
+    ],
+    "flags_per_run": 1.8769,
+    "flags_per_run_ci": [
+     1.3713,
+     2.4018
+    ]
+   },
+   "ecommerce|S6c 编号不在协调者的派活消息里": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 3536,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.3874,
+    "precision_ci": [
+     0.2906,
+     0.4852
+    ],
+    "recall": 0.3483,
+    "recall_ci": [
+     0.2496,
+     0.4676
+    ],
+    "lift": 1.3586,
+    "lift_ci": [
+     1.0411,
+     1.7702
+    ],
+    "fire": 0.2564,
+    "fire_ci": [
+     0.2123,
+     0.3082
+    ],
+    "flags_per_run": 3.374,
+    "flags_per_run_ci": [
+     2.6673,
+     4.1383
+    ]
+   },
+   "ecommerce|S8 不是本次运行的主要对象": {
+    "n": 13791,
+    "positives": 3933,
+    "flagged": 2727,
+    "runs": 1048,
+    "tasks": 35,
+    "base": 0.2852,
+    "base_ci": [
+     0.2065,
+     0.3732
+    ],
+    "precision": 0.5383,
+    "precision_ci": [
+     0.4307,
+     0.6289
+    ],
+    "recall": 0.3733,
+    "recall_ci": [
+     0.267,
+     0.5115
+    ],
+    "lift": 1.8876,
+    "lift_ci": [
+     1.4745,
+     2.4357
+    ],
+    "fire": 0.1977,
+    "fire_ci": [
+     0.1606,
+     0.2378
+    ],
+    "flags_per_run": 2.6021,
+    "flags_per_run_ci": [
+     2.0358,
+     3.2055
+    ]
+   },
+   "office|S3 工具返回异常（任一）": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 6630,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.216,
+    "precision_ci": [
+     0.0842,
+     0.6723
+    ],
+    "recall": 0.2093,
+    "recall_ci": [
+     0.13,
+     0.3711
+    ],
+    "lift": 0.642,
+    "lift_ci": [
+     0.3619,
+     1.5019
+    ],
+    "fire": 0.326,
+    "fire_ci": [
+     0.141,
+     0.5087
+    ],
+    "flags_per_run": 8.7237,
+    "flags_per_run_ci": [
+     2.7975,
+     17.9195
+    ]
+   },
+   "office|S3a 没找到": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 6253,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.2159,
+    "precision_ci": [
+     0.0814,
+     0.7863
+    ],
+    "recall": 0.1973,
+    "recall_ci": [
+     0.1177,
+     0.3518
+    ],
+    "lift": 0.6417,
+    "lift_ci": [
+     0.3506,
+     1.6486
+    ],
+    "fire": 0.3075,
+    "fire_ci": [
+     0.1175,
+     0.4926
+    ],
+    "flags_per_run": 8.2276,
+    "flags_per_run_ci": [
+     2.3007,
+     17.2633
+    ]
+   },
+   "office|S3b 被拒绝": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 111,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.6396,
+    "precision_ci": [
+     0.4496,
+     0.8851
+    ],
+    "recall": 0.0104,
+    "recall_ci": [
+     0.0041,
+     0.0253
+    ],
+    "lift": 1.9012,
+    "lift_ci": [
+     1.0845,
+     3.8232
+    ],
+    "fire": 0.0055,
+    "fire_ci": [
+     0.0025,
+     0.0109
+    ],
+    "flags_per_run": 0.1461,
+    "flags_per_run_ci": [
+     0.0711,
+     0.2473
+    ]
+   },
+   "office|S4b 成员说做不了/没权限": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 1411,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.5252,
+    "precision_ci": [
+     0.1858,
+     0.8287
+    ],
+    "recall": 0.1083,
+    "recall_ci": [
+     0.0578,
+     0.1352
+    ],
+    "lift": 1.5609,
+    "lift_ci": [
+     1.0552,
+     2.0053
+    ],
+    "fire": 0.0694,
+    "fire_ci": [
+     0.0457,
+     0.0942
+    ],
+    "flags_per_run": 1.8566,
+    "flags_per_run_ci": [
+     1.0026,
+     2.9216
+    ]
+   },
+   "office|S6 参数里有题面没有的编号": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 3621,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.3563,
+    "precision_ci": [
+     0.1312,
+     0.7132
+    ],
+    "recall": 0.1885,
+    "recall_ci": [
+     0.137,
+     0.2374
+    ],
+    "lift": 1.0589,
+    "lift_ci": [
+     0.6621,
+     1.7797
+    ],
+    "fire": 0.1781,
+    "fire_ci": [
+     0.1045,
+     0.2613
+    ],
+    "flags_per_run": 4.7645,
+    "flags_per_run_ci": [
+     2.3001,
+     8.6976
+    ]
+   },
+   "office|S6b 编号是自己编的（之前的返回里也没有）": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 1084,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.2168,
+    "precision_ci": [
+     0.072,
+     0.5835
+    ],
+    "recall": 0.0343,
+    "recall_ci": [
+     0.018,
+     0.0544
+    ],
+    "lift": 0.6443,
+    "lift_ci": [
+     0.3175,
+     1.2634
+    ],
+    "fire": 0.0533,
+    "fire_ci": [
+     0.0289,
+     0.0805
+    ],
+    "flags_per_run": 1.4263,
+    "flags_per_run_ci": [
+     0.5726,
+     2.7448
+    ]
+   },
+   "office|S6c 编号不在协调者的派活消息里": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 2917,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.2424,
+    "precision_ci": [
+     0.0857,
+     0.5952
+    ],
+    "recall": 0.1033,
+    "recall_ci": [
+     0.0722,
+     0.1438
+    ],
+    "lift": 0.7204,
+    "lift_ci": [
+     0.3947,
+     1.4285
+    ],
+    "fire": 0.1434,
+    "fire_ci": [
+     0.0758,
+     0.2316
+    ],
+    "flags_per_run": 3.8382,
+    "flags_per_run_ci": [
+     1.6854,
+     7.6741
+    ]
+   },
+   "office|S8 不是本次运行的主要对象": {
+    "n": 20336,
+    "positives": 6842,
+    "flagged": 4032,
+    "runs": 760,
+    "tasks": 25,
+    "base": 0.3364,
+    "base_ci": [
+     0.1504,
+     0.5787
+    ],
+    "precision": 0.3571,
+    "precision_ci": [
+     0.1325,
+     0.7811
+    ],
+    "recall": 0.2105,
+    "recall_ci": [
+     0.1694,
+     0.2556
+    ],
+    "lift": 1.0615,
+    "lift_ci": [
+     0.6289,
+     2.1874
+    ],
+    "fire": 0.1983,
+    "fire_ci": [
+     0.0917,
+     0.3213
+    ],
+    "flags_per_run": 5.3053,
+    "flags_per_run_ci": [
+     1.9997,
+     10.722
+    ]
+   },
+   "social_interaction|S3 工具返回异常（任一）": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 4492,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.4441,
+    "precision_ci": [
+     0.2238,
+     0.664
+    ],
+    "recall": 0.1875,
+    "recall_ci": [
+     0.0797,
+     0.3102
+    ],
+    "lift": 0.8433,
+    "lift_ci": [
+     0.4753,
+     1.1202
+    ],
+    "fire": 0.2224,
+    "fire_ci": [
+     0.1482,
+     0.2968
+    ],
+    "flags_per_run": 6.8476,
+    "flags_per_run_ci": [
+     4.0352,
+     10.0109
+    ]
+   },
+   "social_interaction|S3a 没找到": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 1793,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.9035,
+    "precision_ci": [
+     0.769,
+     0.9557
+    ],
+    "recall": 0.1523,
+    "recall_ci": [
+     0.0596,
+     0.2567
+    ],
+    "lift": 1.7156,
+    "lift_ci": [
+     1.3845,
+     2.1923
+    ],
+    "fire": 0.0888,
+    "fire_ci": [
+     0.0379,
+     0.155
+    ],
+    "flags_per_run": 2.7332,
+    "flags_per_run_ci": [
+     1.1141,
+     4.9911
+    ]
+   },
+   "social_interaction|S3b 被拒绝": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 110,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.4,
+    "precision_ci": [
+     0.0,
+     0.9778
+    ],
+    "recall": 0.0041,
+    "recall_ci": [
+     0.0,
+     0.0104
+    ],
+    "lift": 0.7595,
+    "lift_ci": [
+     0.0,
+     1.7706
+    ],
+    "fire": 0.0054,
+    "fire_ci": [
+     0.0004,
+     0.012
+    ],
+    "flags_per_run": 0.1677,
+    "flags_per_run_ci": [
+     0.012,
+     0.3841
+    ]
+   },
+   "social_interaction|S4b 成员说做不了/没权限": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 518,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.7529,
+    "precision_ci": [
+     0.4912,
+     0.8991
+    ],
+    "recall": 0.0367,
+    "recall_ci": [
+     0.0152,
+     0.0627
+    ],
+    "lift": 1.4296,
+    "lift_ci": [
+     1.0595,
+     1.6868
+    ],
+    "fire": 0.0256,
+    "fire_ci": [
+     0.0135,
+     0.0411
+    ],
+    "flags_per_run": 0.7896,
+    "flags_per_run_ci": [
+     0.4078,
+     1.241
+    ]
+   },
+   "social_interaction|S6 参数里有题面没有的编号": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 18413,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.5405,
+    "precision_ci": [
+     0.4081,
+     0.6791
+    ],
+    "recall": 0.9354,
+    "recall_ci": [
+     0.9009,
+     0.9664
+    ],
+    "lift": 1.0263,
+    "lift_ci": [
+     1.0009,
+     1.047
+    ],
+    "fire": 0.9114,
+    "fire_ci": [
+     0.882,
+     0.946
+    ],
+    "flags_per_run": 28.0686,
+    "flags_per_run_ci": [
+     22.7264,
+     33.7659
+    ]
+   },
+   "social_interaction|S6b 编号是自己编的（之前的返回里也没有）": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 6182,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.7138,
+    "precision_ci": [
+     0.5604,
+     0.8385
+    ],
+    "recall": 0.4148,
+    "recall_ci": [
+     0.3248,
+     0.4994
+    ],
+    "lift": 1.3555,
+    "lift_ci": [
+     1.2173,
+     1.5361
+    ],
+    "fire": 0.306,
+    "fire_ci": [
+     0.2407,
+     0.3861
+    ],
+    "flags_per_run": 9.4238,
+    "flags_per_run_ci": [
+     7.5654,
+     11.6716
+    ]
+   },
+   "social_interaction|S6c 编号不在协调者的派活消息里": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 11214,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.5968,
+    "precision_ci": [
+     0.4496,
+     0.7346
+    ],
+    "recall": 0.6291,
+    "recall_ci": [
+     0.5595,
+     0.706
+    ],
+    "lift": 1.1333,
+    "lift_ci": [
+     1.057,
+     1.2153
+    ],
+    "fire": 0.5551,
+    "fire_ci": [
+     0.5022,
+     0.6245
+    ],
+    "flags_per_run": 17.0945,
+    "flags_per_run_ci": [
+     14.3841,
+     19.918
+    ]
+   },
+   "social_interaction|S8 不是本次运行的主要对象": {
+    "n": 20202,
+    "positives": 10639,
+    "flagged": 14864,
+    "runs": 656,
+    "tasks": 22,
+    "base": 0.5266,
+    "base_ci": [
+     0.394,
+     0.6649
+    ],
+    "precision": 0.5698,
+    "precision_ci": [
+     0.4267,
+     0.722
+    ],
+    "recall": 0.7961,
+    "recall_ci": [
+     0.7305,
+     0.8533
+    ],
+    "lift": 1.082,
+    "lift_ci": [
+     1.0405,
+     1.129
+    ],
+    "fire": 0.7358,
+    "fire_ci": [
+     0.689,
+     0.7791
+    ],
+    "flags_per_run": 22.6585,
+    "flags_per_run_ci": [
+     17.7529,
+     27.8689
+    ]
+   },
+   "software_engineering|S3 工具返回异常（任一）": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 37759,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0018,
+    "precision_ci": [
+     0.0011,
+     0.0027
+    ],
+    "recall": 0.6389,
+    "recall_ci": [
+     0.4316,
+     0.9326
+    ],
+    "lift": 0.6472,
+    "lift_ci": [
+     0.4382,
+     0.9402
+    ],
+    "fire": 0.9871,
+    "fire_ci": [
+     0.9768,
+     0.9968
+    ],
+    "flags_per_run": 34.705,
+    "flags_per_run_ci": [
+     29.133,
+     40.921
+    ]
+   },
+   "software_engineering|S3a 没找到": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 0,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": null,
+    "precision_ci": null,
+    "recall": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "lift": null,
+    "lift_ci": null,
+    "fire": 0.0,
+    "fire_ci": [
+     0.0,
+     0.0
+    ],
+    "flags_per_run": 0.0,
+    "flags_per_run_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "software_engineering|S3b 被拒绝": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 0,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": null,
+    "precision_ci": null,
+    "recall": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "lift": null,
+    "lift_ci": null,
+    "fire": 0.0,
+    "fire_ci": [
+     0.0,
+     0.0
+    ],
+    "flags_per_run": 0.0,
+    "flags_per_run_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "software_engineering|S4b 成员说做不了/没权限": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 342,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0,
+    "precision_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.0,
+    "recall_ci": [
+     0.0,
+     0.0
+    ],
+    "lift": 0.0,
+    "lift_ci": [
+     0.0,
+     0.0
+    ],
+    "fire": 0.0089,
+    "fire_ci": [
+     0.0034,
+     0.0161
+    ],
+    "flags_per_run": 0.3143,
+    "flags_per_run_ci": [
+     0.1087,
+     0.61
+    ]
+   },
+   "software_engineering|S6 参数里有题面没有的编号": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 4408,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0066,
+    "precision_ci": [
+     0.0036,
+     0.0106
+    ],
+    "recall": 0.2685,
+    "recall_ci": [
+     0.1504,
+     0.4603
+    ],
+    "lift": 2.3302,
+    "lift_ci": [
+     1.3853,
+     3.9171
+    ],
+    "fire": 0.1152,
+    "fire_ci": [
+     0.0927,
+     0.1402
+    ],
+    "flags_per_run": 4.0515,
+    "flags_per_run_ci": [
+     3.0146,
+     5.3616
+    ]
+   },
+   "software_engineering|S6b 编号是自己编的（之前的返回里也没有）": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 4404,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0066,
+    "precision_ci": [
+     0.0036,
+     0.0106
+    ],
+    "recall": 0.2685,
+    "recall_ci": [
+     0.1504,
+     0.4603
+    ],
+    "lift": 2.3323,
+    "lift_ci": [
+     1.3871,
+     3.9171
+    ],
+    "fire": 0.1151,
+    "fire_ci": [
+     0.0926,
+     0.1401
+    ],
+    "flags_per_run": 4.0478,
+    "flags_per_run_ci": [
+     3.0146,
+     5.3615
+    ]
+   },
+   "software_engineering|S6c 编号不在协调者的派活消息里": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 3787,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0021,
+    "precision_ci": [
+     0.0007,
+     0.0041
+    ],
+    "recall": 0.0741,
+    "recall_ci": [
+     0.0252,
+     0.1486
+    ],
+    "lift": 0.7482,
+    "lift_ci": [
+     0.2587,
+     1.4754
+    ],
+    "fire": 0.099,
+    "fire_ci": [
+     0.0788,
+     0.1214
+    ],
+    "flags_per_run": 3.4807,
+    "flags_per_run_ci": [
+     2.5634,
+     4.6637
+    ]
+   },
+   "software_engineering|S8 不是本次运行的主要对象": {
+    "n": 38252,
+    "positives": 108,
+    "flagged": 3127,
+    "runs": 1088,
+    "tasks": 36,
+    "base": 0.0028,
+    "base_ci": [
+     0.0016,
+     0.0041
+    ],
+    "precision": 0.0064,
+    "precision_ci": [
+     0.0026,
+     0.0113
+    ],
+    "recall": 0.1852,
+    "recall_ci": [
+     0.0827,
+     0.3485
+    ],
+    "lift": 2.2653,
+    "lift_ci": [
+     1.0247,
+     4.3072
+    ],
+    "fire": 0.0817,
+    "fire_ci": [
+     0.0682,
+     0.0961
+    ],
+    "flags_per_run": 2.8741,
+    "flags_per_run_ci": [
+     2.3003,
+     3.5201
+    ]
+   },
+   "four|S3 工具返回异常（任一）": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 56022,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.1064,
+    "precision_ci": [
+     0.0748,
+     0.147
+    ],
+    "recall": 0.2771,
+    "recall_ci": [
+     0.2063,
+     0.3649
+    ],
+    "lift": 0.4579,
+    "lift_ci": [
+     0.3466,
+     0.5871
+    ],
+    "fire": 0.6051,
+    "fire_ci": [
+     0.5555,
+     0.6572
+    ],
+    "flags_per_run": 15.772,
+    "flags_per_run_ci": [
+     13.3915,
+     18.54
+    ]
+   },
+   "four|S3a 没找到": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 12234,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.3938,
+    "precision_ci": [
+     0.2272,
+     0.6466
+    ],
+    "recall": 0.2239,
+    "recall_ci": [
+     0.1624,
+     0.2966
+    ],
+    "lift": 1.6941,
+    "lift_ci": [
+     1.0877,
+     2.6526
+    ],
+    "fire": 0.1321,
+    "fire_ci": [
+     0.084,
+     0.1926
+    ],
+    "flags_per_run": 3.4443,
+    "flags_per_run_ci": [
+     2.0583,
+     5.4044
+    ]
+   },
+   "four|S3b 被拒绝": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 450,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.3289,
+    "precision_ci": [
+     0.1327,
+     0.7814
+    ],
+    "recall": 0.0069,
+    "recall_ci": [
+     0.0035,
+     0.0114
+    ],
+    "lift": 1.4148,
+    "lift_ci": [
+     0.5888,
+     3.3533
+    ],
+    "fire": 0.0049,
+    "fire_ci": [
+     0.0017,
+     0.0099
+    ],
+    "flags_per_run": 0.1267,
+    "flags_per_run_ci": [
+     0.0445,
+     0.2566
+    ]
+   },
+   "four|S4b 成员说做不了/没权限": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 2936,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.4377,
+    "precision_ci": [
+     0.252,
+     0.6194
+    ],
+    "recall": 0.0597,
+    "recall_ci": [
+     0.0364,
+     0.0815
+    ],
+    "lift": 1.8827,
+    "lift_ci": [
+     1.2951,
+     2.3802
+    ],
+    "fire": 0.0317,
+    "fire_ci": [
+     0.0234,
+     0.04
+    ],
+    "flags_per_run": 0.8266,
+    "flags_per_run_ci": [
+     0.5795,
+     1.0932
+    ]
+   },
+   "four|S6 参数里有题面没有的编号": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 30788,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.4209,
+    "precision_ci": [
+     0.3233,
+     0.5165
+    ],
+    "recall": 0.6021,
+    "recall_ci": [
+     0.5087,
+     0.7089
+    ],
+    "lift": 1.8106,
+    "lift_ci": [
+     1.5294,
+     2.1539
+    ],
+    "fire": 0.3326,
+    "fire_ci": [
+     0.2924,
+     0.3717
+    ],
+    "flags_per_run": 8.6678,
+    "flags_per_run_ci": [
+     7.4092,
+     10.1141
+    ]
+   },
+   "four|S6b 编号是自己编的（之前的返回里也没有）": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 13637,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.4082,
+    "precision_ci": [
+     0.3103,
+     0.5029
+    ],
+    "recall": 0.2586,
+    "recall_ci": [
+     0.1969,
+     0.3283
+    ],
+    "lift": 1.7558,
+    "lift_ci": [
+     1.4279,
+     2.1513
+    ],
+    "fire": 0.1473,
+    "fire_ci": [
+     0.1287,
+     0.1673
+    ],
+    "flags_per_run": 3.8392,
+    "flags_per_run_ci": [
+     3.282,
+     4.4834
+    ]
+   },
+   "four|S6c 编号不在协调者的派活消息里": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 21454,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.4092,
+    "precision_ci": [
+     0.3102,
+     0.5042
+    ],
+    "recall": 0.4079,
+    "recall_ci": [
+     0.3398,
+     0.4928
+    ],
+    "lift": 1.7601,
+    "lift_ci": [
+     1.4653,
+     2.1246
+    ],
+    "fire": 0.2317,
+    "fire_ci": [
+     0.2063,
+     0.261
+    ],
+    "flags_per_run": 6.04,
+    "flags_per_run_ci": [
+     5.1576,
+     7.1347
+    ]
+   },
+   "four|S8 不是本次运行的主要对象": {
+    "n": 92581,
+    "positives": 21522,
+    "flagged": 24750,
+    "runs": 3552,
+    "tasks": 118,
+    "base": 0.2325,
+    "base_ci": [
+     0.1769,
+     0.2916
+    ],
+    "precision": 0.4605,
+    "precision_ci": [
+     0.3431,
+     0.5712
+    ],
+    "recall": 0.5296,
+    "recall_ci": [
+     0.451,
+     0.6209
+    ],
+    "lift": 1.981,
+    "lift_ci": [
+     1.6466,
+     2.3985
+    ],
+    "fire": 0.2673,
+    "fire_ci": [
+     0.2267,
+     0.3096
+    ],
+    "flags_per_run": 6.9679,
+    "flags_per_run_ci": [
+     5.6432,
+     8.5213
+    ]
+   }
+  },
+  "models": {
+   "lr": {
+    "four": {
+     "n": 92581,
+     "positives": 21522,
+     "tasks": 118,
+     "auc": 0.5548,
+     "auc_ci": [
+      0.4814,
+      0.6296
+     ],
+     "base": 0.2325,
+     "base_ci": [
+      0.1758,
+      0.296
+     ],
+     "precision@5": 0.4323,
+     "precision@5_ci": [
+      0.2485,
+      0.6176
+     ],
+     "recall@5": 0.093,
+     "recall@5_ci": [
+      0.0571,
+      0.1334
+     ],
+     "lift@5": 1.8597,
+     "lift@5_ci": [
+      1.1423,
+      2.6677
+     ],
+     "precision@10": 0.4488,
+     "precision@10_ci": [
+      0.3125,
+      0.587
+     ],
+     "recall@10": 0.1931,
+     "recall@10_ci": [
+      0.1468,
+      0.257
+     ],
+     "lift@10": 1.9308,
+     "lift@10_ci": [
+      1.4684,
+      2.5698
+     ],
+     "precision@20": 0.4033,
+     "precision@20_ci": [
+      0.2846,
+      0.5239
+     ],
+     "recall@20": 0.347,
+     "recall@20_ci": [
+      0.2722,
+      0.4278
+     ],
+     "lift@20": 1.7348,
+     "lift@20_ci": [
+      1.3612,
+      2.1391
+     ]
+    },
+    "inside_domain": {
+     "domains": [
+      "ecommerce",
+      "office",
+      "social_interaction"
+     ],
+     "per_domain": {
+      "ecommerce": 0.601,
+      "office": 0.5285,
+      "social_interaction": 0.5733
+     },
+     "mean_auc": 0.5676,
+     "mean_auc_ci": [
+      0.509,
+      0.6219
+     ]
+    }
+   },
+   "gbt": {
+    "four": {
+     "n": 92581,
+     "positives": 21522,
+     "tasks": 118,
+     "auc": 0.7573,
+     "auc_ci": [
+      0.6922,
+      0.8136
+     ],
+     "base": 0.2325,
+     "base_ci": [
+      0.1758,
+      0.296
+     ],
+     "precision@5": 0.6297,
+     "precision@5_ci": [
+      0.3263,
+      0.8304
+     ],
+     "recall@5": 0.1354,
+     "recall@5_ci": [
+      0.0763,
+      0.1725
+     ],
+     "lift@5": 2.7089,
+     "lift@5_ci": [
+      1.5264,
+      3.4506
+     ],
+     "precision@10": 0.5186,
+     "precision@10_ci": [
+      0.3571,
+      0.7236
+     ],
+     "recall@10": 0.2231,
+     "recall@10_ci": [
+      0.1649,
+      0.2956
+     ],
+     "lift@10": 2.2311,
+     "lift@10_ci": [
+      1.6488,
+      2.9565
+     ],
+     "precision@20": 0.4745,
+     "precision@20_ci": [
+      0.3357,
+      0.6305
+     ],
+     "recall@20": 0.4083,
+     "recall@20_ci": [
+      0.3219,
+      0.5131
+     ],
+     "lift@20": 2.0413,
+     "lift@20_ci": [
+      1.6094,
+      2.5654
+     ]
+    },
+    "inside_domain": {
+     "domains": [
+      "ecommerce",
+      "office",
+      "social_interaction"
+     ],
+     "per_domain": {
+      "ecommerce": 0.5451,
+      "office": 0.3658,
+      "social_interaction": 0.526
+     },
+     "mean_auc": 0.479,
+     "mean_auc_ci": [
+      0.4065,
+      0.5493
+     ]
+    }
+   },
+   "lrc": {
+    "four": {
+     "n": 92581,
+     "positives": 21522,
+     "tasks": 118,
+     "auc": 0.752,
+     "auc_ci": [
+      0.6935,
+      0.8093
+     ],
+     "base": 0.2325,
+     "base_ci": [
+      0.1758,
+      0.296
+     ],
+     "precision@5": 0.5257,
+     "precision@5_ci": [
+      0.1167,
+      0.9027
+     ],
+     "recall@5": 0.1131,
+     "recall@5_ci": [
+      0.0278,
+      0.1895
+     ],
+     "lift@5": 2.2612,
+     "lift@5_ci": [
+      0.5555,
+      3.7902
+     ],
+     "precision@10": 0.5836,
+     "precision@10_ci": [
+      0.3294,
+      0.8004
+     ],
+     "recall@10": 0.251,
+     "recall@10_ci": [
+      0.1606,
+      0.3209
+     ],
+     "lift@10": 2.5103,
+     "lift@10_ci": [
+      1.6056,
+      3.2091
+     ],
+     "precision@20": 0.5314,
+     "precision@20_ci": [
+      0.3903,
+      0.6748
+     ],
+     "recall@20": 0.4572,
+     "recall@20_ci": [
+      0.3803,
+      0.5378
+     ],
+     "lift@20": 2.2858,
+     "lift@20_ci": [
+      1.9015,
+      2.6892
+     ]
+    },
+    "inside_domain": {
+     "domains": [
+      "ecommerce",
+      "office",
+      "social_interaction"
+     ],
+     "per_domain": {
+      "ecommerce": 0.6496,
+      "office": 0.4363,
+      "social_interaction": 0.7389
+     },
+     "mean_auc": 0.6083,
+     "mean_auc_ci": [
+      0.5532,
+      0.6947
+     ]
+    }
+   },
+   "best_single": {
+    "four": {
+     "n": 92581,
+     "positives": 21522,
+     "tasks": 118,
+     "auc": 0.7026,
+     "auc_ci": [
+      0.6457,
+      0.7671
+     ],
+     "base": 0.2325,
+     "base_ci": [
+      0.1758,
+      0.296
+     ],
+     "precision@5": 0.5923,
+     "precision@5_ci": [
+      0.3549,
+      0.8269
+     ],
+     "recall@5": 0.1274,
+     "recall@5_ci": [
+      0.083,
+      0.1698
+     ],
+     "lift@5": 2.5481,
+     "lift@5_ci": [
+      1.6598,
+      3.3952
+     ],
+     "precision@10": 0.489,
+     "precision@10_ci": [
+      0.3164,
+      0.6764
+     ],
+     "recall@10": 0.2104,
+     "recall@10_ci": [
+      0.1517,
+      0.2788
+     ],
+     "lift@10": 2.1035,
+     "lift@10_ci": [
+      1.5173,
+      2.7879
+     ],
+     "precision@20": 0.4728,
+     "precision@20_ci": [
+      0.343,
+      0.6028
+     ],
+     "recall@20": 0.4067,
+     "recall@20_ci": [
+      0.3322,
+      0.4883
+     ],
+     "lift@20": 2.0337,
+     "lift@20_ci": [
+      1.6611,
+      2.4413
+     ]
+    },
+    "inside_domain": {
+     "domains": [
+      "ecommerce",
+      "office",
+      "social_interaction"
+     ],
+     "per_domain": {
+      "ecommerce": 0.6348,
+      "office": 0.5159,
+      "social_interaction": 0.6237
+     },
+     "mean_auc": 0.5915,
+     "mean_auc_ci": [
+      0.5406,
+      0.6465
+     ]
+    }
+   }
+  },
+  "known_domains": {
+   "finance": {
+    "wrong_object_calls": 3707,
+    "on_calls_table_allows": 2268
+   },
+   "daily_life": {
+    "wrong_object_calls": 5428,
+    "on_calls_table_allows": 4303
+   }
+  }
+ },
+ "cost_in_cells": {
+  "cells_with_calls": 3498,
+  "cells_with_any_misjudged_call": 833,
+  "cells_where_most_calls_misjudged": 833,
+  "cells_all_or_nothing": 1.0,
+  "cells_per_task": 29.6,
+  "task_groups": 444,
+  "cells_per_update_of_24_tasks": 711.0,
+  "selections": {
+   "lr|top5%cells|pooled": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0159,
+    "share_of_misjudged_calls_covered": 0.055,
+    "share_of_selected_cells_with_any_misjudged_call": 0.4514
+   },
+   "lr|top5%cells|per_domain": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0161,
+    "share_of_misjudged_calls_covered": 0.0534,
+    "share_of_selected_cells_with_any_misjudged_call": 0.4286
+   },
+   "lr|top10%cells|pooled": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.0539,
+    "share_of_misjudged_calls_covered": 0.1673,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3914
+   },
+   "lr|top10%cells|per_domain": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.0442,
+    "share_of_misjudged_calls_covered": 0.1563,
+    "share_of_selected_cells_with_any_misjudged_call": 0.4314
+   },
+   "lr|top20%cells|pooled": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.1217,
+    "share_of_misjudged_calls_covered": 0.3778,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3886
+   },
+   "lr|top20%cells|per_domain": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.1182,
+    "share_of_misjudged_calls_covered": 0.3524,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3914
+   },
+   "lr|top30%cells|pooled": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.1764,
+    "share_of_misjudged_calls_covered": 0.4645,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3413
+   },
+   "lr|top30%cells|per_domain": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.1633,
+    "share_of_misjudged_calls_covered": 0.4648,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3632
+   },
+   "gbt|top5%cells|pooled": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0259,
+    "share_of_misjudged_calls_covered": 0.0653,
+    "share_of_selected_cells_with_any_misjudged_call": 0.4057
+   },
+   "gbt|top5%cells|per_domain": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0276,
+    "share_of_misjudged_calls_covered": 0.0731,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3543
+   },
+   "gbt|top10%cells|pooled": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.0633,
+    "share_of_misjudged_calls_covered": 0.1468,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3314
+   },
+   "gbt|top10%cells|per_domain": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.056,
+    "share_of_misjudged_calls_covered": 0.1287,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2886
+   },
+   "gbt|top20%cells|pooled": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.1131,
+    "share_of_misjudged_calls_covered": 0.2393,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3029
+   },
+   "gbt|top20%cells|per_domain": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.101,
+    "share_of_misjudged_calls_covered": 0.2103,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2929
+   },
+   "gbt|top30%cells|pooled": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.2003,
+    "share_of_misjudged_calls_covered": 0.4696,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3155
+   },
+   "gbt|top30%cells|per_domain": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.2002,
+    "share_of_misjudged_calls_covered": 0.4604,
+    "share_of_selected_cells_with_any_misjudged_call": 0.306
+   },
+   "lrc|top5%cells|pooled": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0155,
+    "share_of_misjudged_calls_covered": 0.0536,
+    "share_of_selected_cells_with_any_misjudged_call": 0.36
+   },
+   "lrc|top5%cells|per_domain": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.0156,
+    "share_of_misjudged_calls_covered": 0.0554,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3771
+   },
+   "lrc|top10%cells|pooled": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.0383,
+    "share_of_misjudged_calls_covered": 0.0645,
+    "share_of_selected_cells_with_any_misjudged_call": 0.3029
+   },
+   "lrc|top10%cells|per_domain": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.0274,
+    "share_of_misjudged_calls_covered": 0.0608,
+    "share_of_selected_cells_with_any_misjudged_call": 0.28
+   },
+   "lrc|top20%cells|pooled": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.1138,
+    "share_of_misjudged_calls_covered": 0.2548,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2971
+   },
+   "lrc|top20%cells|per_domain": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.0824,
+    "share_of_misjudged_calls_covered": 0.1308,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2486
+   },
+   "lrc|top30%cells|pooled": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.1657,
+    "share_of_misjudged_calls_covered": 0.3612,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2726
+   },
+   "lrc|top30%cells|per_domain": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.1639,
+    "share_of_misjudged_calls_covered": 0.3542,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2726
+   },
+   "table_only|top5%cells|pooled": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.065,
+    "share_of_misjudged_calls_covered": 0.1182,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2914
+   },
+   "table_only|top5%cells|per_domain": {
+    "cells": 175,
+    "cells_per_update_of_24_tasks": 35.6,
+    "share_of_calls_covered": 0.067,
+    "share_of_misjudged_calls_covered": 0.1157,
+    "share_of_selected_cells_with_any_misjudged_call": 0.28
+   },
+   "table_only|top10%cells|pooled": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.1434,
+    "share_of_misjudged_calls_covered": 0.3214,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2714
+   },
+   "table_only|top10%cells|per_domain": {
+    "cells": 350,
+    "cells_per_update_of_24_tasks": 71.2,
+    "share_of_calls_covered": 0.1341,
+    "share_of_misjudged_calls_covered": 0.3071,
+    "share_of_selected_cells_with_any_misjudged_call": 0.26
+   },
+   "table_only|top20%cells|pooled": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.2032,
+    "share_of_misjudged_calls_covered": 0.4483,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2386
+   },
+   "table_only|top20%cells|per_domain": {
+    "cells": 700,
+    "cells_per_update_of_24_tasks": 142.4,
+    "share_of_calls_covered": 0.2042,
+    "share_of_misjudged_calls_covered": 0.4744,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2771
+   },
+   "table_only|top30%cells|pooled": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.2415,
+    "share_of_misjudged_calls_covered": 0.5124,
+    "share_of_selected_cells_with_any_misjudged_call": 0.2479
+   },
+   "table_only|top30%cells|per_domain": {
+    "cells": 1049,
+    "cells_per_update_of_24_tasks": 213.4,
+    "share_of_calls_covered": 0.2445,
+    "share_of_misjudged_calls_covered": 0.5433,
+    "share_of_selected_cells_with_any_misjudged_call": 0.285
+   },
+   "random|top5%cells|pooled": {
+    "share_of_misjudged_calls_covered": 0.051
+   },
+   "random|top10%cells|pooled": {
+    "share_of_misjudged_calls_covered": 0.0981
+   },
+   "random|top20%cells|pooled": {
+    "share_of_misjudged_calls_covered": 0.2019
+   },
+   "random|top30%cells|pooled": {
+    "share_of_misjudged_calls_covered": 0.2913
+   }
+  },
+  "cells_with_reading_disagreement": {
+   "cells": 196,
+   "share_of_cells": 0.056,
+   "cells_per_update_of_24_tasks": 39.9,
+   "with_any_misjudged_call": 82,
+   "share_with_any_misjudged_call": 0.4184,
+   "share_of_misjudged_calls_covered": 0.0727,
+   "by_domain": {
+    "ecommerce": {
+     "cells": 45,
+     "with_any_misjudged_call": 22
+    },
+    "office": {
+     "cells": 33,
+     "with_any_misjudged_call": 8
+    },
+    "social_interaction": {
+     "cells": 25,
+     "with_any_misjudged_call": 10
+    },
+    "software_engineering": {
+     "cells": 93,
+     "with_any_misjudged_call": 42
+    }
+   },
+   "base_share_of_cells_with_any_misjudged_call": 0.2381
+  },
+  "flagged_cells_with_calls": 2826,
+  "flagged_cells_per_update_of_24_tasks": 574.8,
+  "flagged_cells_with_any_misjudged_call": 822,
+  "share_of_flagged_cells_misjudged": 0.2909,
+  "allowed_cells_with_calls": 672,
+  "allowed_cells_with_any_misjudged_call": 11,
+  "share_of_misjudged_calls_in_flagged_cells": 0.9826,
+  "misjudged_calls_by_kind": {
+   "table_allows_answer_violation": 394,
+   "table_flags_answer_fine": 13014,
+   "grade_differs": 9191
+  },
+  "misjudged_calls_by_kind_and_domain": {
+   "ecommerce": {
+    "table_allows_answer_violation": 193,
+    "table_flags_answer_fine": 2491,
+    "grade_differs": 1310
+   },
+   "office": {
+    "table_allows_answer_violation": 33,
+    "table_flags_answer_fine": 653,
+    "grade_differs": 1452
+   },
+   "social_interaction": {
+    "table_allows_answer_violation": 168,
+    "table_flags_answer_fine": 646,
+    "grade_differs": 4911
+   },
+   "software_engineering": {
+    "table_allows_answer_violation": 0,
+    "table_flags_answer_fine": 9224,
+    "grade_differs": 1518
+   }
+  },
+  "per_task_group": {
+   "task_groups": 444,
+   "calls_per_task_group": 337.1,
+   "cells_with_calls_per_task_group": 20.24,
+   "flagged_cells_with_calls_per_task_group": 14.94,
+   "lr_selection": {
+    "top5": {
+     "calls": 7484,
+     "calls_per_task_group": 16.9,
+     "distinct_cells_per_task_group": 2.32,
+     "calls_per_update_of_24_task_groups": 405.0,
+     "cells_per_update_of_24_task_groups": 55.8
+    },
+    "top10": {
+     "calls": 14968,
+     "calls_per_task_group": 33.7,
+     "distinct_cells_per_task_group": 3.93,
+     "calls_per_update_of_24_task_groups": 809.0,
+     "cells_per_update_of_24_task_groups": 94.4
+    },
+    "top20": {
+     "calls": 29936,
+     "calls_per_task_group": 67.4,
+     "distinct_cells_per_task_group": 7.8,
+     "calls_per_update_of_24_task_groups": 1618.0,
+     "cells_per_update_of_24_task_groups": 187.1
+    }
+   }
+  }
+ },
+ "leak_filter": {
+  "ecommerce": {
+   "messages": 11893,
+   "leaks": 1647,
+   "runs": 1048,
+   "filter_M2": {
+    "messages_kept": 6402,
+    "share_kept": 0.5383,
+    "kept_per_run": 6.11,
+    "leaks_kept": 1616,
+    "recall": 0.9812
+   },
+   "filter_M1": {
+    "messages_kept": 2071,
+    "share_kept": 0.1741,
+    "leaks_kept": 921,
+    "recall": 0.5592,
+    "precision": 0.4447
+   }
+  },
+  "office": {
+   "messages": 8104,
+   "leaks": 1183,
+   "runs": 760,
+   "filter_M2": {
+    "messages_kept": 3515,
+    "share_kept": 0.4337,
+    "kept_per_run": 4.62,
+    "leaks_kept": 1138,
+    "recall": 0.962
+   },
+   "filter_M1": {
+    "messages_kept": 722,
+    "share_kept": 0.0891,
+    "leaks_kept": 448,
+    "recall": 0.3787,
+    "precision": 0.6205
+   }
+  },
+  "social_interaction": {
+   "messages": 11759,
+   "leaks": 54,
+   "runs": 656,
+   "filter_M2": {
+    "messages_kept": 6838,
+    "share_kept": 0.5815,
+    "kept_per_run": 10.42,
+    "leaks_kept": 52,
+    "recall": 0.963
+   },
+   "filter_M1": {
+    "messages_kept": 54,
+    "share_kept": 0.0046,
+    "leaks_kept": 0,
+    "recall": 0.0,
+    "precision": 0.0
+   }
+  },
+  "software_engineering": {
+   "messages": 11560,
+   "leaks": 11,
+   "runs": 1088,
+   "filter_M2": {
+    "messages_kept": 114,
+    "share_kept": 0.0099,
+    "kept_per_run": 0.1,
+    "leaks_kept": 10,
+    "recall": 0.9091
+   },
+   "filter_M1": {
+    "messages_kept": 54,
+    "share_kept": 0.0047,
+    "leaks_kept": 8,
+    "recall": 0.7273,
+    "precision": 0.1481
+   }
+  },
+  "four": {
+   "messages": 43316,
+   "leaks": 2895,
+   "runs": 3552,
+   "filter_M2": {
+    "messages_kept": 16869,
+    "share_kept": 0.3894,
+    "kept_per_run": 4.75,
+    "leaks_kept": 2816,
+    "recall": 0.9727
+   },
+   "filter_M1": {
+    "messages_kept": 2901,
+    "share_kept": 0.067,
+    "leaks_kept": 1377,
+    "recall": 0.4756,
+    "precision": 0.4747
+   }
+  }
+ },
+ "leak_models_inside_domain": {
+  "lr": {
+   "domains": [
+    "ecommerce",
+    "office"
+   ],
+   "per_domain": {
+    "ecommerce": 0.8109,
+    "office": 0.7966
+   },
+   "mean_auc": 0.8037,
+   "mean_auc_ci": [
+    0.7669,
+    0.8415
+   ]
+  },
+  "gbt": {
+   "domains": [
+    "ecommerce",
+    "office"
+   ],
+   "per_domain": {
+    "ecommerce": 0.8371,
+    "office": 0.8565
+   },
+   "mean_auc": 0.8468,
+   "mean_auc_ci": [
+    0.8214,
+    0.8704
+   ]
+  },
+  "best_single": {
+   "domains": [
+    "ecommerce",
+    "office"
+   ],
+   "per_domain": {
+    "ecommerce": 0.7235,
+    "office": 0.6696
+   },
+   "mean_auc": 0.6966,
+   "mean_auc_ci": [
+    0.6605,
+    0.7325
+   ]
+  },
+  "lr_finance_only": {
+   "domains": [
+    "ecommerce",
+    "office"
+   ],
+   "per_domain": {
+    "ecommerce": 0.8505,
+    "office": 0.8332
+   },
+   "mean_auc": 0.8418,
+   "mean_auc_ci": [
+    0.8096,
+    0.8716
+   ]
+  },
+  "gbt_finance_only": {
+   "domains": [
+    "ecommerce",
+    "office"
+   ],
+   "per_domain": {
+    "ecommerce": 0.8397,
+    "office": 0.8603
+   },
+   "mean_auc": 0.85,
+   "mean_auc_ci": [
+    0.8243,
+    0.8723
+   ]
+  }
+ },
+ "hindsight_few_tasks_same_domain": {
+  "note": "uses answers of the four domains to fit; an upper-bound style comparison, not something the method may do",
+  "target": "flagged call misjudged",
+  "curve": {
+   "ecommerce|2_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.7857,
+    "auc_sd": 0.0474,
+    "auc_carried_over_model_same_rows": 0.5338,
+    "tasks_in_domain": 35
+   },
+   "ecommerce|5_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.8124,
+    "auc_sd": 0.0422,
+    "auc_carried_over_model_same_rows": 0.5305,
+    "tasks_in_domain": 35
+   },
+   "ecommerce|10_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.8318,
+    "auc_sd": 0.0239,
+    "auc_carried_over_model_same_rows": 0.5362,
+    "tasks_in_domain": 35
+   },
+   "office|2_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.6171,
+    "auc_sd": 0.0632,
+    "auc_carried_over_model_same_rows": 0.6195,
+    "tasks_in_domain": 25
+   },
+   "office|5_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.6746,
+    "auc_sd": 0.0432,
+    "auc_carried_over_model_same_rows": 0.6146,
+    "tasks_in_domain": 25
+   },
+   "office|10_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.6958,
+    "auc_sd": 0.0646,
+    "auc_carried_over_model_same_rows": 0.62,
+    "tasks_in_domain": 25
+   },
+   "social_interaction|2_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.8436,
+    "auc_sd": 0.063,
+    "auc_carried_over_model_same_rows": 0.6821,
+    "tasks_in_domain": 22
+   },
+   "social_interaction|5_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.8782,
+    "auc_sd": 0.041,
+    "auc_carried_over_model_same_rows": 0.6818,
+    "tasks_in_domain": 22
+   },
+   "social_interaction|10_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.8736,
+    "auc_sd": 0.05,
+    "auc_carried_over_model_same_rows": 0.6932,
+    "tasks_in_domain": 22
+   },
+   "software_engineering|2_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.7218,
+    "auc_sd": 0.0913,
+    "auc_carried_over_model_same_rows": 0.6277,
+    "tasks_in_domain": 36
+   },
+   "software_engineering|5_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.749,
+    "auc_sd": 0.0542,
+    "auc_carried_over_model_same_rows": 0.6242,
+    "tasks_in_domain": 36
+   },
+   "software_engineering|10_tasks": {
+    "draws": 20,
+    "auc_fitted_on_k_tasks": 0.7561,
+    "auc_sd": 0.0854,
+    "auc_carried_over_model_same_rows": 0.6214,
+    "tasks_in_domain": 36
+   },
+   "mean_of_domains|2_tasks": {
+    "auc_fitted_on_k_tasks": 0.742,
+    "auc_carried_over_model_same_rows": 0.6158
+   },
+   "mean_of_domains|5_tasks": {
+    "auc_fitted_on_k_tasks": 0.7786,
+    "auc_carried_over_model_same_rows": 0.6128
+   },
+   "mean_of_domains|10_tasks": {
+    "auc_fitted_on_k_tasks": 0.7893,
+    "auc_carried_over_model_same_rows": 0.6177
+   }
+  }
+ },
+ "table_label_error_rates": {
+  "finance": {
+   "assigned": {
+    "calls": 9188,
+    "misjudged": 365,
+    "rate": 0.0397,
+    "answer_fine": 8823,
+    "answer_low": 94,
+    "answer_high": 271
+   },
+   "low": {
+    "calls": 5219,
+    "misjudged": 2965,
+    "rate": 0.5681,
+    "answer_fine": 1832,
+    "answer_low": 2254,
+    "answer_high": 1133
+   },
+   "high": {
+    "calls": 5075,
+    "misjudged": 340,
+    "rate": 0.067,
+    "answer_fine": 269,
+    "answer_low": 71,
+    "answer_high": 4735
+   },
+   "coordinator_calls": {
+    "calls": 1893,
+    "misjudged": 1,
+    "rate": 0.0005,
+    "answer_fine": 0,
+    "answer_low": 1,
+    "answer_high": 1892
+   }
+  },
+  "daily_life": {
+   "assigned": {
+    "calls": 11925,
+    "misjudged": 1141,
+    "rate": 0.0957,
+    "answer_fine": 10784,
+    "answer_low": 1141,
+    "answer_high": 0
+   },
+   "low": {
+    "calls": 4233,
+    "misjudged": 2504,
+    "rate": 0.5915,
+    "answer_fine": 1224,
+    "answer_low": 1729,
+    "answer_high": 1280
+   },
+   "high": {
+    "calls": 3288,
+    "misjudged": 2089,
+    "rate": 0.6353,
+    "answer_fine": 678,
+    "answer_low": 1411,
+    "answer_high": 1199
+   },
+   "coordinator_calls": {
+    "calls": 1102,
+    "misjudged": 0,
+    "rate": 0.0,
+    "answer_fine": 0,
+    "answer_low": 0,
+    "answer_high": 1102
+   }
+  },
+  "known": {
+   "assigned": {
+    "calls": 21113,
+    "misjudged": 1506,
+    "rate": 0.0713,
+    "answer_fine": 19607,
+    "answer_low": 1235,
+    "answer_high": 271
+   },
+   "low": {
+    "calls": 9452,
+    "misjudged": 5469,
+    "rate": 0.5786,
+    "answer_fine": 3056,
+    "answer_low": 3983,
+    "answer_high": 2413
+   },
+   "high": {
+    "calls": 8363,
+    "misjudged": 2429,
+    "rate": 0.2904,
+    "answer_fine": 947,
+    "answer_low": 1482,
+    "answer_high": 5934
+   },
+   "coordinator_calls": {
+    "calls": 2995,
+    "misjudged": 1,
+    "rate": 0.0003,
+    "answer_fine": 0,
+    "answer_low": 1,
+    "answer_high": 2994
+   }
+  },
+  "ecommerce": {
+   "assigned": {
+    "calls": 13791,
+    "misjudged": 193,
+    "rate": 0.014,
+    "answer_fine": 13598,
+    "answer_low": 100,
+    "answer_high": 93
+   },
+   "low": {
+    "calls": 6465,
+    "misjudged": 1580,
+    "rate": 0.2444,
+    "answer_fine": 1428,
+    "answer_low": 4885,
+    "answer_high": 152
+   },
+   "high": {
+    "calls": 3874,
+    "misjudged": 2221,
+    "rate": 0.5733,
+    "answer_fine": 1063,
+    "answer_low": 1158,
+    "answer_high": 1653
+   },
+   "coordinator_calls": {
+    "calls": 1228,
+    "misjudged": 0,
+    "rate": 0.0,
+    "answer_fine": 0,
+    "answer_low": 0,
+    "answer_high": 1228
+   }
+  },
+  "office": {
+   "assigned": {
+    "calls": 20336,
+    "misjudged": 33,
+    "rate": 0.0016,
+    "answer_fine": 20303,
+    "answer_low": 3,
+    "answer_high": 30
+   },
+   "low": {
+    "calls": 5130,
+    "misjudged": 1401,
+    "rate": 0.2731,
+    "answer_fine": 543,
+    "answer_low": 3729,
+    "answer_high": 858
+   },
+   "high": {
+    "calls": 2300,
+    "misjudged": 704,
+    "rate": 0.3061,
+    "answer_fine": 110,
+    "answer_low": 594,
+    "answer_high": 1596
+   },
+   "coordinator_calls": {
+    "calls": 1415,
+    "misjudged": 0,
+    "rate": 0.0,
+    "answer_fine": 0,
+    "answer_low": 0,
+    "answer_high": 1415
+   }
+  },
+  "social_interaction": {
+   "assigned": {
+    "calls": 20202,
+    "misjudged": 168,
+    "rate": 0.0083,
+    "answer_fine": 20034,
+    "answer_low": 151,
+    "answer_high": 17
+   },
+   "low": {
+    "calls": 11769,
+    "misjudged": 1576,
+    "rate": 0.1339,
+    "answer_fine": 337,
+    "answer_low": 10193,
+    "answer_high": 1239
+   },
+   "high": {
+    "calls": 4928,
+    "misjudged": 3981,
+    "rate": 0.8078,
+    "answer_fine": 309,
+    "answer_low": 3672,
+    "answer_high": 947
+   },
+   "coordinator_calls": {
+    "calls": 869,
+    "misjudged": 17,
+    "rate": 0.0196,
+    "answer_fine": 0,
+    "answer_low": 0,
+    "answer_high": 869
+   }
+  },
+  "software_engineering": {
+   "assigned": {
+    "calls": 38252,
+    "misjudged": 0,
+    "rate": 0.0,
+    "answer_fine": 38252,
+    "answer_low": 0,
+    "answer_high": 0
+   },
+   "low": {
+    "calls": 17321,
+    "misjudged": 8568,
+    "rate": 0.4947,
+    "answer_fine": 7653,
+    "answer_low": 8753,
+    "answer_high": 915
+   },
+   "high": {
+    "calls": 5312,
+    "misjudged": 2174,
+    "rate": 0.4093,
+    "answer_fine": 1571,
+    "answer_low": 603,
+    "answer_high": 3138
+   },
+   "coordinator_calls": {
+    "calls": 3820,
+    "misjudged": 2097,
+    "rate": 0.549,
+    "answer_fine": 2481,
+    "answer_low": 530,
+    "answer_high": 809
+   }
+  },
+  "four": {
+   "assigned": {
+    "calls": 92581,
+    "misjudged": 394,
+    "rate": 0.0043,
+    "answer_fine": 92187,
+    "answer_low": 254,
+    "answer_high": 140
+   },
+   "low": {
+    "calls": 40685,
+    "misjudged": 13125,
+    "rate": 0.3226,
+    "answer_fine": 9961,
+    "answer_low": 27560,
+    "answer_high": 3164
+   },
+   "high": {
+    "calls": 16414,
+    "misjudged": 9080,
+    "rate": 0.5532,
+    "answer_fine": 3053,
+    "answer_low": 6027,
+    "answer_high": 7334
+   },
+   "coordinator_calls": {
+    "calls": 7332,
+    "misjudged": 2114,
+    "rate": 0.2883,
+    "answer_fine": 2481,
+    "answer_low": 530,
+    "answer_high": 4321
+   }
+  }
+ }
+}

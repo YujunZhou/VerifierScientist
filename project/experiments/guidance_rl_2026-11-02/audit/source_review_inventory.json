@@ -1,0 +1,16 @@
+{
+  "status": "source-only review inventory; launch approval additionally requires initial verifier artifact and full dependency manifest",
+  "files": {
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/__init__.py": "43f401bd875201b1c945eef11d2045e8a9f829c2a348671d7f346493d1005815",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/core.py": "5f29d9bf7e12d67fd276005cd6211b529434ac82cf5e95babd1c9ae61a604a0a",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/client.py": "ad8ff45965c19eca447581d22e14107ca79e3e550096e3a4e1869f9ad3afe3ad",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/pipeline.py": "08ddafd11cef5a9ec2b0197aba89a63b7a0fc3c9919db48b919ca634aaa61984",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/optimize.py": "e7d17d11590435189197e6363eb099315032645fcc9f6043d412c9ac25478413",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/data.py": "6bd4ad7b2ae4ae8ea60f3e3236ee8a0d6696c4bdd455808cbe27e6cc943bd74c",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/reward.py": "0e64db159507dc9c1014f3c5539b85e55543810ab7e36471b46de1674c71b388",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/agent_loop.py": "8c1a2daf93b28083424288f26ef0cb6f43ae6fe32463ef2cf47c565aca99cc08",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/training.py": "6f38bc99276c7cb307be7ae9200527a6fd7595fa18670ed8af9e8cf4213428d3",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/diagnostics.py": "95f04b9aa47ade6972eda9298c5b029f3154c050ea25e54415b52da518a0251c",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/cli.py": "eb7c80ffe9b1053d494d97dc1a50f0be1db365a00f449be1c52f673cb7ce59b9"
+  }
+}

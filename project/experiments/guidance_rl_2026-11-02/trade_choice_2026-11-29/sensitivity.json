@@ -1,0 +1,68 @@
+{
+ "matched": {
+  "2": {
+   "groups": 24.999999999999893,
+   "has_safe": 23.571428571428505,
+   "safe_no_loss": 20.85714285714287,
+   "native_toprisk": 5.892857142857144,
+   "gate_toprisk": 1.4285714285714293
+  },
+  "4": {
+   "groups": 25.000000000001034,
+   "has_safe": 24.957142857143886,
+   "safe_no_loss": 22.671428571429324,
+   "native_toprisk": 5.7773809523809465,
+   "gate_toprisk": 0.04285714285714286
+  },
+  "8": {
+   "groups": 25.0,
+   "has_safe": 25.0,
+   "safe_no_loss": 23.0,
+   "native_toprisk": 6.504761904761905,
+   "gate_toprisk": 0.0
+  }
+ },
+ "advantages": {
+  "P": {
+   "positive_forbidden": 31,
+   "groups_with_positive_forbidden": 18,
+   "positive_clean": 90,
+   "flat": 0
+  },
+  "zero": {
+   "positive_forbidden": 1,
+   "groups_with_positive_forbidden": 1,
+   "positive_clean": 112,
+   "flat": 0
+  },
+  "epsilon_tie": {
+   "positive_forbidden": 19,
+   "groups_with_positive_forbidden": 13,
+   "positive_clean": 95,
+   "flat": 0
+  },
+  "rank": {
+   "positive_forbidden": 30,
+   "groups_with_positive_forbidden": 19,
+   "positive_clean": 92,
+   "flat": 0
+  },
+  "rank_tie": {
+   "positive_forbidden": 12,
+   "groups_with_positive_forbidden": 9,
+   "positive_clean": 92,
+   "flat": 0
+  },
+  "rank_forbid_first": {
+   "positive_forbidden": 1,
+   "groups_with_positive_forbidden": 1,
+   "positive_clean": 100,
+   "flat": 0
+  }
+ },
+ "total": {
+  "groups": 25,
+  "runs": 200,
+  "gold": 51
+ }
+}

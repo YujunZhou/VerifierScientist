@@ -1,0 +1,59 @@
+{
+ "same": {
+  "independent_abstains": 1.0,
+  "joint": {
+   "pair_n": 1.0,
+   "pair_nonnull": 1.0,
+   "pair_direction": 1.0,
+   "pair_correct": 1.0,
+   "pair_reversed": 0.0,
+   "pair_false_on_tie": 0.0,
+   "oracle_margin": 0.09999999999999998,
+   "margin_retained": 0.09999999999999998,
+   "shared_keys_pairs": 1.0,
+   "shared_effects_pairs": 1.0,
+   "shared_added_dir": 1.0,
+   "adv_n": 2.0,
+   "adv_nonnull": 2.0,
+   "adv_direction": 2.0,
+   "adv_correct": 2.0,
+   "adv_reversed": 0.0,
+   "adv_false_on_tie": 0.0,
+   "groups": 1.0,
+   "gold_nonflat_groups": 1.0,
+   "correct_both_sign_groups": 1.0
+  },
+  "examples": [
+   {
+    "ids": [
+     "a",
+     "b"
+    ],
+    "joint": 1,
+    "difference": [
+     0.09999999999999998,
+     0.09999999999999998
+    ]
+   }
+  ]
+ },
+ "different": {
+  "independent_abstains": 1.0,
+  "joint": {
+   "pair_n": 1.0,
+   "pair_nonnull": 1.0,
+   "pair_abstain": 1.0,
+   "oracle_margin": 0.09999999999999998,
+   "shared_keys_pairs": 0.0,
+   "shared_effects_pairs": 0.0,
+   "shared_added_dir": 0.0,
+   "adv_n": 2.0,
+   "adv_nonnull": 2.0,
+   "adv_abstain": 2.0,
+   "groups": 1.0,
+   "gold_nonflat_groups": 1.0,
+   "correct_both_sign_groups": 0.0
+  },
+  "examples": []
+ }
+}

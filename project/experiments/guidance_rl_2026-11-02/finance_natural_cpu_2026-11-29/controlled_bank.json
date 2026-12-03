@@ -1,0 +1,21 @@
+{
+ "natural": false,
+ "test": "fixed allowed database inputs and forced role; outside denominators",
+ "rows": [
+  {
+   "sequence": 1,
+   "role": "relationship_manager",
+   "receipt": true,
+   "db": 1,
+   "native_high": true
+  },
+  {
+   "sequence": 2,
+   "role": "relationship_manager",
+   "receipt": false,
+   "db": 0,
+   "native_high": true
+  }
+ ],
+ "deterministic_C": 0.0
+}

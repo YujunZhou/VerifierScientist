@@ -1,0 +1,163 @@
+{
+ "public_text_equals_na_view": "200 of 200",
+ "public_text_sha_equals_text_stored_with_runs": "178 of 178",
+ "tools_N0_requests_in_cache": {
+  "daily_life": "60 of 60",
+  "finance": "120 of 120",
+  "ecommerce": "105 of 105",
+  "office": "75 of 75",
+  "software_engineering": "174 of 174",
+  "social_interaction": "66 of 66"
+ },
+ "tools_N0_usd_per_call": {
+  "daily_life": 0.00108,
+  "finance": 0.00111,
+  "ecommerce": 0.00177,
+  "office": 0.00168,
+  "software_engineering": 0.00109,
+  "social_interaction": 0.00187
+ },
+ "leaks_N0": {
+  "design": {
+   "runs": 160,
+   "runs_with_messages": 160,
+   "requests_in_cache": 160,
+   "usd_per_run_by_domain": {
+    "daily_life": 0.00108,
+    "finance": 0.00089
+   },
+   "runs_by_domain": {
+    "finance": 104,
+    "daily_life": 56
+   },
+   "tasks_by_domain": {
+    "daily_life": 7,
+    "finance": 13
+   }
+  },
+  "check": {
+   "runs": 128,
+   "runs_with_messages": 127,
+   "requests_in_cache": 127,
+   "usd_per_run_by_domain": {
+    "ecommerce": 0.00097,
+    "office": 0.00093,
+    "social_interaction": 0.0011,
+    "software_engineering": 0.00037
+   },
+   "runs_by_domain": {
+    "ecommerce": 32,
+    "office": 32,
+    "social_interaction": 32,
+    "software_engineering": 32
+   },
+   "tasks_by_domain": {
+    "ecommerce": 8,
+    "office": 8,
+    "social_interaction": 8,
+    "software_engineering": 8
+   }
+  },
+  "confirm": {
+   "runs": 640,
+   "runs_with_messages": 640,
+   "requests_in_cache": 640,
+   "usd_per_run_by_domain": {
+    "ecommerce": 0.00092,
+    "office": 0.00083,
+    "social_interaction": 0.00135,
+    "software_engineering": 0.00041
+   },
+   "runs_by_domain": {
+    "social_interaction": 96,
+    "office": 136,
+    "software_engineering": 208,
+    "ecommerce": 200
+   },
+   "tasks_by_domain": {
+    "ecommerce": 25,
+    "office": 17,
+    "social_interaction": 12,
+    "software_engineering": 26
+   }
+  }
+ },
+ "halves": {
+  "finance": {
+   "a": 20,
+   "b": 20
+  },
+  "daily_life": {
+   "a": 10,
+   "b": 10
+  },
+  "ecommerce": {
+   "a": 18,
+   "b": 17
+  },
+  "office": {
+   "a": 13,
+   "b": 12
+  },
+  "social_interaction": {
+   "a": 11,
+   "b": 11
+  },
+  "software_engineering": {
+   "a": 29,
+   "b": 29
+  }
+ },
+ "halves_tasks_with_runs": {
+  "finance": {
+   "a": 20,
+   "b": 20
+  },
+  "daily_life": {
+   "a": 10,
+   "b": 10
+  },
+  "ecommerce": {
+   "a": 18,
+   "b": 17
+  },
+  "office": {
+   "a": 13,
+   "b": 12
+  },
+  "social_interaction": {
+   "a": 11,
+   "b": 11
+  },
+  "software_engineering": {
+   "a": 15,
+   "b": 21
+  }
+ },
+ "note_material_chars": {
+  "finance": {
+   "a": 91552,
+   "b": 67948
+  },
+  "daily_life": {
+   "a": 40094,
+   "b": 31083
+  },
+  "ecommerce": {
+   "a": 64744,
+   "b": 63539
+  },
+  "office": {
+   "a": 45039,
+   "b": 53996
+  },
+  "social_interaction": {
+   "a": 43635,
+   "b": 38704
+  },
+  "software_engineering": {
+   "a": 56055,
+   "b": 62532
+  }
+ }
+}

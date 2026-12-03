@@ -1,0 +1,62 @@
+% Figure 2(a): previous agentic RL. Same layout as Fig. 2(b, left), without our components:
+% only human-annotated rules exist, so behavior on unlabeled tasks is never checked.
+\begin{tikzpicture}[
+    font=\sffamily\fontsize{8}{9.5}\selectfont,
+    >={Stealth[length=2.2mm]},
+    box/.style={draw=gray!60, fill=stdfill, rounded corners=2pt, align=center,
+                text width=#1, inner sep=3pt, minimum height=0.95cm},
+    box/.default=4.0cm,
+    anchorbox/.style={box=#1, draw=anchorline, fill=anchorfill, line width=0.7pt},
+    anchorbox/.default=4.0cm,
+    unlab/.style={box=#1, draw=gray!60, fill=white, dashed, line width=0.7pt},
+    unlab/.default=4.0cm,
+    ttl/.style={font=\sffamily\fontsize{9}{11}\selectfont\bfseries},
+    sub/.style={font=\sffamily\fontsize{7}{8.5}\selectfont, text=gray!80!black},
+    flow/.style={->, line width=0.7pt, draw=gray!75!black},
+    labflow/.style={->, line width=0.9pt, draw=anchorline},
+    unlflow/.style={->, line width=0.9pt, draw=gray!60, dashed},
+    lbl/.style={font=\sffamily\fontsize{7}{8.5}\selectfont, text=gray!80!black, fill=white, inner sep=1pt},
+    tag/.style={font=\sffamily\fontsize{7}{8.5}\selectfont},
+]
+\newcommand{\g}[1]{\textcolor{gray!80!black}{#1}}
+
+% ---------------- panel frames ----------------
+\node[draw=gray!50, rounded corners=4pt, minimum width=11.3cm, minimum height=6.2cm,
+      anchor=north west, line width=0.6pt] (A) at (0,0) {};
+\node[ttl, anchor=north west] at (0.2,-0.15) {Agentic RL Training};
+
+% ---------------- same layout as ours ----------------
+\node[anchorbox=4.3cm, minimum height=0.8cm] (lab) at (2.55,-1.35)
+  {\textbf{Labeled Tasks}\\ \g{rules annotated by humans}};
+\node[unlab=4.3cm, minimum height=0.8cm] (unl) at (8.4,-1.35)
+  {\textbf{Unlabeled Tasks}\\ \g{open world: no rules, new tools}};
+
+\node[box=4.3cm] (router) at (2.55,-3.15)
+  {\textbf{Router} $\pi_\theta$\\ \g{who acts, with what context \& tools}};
+\node[box=4.3cm] (exec) at (8.4,-3.15)
+  {\textbf{Agents \& Tools}\\ \g{execute and log events}};
+
+\draw[labflow] (lab.south) -- (router.north);
+\draw[unlflow] (unl.south) -- ++(0,-0.35) -| ([xshift=1.3cm]router.north);
+\draw[flow] (router.east) -- node[lbl, above=2pt] {route} (exec.west);
+
+\node[anchorbox=2.45cm] (hum) at (6.6,-5.05)
+  {\textbf{Human Verifier}\\ \g{annotated rules}};
+\node[draw=badred, dashed, rounded corners=2pt, align=center, text width=2.45cm,
+      inner sep=3pt, minimum height=0.95cm, line width=0.7pt, fill=white] (none) at (9.45,-5.05)
+  {\textbf{Outcome only}\\ \textcolor{badred}{behavior unchecked}};
+
+\draw[labflow] (exec.south -| hum.north) -- (hum.north);
+\draw[unlflow] (exec.south -| none.north) -- (none.north);
+\node[tag, text=anchorline!80!black, anchor=west] at ($(exec.south -| hum.north)+(0.06,-0.42)$) {labeled};
+\node[tag, text=gray!70!black, anchor=west] at ($(exec.south -| none.north)+(0.06,-0.42)$) {unlabeled};
+\node[draw=gray!55, dashed, rounded corners=3pt, fit=(hum)(none), inner sep=4pt] (rwd) {};
+
+\node[box=4.3cm] (rl) at (2.55,-5.05)
+  {\textbf{RL Trainer}\\ \g{success $-\,\lambda\cdot$ penalty (labeled only)}};
+\draw[flow] (rwd.west) -- (rl.east);
+\draw[flow] (rl.north) -- node[lbl, left=2pt] {update} (router.south);
+
+% keep the same width as Fig. 2(b) so both panels share one scale
+\path (18.5,0) -- (18.5,-6.2);
+\end{tikzpicture}

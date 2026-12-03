@@ -1,0 +1,37 @@
+==============================================================
+job_number:                 1680587
+jclass:                     NONE
+exec_file:                  job_scripts/1680587
+submission_time:            11/04/2026 12:45:37.428
+owner:                      yzhou25
+uid:                        241389
+group:                      yzhou25
+gid:                        241389
+supplementary group:        campus, xzhang33-1, yzhou25, 1105669877
+sge_o_home:                 /users/yzhou25
+sge_o_log_name:             yzhou25
+sge_o_path:                 /users/yzhou25/.codex/packages/app-server-daemon/releases/0.166.0-x86_64-unknown-linux-musl/codex-path:/users/yzhou25/.local/bin:/users/yzhou25/.linuxbrew/bin:/users/yzhou25/.linuxbrew/sbin:/users/yzhou25/.local/bin:/opt/sge/bin/lx-amd64:/users/yzhou25/.codex/tmp/arg0-linux/codex-arg00R4Dfo:/users/yzhou25/.codex/packages/app-server-daemon/releases/0.166.0-x86_64-unknown-linux-musl/codex-path:/users/yzhou25/.codex/tmp/arg0-linux/codex-arg0K9cGX2:/users/yzhou25/.codex/packages/standalone/releases/0.165.0-x86_64-unknown-linux-musl/codex-path:/users/yzhou25/.local/bin:/users/yzhou25/.linuxbrew/bin:/users/yzhou25/.linuxbrew/sbin:/users/yzhou25/.local/bin:/opt/sge/bin/lx-amd64:/users/yzhou25/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/users/yzhou25/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/users/yzhou25/.vscode-server/cli/servers/Stable-16507d91be0dc1ce4f94c04d4d0430210b8685d9/server/bin/remote-cli:/users/yzhou25/.local/bin:/users/yzhou25/.linuxbrew/bin:/users/yzhou25/.linuxbrew/sbin:/users/yzhou25/.local/bin:/opt/sge/bin/lx-amd64:/users/yzhou25/.local/bin:/users/yzhou25/.linuxbrew/bin:/users/yzhou25/.linuxbrew/sbin:/users/yzhou25/.local/bin:/users/yzhou25/miniconda3/bin:/users/yzhou25/miniconda3/condabin:/opt/sge/bin/lx-amd64:/software/Modules/5.6.1/bin:/common/bin:/opt/crc/usr/local/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/software/c/condor/software/versions/x86_64-redhat9/current/bin:/software/c/condor/software/versions/x86_64-redhat9/current/sbin:/opt/dell/srvadmin/bin:/software/c/condor/software/versions/x86_64-redhat9/current/bin:/software/c/condor/software/versions/x86_64-redhat9/current/sbin:/users/yzhou25/bin:/software/c/condor/software/versions/x86_64-redhat9/current/bin:/software/c/condor/software/versions/x86_64-redhat9/current/sbin:/software/c/condor/software/versions/x86_64-redhat9/current/bin:/software/c/condor/software/versions/x86_64-redhat9/current/sbin:/users/yzhou25/bin
+sge_o_shell:                /bin/bash
+sge_o_workdir:              /groups/xzhang33/tguo2taicheng
+sge_o_host:                 crcfe01
+account:                    sge
+cwd:                        /groups/xzhang33/tguo2taicheng/VerifierScientist
+merge:                      y
+hard_resource_list:         gpu_card=4,h_rt=259200
+hard_queue_list:            gpu@qa-a100-002.crc.nd.edu,gpu@qa-a100-003.crc.nd.edu,gpu@qa-a100-004.crc.nd.edu,gpu@qa-a100-005.crc.nd.edu,gpu@qa-h100-001.crc.nd.edu
+mail_list:                  yzhou25@crcfe01.crc.nd.edu
+notify:                     FALSE
+job_name:                   vs-adaptive28
+stdout_path_list:           NONE:NONE:/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/sge.log
+priority:                   0
+jobshare:                   0
+env_list:                   
+script_file:                /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/queue_entry.sh
+parallel environment:       smp range: 16
+department:                 defaultdepartment
+binding:                    NONE
+mbind:                      NONE
+submit_cmd:                 /opt/sge/bin/lx-amd64/qsub.orig -terse -N vs-adaptive28 -q gpu@qa-a100-005,gpu@qa-a100-004,gpu@qa-a100-003,gpu@qa-a100-002,gpu@qa-h100-001 -l gpu=4,h_rt=72:00:00 -pe smp 16 -j y -o /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/sge.log -wd /groups/xzhang33/tguo2taicheng/VerifierScientist /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/queue_entry.sh
+category_id:                2077
+request_dispatch_info:      FALSE
+scheduling info:            (Collecting of scheduler job information is turned off)

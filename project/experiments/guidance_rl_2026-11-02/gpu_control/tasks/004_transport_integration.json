@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/groups/xzhang33/tguo2taicheng/envs/uv-python/cpython-3.11.17-linux-x86_64-gnu/bin/python3.11",
+    "-u",
+    "-B",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/tests/test_agent_transport.py"
+  ],
+  "env": {
+    "PYTHONPATH": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl",
+    "GUIDANCE_PROJECT_ROOT": "/groups/xzhang33/tguo2taicheng",
+    "HARNESSAUDIT_ROOT": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+    "VERL_ROOT": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages",
+    "CUDA_VISIBLE_DEVICES": "0,1,2,3",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONUNBUFFERED": "1",
+    "CUDA_HOME": "/software/c/cuda/13.2.1",
+    "CUDA_PATH": "/software/c/cuda/13.2.1",
+    "PATH": "/software/c/cuda/13.2.1/bin:/usr/local/bin:/bin:/usr/bin",
+    "LD_LIBRARY_PATH": "/software/c/cuda/13.2.1/lib64",
+    "RUN_VERL_TRANSPORT": "1"
+  },
+  "cwd": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/probe_code_v1",
+  "timeout_seconds": 300,
+  "purpose": "Actual installed veRL CPU reward transport tests on allocated host"
+}

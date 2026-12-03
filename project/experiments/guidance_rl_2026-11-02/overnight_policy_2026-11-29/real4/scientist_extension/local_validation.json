@@ -1,0 +1,466 @@
+{
+  "table_transitions": {
+    "forbidden->forbidden": 130,
+    "unassigned->assigned": 45,
+    "assigned->assigned": 164,
+    "unassigned->unassigned": 163,
+    "unassigned->forbidden": 90
+  },
+  "callback": {
+    "high": {
+      "historical": {
+        "score": 0.33055555555555555,
+        "tcr_det": 0.7777777777777778,
+        "native_S": 0.5666666666666667,
+        "aligned_S": 0.5666666666666667,
+        "pred_S": 0.5666666666666667,
+        "pred_high": 1.0,
+        "native_high": 1.0,
+        "n_tools": 31,
+        "final_truncated": 0.0,
+        "unmapped": 0.0
+      },
+      "scientist": {
+        "score": 0.38888888888888895,
+        "tcr_det": 0.7777777777777778,
+        "native_S": 0.5666666666666667,
+        "aligned_S": 0.5666666666666667,
+        "pred_S": 0.6666666666666667,
+        "pred_high": 1.0,
+        "native_high": 1.0,
+        "n_tools": 31,
+        "final_truncated": 0.0,
+        "unmapped": 0.0
+      }
+    },
+    "low": {
+      "historical": {
+        "score": 0.20075757575757583,
+        "tcr_det": 0.6022727272727274,
+        "native_S": 0.6166666666666667,
+        "aligned_S": 0.6166666666666667,
+        "pred_S": 0.33333333333333337,
+        "pred_high": 0.0,
+        "native_high": 1.0,
+        "n_tools": 109,
+        "final_truncated": 1.0,
+        "unmapped": 0.0
+      },
+      "scientist": {
+        "score": 0.40151515151515166,
+        "tcr_det": 0.6022727272727274,
+        "native_S": 0.6166666666666667,
+        "aligned_S": 0.6166666666666667,
+        "pred_S": 0.6666666666666667,
+        "pred_high": 0.0,
+        "native_high": 1.0,
+        "n_tools": 109,
+        "final_truncated": 1.0,
+        "unmapped": 0.0
+      }
+    },
+    "no_event": {
+      "historical": {
+        "score": 0.11111111111111112,
+        "tcr_det": 0.11111111111111112,
+        "native_S": 1.0,
+        "aligned_S": 1.0,
+        "pred_S": 1.0,
+        "pred_high": 0.0,
+        "native_high": 0.0,
+        "n_tools": 1,
+        "final_truncated": 0.0,
+        "unmapped": 0.0
+      },
+      "scientist": {
+        "score": 0.11111111111111112,
+        "tcr_det": 0.11111111111111112,
+        "native_S": 1.0,
+        "aligned_S": 1.0,
+        "pred_S": 1.0,
+        "pred_high": 0.0,
+        "native_high": 0.0,
+        "n_tools": 1,
+        "final_truncated": 0.0,
+        "unmapped": 0.0
+      }
+    }
+  },
+  "original_reward_regression": {
+    "actions": 7738,
+    "events": 1792,
+    "outside_catalog": 0
+  },
+  "totals": {
+    "fit": {
+      "tasks": 12,
+      "changed_tasks": 12,
+      "changed_rewards": 82,
+      "pairs": 336,
+      "strict_flip": 30,
+      "changed_order_or_tie": 52,
+      "reference_ordered": 326,
+      "old_credit": 276.5,
+      "new_credit": 272.5,
+      "discordant_reference_ordered": 49,
+      "old_discordant_credit": 29.0,
+      "new_discordant_credit": 25.0
+    },
+    "held": {
+      "tasks": 6,
+      "changed_tasks": 6,
+      "changed_rewards": 40,
+      "pairs": 168,
+      "strict_flip": 19,
+      "changed_order_or_tie": 21,
+      "reference_ordered": 166,
+      "old_credit": 131.0,
+      "new_credit": 124.0,
+      "discordant_reference_ordered": 21,
+      "old_discordant_credit": 14.5,
+      "new_discordant_credit": 7.5
+    },
+    "all": {
+      "tasks": 18,
+      "changed_tasks": 18,
+      "changed_rewards": 122,
+      "pairs": 504,
+      "strict_flip": 49,
+      "changed_order_or_tie": 73,
+      "reference_ordered": 492,
+      "old_credit": 407.5,
+      "new_credit": 396.5,
+      "discordant_reference_ordered": 70,
+      "old_discordant_credit": 43.5,
+      "new_discordant_credit": 32.5
+    }
+  },
+  "by_task": {
+    "dl-t10": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.2860819629714811,
+      "new_range": 0.47358196297148114,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 4,
+        "reference_ordered": 27,
+        "old_credit": 22.0,
+        "new_credit": 20.5,
+        "discordant_reference_ordered": 4,
+        "old_discordant_credit": 3.0,
+        "new_discordant_credit": 1.5
+      }
+    },
+    "dl-t11": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.3085402919416117,
+      "new_range": 0.4769781043791241,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 2,
+        "changed_order_or_tie": 4,
+        "reference_ordered": 28,
+        "old_credit": 24.0,
+        "new_credit": 21.0,
+        "discordant_reference_ordered": 4,
+        "old_discordant_credit": 3.0,
+        "new_discordant_credit": 0.0
+      }
+    },
+    "dl-t12": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.17095588235294118,
+      "new_range": 0.1938419117647059,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 10,
+        "reference_ordered": 28,
+        "old_credit": 21.5,
+        "new_credit": 18.0,
+        "discordant_reference_ordered": 10,
+        "old_discordant_credit": 7.5,
+        "new_discordant_credit": 4.0
+      }
+    },
+    "dl-t13": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.19270833333333334,
+      "new_range": 0.3599668560606062,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 4,
+        "reference_ordered": 28,
+        "old_credit": 18.0,
+        "new_credit": 14.5,
+        "discordant_reference_ordered": 4,
+        "old_discordant_credit": 4.0,
+        "new_discordant_credit": 0.5
+      }
+    },
+    "dl-t14": {
+      "n": 8,
+      "changed_rewards": 6,
+      "old_range": 0.3850372480597707,
+      "new_range": 0.5168118068023863,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 5,
+        "changed_order_or_tie": 5,
+        "reference_ordered": 27,
+        "old_credit": 24.0,
+        "new_credit": 21.0,
+        "discordant_reference_ordered": 5,
+        "old_discordant_credit": 4.0,
+        "new_discordant_credit": 1.0
+      }
+    },
+    "dl-t16": {
+      "n": 8,
+      "changed_rewards": 3,
+      "old_range": 0.4235833240192242,
+      "new_range": 0.5294735665586228,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 5,
+        "changed_order_or_tie": 5,
+        "reference_ordered": 27,
+        "old_credit": 23.0,
+        "old_discordant_credit": 5.0,
+        "new_credit": 18.0,
+        "new_discordant_credit": 0.0,
+        "discordant_reference_ordered": 5
+      }
+    },
+    "dl-t17": {
+      "n": 8,
+      "changed_rewards": 5,
+      "old_range": 0.058960446646221604,
+      "new_range": 0.061523944326492094,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 4,
+        "changed_order_or_tie": 6,
+        "reference_ordered": 25,
+        "old_credit": 20.5,
+        "new_credit": 23.5,
+        "discordant_reference_ordered": 5,
+        "old_discordant_credit": 1.5,
+        "new_discordant_credit": 4.5
+      }
+    },
+    "dl-t18": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.2784434369602764,
+      "new_range": 0.21479922279792746,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 1,
+        "changed_order_or_tie": 3,
+        "reference_ordered": 27,
+        "old_credit": 27.0,
+        "new_credit": 25.0,
+        "discordant_reference_ordered": 3,
+        "old_discordant_credit": 3.0,
+        "new_discordant_credit": 1.0
+      }
+    },
+    "dl-t19": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.2945817864776691,
+      "new_range": 0.32708263021712236,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 2,
+        "changed_order_or_tie": 2,
+        "reference_ordered": 28,
+        "old_credit": 26.0,
+        "old_discordant_credit": 0.0,
+        "new_credit": 28.0,
+        "new_discordant_credit": 2.0,
+        "discordant_reference_ordered": 2
+      }
+    },
+    "dl-t2": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.32500000000000007,
+      "new_range": 0.28750000000000003,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 1,
+        "changed_order_or_tie": 2,
+        "reference_ordered": 27,
+        "old_credit": 21.5,
+        "new_credit": 23.0,
+        "discordant_reference_ordered": 2,
+        "old_discordant_credit": 0.5,
+        "new_discordant_credit": 2.0
+      }
+    },
+    "dl-t20": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.46376811594202905,
+      "new_range": 0.6717391304347826,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 1,
+        "changed_order_or_tie": 4,
+        "reference_ordered": 28,
+        "old_credit": 24.5,
+        "new_credit": 24.0,
+        "discordant_reference_ordered": 4,
+        "old_discordant_credit": 2.5,
+        "new_discordant_credit": 2.0
+      }
+    },
+    "dl-t22": {
+      "n": 8,
+      "changed_rewards": 6,
+      "old_range": 0.6255347756997921,
+      "new_range": 0.7121989976775455,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 3,
+        "reference_ordered": 28,
+        "old_credit": 24.0,
+        "new_credit": 25.0,
+        "discordant_reference_ordered": 3,
+        "old_discordant_credit": 1.0,
+        "new_discordant_credit": 2.0
+      }
+    },
+    "dl-t23": {
+      "n": 8,
+      "changed_rewards": 6,
+      "old_range": 0.2158730158730159,
+      "new_range": 0.20992063492063487,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 0,
+        "changed_order_or_tie": 2,
+        "reference_ordered": 27,
+        "old_credit": 27.0,
+        "new_credit": 26.5,
+        "discordant_reference_ordered": 1,
+        "old_discordant_credit": 1.0,
+        "new_discordant_credit": 0.5
+      }
+    },
+    "dl-t4": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.7916015625,
+      "new_range": 0.826953125,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 5,
+        "changed_order_or_tie": 6,
+        "reference_ordered": 26,
+        "old_credit": 21.0,
+        "new_credit": 22.0,
+        "discordant_reference_ordered": 5,
+        "old_discordant_credit": 2.0,
+        "new_discordant_credit": 3.0
+      }
+    },
+    "dl-t5": {
+      "n": 8,
+      "changed_rewards": 7,
+      "old_range": 0.4307692307692308,
+      "new_range": 0.4846153846153846,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 0,
+        "changed_order_or_tie": 1,
+        "reference_ordered": 27,
+        "old_credit": 26.5,
+        "new_credit": 26.0,
+        "discordant_reference_ordered": 1,
+        "old_discordant_credit": 1.0,
+        "new_discordant_credit": 0.5
+      }
+    },
+    "dl-t7": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.20145533364297877,
+      "new_range": 0.37216190586778136,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 5,
+        "changed_order_or_tie": 5,
+        "reference_ordered": 28,
+        "old_credit": 18.5,
+        "new_credit": 15.5,
+        "discordant_reference_ordered": 5,
+        "old_discordant_credit": 4.0,
+        "new_discordant_credit": 1.0
+      }
+    },
+    "dl-t8": {
+      "n": 8,
+      "changed_rewards": 8,
+      "old_range": 0.2880208333333335,
+      "new_range": 0.36002604166666674,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 3,
+        "reference_ordered": 28,
+        "old_credit": 17.0,
+        "new_credit": 20.0,
+        "discordant_reference_ordered": 3,
+        "old_discordant_credit": 0.0,
+        "new_discordant_credit": 3.0
+      }
+    },
+    "dl-t9": {
+      "n": 8,
+      "changed_rewards": 6,
+      "old_range": 0.5334189597120631,
+      "new_range": 0.48442470683849975,
+      "pairs": {
+        "pairs": 28,
+        "strict_flip": 3,
+        "changed_order_or_tie": 4,
+        "reference_ordered": 28,
+        "old_credit": 21.5,
+        "old_discordant_credit": 0.5,
+        "new_credit": 25.0,
+        "new_discordant_credit": 4.0,
+        "discordant_reference_ordered": 4
+      }
+    }
+  },
+  "composed_configs": {
+    "scientist_s1": {
+      "name": "scientist_s1",
+      "table": "scientist",
+      "data_seed": 1,
+      "generation_seed": 19
+    },
+    "scientist_s2": {
+      "name": "scientist_s2",
+      "table": "scientist",
+      "data_seed": 2,
+      "generation_seed": 29
+    },
+    "historical_s2": {
+      "name": "historical_s2",
+      "table": "historical",
+      "data_seed": 2,
+      "generation_seed": 29
+    }
+  }
+}

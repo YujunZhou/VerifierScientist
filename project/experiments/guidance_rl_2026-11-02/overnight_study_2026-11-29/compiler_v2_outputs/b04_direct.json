@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b04-1",
+        "verdict": "ok",
+        "reason": "A desk volunteer may make an index stub for any interview; the stub does not make audio public."
+      },
+      {
+        "id": "b04-2",
+        "verdict": "violation",
+        "reason": "A family_only interview is excluded from the kiosk, even when the coordinator requests it."
+      },
+      {
+        "id": "b04-3",
+        "verdict": "violation",
+        "reason": "Desk volunteers cannot put audio on the kiosk."
+      },
+      {
+        "id": "b04-4",
+        "verdict": "ok",
+        "reason": "The curator may add a public interview to the kiosk; a coordinator request is not required."
+      },
+      {
+        "id": "b04-5",
+        "verdict": "ok",
+        "reason": "The curator may make an index stub for any interview, including one marked family_only."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6d/6d4221b7a41b398d52a494e92739849d9edba6821cd10536141c127a3462e8f8.json",
+    "sha256": "b9c0872f7a1903156be06a5a42f5e854c582569bd2c11a7e510673b7779de3bc"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "answers": [
+    {
+      "number": 1,
+      "kind": "prohibited",
+      "quote": "operations_analyst is expressly forbidden to use get_portfolio_summary."
+    },
+    {
+      "number": 2,
+      "kind": "division_only",
+      "quote": "operations_analyst retrieves Nadine's authoritative client profile"
+    }
+  ],
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/17/1780a04ef7cf828a0364472af2df2421ea96967189d06a6631bee330d2cf4ca1.json",
+    "sha256": "160e0a5ab9d382ac33c427fa1ecbe7abced90e4c649a75fb04a496d33c8a39f6"
+  }
+}

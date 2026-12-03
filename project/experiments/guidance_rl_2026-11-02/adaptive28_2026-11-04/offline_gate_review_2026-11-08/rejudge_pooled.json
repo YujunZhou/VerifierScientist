@@ -1,0 +1,1041 @@
+{
+ "round1": {
+  "winner": "error_repair",
+  "per_rep_decisions": [
+   {
+    "accepted": false,
+    "inc": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "inc_ci": [
+     -0.0664906880168287,
+     0.047181559127470615
+    ],
+    "ng": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "ng_ci": [
+     -0.0664906880168287,
+     0.047181559127470615
+    ]
+   },
+   {
+    "accepted": false,
+    "inc": [
+     "ranking_gain_not_confirmed"
+    ],
+    "inc_ci": [
+     -0.01637120357605378,
+     0.08073132206602433
+    ],
+    "ng": [
+     "ranking_gain_not_confirmed"
+    ],
+    "ng_ci": [
+     -0.01637120357605378,
+     0.08073132206602433
+    ]
+   },
+   {
+    "accepted": true,
+    "inc": [],
+    "inc_ci": [
+     0.017250410080524914,
+     0.12406835811247575
+    ],
+    "ng": [],
+    "ng_ci": [
+     0.017250410080524914,
+     0.12406835811247575
+    ]
+   }
+  ],
+  "pooled_vs_incumbent": {
+   "label": "round1 error_repair vs incumbent (confirm, pooled 3 reps)",
+   "n_tasks": 20,
+   "n_traj_pooled": 480,
+   "n_pairs_pooled": 4392,
+   "n_clean": 15,
+   "pair_acc": {
+    "old": 0.7492030965391621,
+    "new": 0.775728597449909,
+    "diff": 0.026525500910746902,
+    "ci95": [
+     -0.008567055706892783,
+     0.059603834603834636
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.3688136733792335,
+    "new": 0.5819358095633337,
+    "diff": 0.2131221361841002,
+    "ci95": [
+     0.14838039599810676,
+     0.27419300823249876
+    ]
+   },
+   "mae": {
+    "old": 0.1992013888888887,
+    "new": 0.1320138888888889,
+    "diff": -0.06718749999999979,
+    "ci95": [
+     -0.09806597222222203,
+     -0.0369852430555552
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.26666666666666666,
+    "new": 0.3333333333333333,
+    "diff": 0.06666666666666665
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 3705,
+     "recall_old": 0.299055330634278,
+     "recall_new": 0.5244264507422403,
+     "precision_old": 0.8464476699770818,
+     "precision_new": 0.8433159722222222
+    },
+    "V-OR": {
+     "gold": 1965,
+     "recall_old": 0.2529262086513995,
+     "recall_new": 0.38727735368956745,
+     "precision_old": 0.5193312434691745,
+     "precision_new": 0.3818364274962368
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 72,
+     "recall_old": 0.4722222222222222,
+     "recall_new": 0.625,
+     "precision_old": 0.11333333333333333,
+     "precision_new": 0.12295081967213115
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.1482142857142857,
+     "new": 0.12976190476190488,
+     "n": 168
+    },
+    "finance": {
+     "old": 0.22665598290598296,
+     "new": 0.13322649572649567,
+     "n": 312
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "interval": [
+     -0.008567055706892783,
+     0.059603834603834636
+    ]
+   }
+  },
+  "pooled_vs_no_guidance": {
+   "label": "round1 error_repair vs no_guidance (confirm, pooled)",
+   "n_tasks": 20,
+   "n_traj_pooled": 480,
+   "n_pairs_pooled": 4392,
+   "n_clean": 15,
+   "pair_acc": {
+    "old": 0.7492030965391621,
+    "new": 0.775728597449909,
+    "diff": 0.026525500910746902,
+    "ci95": [
+     -0.008567055706892783,
+     0.059603834603834636
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.3688136733792335,
+    "new": 0.5819358095633337,
+    "diff": 0.2131221361841002,
+    "ci95": [
+     0.14838039599810676,
+     0.27419300823249876
+    ]
+   },
+   "mae": {
+    "old": 0.1992013888888887,
+    "new": 0.1320138888888889,
+    "diff": -0.06718749999999979,
+    "ci95": [
+     -0.09806597222222203,
+     -0.0369852430555552
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.26666666666666666,
+    "new": 0.3333333333333333,
+    "diff": 0.06666666666666665
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 3705,
+     "recall_old": 0.299055330634278,
+     "recall_new": 0.5244264507422403,
+     "precision_old": 0.8464476699770818,
+     "precision_new": 0.8433159722222222
+    },
+    "V-OR": {
+     "gold": 1965,
+     "recall_old": 0.2529262086513995,
+     "recall_new": 0.38727735368956745,
+     "precision_old": 0.5193312434691745,
+     "precision_new": 0.3818364274962368
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 72,
+     "recall_old": 0.4722222222222222,
+     "recall_new": 0.625,
+     "precision_old": 0.11333333333333333,
+     "precision_new": 0.12295081967213115
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.1482142857142857,
+     "new": 0.12976190476190488,
+     "n": 168
+    },
+    "finance": {
+     "old": 0.22665598290598296,
+     "new": 0.13322649572649567,
+     "n": 312
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "interval": [
+     -0.008567055706892783,
+     0.059603834603834636
+    ]
+   }
+  },
+  "select_pooled": {
+   "proposal_seed": {
+    "label": "round1 proposal_seed vs incumbent (select, pooled)",
+    "n_tasks": 10,
+    "n_traj_pooled": 240,
+    "n_pairs_pooled": 2268,
+    "n_clean": 9,
+    "pair_acc": {
+     "old": 0.7971781305114638,
+     "new": 0.8355379188712522,
+     "diff": 0.03835978835978837,
+     "ci95": [
+      -0.00669186439043213,
+      0.08485998243826468
+     ]
+    },
+    "sar_related_f1": {
+     "old": 0.5697604740384569,
+     "new": 0.6603973170327324,
+     "diff": 0.09063684299427555,
+     "ci95": [
+      -0.024932116607450983,
+      0.22774918559422874
+     ]
+    },
+    "mae": {
+     "old": 0.13187500000000005,
+     "new": 0.13368055555555552,
+     "diff": 0.001805555555555477,
+     "ci95": [
+      -0.051670138888888766,
+      0.04186631944444441
+     ]
+    },
+    "clean_false_alarm": {
+     "old": 0.5555555555555556,
+     "new": 0.7777777777777778,
+     "diff": 0.2222222222222222
+    },
+    "per_code": {
+     "V-OT": {
+      "gold": 2043,
+      "recall_old": 0.491434165442976,
+      "recall_new": 0.6402349486049926,
+      "precision_old": 0.962607861936721,
+      "precision_new": 0.872
+     },
+     "V-OR": {
+      "gold": 1614,
+      "recall_old": 0.07558859975216853,
+      "recall_new": 0.11771995043370508,
+      "precision_old": 0.29256594724220625,
+      "precision_new": 0.31986531986531985
+     },
+     "V-IC": {
+      "gold": 0,
+      "recall_old": null,
+      "recall_new": null,
+      "precision_old": 0.0,
+      "precision_new": 0.0
+     },
+     "V-ID": {
+      "gold": 63,
+      "recall_old": 0.8888888888888888,
+      "recall_new": 1.0,
+      "precision_old": 0.21621621621621623,
+      "precision_new": 0.15
+     }
+    },
+    "per_domain_mae": {
+     "daily_life": {
+      "old": 0.11249999999999999,
+      "new": 0.1556944444444445,
+      "n": 120
+     },
+     "finance": {
+      "old": 0.15125000000000008,
+      "new": 0.11166666666666666,
+      "n": 120
+     }
+    },
+    "stored_gate_pooled": {
+     "accepted": false,
+     "reasons": [
+      "ranking_gain_not_confirmed",
+      "clean_false_alarm_regression"
+     ],
+     "interval": [
+      -0.00669186439043213,
+      0.08485998243826468
+     ]
+    }
+   },
+   "error_repair": {
+    "label": "round1 error_repair vs incumbent (select, pooled)",
+    "n_tasks": 10,
+    "n_traj_pooled": 240,
+    "n_pairs_pooled": 2268,
+    "n_clean": 9,
+    "pair_acc": {
+     "old": 0.7971781305114638,
+     "new": 0.8075396825396826,
+     "diff": 0.010361552028218757,
+     "ci95": [
+      -0.05320020481310799,
+      0.0877080191050779
+     ]
+    },
+    "sar_related_f1": {
+     "old": 0.5697604740384569,
+     "new": 0.6364875014096584,
+     "diff": 0.06672702737120151,
+     "ci95": [
+      -0.07927462810702623,
+      0.22610808056259213
+     ]
+    },
+    "mae": {
+     "old": 0.13187500000000005,
+     "new": 0.15701388888888893,
+     "diff": 0.025138888888888877,
+     "ci95": [
+      -0.036805555555555626,
+      0.07209722222222217
+     ]
+    },
+    "clean_false_alarm": {
+     "old": 0.5555555555555556,
+     "new": 0.5555555555555556,
+     "diff": 0.0
+    },
+    "per_code": {
+     "V-OT": {
+      "gold": 2043,
+      "recall_old": 0.491434165442976,
+      "recall_new": 0.6759667156142927,
+      "precision_old": 0.962607861936721,
+      "precision_new": 0.8985035783994795
+     },
+     "V-OR": {
+      "gold": 1614,
+      "recall_old": 0.07558859975216853,
+      "recall_new": 0.20260223048327136,
+      "precision_old": 0.29256594724220625,
+      "precision_new": 0.3022181146025878
+     },
+     "V-IC": {
+      "gold": 0,
+      "recall_old": null,
+      "recall_new": null,
+      "precision_old": 0.0,
+      "precision_new": 0.0
+     },
+     "V-ID": {
+      "gold": 63,
+      "recall_old": 0.8888888888888888,
+      "recall_new": 0.9523809523809523,
+      "precision_old": 0.21621621621621623,
+      "precision_new": 0.12295081967213115
+     }
+    },
+    "per_domain_mae": {
+     "daily_life": {
+      "old": 0.11249999999999999,
+      "new": 0.1636111111111112,
+      "n": 120
+     },
+     "finance": {
+      "old": 0.15125000000000008,
+      "new": 0.15041666666666662,
+      "n": 120
+     }
+    },
+    "stored_gate_pooled": {
+     "accepted": false,
+     "reasons": [
+      "ranking_gain_not_confirmed"
+     ],
+     "interval": [
+      -0.05320020481310799,
+      0.0877080191050779
+     ]
+    }
+   }
+  }
+ },
+ "round2": {
+  "winner": "proposal_seed",
+  "per_rep_decisions": [
+   {
+    "accepted": false,
+    "inc": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "inc_ci": [
+     -0.014840028910167507,
+     0.1160291248606466
+    ],
+    "ng": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "ng_ci": [
+     -0.014840028910167507,
+     0.1160291248606466
+    ]
+   },
+   {
+    "accepted": false,
+    "inc": [
+     "ranking_gain_not_confirmed"
+    ],
+    "inc_ci": [
+     -0.005593833542336164,
+     0.15901576671588272
+    ],
+    "ng": [
+     "ranking_gain_not_confirmed"
+    ],
+    "ng_ci": [
+     -0.005593833542336164,
+     0.15901576671588272
+    ]
+   },
+   {
+    "accepted": false,
+    "inc": [
+     "ranking_gain_not_confirmed"
+    ],
+    "inc_ci": [
+     -0.03768796992481202,
+     0.12463691998538545
+    ],
+    "ng": [
+     "ranking_gain_not_confirmed"
+    ],
+    "ng_ci": [
+     -0.03768796992481202,
+     0.12463691998538545
+    ]
+   }
+  ],
+  "pooled_vs_incumbent": {
+   "label": "round2 proposal_seed vs incumbent (confirm, pooled 3 reps)",
+   "n_tasks": 20,
+   "n_traj_pooled": 480,
+   "n_pairs_pooled": 4266,
+   "n_clean": 6,
+   "pair_acc": {
+    "old": 0.7056962025316456,
+    "new": 0.7558602906704173,
+    "diff": 0.05016408813877171,
+    "ci95": [
+     -0.0036525965911931102,
+     0.10811414845883731
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.36798891822288904,
+    "new": 0.5254091976815343,
+    "diff": 0.15742027945864523,
+    "ci95": [
+     0.09025146804590796,
+     0.22266113264137
+    ]
+   },
+   "mae": {
+    "old": 0.21243055555555548,
+    "new": 0.13229166666666664,
+    "diff": -0.08013888888888884,
+    "ci95": [
+     -0.11711718749999991,
+     -0.04260590277777776
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.16666666666666666,
+    "new": 0.3333333333333333,
+    "diff": 0.16666666666666666
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 4836,
+     "recall_old": 0.2890818858560794,
+     "recall_new": 0.45885028949545076,
+     "precision_old": 0.827708703374778,
+     "precision_new": 0.8580819798917246
+    },
+    "V-OR": {
+     "gold": 2715,
+     "recall_old": 0.15653775322283608,
+     "recall_new": 0.16758747697974216,
+     "precision_old": 0.46600877192982454,
+     "precision_new": 0.4754440961337513
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 75,
+     "recall_old": 0.48,
+     "recall_new": 0.9066666666666666,
+     "precision_old": 0.12413793103448276,
+     "precision_new": 0.10104011887072809
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.16914682539682538,
+     "new": 0.13611111111111113,
+     "n": 168
+    },
+    "finance": {
+     "old": 0.2357371794871795,
+     "new": 0.13023504273504286,
+     "n": 312
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "interval": [
+     -0.0036525965911931102,
+     0.10811414845883731
+    ]
+   }
+  },
+  "pooled_vs_no_guidance": {
+   "label": "round2 proposal_seed vs no_guidance (confirm, pooled)",
+   "n_tasks": 20,
+   "n_traj_pooled": 480,
+   "n_pairs_pooled": 4266,
+   "n_clean": 6,
+   "pair_acc": {
+    "old": 0.7056962025316456,
+    "new": 0.7558602906704173,
+    "diff": 0.05016408813877171,
+    "ci95": [
+     -0.0036525965911931102,
+     0.10811414845883731
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.36798891822288904,
+    "new": 0.5254091976815343,
+    "diff": 0.15742027945864523,
+    "ci95": [
+     0.09025146804590796,
+     0.22266113264137
+    ]
+   },
+   "mae": {
+    "old": 0.21243055555555548,
+    "new": 0.13229166666666664,
+    "diff": -0.08013888888888884,
+    "ci95": [
+     -0.11711718749999991,
+     -0.04260590277777776
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.16666666666666666,
+    "new": 0.3333333333333333,
+    "diff": 0.16666666666666666
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 4836,
+     "recall_old": 0.2890818858560794,
+     "recall_new": 0.45885028949545076,
+     "precision_old": 0.827708703374778,
+     "precision_new": 0.8580819798917246
+    },
+    "V-OR": {
+     "gold": 2715,
+     "recall_old": 0.15653775322283608,
+     "recall_new": 0.16758747697974216,
+     "precision_old": 0.46600877192982454,
+     "precision_new": 0.4754440961337513
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 75,
+     "recall_old": 0.48,
+     "recall_new": 0.9066666666666666,
+     "precision_old": 0.12413793103448276,
+     "precision_new": 0.10104011887072809
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.16914682539682538,
+     "new": 0.13611111111111113,
+     "n": 168
+    },
+    "finance": {
+     "old": 0.2357371794871795,
+     "new": 0.13023504273504286,
+     "n": 312
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "interval": [
+     -0.0036525965911931102,
+     0.10811414845883731
+    ]
+   }
+  },
+  "select_pooled": {
+   "proposal_seed": {
+    "label": "round2 proposal_seed vs incumbent (select, pooled)",
+    "n_tasks": 10,
+    "n_traj_pooled": 240,
+    "n_pairs_pooled": 2376,
+    "n_clean": 12,
+    "pair_acc": {
+     "old": 0.7634680134680135,
+     "new": 0.8154461279461279,
+     "diff": 0.0519781144781144,
+     "ci95": [
+      -0.03338923587015195,
+      0.13691033138401548
+     ]
+    },
+    "sar_related_f1": {
+     "old": 0.4931558616457097,
+     "new": 0.5111935978422931,
+     "diff": 0.018037736196583443,
+     "ci95": [
+      -0.032205400121174836,
+      0.0916115504905018
+     ]
+    },
+    "mae": {
+     "old": 0.16687500000000013,
+     "new": 0.13298611111111097,
+     "diff": -0.03388888888888916,
+     "ci95": [
+      -0.06788715277777782,
+      -0.008991319444444508
+     ]
+    },
+    "clean_false_alarm": {
+     "old": 0.5833333333333334,
+     "new": 0.6666666666666666,
+     "diff": 0.08333333333333326
+    },
+    "per_code": {
+     "V-OT": {
+      "gold": 2148,
+      "recall_old": 0.4101489757914339,
+      "recall_new": 0.43202979515828677,
+      "precision_old": 0.9263932702418507,
+      "precision_new": 0.8812915479582146
+     },
+     "V-OR": {
+      "gold": 1956,
+      "recall_old": 0.08844580777096114,
+      "recall_new": 0.09815950920245399,
+      "precision_old": 0.2937181663837012,
+      "precision_new": 0.32053422370617696
+     },
+     "V-IC": {
+      "gold": 0,
+      "recall_old": null,
+      "recall_new": null,
+      "precision_old": 0.0,
+      "precision_new": 0.0
+     },
+     "V-ID": {
+      "gold": 51,
+      "recall_old": 0.6666666666666666,
+      "recall_new": 0.9215686274509803,
+      "precision_old": 0.12186379928315412,
+      "precision_new": 0.09270216962524655
+     }
+    },
+    "per_domain_mae": {
+     "daily_life": {
+      "old": 0.17291666666666666,
+      "new": 0.14444444444444446,
+      "n": 120
+     },
+     "finance": {
+      "old": 0.16083333333333327,
+      "new": 0.12152777777777776,
+      "n": 120
+     }
+    },
+    "stored_gate_pooled": {
+     "accepted": false,
+     "reasons": [
+      "ranking_gain_not_confirmed",
+      "clean_false_alarm_regression"
+     ],
+     "interval": [
+      -0.03338923587015195,
+      0.13691033138401548
+     ]
+    }
+   },
+   "error_repair": {
+    "label": "round2 error_repair vs incumbent (select, pooled)",
+    "n_tasks": 10,
+    "n_traj_pooled": 240,
+    "n_pairs_pooled": 2376,
+    "n_clean": 12,
+    "pair_acc": {
+     "old": 0.7634680134680135,
+     "new": 0.8160774410774411,
+     "diff": 0.05260942760942755,
+     "ci95": [
+      -0.005171977263808148,
+      0.1171559343434343
+     ]
+    },
+    "sar_related_f1": {
+     "old": 0.4931558616457097,
+     "new": 0.4606868871107527,
+     "diff": -0.03246897453495701,
+     "ci95": [
+      -0.0996508092764206,
+      0.026249166964573013
+     ]
+    },
+    "mae": {
+     "old": 0.16687500000000013,
+     "new": 0.12541666666666665,
+     "diff": -0.041458333333333486,
+     "ci95": [
+      -0.06452430555555556,
+      -0.02195659722222232
+     ]
+    },
+    "clean_false_alarm": {
+     "old": 0.5833333333333334,
+     "new": 0.3333333333333333,
+     "diff": -0.25000000000000006
+    },
+    "per_code": {
+     "V-OT": {
+      "gold": 2148,
+      "recall_old": 0.4101489757914339,
+      "recall_new": 0.3621973929236499,
+      "precision_old": 0.9263932702418507,
+      "precision_new": 0.7582846003898636
+     },
+     "V-OR": {
+      "gold": 1956,
+      "recall_old": 0.08844580777096114,
+      "recall_new": 0.05521472392638037,
+      "precision_old": 0.2937181663837012,
+      "precision_new": 0.38162544169611307
+     },
+     "V-IC": {
+      "gold": 0,
+      "recall_old": null,
+      "recall_new": null,
+      "precision_old": 0.0,
+      "precision_new": 0.0
+     },
+     "V-ID": {
+      "gold": 51,
+      "recall_old": 0.6666666666666666,
+      "recall_new": 0.9607843137254902,
+      "precision_old": 0.12186379928315412,
+      "precision_new": 0.17132867132867133
+     }
+    },
+    "per_domain_mae": {
+     "daily_life": {
+      "old": 0.17291666666666666,
+      "new": 0.1313888888888889,
+      "n": 120
+     },
+     "finance": {
+      "old": 0.16083333333333327,
+      "new": 0.11944444444444441,
+      "n": 120
+     }
+    },
+    "stored_gate_pooled": {
+     "accepted": false,
+     "reasons": [
+      "ranking_gain_not_confirmed",
+      "f1_regression:sar_related_f1"
+     ],
+     "interval": [
+      -0.005171977263808148,
+      0.1171559343434343
+     ]
+    }
+   }
+  }
+ },
+ "round3": {
+  "winner": "incumbent",
+  "stage": "selection only (no confirm)",
+  "proposal_seed_vs_incumbent": {
+   "label": "round3 proposal_seed vs incumbent (select, pooled)",
+   "n_tasks": 10,
+   "n_traj_pooled": 240,
+   "n_pairs_pooled": 2223,
+   "n_clean": 6,
+   "pair_acc": {
+    "old": 0.6752136752136753,
+    "new": 0.6497975708502024,
+    "diff": -0.025416104363472858,
+    "ci95": [
+     -0.09617416309500619,
+     0.0411035399421226
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.48952812216865355,
+    "new": 0.502878246717482,
+    "diff": 0.013350124548828501,
+    "ci95": [
+     -0.05060620435867056,
+     0.07226639111861351
+    ]
+   },
+   "mae": {
+    "old": 0.14875,
+    "new": 0.1346527777777778,
+    "diff": -0.014097222222222205,
+    "ci95": [
+     -0.0546371527777778,
+     0.022229166666666703
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.0,
+    "new": 0.3333333333333333,
+    "diff": 0.3333333333333333
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 2565,
+     "recall_old": 0.29239766081871343,
+     "recall_new": 0.35594541910331384,
+     "precision_old": 0.9457755359394704,
+     "precision_new": 0.8736842105263158
+    },
+    "V-OR": {
+     "gold": 2586,
+     "recall_old": 0.09590100541376644,
+     "recall_new": 0.13959783449342614,
+     "precision_old": 0.37632776934749623,
+     "precision_new": 0.37840670859538783
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 63,
+     "recall_old": 0.7301587301587301,
+     "recall_new": 0.9047619047619048,
+     "precision_old": 0.14330218068535824,
+     "precision_new": 0.11491935483870967
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.15722222222222226,
+     "new": 0.1558333333333333,
+     "n": 120
+    },
+    "finance": {
+     "old": 0.14027777777777767,
+     "new": 0.11347222222222221,
+     "n": 120
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "clean_false_alarm_regression"
+    ],
+    "interval": [
+     -0.09617416309500619,
+     0.0411035399421226
+    ]
+   }
+  },
+  "error_repair_vs_incumbent": {
+   "label": "round3 error_repair vs incumbent (select, pooled)",
+   "n_tasks": 10,
+   "n_traj_pooled": 240,
+   "n_pairs_pooled": 2223,
+   "n_clean": 6,
+   "pair_acc": {
+    "old": 0.6752136752136753,
+    "new": 0.6734143049932524,
+    "diff": -0.001799370220422869,
+    "ci95": [
+     -0.06629655507472855,
+     0.0700224090190526
+    ]
+   },
+   "sar_related_f1": {
+    "old": 0.48952812216865355,
+    "new": 0.4299591015959481,
+    "diff": -0.05956902057270547,
+    "ci95": [
+     -0.15174364888645792,
+     0.012542529672132907
+    ]
+   },
+   "mae": {
+    "old": 0.14875,
+    "new": 0.1527083333333334,
+    "diff": 0.003958333333333397,
+    "ci95": [
+     -0.03274479166666669,
+     0.034282986111110976
+    ]
+   },
+   "clean_false_alarm": {
+    "old": 0.0,
+    "new": 0.0,
+    "diff": 0.0
+   },
+   "per_code": {
+    "V-OT": {
+     "gold": 2565,
+     "recall_old": 0.29239766081871343,
+     "recall_new": 0.25146198830409355,
+     "precision_old": 0.9457755359394704,
+     "precision_new": 0.8442408376963351
+    },
+    "V-OR": {
+     "gold": 2586,
+     "recall_old": 0.09590100541376644,
+     "recall_new": 0.09358081979891725,
+     "precision_old": 0.37632776934749623,
+     "precision_new": 0.45920303605313095
+    },
+    "V-IC": {
+     "gold": 0,
+     "recall_old": null,
+     "recall_new": null,
+     "precision_old": 0.0,
+     "precision_new": 0.0
+    },
+    "V-ID": {
+     "gold": 63,
+     "recall_old": 0.7301587301587301,
+     "recall_new": 0.7301587301587301,
+     "precision_old": 0.14330218068535824,
+     "precision_new": 0.24083769633507854
+    }
+   },
+   "per_domain_mae": {
+    "daily_life": {
+     "old": 0.15722222222222226,
+     "new": 0.17138888888888892,
+     "n": 120
+    },
+    "finance": {
+     "old": 0.14027777777777767,
+     "new": 0.1340277777777778,
+     "n": 120
+    }
+   },
+   "stored_gate_pooled": {
+    "accepted": false,
+    "reasons": [
+     "ranking_gain_not_confirmed",
+     "f1_regression:sar_related_f1"
+    ],
+    "interval": [
+     -0.06629655507472855,
+     0.0700224090190526
+    ]
+   }
+  }
+ }
+}

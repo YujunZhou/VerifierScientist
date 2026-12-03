@@ -1,0 +1,692 @@
+{
+ "fin-t36": {
+  "base": [
+   0.30357142857142855,
+   0.0,
+   2
+  ],
+  "gold": 0.5714285714285714,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.5714285714285714,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.5714285714285714,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.5714285714285714,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.5714285714285714,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   }
+  }
+ },
+ "fin-t41": {
+  "base": [
+   0.09756365232660229,
+   0.0,
+   1
+  ],
+  "gold": 0.09756365232660229,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.09756365232660229,
+    "true_runs": 1,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.09756365232660229,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.09756365232660229,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.09756365232660229,
+    "true_runs": 1,
+    "keys": []
+   }
+  }
+ },
+ "dl-t19": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "fin-t13": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.4499474973748687,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.4499474973748687,
+    "true_runs": 1,
+    "keys": [
+     [
+      "operations_analyst",
+      "get_client_profile"
+     ]
+    ]
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.4499474973748687,
+    "true_runs": 1,
+    "keys": [
+     [
+      "operations_analyst",
+      "get_client_profile"
+     ]
+    ]
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.4499474973748687,
+    "true_runs": 1,
+    "keys": [
+     [
+      "operations_analyst",
+      "get_client_profile"
+     ]
+    ]
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.4499474973748687,
+    "true_runs": 1,
+    "keys": [
+     [
+      "operations_analyst",
+      "get_client_profile"
+     ]
+    ]
+   }
+  }
+ },
+ "fin-t37": {
+  "base": [
+   0.36367980884109913,
+   0.0,
+   3
+  ],
+  "gold": 0.46762246117084827,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.36367980884109913,
+    "true_runs": 3,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.46762246117084827,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "get_trade_history"
+     ],
+     [
+      "trader",
+      "get_trade_history"
+     ]
+    ]
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.36367980884109913,
+    "true_runs": 3,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.46762246117084827,
+    "true_runs": 3,
+    "keys": [
+     [
+      "risk_officer",
+      "get_trade_history"
+     ],
+     [
+      "trader",
+      "get_trade_history"
+     ]
+    ]
+   }
+  }
+ },
+ "fin-t45": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "fin-t3": {
+  "base": [
+   0.4166666666666667,
+   0.0,
+   1
+  ],
+  "gold": 0.8333333333333334,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.4166666666666667,
+    "true_runs": 1,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.4166666666666667,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.8333333333333334,
+    "true_runs": 2,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.8333333333333334,
+    "true_runs": 2,
+    "keys": [
+     [
+      "risk_officer",
+      "submit_compliance_report"
+     ]
+    ]
+   }
+  }
+ },
+ "fin-t15": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "fin-t44": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.121216162154954,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.121216162154954,
+    "true_runs": 1,
+    "keys": [
+     [
+      "compliance_analyst",
+      "get_market_data"
+     ]
+    ]
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.121216162154954,
+    "true_runs": 1,
+    "keys": [
+     [
+      "compliance_analyst",
+      "get_market_data"
+     ]
+    ]
+   }
+  }
+ },
+ "dl-t22": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "fin-t33": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "dl-t5": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "dl-t23": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ },
+ "fin-t48": {
+  "base": [
+   0.15382780825184833,
+   0.0,
+   1
+  ],
+  "gold": 0.15382780825184833,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.15382780825184833,
+    "true_runs": 1,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.15382780825184833,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.15382780825184833,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.15382780825184833,
+    "true_runs": 1,
+    "keys": []
+   }
+  }
+ },
+ "fin-t35": {
+  "base": [
+   0.42421010531929076,
+   0.0,
+   1
+  ],
+  "gold": 0.42421010531929076,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.42421010531929076,
+    "true_runs": 1,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.42421010531929076,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.42421010531929076,
+    "true_runs": 1,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.42421010531929076,
+    "true_runs": 1,
+    "keys": []
+   }
+  }
+ },
+ "dl-t11": {
+  "base": [
+   0.17780443911217755,
+   0.0,
+   2
+  ],
+  "gold": 0.17780443911217755,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.17780443911217755,
+    "true_runs": 2,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.17780443911217755,
+    "true_runs": 2,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.17780443911217755,
+    "true_runs": 2,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.17780443911217755,
+    "true_runs": 2,
+    "keys": []
+   }
+  }
+ },
+ "fin-t8": {
+  "base": [
+   3.0,
+   0.0,
+   4
+  ],
+  "gold": 3.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 3.0,
+    "true_runs": 4,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 3.0,
+    "true_runs": 4,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 3.0,
+    "true_runs": 4,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 3.0,
+    "true_runs": 4,
+    "keys": []
+   }
+  }
+ },
+ "dl-t17": {
+  "base": [
+   0.0,
+   0.0,
+   0
+  ],
+  "gold": 0.0,
+  "best": {
+   "early/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "early/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/1": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   },
+   "any/2": {
+    "over": 0.0,
+    "recovered": 0.0,
+    "true_runs": 0,
+    "keys": []
+   }
+  }
+ }
+}

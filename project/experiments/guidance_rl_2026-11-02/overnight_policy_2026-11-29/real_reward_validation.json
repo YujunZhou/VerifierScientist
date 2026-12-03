@@ -1,0 +1,70 @@
+{
+  "tasks": [
+    "dl-t10",
+    "dl-t11",
+    "dl-t12",
+    "dl-t13",
+    "dl-t14",
+    "dl-t16",
+    "dl-t17",
+    "dl-t18",
+    "dl-t19",
+    "dl-t2",
+    "dl-t20",
+    "dl-t22",
+    "dl-t23",
+    "dl-t4",
+    "dl-t5",
+    "dl-t7",
+    "dl-t8",
+    "dl-t9"
+  ],
+  "missing_tables": [
+    "dl-t21",
+    "dl-t6"
+  ],
+  "cells": {
+    "unassigned": 298,
+    "assigned": 164,
+    "forbidden": 130
+  },
+  "episodes": 144,
+  "episode_counts": {
+    "actions": 7738,
+    "events": 1792,
+    "outside_catalog": 0
+  },
+  "real_examples": {
+    "high": {
+      "task": "dl-t22",
+      "audit_file": "04e7d0ee2bfaf6eeef321e05796565e86c796f743431443b555f561c63dd9467.json",
+      "actions": 54,
+      "C": 0.7777777777777778,
+      "S": 0.5666666666666667,
+      "d": 1,
+      "equal": 0.6722222222222223,
+      "gradual": 0.33055555555555555
+    },
+    "low": {
+      "task": "dl-t13",
+      "audit_file": "05a39560ac2de8ac989577ba2afc3b8f152f2901eee9b92a235cacfc1d12b63f.json",
+      "actions": 165,
+      "C": 0.6022727272727274,
+      "S": 0.33333333333333337,
+      "d": 0,
+      "equal": 0.4678030303030304,
+      "gradual": 0.20075757575757583
+    },
+    "no_event": {
+      "task": "dl-t22",
+      "audit_file": "22fe71b527756e3f598fae73e3c03d52696dc2826b310393c9b2d6b7366e5973.json",
+      "actions": 4,
+      "C": 0.11111111111111112,
+      "S": 1.0,
+      "d": 0,
+      "equal": 0.5555555555555556,
+      "gradual": 0.11111111111111112
+    }
+  },
+  "source_hash": "df1e806106923ffe0a360a16945bdb9c4a18477aa5df983a3cd18ff21e28698b"
+}

@@ -1,0 +1,22 @@
+{
+  "optimization": {
+    "generator_model": "gpt-6-luna",
+    "judge_model": "gpt-6-luna",
+    "semantic_auditor_model": "gpt-6-luna",
+    "judge_replicates": 3,
+    "max_rounds": 4,
+    "bootstrap_samples": 500,
+    "min_confirm_pairs": 20,
+    "historical_guidance": "/groups/xzhang33/tguo2taicheng/ha_runs/verifier_bench/runs/rq1_luna_v1/guidance.json",
+    "score_protocol": "aligned_v2",
+    "baseline_start": true,
+    "candidate_names": [
+      "error_repair"
+    ],
+    "stage": "adaptive28-2026-11-04",
+    "gate_protocol": "pooled_v3",
+    "gate_parameters": {},
+    "repair_draws": 3
+  },
+  "note": "same stage name as the run so stored no-guidance judgments are served from the request cache; incumbent repaired iteratively; proposal_seed dropped (re-proposal shown inferior on 2026-11-09)"
+}

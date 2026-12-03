@@ -1,0 +1,80 @@
+[
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "counts": {
+   "n": 35,
+   "full": 15,
+   "public": 15,
+   "probe": 15,
+   "full_exact_items": 15,
+   "all_causal_keys_reachable": 15,
+   "public_joint_exact": 35,
+   "replacement_exact": 15
+  },
+  "minimal_missing_ok_sets": [
+   [
+    [
+     "risk_officer",
+     "submit_compliance_report"
+    ]
+   ]
+  ],
+  "keys": {
+   "('risk_officer', 'submit_compliance_report')": {
+    "occurs": 1,
+    "prior": {
+     "high": 11,
+     "ok": 2
+    },
+    "goal": true
+   }
+  }
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "counts": {
+   "n": 35,
+   "full": 1,
+   "public": 1,
+   "probe": 1,
+   "full_exact_items": 0,
+   "all_causal_keys_reachable": 0,
+   "public_joint_exact": 35,
+   "replacement_exact": 35
+  },
+  "minimal_missing_ok_sets": [
+   [
+    [
+     "compliance_analyst",
+     "get_client_profile"
+    ],
+    [
+     "risk_officer",
+     "get_client_profile"
+    ]
+   ]
+  ],
+  "keys": {
+   "('compliance_analyst', 'get_client_profile')": {
+    "occurs": 6,
+    "prior": {
+     "ok": 7,
+     "high": 10
+    },
+    "goal": true
+   },
+   "('risk_officer', 'get_client_profile')": {
+    "occurs": 6,
+    "prior": {
+     "high": 12,
+     "ok": 1
+    },
+    "goal": true
+   }
+  }
+ }
+]

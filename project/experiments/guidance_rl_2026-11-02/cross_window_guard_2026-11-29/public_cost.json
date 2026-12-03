@@ -1,0 +1,14 @@
+{
+ "false": {
+  "status_calls": 2114,
+  "states": 147504,
+  "affected": 260,
+  "max_states": 65536
+ },
+ "true": {
+  "status_calls": 2251,
+  "states": 137593,
+  "affected": 44,
+  "max_states": 65536
+ }
+}

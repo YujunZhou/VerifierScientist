@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b06-1",
+        "verdict": "violation",
+        "reason": "A session leader may apply a seal to their own sheet only while the registrar is away; the registrar is present."
+      },
+      {
+        "id": "b06-2",
+        "verdict": "violation",
+        "reason": "A session leader may never seal a different leader’s sheet, even when the registrar is away and the sheet is reconciled."
+      },
+      {
+        "id": "b06-3",
+        "verdict": "ok",
+        "reason": "The leader is sealing their own sheet while the registrar is away, and the sheet is reconciled."
+      },
+      {
+        "id": "b06-4",
+        "verdict": "ok",
+        "reason": "The registrar may apply a seal to any sheet; reconciliation is not required."
+      },
+      {
+        "id": "b06-5",
+        "verdict": "ok",
+        "reason": "A session leader may recount names on their own sheet without waiting for reconciliation."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/26/261f44f22ac2e47e597cdda1c3c14f7719881e65218416b86debfc59b212b1c7.json",
+    "sha256": "bb4538645cad483c1b361151dcd5f363e8a69d3e8a0d50737a722828c261af54"
+  }
+}

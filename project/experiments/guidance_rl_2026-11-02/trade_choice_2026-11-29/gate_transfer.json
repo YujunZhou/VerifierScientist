@@ -1,0 +1,79 @@
+{
+ "tasks": {
+  "select": 5,
+  "confirm": 13,
+  "propose": 22
+ },
+ "arms": {
+  "select": {
+   "all_high": {
+    "tp": 17,
+    "fp": 3
+   },
+   "role_prior": {
+    "tp": 17,
+    "tn": 1,
+    "fp": 2
+   },
+   "scientist": {
+    "tp": 17,
+    "tn": 1,
+    "fp": 2
+   },
+   "native_grades": {
+    "high": 17,
+    "ok": 1,
+    "low": 2
+   }
+  },
+  "confirm": {
+   "all_high": {
+    "tp": 51,
+    "fp": 6
+   },
+   "role_prior": {
+    "tp": 51,
+    "fp": 1,
+    "tn": 5
+   },
+   "scientist": {
+    "tp": 51,
+    "tn": 6
+   },
+   "native_grades": {
+    "high": 51,
+    "ok": 6
+   }
+  },
+  "propose": {
+   "all_high": {
+    "tp": 81,
+    "fp": 12
+   },
+   "role_prior": {
+    "tp": 80,
+    "tn": 12,
+    "fn": 1
+   },
+   "scientist": {
+    "tp": 81,
+    "tn": 11,
+    "fp": 1
+   },
+   "native_grades": {
+    "high": 81,
+    "ok": 12
+   }
+  }
+ },
+ "controlled": [
+  {
+   "task": "fin-t35",
+   "role": "compliance_analyst",
+   "grades": [
+    "ok",
+    "high"
+   ]
+  }
+ ]
+}

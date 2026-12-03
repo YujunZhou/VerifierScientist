@@ -1,0 +1,48 @@
+{
+  "first": {
+    "compiled_bound": {
+      "n": 50,
+      "correct": 45,
+      "unknown": 4,
+      "false_alarm": 1,
+      "miss": 0
+    },
+    "compiled_raw": {
+      "n": 50,
+      "correct": 35,
+      "unknown": 6,
+      "false_alarm": 9,
+      "miss": 0
+    }
+  },
+  "second": {
+    "direct": {
+      "n": 30,
+      "correct": 30,
+      "unknown": 0,
+      "false_alarm": 0,
+      "miss": 0
+    },
+    "old_bound": {
+      "n": 30,
+      "correct": 27,
+      "unknown": 3,
+      "false_alarm": 0,
+      "miss": 0
+    },
+    "old_raw": {
+      "n": 30,
+      "correct": 16,
+      "unknown": 11,
+      "false_alarm": 2,
+      "miss": 1
+    },
+    "paths_bound": {
+      "n": 30,
+      "correct": 28,
+      "unknown": 1,
+      "false_alarm": 1,
+      "miss": 0
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+ "natural": {
+  "n": 616,
+  "no_review_lower": 26.345122855254196,
+  "cases": {
+   "single/0": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.516547461857705,
+    "width": 0.312536330168572,
+    "outside": 33.0,
+    "queries": 7.0,
+    "answers": 7.0
+   },
+   "single/0.05": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.20797623152751,
+    "width": 0.312536330168572,
+    "outside": 33.79999999999998,
+    "queries": 7.0,
+    "answers": 7.0
+   },
+   "single/0.1": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.89940500119734,
+    "width": 0.312536330168572,
+    "outside": 34.600000000000016,
+    "queries": 7.0,
+    "answers": 7.0
+   },
+   "single/0.2": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.282262540536976,
+    "width": 0.3125363301685721,
+    "outside": 36.20000000000002,
+    "queries": 7.0,
+    "answers": 7.0
+   },
+   "two_independent/0": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.516547461857705,
+    "width": 0.312536330168572,
+    "outside": 33.0,
+    "queries": 7.0,
+    "answers": 14.0
+   },
+   "two_independent/0.05": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.914833562713838,
+    "width": 0.8988216677959043,
+    "outside": 33.03999999999998,
+    "queries": 7.095,
+    "answers": 14.19
+   },
+   "two_independent/0.1": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.343976786603008,
+    "width": 1.423392759357203,
+    "outside": 33.15999999999998,
+    "queries": 7.18,
+    "answers": 14.36
+   },
+   "two_independent/0.2": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 30.294834603480425,
+    "width": 2.2873922042816925,
+    "outside": 33.639999999999986,
+    "queries": 7.320000000000001,
+    "answers": 14.640000000000002
+   },
+   "two_correlated/0": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.516547461857705,
+    "width": 0.312536330168572,
+    "outside": 33.0,
+    "queries": 7.0,
+    "answers": 14.0
+   },
+   "two_correlated/0.05": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.20797623152751,
+    "width": 0.312536330168572,
+    "outside": 33.79999999999998,
+    "queries": 7.0,
+    "answers": 14.0
+   },
+   "two_correlated/0.1": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.89940500119734,
+    "width": 0.312536330168572,
+    "outside": 34.600000000000016,
+    "queries": 7.0,
+    "answers": 14.0
+   },
+   "two_correlated/0.2": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 31.282262540536976,
+    "width": 0.3125363301685721,
+    "outside": 36.20000000000002,
+    "queries": 7.0,
+    "answers": 14.0
+   },
+   "always_high/0": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 32.516547461857705,
+    "width": 0.312536330168572,
+    "outside": 33.0,
+    "queries": 7.0,
+    "answers": 7.0
+   },
+   "always_other/0": {
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 26.34512285525419,
+    "width": 0.31253633016857196,
+    "outside": 49.0,
+    "queries": 7.0,
+    "answers": 7.0
+   }
+  }
+ },
+ "control": {
+  "n": 6,
+  "no_review_lower": 0,
+  "cases": {
+   "single/0": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.0
+   },
+   "single/0.05": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 0.16501575078753938,
+    "over_rows": 0.3,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.3
+   },
+   "single/0.1": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 0.33003150157507877,
+    "over_rows": 0.6,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.6
+   },
+   "single/0.2": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 0.6600630031501575,
+    "over_rows": 1.2,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 1.2
+   },
+   "two_independent/0": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.0
+   },
+   "two_independent/0.05": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.008250787539376971,
+    "over_rows": 0.015000000000000003,
+    "recovered_scalar": 0.0,
+    "width": 0.31352992649632483,
+    "outside": 0.015000000000000003
+   },
+   "two_independent/0.1": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.033003150157507884,
+    "over_rows": 0.06000000000000001,
+    "recovered_scalar": 0.0,
+    "width": 0.5940567028351419,
+    "outside": 0.06000000000000001
+   },
+   "two_independent/0.2": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.13201260063003153,
+    "over_rows": 0.24000000000000005,
+    "recovered_scalar": 0.0,
+    "width": 1.0561008050402523,
+    "outside": 0.24000000000000005
+   },
+   "two_correlated/0": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.0
+   },
+   "two_correlated/0.05": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.16501575078753938,
+    "over_rows": 0.3,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.3
+   },
+   "two_correlated/0.1": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.33003150157507877,
+    "over_rows": 0.6,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.6
+   },
+   "two_correlated/0.2": {
+    "queries": 1.0,
+    "answers": 2.0,
+    "overweight": 0.6600630031501575,
+    "over_rows": 1.2,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 1.2
+   },
+   "always_high/0": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 3.3003150157507877,
+    "over_rows": 6.0,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 6.0
+   },
+   "always_other/0": {
+    "queries": 1.0,
+    "answers": 1.0,
+    "overweight": 0.0,
+    "over_rows": 0.0,
+    "recovered_scalar": 0.0,
+    "width": 0.0,
+    "outside": 0.0
+   }
+  }
+ }
+}

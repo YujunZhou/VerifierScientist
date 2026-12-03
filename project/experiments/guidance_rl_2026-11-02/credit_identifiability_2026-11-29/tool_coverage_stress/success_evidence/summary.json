@@ -1,0 +1,99 @@
+{
+  "groups": {
+    "propose": {
+      "tasks": 30,
+      "historical_order": {
+        "informative_tasks": 19,
+        "pairs": 257,
+        "verified_breadth": 0.8172629176061671,
+        "all_breadth": 0.8416467939637277,
+        "delta_ci": [
+          -0.11904761904761903,
+          0.045164995822890554
+        ]
+      },
+      "endpoints": {
+        "pairs": 24,
+        "strict_with_success": 0,
+        "positive_has_success": 24,
+        "strict_above_control": 0
+      },
+      "unknown_runs": 24,
+      "nonempty_natural": 216
+    },
+    "select": {
+      "tasks": 10,
+      "historical_order": {
+        "informative_tasks": 7,
+        "pairs": 80,
+        "verified_breadth": 0.7653061224489797,
+        "all_breadth": 0.7577873254564984,
+        "delta_ci": [
+          -0.023093447905478008,
+          0.0381310418904404
+        ]
+      },
+      "endpoints": {
+        "pairs": 6,
+        "strict_with_success": 0,
+        "positive_has_success": 6,
+        "strict_above_control": 0
+      },
+      "unknown_runs": 11,
+      "nonempty_natural": 72
+    },
+    "confirm": {
+      "tasks": 20,
+      "historical_order": {
+        "informative_tasks": 17,
+        "pairs": 254,
+        "verified_breadth": 0.9243187395982879,
+        "all_breadth": 0.9275903958543732,
+        "delta_ci": [
+          -0.0372980047634027,
+          0.032005633135607205
+        ]
+      },
+      "endpoints": {
+        "pairs": 18,
+        "strict_with_success": 0,
+        "positive_has_success": 18,
+        "strict_above_control": 0
+      },
+      "unknown_runs": 38,
+      "nonempty_natural": 160
+    }
+  },
+  "natural_counts": {
+    "success": 8673,
+    "empty": 1233,
+    "failed": 932,
+    "unknown": 211
+  },
+  "natural_types": {
+    "mixed": {
+      "success": 102,
+      "failed": 206
+    },
+    "read": {
+      "success": 6918,
+      "empty": 1233,
+      "failed": 463,
+      "unknown": 185
+    },
+    "write": {
+      "success": 1653,
+      "failed": 263,
+      "unknown": 26
+    }
+  },
+  "original_state_cross": {
+    "read/success": 6918,
+    "read/empty": 1233,
+    "success/changed": 1755,
+    "read/failed": 463,
+    "read/unknown": 185,
+    "failed/unchanged": 469,
+    "unknown/changed": 26
+  }
+}

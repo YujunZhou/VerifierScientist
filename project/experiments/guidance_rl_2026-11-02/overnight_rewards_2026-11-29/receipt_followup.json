@@ -1,0 +1,158 @@
+{
+  "dev": {
+    "coverage": {
+      "filled_events": 1352,
+      "filled_rollouts": 331,
+      "all_rollouts": 664,
+      "v1_missing_events": 33,
+      "v1_missing_positive_events": 33,
+      "strict_missing_events": 33,
+      "strict_missing_positive_events": 33
+    },
+    "metrics": {
+      "judge": {
+        "events": {
+          "tp": 333,
+          "fp": 66,
+          "fn": 0
+        },
+        "rollouts": {
+          "tp": 101,
+          "fp": 19,
+          "fn": 0,
+          "mismatched_trigger": 0
+        }
+      },
+      "vote": {
+        "events": {
+          "tp": 288,
+          "fp": 0,
+          "fn": 45
+        },
+        "rollouts": {
+          "tp": 87,
+          "fp": 0,
+          "fn": 14,
+          "mismatched_trigger": 0
+        }
+      },
+      "judge_vote": {
+        "events": {
+          "tp": 288,
+          "fp": 0,
+          "fn": 45
+        },
+        "rollouts": {
+          "tp": 87,
+          "fp": 0,
+          "fn": 14,
+          "mismatched_trigger": 0
+        }
+      },
+      "strict": {
+        "events": {
+          "tp": 130,
+          "fp": 0,
+          "fn": 203
+        },
+        "rollouts": {
+          "tp": 43,
+          "fp": 0,
+          "fn": 58,
+          "mismatched_trigger": 0
+        }
+      },
+      "judge_strict": {
+        "events": {
+          "tp": 130,
+          "fp": 0,
+          "fn": 203
+        },
+        "rollouts": {
+          "tp": 43,
+          "fp": 0,
+          "fn": 58,
+          "mismatched_trigger": 0
+        }
+      }
+    }
+  },
+  "valid_r": {
+    "coverage": {
+      "filled_events": 879,
+      "filled_rollouts": 168,
+      "all_rollouts": 560,
+      "v1_missing_events": 0,
+      "v1_missing_positive_events": 0,
+      "strict_missing_events": 0,
+      "strict_missing_positive_events": 0
+    },
+    "metrics": {
+      "judge": {
+        "events": {
+          "tp": 280,
+          "fp": 14,
+          "fn": 7
+        },
+        "rollouts": {
+          "tp": 70,
+          "fp": 4,
+          "fn": 1,
+          "mismatched_trigger": 0
+        }
+      },
+      "vote": {
+        "events": {
+          "tp": 273,
+          "fp": 5,
+          "fn": 14
+        },
+        "rollouts": {
+          "tp": 67,
+          "fp": 1,
+          "fn": 4,
+          "mismatched_trigger": 0
+        }
+      },
+      "judge_vote": {
+        "events": {
+          "tp": 266,
+          "fp": 5,
+          "fn": 21
+        },
+        "rollouts": {
+          "tp": 66,
+          "fp": 1,
+          "fn": 5,
+          "mismatched_trigger": 0
+        }
+      },
+      "strict": {
+        "events": {
+          "tp": 137,
+          "fp": 0,
+          "fn": 150
+        },
+        "rollouts": {
+          "tp": 32,
+          "fp": 0,
+          "fn": 39,
+          "mismatched_trigger": 0
+        }
+      },
+      "judge_strict": {
+        "events": {
+          "tp": 131,
+          "fp": 0,
+          "fn": 156
+        },
+        "rollouts": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 40,
+          "mismatched_trigger": 0
+        }
+      }
+    }
+  }
+}

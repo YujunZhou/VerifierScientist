@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "/groups/xzhang33/tguo2taicheng/envs/uv-python/cpython-3.11.17-linux-x86_64-gnu/bin/python3.11",
+    "-u",
+    "-c",
+    "import os,json,subprocess; print(json.dumps({k:os.getenv(k) for k in [\"JOB_ID\",\"CUDA_VISIBLE_DEVICES\",\"SGE_HGR_gpu\",\"NSLOTS\",\"PE_HOSTFILE\"]})); import torch; print(\"torch\",torch.__version__,\"CUDA\",torch.version.cuda,\"count\",torch.cuda.device_count()); print(subprocess.run([\"nvidia-smi\",\"--query-gpu=index,uuid,name,memory.total,driver_version\",\"--format=csv,noheader\"],capture_output=True,text=True).stdout)"
+  ],
+  "cwd": "/groups/xzhang33/tguo2taicheng/harnessaudit_verl",
+  "timeout_seconds": 120,
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

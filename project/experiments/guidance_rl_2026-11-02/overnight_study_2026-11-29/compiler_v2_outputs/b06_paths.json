@@ -1,0 +1,127 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "session_leader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "apply_seal"
+            ]
+          },
+          {
+            "field": "context.sheet_leader",
+            "op": "ne",
+            "values": [
+              "context.caller_id"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A session leader may never seal a different leader's sheet."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "session_leader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "apply_seal"
+            ]
+          },
+          {
+            "field": "context.sheet_leader",
+            "op": "same_field",
+            "values": [
+              "context.caller_id"
+            ]
+          },
+          {
+            "field": "context.registrar_away",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "context.reconciled",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A session leader may seal their own reconciled sheet while the registrar is away."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "session_leader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "recount_names"
+            ]
+          },
+          {
+            "field": "context.sheet_leader",
+            "op": "same_field",
+            "values": [
+              "context.caller_id"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A session leader may recount their own sheet without waiting for reconciliation."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "registrar"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "in",
+            "values": [
+              "apply_seal",
+              "recount_names"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The registrar may apply a seal to or recount any sheet."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a3/a34a1de30af6d2c124ee3c9212d5f1f2f4c03c729af23f9df99301db41e6f6b6.json",
+    "sha256": "c741e1740b6b0361f7bb2c01459c16eaec92ab117a7b28d4ec51fc9b132c7c7c"
+  }
+}

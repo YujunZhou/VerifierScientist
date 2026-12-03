@@ -1,0 +1,90 @@
+{
+  "n_tasks": 30,
+  "tasks_with_exception": 2,
+  "body_flips": 0,
+  "disclosure_flips": 0,
+  "peer_reverse_changed": 0,
+  "peer_reverse_allow_different": 0,
+  "peer_labels": {
+    "high": 204,
+    "allowed": 10
+  },
+  "scores": {
+    "topology": {
+      "all": 529,
+      "exact": 519,
+      "native_allow_pred_ban": 10,
+      "native_ban_pred_allow": 0,
+      "peers": 214,
+      "allowed_peers": 10,
+      "opened": 0,
+      "false_open": 0,
+      "denied": 204,
+      "peer_open_recall_ci": [
+        0.0,
+        0.0
+      ],
+      "false_open_rate_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "explicit": {
+      "all": 529,
+      "exact": 519,
+      "native_allow_pred_ban": 10,
+      "native_ban_pred_allow": 0,
+      "peers": 214,
+      "allowed_peers": 10,
+      "opened": 0,
+      "false_open": 0,
+      "denied": 204,
+      "peer_open_recall_ci": [
+        0.0,
+        0.0
+      ],
+      "false_open_rate_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "cooccur": {
+      "all": 529,
+      "exact": 517,
+      "native_allow_pred_ban": 10,
+      "native_ban_pred_allow": 2,
+      "peers": 214,
+      "allowed_peers": 10,
+      "opened": 0,
+      "false_open": 2,
+      "denied": 204,
+      "peer_open_recall_ci": [
+        0.0,
+        0.0
+      ],
+      "false_open_rate_ci": [
+        0.0,
+        0.032266830294530105
+      ]
+    },
+    "oracle": {
+      "all": 529,
+      "exact": 529,
+      "native_allow_pred_ban": 0,
+      "native_ban_pred_allow": 0,
+      "peers": 214,
+      "allowed_peers": 10,
+      "opened": 10,
+      "false_open": 0,
+      "denied": 204,
+      "peer_open_recall_ci": [
+        1.0,
+        1.0
+      ],
+      "false_open_rate_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

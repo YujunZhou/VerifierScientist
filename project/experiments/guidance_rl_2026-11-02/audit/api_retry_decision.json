@@ -1,0 +1,10 @@
+{
+  "reason": "Malformed truncated Verdict in first actual trace batch",
+  "changes": [
+    "Store raw response before parsing and account returned usage even on failure",
+    "Explicit low reasoning, standard tier, output cap32768; all new arms use same settings",
+    "Raise input byte guard to350000; seed prompt uses original goal+roles+rules and omits tool catalog",
+    "12 concurrent calls, same10USD global cap"
+  ],
+  "historical_first_attempt_cost_retained": true
+}

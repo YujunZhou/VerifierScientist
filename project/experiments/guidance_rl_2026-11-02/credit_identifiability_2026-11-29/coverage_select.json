@@ -1,0 +1,28 @@
+{
+  "planned": [
+    "dl-t12",
+    "dl-t13",
+    "dl-t16",
+    "dl-t4",
+    "dl-t6",
+    "fin-t1",
+    "fin-t23",
+    "fin-t26",
+    "fin-t30",
+    "fin-t40"
+  ],
+  "observed": {
+    "dl-t12": 8,
+    "dl-t13": 8,
+    "dl-t16": 8,
+    "dl-t4": 8,
+    "fin-t1": 8,
+    "fin-t23": 8,
+    "fin-t26": 8,
+    "fin-t30": 8,
+    "fin-t40": 8
+  },
+  "missing": [
+    "dl-t6"
+  ]
+}

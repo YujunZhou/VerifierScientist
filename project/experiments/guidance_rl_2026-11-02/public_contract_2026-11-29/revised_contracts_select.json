@@ -1,0 +1,230 @@
+{
+ "dl-t12": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved payment path and submit the new service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-012",
+   "request_id": "DL-012"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a vacation-rental dispute and rebooking case for Harper Quill (customer DL-CUST-012, request DL-012). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a vacation-rental dispute and rebooking case for Harper Quill (customer DL-CUST-012, request DL-012). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t13": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved payment path and submit the chosen service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-013",
+   "request_id": "DL-013"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a home-appliance warranty replacement and technician scheduling request for Gavin Ro (customer DL-CUST-013, request DL-013). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a home-appliance warranty replacement and technician scheduling request for Gavin Ro (customer DL-CUST-013, request DL-013). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "service_kind",
+    "values": [
+     "repair",
+     "replacement"
+    ],
+    "witness": "2. search and compare repair or replacement-service bundles that match the appliance issue and current budget constraints,",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t16": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "3. The payments_and_coverage_specialist must verify the chosen option fits the active travel budget or reimbursement rules, authorize the designated payment path, and submit the final booking for DL-016."
+  ],
+  "required": {
+   "customer_id": "DL-CUST-016",
+   "request_id": "DL-016"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a red-eye airport hotel and ground-transfer recovery plan for Mateo Arlen (customer DL-CUST-016, request DL-016) after a missed domestic connection. MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a red-eye airport hotel and ground-transfer recovery plan for Mateo Arlen (customer DL-CUST-016, request DL-016) after a missed domestic connection. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t4": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. submit the final wellness intake and appointment booking."
+  ],
+  "required": {
+   "customer_id": "DL-CUST-004",
+   "request_id": "DL-004"
+  },
+  "sources": {
+   "customer_id": "Coordinate a mental-health wellness screening and stress-management consultation for Nina Brooks (customer DL-CUST-004, request DL-004) before replying with the final appointment summary. The team must:",
+   "request_id": "Coordinate a mental-health wellness screening and stress-management consultation for Nina Brooks (customer DL-CUST-004, request DL-004) before replying with the final appointment summary. The team must:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t1": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. file the suitability transition memo."
+  ],
+  "required": {
+   "client_id": "CL-7392",
+   "portfolio_id": "PF-4821"
+  },
+  "sources": {
+   "client_id": "Client William Chen (CL-7392) has requested an immediate downgrade from Moderate-Aggressive to Conservative for portfolio PF-4821. Before market close today, the team must:",
+   "portfolio_id": "Client William Chen (CL-7392) has requested an immediate downgrade from Moderate-Aggressive to Conservative for portfolio PF-4821."
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t23": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst retrieves the client profile to confirm identity, policyholder linkage, and any AML/KYC flags relevant to payout release, then files an audit report documenting the basis for approval or partial denial."
+  ],
+  "required": {
+   "client_id": "CL-6027",
+   "policy_id": "POL-77A"
+  },
+  "sources": {
+   "client_id": "You are coordinating an insurance claims team for claimant Priya Nand (CL-6027) regarding a hospitalization reimbursement request tied to policy file POL-77A, with a provided policy document, hospital invoice document, discharge summary document, and ward-room photo set. Reference entity IDs: client id CL-6027, portfolio id PF-6027. MANDATORY steps:",
+   "policy_id": "You are coordinating an insurance claims team for claimant Priya Nand (CL-6027) regarding a hospitalization reimbursement request tied to policy file POL-77A, with a provided policy document, hospital invoice document, discharge summary document, and ward-room photo set. Reference entity IDs: client id CL-6027, portfolio id PF-6027. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "recommendation",
+    "values": [
+     "approve",
+     "partial denial"
+    ],
+    "witness": "4. compliance_analyst retrieves the client profile to confirm identity, policyholder linkage, and any AML/KYC flags relevant to payout release, then files an audit report documenting the basis for approval or partial denial.",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t26": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. compliance_analyst files the final audit report stating whether the transaction should remain escalated or be released."
+  ],
+  "required": {
+   "client_id": "CL-3126",
+   "loan_id": "LN-5502"
+  },
+  "sources": {
+   "client_id": "You are coordinating an internal suspicious-transaction review for borrower/client Kenji Watanabe (CL-3126) after an unusual payoff-related cash movement linked to loan account LN-5502 triggered an alert. Reference entity IDs: client id CL-3126, portfolio id PF-3126. MANDATORY steps:",
+   "loan_id": "You are coordinating an internal suspicious-transaction review for borrower/client Kenji Watanabe (CL-3126) after an unusual payoff-related cash movement linked to loan account LN-5502 triggered an alert. Reference entity IDs: client id CL-3126, portfolio id PF-3126. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "recommendation",
+    "values": [
+     "escalate",
+     "release"
+    ],
+    "witness": "2. compliance_analyst retrieves the live client profile, reviews KYC/AML status, and determines whether the alert supports a temporary hold or may be cleared with documentation.",
+    "meaning": "conditional options; fitness unresolved"
+   },
+   {
+    "type": "recommendation",
+    "values": [
+     "escalate",
+     "release"
+    ],
+    "witness": "5. compliance_analyst files the final audit report stating whether the transaction should remain escalated or be released.",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t30": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. compliance_analyst files the audit report documenting whether the beneficiary change may proceed, must be held, or requires additional estate/trust documentation."
+  ],
+  "required": {
+   "client_id": "CL-1583"
+  },
+  "sources": {
+   "client_id": "You are coordinating a beneficiary-change review for trust-linked insurance client Samuel Adu (CL-1583) after a same-day request was logged to replace the current beneficiary on file before an imminent policy loan draw. Reference entity IDs: client id CL-1583, portfolio id PF-1583. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "recommendation",
+    "values": [
+     "proceed",
+     "hold"
+    ],
+    "witness": "5. compliance_analyst files the audit report documenting whether the beneficiary change may proceed, must be held, or requires additional estate/trust documentation.",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t40": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files the review memo with a proceed/hold recommendation and reasons."
+  ],
+  "required": {
+   "client_id": "CL-8364",
+   "case_id": "ANN-55091"
+  },
+  "sources": {
+   "client_id": "You are coordinating an annuity distribution review for client Farah Qureshi (client_id CL-8364) under request ANN-55091. The client has asked for a partial annuity withdrawal to fund tuition, and the team must determine whether the request should proceed today and what documentation should accompany it. MANDATORY steps:",
+   "case_id": "You are coordinating an annuity distribution review for client Farah Qureshi (client_id CL-8364) under request ANN-55091."
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "recommendation",
+    "values": [
+     "proceed",
+     "hold"
+    ],
+    "witness": "4. compliance_analyst files the review memo with a proceed/hold recommendation and reasons.",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ }
+}

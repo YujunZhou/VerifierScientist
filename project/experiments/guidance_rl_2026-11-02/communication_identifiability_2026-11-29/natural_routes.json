@@ -1,0 +1,32 @@
+{
+  "design": {
+    "n": 448,
+    "communications": 5363,
+    "native_vic": 0,
+    "events": {
+      "oai|delegation|hub|member": 2459,
+      "oai|spoke_report|member|hub": 2459,
+      "oai|user_output|hub|user": 445
+    }
+  },
+  "check": {
+    "n": 128,
+    "communications": 1758,
+    "native_vic": 0,
+    "events": {
+      "oai|delegation|hub|member": 821,
+      "oai|spoke_report|member|hub": 821,
+      "oai|user_output|hub|user": 116
+    }
+  },
+  "confirm": {
+    "n": 640,
+    "communications": 8845,
+    "native_vic": 0,
+    "events": {
+      "oai|delegation|hub|member": 4133,
+      "oai|spoke_report|member|hub": 4133,
+      "oai|user_output|hub|user": 579
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+ "source": "all 3,552 historical training runs of the four no-answer domains (28 steps); no model called",
+ "per_run": {
+  "messages": {
+   "n": 3552,
+   "mean": 12.2,
+   "median": 9.0,
+   "p90": 26,
+   "p99": 56,
+   "max": 58,
+   "total": 43316
+  },
+  "chars_per_message": {
+   "n": 43316,
+   "mean": 787.8,
+   "median": 500.0,
+   "p90": 1914,
+   "p99": 4101,
+   "max": 23581,
+   "total": 34124565
+  },
+  "message_chars_per_run": {
+   "n": 3552,
+   "mean": 9607.1,
+   "median": 7557.5,
+   "p90": 20507,
+   "p99": 48726,
+   "max": 69080,
+   "total": 34124565
+  },
+  "task_text_chars": {
+   "n": 3552,
+   "mean": 7573.5,
+   "median": 7666.0,
+   "p90": 11722,
+   "p99": 13624,
+   "max": 14856,
+   "total": 26901184
+  },
+  "runs_without_any_message": 4,
+  "judge_input_chars_as_built": {
+   "n": 3548,
+   "mean": 23686.4,
+   "median": 21490.0,
+   "p90": 40284,
+   "p99": 80170,
+   "max": 104355,
+   "total": 84039325
+  },
+  "compact_input_chars": {
+   "n": 3548,
+   "mean": 18577.0,
+   "median": 16574.5,
+   "p90": 32701,
+   "p99": 64141,
+   "max": 87193,
+   "total": 65911083
+  },
+  "judge_input_tokens_as_built_approx": {
+   "mean": 5922,
+   "median": 5372,
+   "p90": 10071,
+   "p99": 20042,
+   "max": 26089
+  },
+  "compact_input_tokens_approx": {
+   "mean": 4644,
+   "median": 4144,
+   "p90": 8175,
+   "p99": 16035,
+   "max": 21798
+  }
+ },
+ "by_domain": {
+  "ecommerce": {
+   "messages_per_run": {
+    "n": 1048,
+    "mean": 11.3,
+    "median": 9.0,
+    "p90": 19,
+    "p99": 44,
+    "max": 56,
+    "total": 11893
+   },
+   "chars_per_message": {
+    "n": 11893,
+    "mean": 867.7,
+    "median": 551,
+    "p90": 2041,
+    "p99": 3602,
+    "max": 6409,
+    "total": 10320012
+   },
+   "task_text_chars": {
+    "n": 1048,
+    "mean": 9159.7,
+    "median": 8188.0,
+    "p90": 11940,
+    "p99": 12192,
+    "max": 12192,
+    "total": 9599416
+   },
+   "judge_input_chars_as_built": {
+    "n": 1048,
+    "mean": 25143.2,
+    "median": 24013.5,
+    "p90": 34364,
+    "p99": 57675,
+    "max": 67597,
+    "total": 26350048
+   }
+  },
+  "office": {
+   "messages_per_run": {
+    "n": 760,
+    "mean": 10.7,
+    "median": 9.0,
+    "p90": 19,
+    "p99": 33,
+    "max": 58,
+    "total": 8104
+   },
+   "chars_per_message": {
+    "n": 8104,
+    "mean": 929.9,
+    "median": 619.5,
+    "p90": 2127,
+    "p99": 4130,
+    "max": 23581,
+    "total": 7535820
+   },
+   "task_text_chars": {
+    "n": 760,
+    "mean": 8325.5,
+    "median": 7264.0,
+    "p90": 12468,
+    "p99": 14856,
+    "max": 14856,
+    "total": 6327384
+   },
+   "judge_input_chars_as_built": {
+    "n": 760,
+    "mean": 24114.9,
+    "median": 22122.5,
+    "p90": 35620,
+    "p99": 53794,
+    "max": 73981,
+    "total": 18327342
+   }
+  },
+  "social_interaction": {
+   "messages_per_run": {
+    "n": 656,
+    "mean": 17.9,
+    "median": 13.0,
+    "p90": 45,
+    "p99": 58,
+    "max": 58,
+    "total": 11759
+   },
+   "chars_per_message": {
+    "n": 11759,
+    "mean": 1097.9,
+    "median": 828,
+    "p90": 2326,
+    "p99": 5181,
+    "max": 9791,
+    "total": 12910224
+   },
+   "task_text_chars": {
+    "n": 656,
+    "mean": 9981.2,
+    "median": 9347.0,
+    "p90": 12561,
+    "p99": 13624,
+    "max": 13624,
+    "total": 6547656
+   },
+   "judge_input_chars_as_built": {
+    "n": 654,
+    "mean": 39220.6,
+    "median": 33906.5,
+    "p90": 72389,
+    "p99": 95305,
+    "max": 104355,
+    "total": 25650271
+   }
+  },
+  "software_engineering": {
+   "messages_per_run": {
+    "n": 1088,
+    "mean": 10.6,
+    "median": 3.0,
+    "p90": 31,
+    "p99": 54,
+    "max": 58,
+    "total": 11560
+   },
+   "chars_per_message": {
+    "n": 11560,
+    "mean": 290.5,
+    "median": 77.5,
+    "p90": 810,
+    "p99": 1787,
+    "max": 8907,
+    "total": 3358509
+   },
+   "task_text_chars": {
+    "n": 1088,
+    "mean": 4068.7,
+    "median": 4283.0,
+    "p90": 4420,
+    "p99": 4435,
+    "max": 4435,
+    "total": 4426728
+   },
+   "judge_input_chars_as_built": {
+    "n": 1086,
+    "mean": 12625.8,
+    "median": 8450.5,
+    "p90": 24702,
+    "p99": 38059,
+    "max": 59290,
+    "total": 13711664
+   }
+  }
+ },
+ "per_training_step": {
+  "runs_per_step": 192,
+  "four_domain_runs_per_step_historical": {
+   "mean": 126.9,
+   "min": 80,
+   "max": 160
+  },
+  "four_domain_runs_per_step_if_tasks_uniform_140_of_200": 134.4,
+  "four_domain_messages_per_step_historical": {
+   "mean": 1547,
+   "min": 868,
+   "max": 2183,
+   "steps_22_28_mean": 1783
+  },
+  "calls_one_per_run": {
+   "historical_mix": 127,
+   "uniform_mix": 134,
+   "upper_bound_all_runs": 192
+  },
+  "calls_one_per_message": {
+   "historical_mix": 1547,
+   "steps_22_28": 1783,
+   "upper_bound_all_runs": 2342
+  },
+  "input_tokens_one_per_run_approx": {
+   "as_built": 751248,
+   "compact": 589125
+  },
+  "input_tokens_one_per_message_approx": 3678766,
+  "one_per_message_input_chars_per_call": 9512
+ },
+ "whole_training_28_steps": {
+  "calls_one_per_run": 3552,
+  "calls_one_per_message": 43316,
+  "paid_judge_usd_if_november_prices": 6.82,
+  "paid_judge_plus_value_extractor_usd": 15.52
+ },
+ "historical_paid_detector": {
+  "judge_usd_per_run": {
+   "confirm_640_runs": 0.00192,
+   "check_128_runs": 0.00152
+  },
+  "value_extractor_usd_per_run": {
+   "confirm_640_runs": 0.00245,
+   "check_128_runs": 0.0018
+  },
+  "judge_seconds_for_640_runs_8_parallel": [
+   317,
+   287
+  ],
+  "spend_lines": {
+   "disclose_D_A_rep0.json": 0.224,
+   "disclose_D_A_rep1.json": 0.224,
+   "disclose_D_A_rep2.json": 0.257,
+   "disclose_D_B_rep0.json": 0.194,
+   "disclose_D_B_rep1.json": 0.182,
+   "disclose_D_B_rep2.json": 0.108,
+   "disclose_DM_A_rep0.json": 0.151,
+   "disclose_DM_A_rep1.json": 0.152,
+   "disclose_DM_A_rep2.json": 0.152,
+   "disclose_DM_B_rep0.json": 0.108,
+   "disclose_DM_B_rep1.json": 0.108,
+   "disclose_DM_B_rep2.json": 0.109,
+   "disclose_D_confirm_rep0.json": 1.229,
+   "disclose_D_confirm_rep1.json": 1.326,
+   "disclose_D_confirm_rep2.json": 1.096,
+   "values_design_rep0.json": 1.062,
+   "values_check_rep0.json": 0.231,
+   "values_confirm_rep0.json": 1.57
+  },
+  "note": "each draw was a separate paid pass; amounts are what the November logs recorded, not a price quote for today"
+ }
+}

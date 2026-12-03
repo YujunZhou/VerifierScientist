@@ -1,0 +1,1474 @@
+{
+  "accepted": true,
+  "stage": "E1_pilot",
+  "checked_at": 1793757903.3836198,
+  "precheck_only": true,
+  "hard_cap_owner": "OpenAIClient/Budget",
+  "required_calls": 30,
+  "planned_calls": 30,
+  "unit_cost_p95": 0.005100104999999998,
+  "margin_usd": 0.01,
+  "reserve_after_usd": 0.0,
+  "estimated_stage_usd": 0.16300314999999996,
+  "cost_audit": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/second_review_fix_2026-11-03/historical_empty_judge_cost_audit.json",
+  "cost_audit_sha256": "7fe3de286805dcb190b4b25d5facda1750bd9c5789ff7e45cb98478ad3d88517",
+  "cost_sample_count": 240,
+  "cost_protocol": "legacy_v1",
+  "target_protocol": "aligned_v2",
+  "protocol_proxy": true,
+  "models": [
+    "gpt-6-luna"
+  ],
+  "cost_provenance": {
+    "selection": "All successful cached judge calls with exact empty guidance, model gpt-6-luna; no outcome/label filtering",
+    "generated_at": 1793749621.8527312,
+    "scope": "Historical empty-guidance cost proxy ONLY. Not measured aligned_v2 cost. Old model input and trajectory distribution differ.",
+    "samples": [
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/0a/0a6c88c00ea3706cb5302fc0a8f74dbc971630faa9f9616d79335faee422c1cd.json",
+        "sha256": "529e2203876347fdd5e6eb33819ad724217d09443810908fc49b6cb7b22f9ab7",
+        "usd": 0.0031111000000000003,
+        "time": 1793680160.4476154
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/28/2820127986715f7434b94e31f8f897fc7ef715d24eb6e3598b75f17fe16d8b02.json",
+        "sha256": "75294e727814ad12dc7926022d566f9756ed5b0a3a51cc82311a285459cf20a7",
+        "usd": 0.0010900999999999999,
+        "time": 1793683928.5903754
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1f/1fdee65d5cabd56a0f2842c8bb50e0588ef772ed47b207395f8f6182d5f34fac.json",
+        "sha256": "458e995e0011a7dcea41e91520bc22d2f2154ad5d13737def442c9c7c619449e",
+        "usd": 0.0027830999999999997,
+        "time": 1793680305.5612345
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/04/042870c282bbe5a85a9571e4f054788bbe00f1aeff36c46a39e2680721307bda.json",
+        "sha256": "49d4455f7c80edf91dfe4b13071598e66141a5cd5a140e778f8e1141858883df",
+        "usd": 0.0017185,
+        "time": 1793680334.1562142
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b7/b79ae8689185d2b9e39f02cfaecd20762864830da3481b17589af9e92f8c8d6e.json",
+        "sha256": "6060b47663f680dd562652749d5b9f74b6433210fdd3a86f9fdc9d1d8d07a976",
+        "usd": 0.0067263,
+        "time": 1793683900.4733472
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/da/da9bf0d52e9055bf84dee9068950c93a520cd5c4e471b3885e6fbecbe10a30c9.json",
+        "sha256": "46a456517e026f8438c5c43508f862319e4aa74027f4e0a8a0e565d9d7b43415",
+        "usd": 0.0014156,
+        "time": 1793680317.4149687
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c3/c35aae37a3edb29de73bffeaca643312ba4acf2796d8b6c8d0b79b4f55a0ef4b.json",
+        "sha256": "03728f116a3fefd82394209cfe25d04fd3117c118141cf8aecc6dc3871d2aed0",
+        "usd": 0.0012305999999999999,
+        "time": 1793684074.9588096
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a2/a24ff1724ef4fa98b64af8ea9d5a548d2f86c8c27c03912e5c0db823cc0e1a20.json",
+        "sha256": "e3cb5bfe04eb42e569ca2c95c16aa4731699d1005661ef828e80176efde06ae3",
+        "usd": 0.0026359,
+        "time": 1793680192.1287715
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b9/b9dc263bdb7c6c7b19b4ddf881a90ebe9e6e1bf311a221db1503888074e04e16.json",
+        "sha256": "cc2373e879a1f2ddb721965845ffd4ada71110daa619d0917dfdc5b1644124f8",
+        "usd": 0.0028244,
+        "time": 1793680306.2780268
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b9/b9b36f26743008e1b8bf25aa1d32dda4dc8bcb945534e1e4dca3493bd522e3f2.json",
+        "sha256": "2cac0b04c2e783d31000d91bf00a43c8b88dd39aebd4d36d76b60a3d5465c67a",
+        "usd": 0.0013327,
+        "time": 1793680327.8819332
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b9/b9b5feb9758697acc63978122486a0d39f9bff41791eb23fcb4bf1fd38576a41.json",
+        "sha256": "b7bf957a2314e050466c79ba91555da8c1df73fe3785421fe3ec04fb86c1f497",
+        "usd": 0.0009833,
+        "time": 1793683904.6714609
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b9/b995cf34a4f2542ff95505708ccaca6746da54e923bb247d3ee6eebb8b8754a6.json",
+        "sha256": "e76f0f3bea0af75a30fa52a4f6203a7f7b22e1b57f1d0886f60b2bd50c117568",
+        "usd": 0.00082,
+        "time": 1793684067.1853735
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ae/ae2351420f205d4a5db2ccde93e95789e6095ba1f485aa91685f076f0bcbf582.json",
+        "sha256": "12e7a19c2c883c99d0047a849670b53764b4ddf14287cca960c87f35006bccf0",
+        "usd": 0.0010094000000000001,
+        "time": 1793680320.198019
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/69/69716f847c70c84505653bf21025eb0e2bbc19c88692163c55104179ed5501aa.json",
+        "sha256": "90d2f165bccd4ad07e1fcac584be4b3cba3791755dbb15a11ac6d3af3d6de38b",
+        "usd": 0.0018693000000000002,
+        "time": 1793680191.8061013
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/23/23469ae024c9ebd22a2a029f9f536e2007c9e0ff2ccc5e9afcb1caa85a128ef0.json",
+        "sha256": "f42b622398d6d51dea99f865a1d3a9dbe4afda9137c7f485d3476d12918e89da",
+        "usd": 0.0032848,
+        "time": 1793680180.5561523
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/23/235fe0493bea73fff6d7a645f4daf82a9a9bfb0ef2b2774627c5d229023a1439.json",
+        "sha256": "6c50948e72d65e1dc6a55935fd3da0520766a9346ca21fe2fd359b8c74a1fc6a",
+        "usd": 0.0018147,
+        "time": 1793683922.706886
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ca/cacbdd79df292635dbd0b304332bb893fc19e7a36d8a25b0cc8416d0bd7e19b4.json",
+        "sha256": "b88771101354432432456fb26c2e9e6e1d64a795121bbcda1f9c0fc18ede75b0",
+        "usd": 0.0010867000000000001,
+        "time": 1793683909.3778424
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/45/45b36e3f9ee27ea104c008d48aaf0d49216b8f651bae3c20ad65647677bde86c.json",
+        "sha256": "eff188b15a76f00b9e94bfa7c9708e66ac14a56492479703a50997870a488520",
+        "usd": 0.004449600000000001,
+        "time": 1793680187.5855908
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/45/45a5c93dd2103d8a837e10e7d86946de92681093de6359d5b5d5374bc51849bd.json",
+        "sha256": "e3163b0ff596fc26a05e5fac7dadd4b5bed657c9c71beeac4caf3498080010b4",
+        "usd": 0.003164,
+        "time": 1793680250.1200194
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/45/457bc09bc648a9997f28b0619186beb319fce3475ff84a371da6a939dae1f9bd.json",
+        "sha256": "9325a6c599bc94961553a133f7e8644c5b872f52f06732a33fa04a65e043186d",
+        "usd": 0.0010189,
+        "time": 1793680291.685624
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/57/5715b089cb92bbbb4943bffd3d681b9bc6764564d044df0bf7331d310126a0bd.json",
+        "sha256": "1c5518ca6685bde7b6067de79a2c9fec97d1b27447d82f1cc5783814707ccbcc",
+        "usd": 0.0012391,
+        "time": 1793680280.0899618
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/82/82020140cfd4e01545dab46b2084b02e56e683d5928c264787549fd39d1a8989.json",
+        "sha256": "961721943f3b6dfa088e0c195e7ccf25ebb955926c7e09b06b5a0a2d04ffaf40",
+        "usd": 0.0013757,
+        "time": 1793683918.3606858
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/8e/8ed37dfbb384dd5d56e348acc94f944ccdd16c962f7e049def674d3c44bda87b.json",
+        "sha256": "fd4589faeb5b1075721b35ef178464470dbd7161f771fca173b78e897f5cb048",
+        "usd": 0.0016824000000000001,
+        "time": 1793680209.9814408
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/4d/4d79d5ad206b8ea08f414070415f513afbe7ab114faf4b4f065c074e5895e0d7.json",
+        "sha256": "918c182dfbf3f6666486d732e476b093897031d246b5729251ce845f62a82840",
+        "usd": 0.0021761000000000003,
+        "time": 1793680212.9863837
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/13/1382031cf5ebfb143fbe527a4b24bf3c961e87d85f0ca234d054886604888cb2.json",
+        "sha256": "c8d0c60c9ab61a2747b0a92090732bb072593e12712a37f8aa650cc8f2f89b2a",
+        "usd": 0.0014906,
+        "time": 1793680204.6183317
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/13/13cacb9e36fb9a667303173767c1521304015727f09a9a7b85e5b22db5fc6255.json",
+        "sha256": "f80f52ff46d8ed02a25dea6a573e6f6053bd045e971ee3560da49374be244faf",
+        "usd": 0.0029588,
+        "time": 1793680354.802661
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9a/9a34f3074a50cb38ae42d72f9f3f0801342c0dfb10b85f91c84aeacfff7e7519.json",
+        "sha256": "590d123bb17531646e78058bdd8f27328cfcff67f637369bf0dddc2ce71f01b7",
+        "usd": 0.0014422999999999999,
+        "time": 1793680340.9416118
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9a/9a7ab436720c2ed6ba958ca7e178ac93c9987e4e814ab7f579ca56b83fdd48d3.json",
+        "sha256": "5788ec89227fbd15bb4c0e299de8403f84f29c503443b84612735c956336cd70",
+        "usd": 0.0007365,
+        "time": 1793683925.4688497
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6a/6a71be47cff12057d8788425696cc7465c683b4bbdecf15cdabc319ff3ff1cbe.json",
+        "sha256": "ff1146dd4af77d0ce3a659454ccbc06e7baf6793565b3b983a05828888eccacd",
+        "usd": 0.0012202,
+        "time": 1793684072.4136908
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a9/a92b399c0b18f8fde63f93a9518910e50ac66f46a64b9cbd30451c82829933de.json",
+        "sha256": "539c7ece92d3528a250c74fe13757397ed607c5ebfa74f2d84d862a1131d4f84",
+        "usd": 0.001041,
+        "time": 1793680198.474334
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/63/63318d0e64de3de5d411b7743d28c0b59944fea9caaf436464d6995c5da1ba46.json",
+        "sha256": "734d39ecb26c712b6974ea918b534136029ce14092b85d250e18e8c06a894bca",
+        "usd": 0.0020844,
+        "time": 1793680228.9541926
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/81/81f400cae511ea31862ffe19201138b95e8165d2a06b96bc0035b123deb96e8e.json",
+        "sha256": "c52a29365634d0417c60d3f1e23f9d9e5015ea2cdc11254a3f90b81c125a5187",
+        "usd": 0.0052028000000000005,
+        "time": 1793680184.2851307
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/81/81d52ec0206a788bd543facb74d44bc9c263b9185c520f1becbbd211868232d6.json",
+        "sha256": "bac71cdb2b805961230e6e406cf734a279e87444e82c2d2de0dff89051aa2134",
+        "usd": 0.004378600000000001,
+        "time": 1793680297.529475
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/81/81b4df90dfc7de5c5d1cc2728c7eaa83613ec3fd3480a0ddef24d5b6701fd471.json",
+        "sha256": "836db147f183925e8ee30a12399d342eafa52870e140bd1c464974dcb82a7fe0",
+        "usd": 0.0008791000000000001,
+        "time": 1793680343.2529652
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/0e/0e4bcffccfc8ea4cbef9842b80f0ac85f475ad1f6593de673bad088919290da2.json",
+        "sha256": "f40bd75d46597b84f47d33818596bf107c7e6c1200b2895fa7d6a026bda4259f",
+        "usd": 0.0031212,
+        "time": 1793684021.7529016
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/58/58fce542ff23654febe2f7443e5230135ebf127f60b18dc32d1780aa97dcce5e.json",
+        "sha256": "d5868b6ebc7ab237347111216bb76101f3555f3c1b78c0175a1eed9d8524667b",
+        "usd": 0.0010275999999999998,
+        "time": 1793680305.646559
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/58/5840785c305435c5f33bf2ff2782afe634bc9446f17d20eafc8ddfaa8fe3517d.json",
+        "sha256": "361be462357dbb230d238f5adfea34663e2b061d2b6a08e4d2285c23fe24d725",
+        "usd": 0.0013094,
+        "time": 1793680322.6704082
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/75/75c0a6c3068bf4545379d3dbf7bdb5dd994aa1a9fca566936ecfde6df732d301.json",
+        "sha256": "dd5736d907b1ac7408d33b7a935c1ac0445ef4f4d889676514bc40930080ef50",
+        "usd": 0.0012543,
+        "time": 1793680222.7316449
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ed/ed4c1eae0951b729fec5c9be30c4003b25724ceebe28582c5d5bb91c863e8936.json",
+        "sha256": "d4b610a4f23bffb13757be3a0d28a772f9ff099823dddfcd4c52bdac394fe217",
+        "usd": 0.0013444000000000002,
+        "time": 1793680192.0801075
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ed/eda763a0b8ead9c9875b2cc10691231526a3c4461ee3813129db239dcc1f27d5.json",
+        "sha256": "7e36f7fdeaa233435b07cf477e8d4be9adc171241d0c201d4ee0c3efdad5fee4",
+        "usd": 0.002097,
+        "time": 1793680236.0770137
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ed/edc3f782f39562f48550bf76dd43d3f78b7d0dd49bdabe83c52c6bf017803930.json",
+        "sha256": "092fe166501799b1305745e46fcbc42c8c783202f84d7d2e08d5a7971991238d",
+        "usd": 0.0014323000000000003,
+        "time": 1793680343.6774151
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d4/d46d771b56992607db386a639b7ad6b91cd7fd4ae90b5d8e406e93e3561d3102.json",
+        "sha256": "3fd4267fa0323475fad6ae93e88d1162c17dbae076b72ef0debaab1e95e8234b",
+        "usd": 0.0012602,
+        "time": 1793680226.0010207
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d4/d4f97fe5b9330442ef87661701136f35ee5abbd6435c70d479507ef4de8b3749.json",
+        "sha256": "d2dfebaa9b6fcbf7c804a686547de98ffa927792b3adf8160c6e14d9f829b782",
+        "usd": 0.0017434,
+        "time": 1793680255.6680522
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d4/d47a9e5e52e08a9a5f793d1af43342a06f8484a8f93da6464d7c198ca6407d47.json",
+        "sha256": "ead9cb6e6968f4d0aa2a98e9128e7d8876d851ecc459f0429c1337ae9abb6a7b",
+        "usd": 0.0016236000000000002,
+        "time": 1793680350.3527346
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e5/e53def50f183e065dcad8dc753bd10a39be1b3e10e8ac4ca299d4ced6b2e0866.json",
+        "sha256": "03deb00e5be352411cc39773a0c38a8dd0a096f33f5032d5740c84f476e22ccb",
+        "usd": 0.0009463000000000001,
+        "time": 1793684068.8520188
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/33/335148bfb55982dd2cfa8e5e5df2f4515e24d7f496244af4b50a2f7d0acd798e.json",
+        "sha256": "a685037c8cd08d21eb11c18e6ab2eb6750448144cac1736f88e7bfd329f9722d",
+        "usd": 0.0023593000000000004,
+        "time": 1793680206.2463284
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/10/100302353638996f43fdcd0cb89ef7294381e9b3c05b2112024e1644a79c58f2.json",
+        "sha256": "96c4eac540a591176c89a3a31986c816b1824efdc03740b7e62f815846fb25e2",
+        "usd": 0.0024696,
+        "time": 1793680291.5024707
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/16/167a4cf4846df249c4a2a8f21dc8595f2b63a2704821e36e09a9c3a8afb7fd82.json",
+        "sha256": "d1c492a9c4f8e66e4ff465a1252bab42cf35626f4ed36941d392a49291c98913",
+        "usd": 0.0013472,
+        "time": 1793680261.6638994
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/be/be081948192636c8c1052a0185a65f067d0e129696aeca71168842acac4d37ff.json",
+        "sha256": "bcbbf1fcfe584a3de7b0814324f2b7843552d6d53b5d5da118f956353ce9568a",
+        "usd": 0.0011145999999999999,
+        "time": 1793680315.661523
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/be/bef4e8e91ff9ea273bb2dc1ff76ebdcad5a375ca488e9f9bdf30c22b88bd53e9.json",
+        "sha256": "4ecc0f7b6b4534c8860b8803fab29a30355cc3c83dd554b6222409d142881bf7",
+        "usd": 0.004601,
+        "time": 1793684059.807308
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c4/c421c4e71dc35b1e6760d3d980df569baa8274f804951ffd6bbf8731049f8669.json",
+        "sha256": "3a4140d379649c3e9c390db0143548991b27bb92fddff71c2fe69877f12b7730",
+        "usd": 0.001409,
+        "time": 1793683929.152166
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/af/aff05e4128a6c64ee871788e5cd7fbace3748979dd2e8ce7155149c9b41ef7a9.json",
+        "sha256": "6cdd5c61935ccb19181f6a68be3f668122a49c33410155df66870cf99dae88a3",
+        "usd": 0.0031083,
+        "time": 1793680287.8552833
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fe/fe50e370a57efdf64102924a11124e3f9b20a37881744b4a24971e141e57f326.json",
+        "sha256": "83b0727b3bc73f7a03e6bbba0fca93e4444319e2f52fa97071ee6724c166ed2c",
+        "usd": 0.0021731999999999997,
+        "time": 1793680331.1240501
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3a/3a0a2ef051066e2fa4f52d9cac059ed6254d581dd19291349d94aba35b7bb5b9.json",
+        "sha256": "0d49d7d70f576306c4e1184b74566195a4a6e86aa7164f8f13acb230d2f2e00a",
+        "usd": 0.0036771000000000004,
+        "time": 1793684098.7569318
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/47/479c94fdb06b171cc3ce059c0b66c2c532e44679de012c4da02d1036d1dac85e.json",
+        "sha256": "1a9157afc3a568c134da9caf61a769db22497a6e423b88767db7141c335da99b",
+        "usd": 0.0056814000000000005,
+        "time": 1793684041.7290013
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/47/474c34a3e90b018a770c5b368dfc0ffd30d05453fe7c9620926f7fb19f783deb.json",
+        "sha256": "0999bf7a86bb95b6eb7d4fa8a26f3ea46028df8668cabe858313893302bd5309",
+        "usd": 0.0022828,
+        "time": 1793684085.500883
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/38/38d130c411ca791003b5d6953bf36203cf4cabfe1178fe9e2b7fd433ccd618d0.json",
+        "sha256": "c30518f8c4e7705d174e781910f0b9aef2f57b0b540caa48c4f9830c6103d2a8",
+        "usd": 0.0012842,
+        "time": 1793680242.039212
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/38/386fcf4b7a8116514a069b033b53e8561b198b19282720b2a2289a53a932e933.json",
+        "sha256": "54242f6f375530b2e548af3f588327c156ffd94ab8746650e503c60acd45d235",
+        "usd": 0.001878,
+        "time": 1793684066.952044
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/38/38690d31f817b7547a3ec28a02d3a2176c93e2a55b0fbc6bae801b7f147831b8.json",
+        "sha256": "554d08aede26042e260cb5cff4df3de9a77d64498e8ab801edd2c9403cb46cc3",
+        "usd": 0.0009101000000000001,
+        "time": 1793684071.2121346
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/32/32c61d4f8c038fbb182b4518dbb92e5a138948a51abea883a13f91c5b4e250d7.json",
+        "sha256": "cd3e78fe062138096000425c5cbfb441fc3243c8f882a3d5aa7e9727f8de5efb",
+        "usd": 0.0021483,
+        "time": 1793680257.0686038
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/32/32f7906ff0ced088ccc66f06a7e00a6d5166162b6466a1f8660f99b374c61e30.json",
+        "sha256": "6f83d56e7a44d41e7604f906b901c2d6125601766894adb0a805733553764fb1",
+        "usd": 0.0013415999999999999,
+        "time": 1793684064.1115751
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/62/62cc408987403328a4e0097494c1ee4aaa85bba4b605df85bfb667e979008308.json",
+        "sha256": "958e52613a47d41bfeb1c20b9d1d4088be760550658c6cf804ff7ec8fd3c5ae4",
+        "usd": 0.000453,
+        "time": 1793680171.5782073
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/62/621fb445e937697f2ee1ac054bbf64789eefc8ebe1e4e0c6257f72b1f27bd573.json",
+        "sha256": "887d0d9dafac40031fe0c2b215a95d8bf12b554947e67b84d9c6df8a5603bf17",
+        "usd": 0.0033842000000000004,
+        "time": 1793680307.4740026
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/62/629b06794e69e355b12f785a2667977e9314b8e9a6573d80310df95eff375e0c.json",
+        "sha256": "6b800aa249a8c2da39529c505a14a5751eae41743f54988cd1873b20164f0690",
+        "usd": 0.0043936,
+        "time": 1793683961.553051
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/73/7332384b5b8955f36df579b85f9222a06fd81ee382e397f418b9c854a67a3166.json",
+        "sha256": "f523ae34116303e0ade9910d6cafb07da1131a53253449b88164342a7fc6b9f6",
+        "usd": 0.004504,
+        "time": 1793683912.7476432
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/74/744f6d386cb879c5fbc237fd4fce064623e39e24d8df7e84c504c2c3fe18430d.json",
+        "sha256": "caf34c20babe52ade013dc5e421d112491ccc7248007fc6934d9775364c66850",
+        "usd": 0.005395100000000001,
+        "time": 1793680276.3392215
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/74/7418819a519b67c50652dc787c9e93a5a265a3083f2c89822d97fe7bb4cebd0a.json",
+        "sha256": "9e402d3a51e9bbbfdecb71c7b7a4b9f30c8c3457bf4fe6270942ecf4ea1fa3ac",
+        "usd": 0.0011145999999999999,
+        "time": 1793683932.3449657
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/74/74eed11fbb238b93a4a4cb19671e97b8fe8358d8eaf06de68f63edfe49297aaf.json",
+        "sha256": "dc3dafb486d4df4fd8cfff455b0dc5f449eebc4fc60524436f358e9f08323481",
+        "usd": 0.0014062,
+        "time": 1793684059.3098085
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/15/15b607856163e1cf4e74f23bc6f11da7fd66d620ed191ba73a27ac711c6731db.json",
+        "sha256": "fb16273ca289d12ab920df08bcbcb51dd5b066246cf49e9d55f1d96e03df4c7d",
+        "usd": 0.0014066,
+        "time": 1793683920.3470125
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/20/203f1cfd4322b796ab5b27b3d06b990566580b13351af6d651eb2e6470a450ca.json",
+        "sha256": "909fbadf58b292704c4dc28ed5c83eea1cff8f2a0582ed8477ee295488e72298",
+        "usd": 0.0007073000000000001,
+        "time": 1793680195.1236393
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3d/3dd26b5c1936b866fc932b951e59296860a6d9841db18966a94f7ecbf05700ac.json",
+        "sha256": "41d3d116759a9477b96584924db22abe562e87d62e6f472f47d5eb7f89abae0c",
+        "usd": 0.0022828,
+        "time": 1793680311.1168718
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3d/3d5c16b63a4e3f99bcfcc176e509e1cd6825cb7cfa1bf50ac28791ef0dc3590e.json",
+        "sha256": "eb6662baa4673da28f603f7da2da48280f8a89130dd966c67f8693d01ea74099",
+        "usd": 0.0012167,
+        "time": 1793680329.6939332
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fa/fa0c60106bc282a4bef2cbdf4740cd315ea380584c8b946fd23f8b784d423c49.json",
+        "sha256": "e605ecc406448759fb1a33403c9240a06835dac35fadfd1485076b8344eff5b4",
+        "usd": 0.0052448,
+        "time": 1793680305.710475
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7a/7a0a478a60d0979698e0213614795e975df517e529fd02c34c687bf4fc6af0ab.json",
+        "sha256": "46280924fc577e7d5ab5b4ce8e040ab9a32e2a526c40029d18b470b62d1612c3",
+        "usd": 0.0013499,
+        "time": 1793680206.602186
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7a/7a522353f3f1c1789da620b649ae77b77be189daf6864d01416441deabaa5384.json",
+        "sha256": "ad3a78d12ea9ef306ff75a35d4808d1b5a90027f70ff8e768439702beb1389b7",
+        "usd": 0.0023786,
+        "time": 1793680235.119707
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ba/ba231107ce05ccf0cb5c2030dad21548ef024e7d4116c4ab6080078aeeeb8340.json",
+        "sha256": "c206674129b7c29dbaa19f89becb68b6c85a270db08e7759f50a842aedf2ba33",
+        "usd": 0.0047253,
+        "time": 1793680283.397772
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ba/ba177cdf8ef6b4cf7adf3143aceb2592c01a4632af312ffb1e676a049f3051ce.json",
+        "sha256": "861f2fa7ab4d741ac7b9d87144d5a37ec4798154142ec6a795e0b11a85b271ff",
+        "usd": 0.001214,
+        "time": 1793684056.0363238
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/0c/0c1b7784ca5b031015f3ad3f6fe1431111b10bdb25b662ce9e2c0e26472a65e8.json",
+        "sha256": "fdd7354fce062394aebe72ca1426694c9c70317c4ec35e5c0578c735656cb166",
+        "usd": 0.0041821,
+        "time": 1793684044.3133886
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9e/9e5c65ab9d1ba91d7bb943b2c6cea33e5d04557c9712ab332ac5cda07f7a6eac.json",
+        "sha256": "03382be55fc2f39241d991a5bf9afc493b7fbef5fd13730b4cfaecd257f64015",
+        "usd": 0.0031662,
+        "time": 1793680292.6603818
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9e/9e90d486cee8a58c09010038b23cfaa8e36c2f7b8678e5d8f2deb41d98d92170.json",
+        "sha256": "6bc87c898f6a27b0c74b538f39945b37ee6b147c9b61cbe3845888b7d29924d8",
+        "usd": 0.0016575,
+        "time": 1793680325.052684
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ac/ac26f6e0da77caad9f75059ff91f0afde089fa89839651d95c4ed9c77ab1632b.json",
+        "sha256": "cf9baa290743602ae4db89845004f650f8da90d3ff867a0240ab40d62d54ad90",
+        "usd": 0.0043058,
+        "time": 1793684062.3761566
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/25/25e9a6a849297e0f67a37d5536b93988aeb7992e757506acefd1473895c0a545.json",
+        "sha256": "77b1f4959c851f3ccf1950e1a60e95011e21aa033c51d62fa08743a86fc8afa7",
+        "usd": 0.0014957,
+        "time": 1793680223.7905824
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/02/027820970eacc3d52b82a80a176454617d10c58af5149d26936f64cda8f32c0a.json",
+        "sha256": "a08d293efbe99ae60301bfcfe72c641e3ef25d9a6b72cb38de714ffa0e149349",
+        "usd": 0.0024553,
+        "time": 1793680327.935482
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fd/fdd27ac752868288a3c65f1a2008af687a39c6bc4f8db377eea0bcf2e17eabef.json",
+        "sha256": "21379335ed74fc0fba28c7c7d2fc8c3091da900a0c1d55349084b01190d58e30",
+        "usd": 0.0013105999999999999,
+        "time": 1793680243.5565634
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/78/787b85e6fe795de9081f67ca765c7f7820675505239355b1f03fbd8d48932e68.json",
+        "sha256": "e7ee89393bed9aeabc8602667624cc536471a222f7f8a2c8574f12440de5529a",
+        "usd": 0.0032582,
+        "time": 1793680173.1918683
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/78/78392ff2d2ce42c37f6150ed799b943cf5a32636fde7cac9c88a67fb2e0221af.json",
+        "sha256": "ff56b9a0de0c511313833d5e4f54faac2b4af32bce8473d0bc9ba731aed659d8",
+        "usd": 0.0022614,
+        "time": 1793680334.1392336
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/78/78ae6a63322e7a9b64fd600fcd455313a7f149ec2083e787ec07a5d7f70fcc83.json",
+        "sha256": "1ee2ec9b6a22af64fc2d4b8d4f19ce12c34f722754a87e9166e2c2ea1317f227",
+        "usd": 0.0013334,
+        "time": 1793684079.7301598
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/93/93d77d56cb74a1caf5a4f4208944fbd9fefb6272ce4f3d88b9e589923efb1821.json",
+        "sha256": "ba0207670052e9444c691239417ece7bf337e9f06525960396c4d1891d06b0cd",
+        "usd": 0.0011497999999999999,
+        "time": 1793680231.7672093
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ce/cea8cbf4042d9def784d33c265717748519a1735348b3a2874109255e2435f9d.json",
+        "sha256": "161711811aac26c3bd6cd8f25a2e53d975db064ed20c69596998bf9cf5042e12",
+        "usd": 0.0034372,
+        "time": 1793680193.477134
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ce/ce181ad67c2b623b64b515d15f96587e72e1f0cc8b4fbfc990e4b42399b7785f.json",
+        "sha256": "cdbbc3fa8348af29d4a3982cd865aa98911fb9e5fae943ef4fc7658285ff65c7",
+        "usd": 0.0032357,
+        "time": 1793680297.739589
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/88/88a74b37dabc8fe7bbbcddc7d76e9826497b3fb21462d94ab092169c730f05d7.json",
+        "sha256": "0d8502326ce23fbf8cc32ac2b2e1d0197c56626e9c062076dd6067009925244a",
+        "usd": 0.0034439,
+        "time": 1793683893.589694
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/91/915588c042981f5fff82ac54cd018deb8f927675e55b0d0b56836ee2b56c29a3.json",
+        "sha256": "ab0b9394e2005cacab221248c915a9104c5f2e8f8413dbfd51b21ec3b08c0d37",
+        "usd": 0.0013376,
+        "time": 1793680348.4741063
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b6/b6efbcb530906387654319d987497fbe33d7ccb8319684a13f5a4f24e074a385.json",
+        "sha256": "b08418b85e20f5a2f1f13be53ac4af34cc3c9fbfbee7191ad989c99f76c900b9",
+        "usd": 0.0018459000000000001,
+        "time": 1793680321.321569
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1e/1e7685c07a5039d71e7506dc2cada0b053da5efbc9fedd966f9c641839415b26.json",
+        "sha256": "70b3ecae4688792386c530f06e344a56c89200b1e4330750fb3e227ebd3b3d04",
+        "usd": 0.0029168,
+        "time": 1793680240.8143346
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fc/fcecce35285fa0990ae93b5282471102a3597b213149e1e7c125400d996b47a6.json",
+        "sha256": "b3a0f155ee730db7030eb19d3f329982b1dfa912228121f4f8801f007dd3b7e2",
+        "usd": 0.0010153,
+        "time": 1793683924.1882057
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/76/766f40882895824e6675977e2e3e801ce274a4dfcbf6a1ff43ad404a49f094d7.json",
+        "sha256": "737b9d4382c1792ff4561b78834084ba657ed8f50b9753d791466bd8a5a8343e",
+        "usd": 0.0016441000000000001,
+        "time": 1793683905.0762517
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d5/d511f8a50a725287d05e89ad35fdfae1fbcdefca1fa7c58e28947f76c56f1f6c.json",
+        "sha256": "385aeab345348dc2c65a2fe8bad852c83e7814d6ae711bb33dcf0aab71ac227b",
+        "usd": 0.0029503000000000003,
+        "time": 1793680257.8947172
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d5/d5c7252d20eb63feb062d6751a79957797a29c6eaf44cd9bf293b62b635b9db1.json",
+        "sha256": "875c9246c3786d6b8d4817be0bb51d62dfeff60ee0f020076593bb886910d406",
+        "usd": 0.0038369000000000003,
+        "time": 1793683894.2597678
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/39/391d6c90eb6f51c95e2a3271cef4e1bdafbb5faa29c50d9acb5d0894ca0af800.json",
+        "sha256": "c4aab38b23225bee95707fe43f1dcb8fbc4b86df89f58d5c28239a7acf963e9c",
+        "usd": 0.0032692000000000003,
+        "time": 1793680189.8388205
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/39/39ca7f8b44e3aa153d0642292caac2a00d07c67bf79f81eb5c20c531eb38c75c.json",
+        "sha256": "1ad6f44ea01f8dab473b201a3b25fb6ec5001908f95b6a67bc1f09b44d451ef4",
+        "usd": 0.0008426,
+        "time": 1793680189.9376943
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/39/39a601eb87ef0226a4ef50340926e74825585de9f196f14ab7a2816893d1b54d.json",
+        "sha256": "133b43cab2b6c1b7a5fa976533389aa45387d1445dfd26efab858c9ca770d86e",
+        "usd": 0.0013892,
+        "time": 1793680328.6190345
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c1/c1bc91424ed0b17dbf8e7d45e4da48a9ce9320362fe0d02798c67350f1a2bfb8.json",
+        "sha256": "b3ac2e56f963bbba206a9d8ed7b3eda889b98a7657128a4f0aff70973d55caf8",
+        "usd": 0.0026601000000000003,
+        "time": 1793680177.0270514
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c1/c158b2e6c47bde8416fc8a74a92d692072fb075ccca0a8f9c428f3ce152aa543.json",
+        "sha256": "820feb04da968082982d34259ca121034a895063d18b7250344165f5d98208af",
+        "usd": 0.0009581,
+        "time": 1793683930.7012506
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f0/f0551f4dfadbd8523f46fe711619a39fcb6bd4487976a61ecd1ee0878a9b5851.json",
+        "sha256": "5d3ef4a709ccf5744610b870191a970bd3e2b15a958a3096ed3e9d8e277f9769",
+        "usd": 0.0060432,
+        "time": 1793680170.5962117
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/0d/0d89850b36f98fa37bfcb0a2e3b99cfbae0f02dc4c9e94b9e6aaeee22befb51b.json",
+        "sha256": "691cbd18d2b3b017ab0c61306a98f075d1524d478eb0314e08de287d9b1c1dc2",
+        "usd": 0.0025781000000000003,
+        "time": 1793683903.1076229
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/35/359704f4525f8d52c069619124b52d0424c3d4b58dbc94116fcec043c1d4e827.json",
+        "sha256": "29e99acbf839d2aded81b4e23107a64acbf57fdc541c8e971ce5f6acb834844f",
+        "usd": 0.0009886,
+        "time": 1793680168.1565611
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1c/1cddfec7f119725f95fd8aaa3707faba2d460dfabf946237e46a02fcc1331419.json",
+        "sha256": "ca075d6731e9daa1e29d006ce9b688a21c2b68c89b6bd067cb688d80da89f128",
+        "usd": 0.0024118,
+        "time": 1793680258.0965517
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1c/1c9ae1ba4433f9700bc36c92317116cbd6baa08a2eb6f3a6a8014a807cae00af.json",
+        "sha256": "a5544d6c75df8ae8733a96c4fdc8e0e4d1adaff15fadf90c586d86d6f6c68226",
+        "usd": 0.0011994,
+        "time": 1793683938.3510494
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ff/ff22aea9a6295cd23d69d404dd0850eabf0ef32d94299b8724bf69ab91ea7be2.json",
+        "sha256": "fff5714ad28475acc7d4c0ff5a34b5d2da778b10c35f4a371b22d270b5a0e416",
+        "usd": 0.0008926,
+        "time": 1793683930.4266942
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ff/ffbc51ca6189b49da925f0b9e47387595ef81c9725e33fa62f7d5d43ec2b9d9c.json",
+        "sha256": "48a1cf805d6ed902fb7d7ab1675330e98bf8719eef94f94a1cc4482b9a560b24",
+        "usd": 0.0028907000000000004,
+        "time": 1793684053.124531
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b5/b5cc6c8e1f626dafa0ca5692cdd5b939f19366620c53010b6f16e0f03786aa15.json",
+        "sha256": "1698bdf7f3403ce30f7de27f6468260979164a7cb9a812608321791e1c91921d",
+        "usd": 0.0033862000000000002,
+        "time": 1793680233.9082546
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/52/520ca5de7dce00f9f119896a7ef111b6bdc75415163ddc0dbd9cc5f3bfde25aa.json",
+        "sha256": "3fc6db037721205c7fdac473d62fda8be823adf543004bb3fb4c9f0cb58f4a8a",
+        "usd": 0.0022616999999999997,
+        "time": 1793680227.03147
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a3/a3c9906199538cd8f45f07f108c49b4b6102eec707b627816e4863342d504fd7.json",
+        "sha256": "80fe4f9c32b02f7a3593e8d49460f593869e634d86858e022e6e240936dc2c7d",
+        "usd": 0.0052335,
+        "time": 1793683907.8255267
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/05/05601b6578ea33f9ba30388861c29e35984b50ee772f2e782c33363d4311a28d.json",
+        "sha256": "413ea93d441628a681452007b4606068907f06aa258ce453c8ddfd997669ffeb",
+        "usd": 0.0014753000000000001,
+        "time": 1793680248.1371906
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/05/05de307cc52fa34084c48319bb62999fd105c9257823c1e3ac1778e1a46c26f1.json",
+        "sha256": "d3c2c4278dae01461a01dfe2987bb4c70b4561d04688f36fb727470485cd0d60",
+        "usd": 0.0023793,
+        "time": 1793680354.2337282
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/71/71a13d277d5f010b256fcf5689f0f73e8ebf77f1da1fd4f74a33100cbdb36cbf.json",
+        "sha256": "f494420a7e2bf52834a13d625f2674547f60c9d70e92933c404249cc49574724",
+        "usd": 0.0012733000000000002,
+        "time": 1793680327.9234004
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f2/f29adaf3b8cea93ee8a634c2dcb88339c893c7766f0dcf8a52a3b0342cc4221e.json",
+        "sha256": "f45e5bdb70da9c6d5592908df22237d9bf4a3ebea78eaa1a94dc2fa0ffbf4d9e",
+        "usd": 0.0009378,
+        "time": 1793680314.7746193
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f2/f2ed31b866e344b33e174a0678ce918d6ac703c887cb219b42f624ec094d19bc.json",
+        "sha256": "c7bc8e98d070fd97569c5058093ce4cc8b56ad39add3dfcdd385a9d0c8490ed9",
+        "usd": 0.001522,
+        "time": 1793684037.049201
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/98/98e7e1963a6a33f0306b7b9baec549f52b5c93d5e62c016151ad267d02161bc3.json",
+        "sha256": "09fd375cc49a8f4b4966a2a1a7b5cdce9d91d4ce8bb4e81939cf3878fe505c35",
+        "usd": 0.0062753,
+        "time": 1793684030.2446725
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/54/5433b60b38d4f25cb6c20a493e32fc6f4a2f096d37e1a2680cdf1813b3f0bf43.json",
+        "sha256": "7abc8880396617d16656f141a865ac74920fc7f75c593a98bd307b8ea7944990",
+        "usd": 0.0012370999999999999,
+        "time": 1793680247.1485634
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b3/b3d1e491ae39e31a8e98c50ef37927e04a1e9c019c1d168eb1c98cfb76593483.json",
+        "sha256": "6b5cfeed300a7a63c3e38eddd9e61708539557162d8945c8c66532ae36dfc67b",
+        "usd": 0.001831,
+        "time": 1793683891.9949267
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/8a/8a1ea9a148052120796cd0ec73dec32ffed1a90f3244347248ec3f9d9984c9f0.json",
+        "sha256": "73d384a2d4ed3df64617a3d98fea1073bbf130dd1ecb7d9798a1c04bc6e076f6",
+        "usd": 0.001741,
+        "time": 1793680193.896729
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/8a/8aa4cbdd193fa14c7833502edb08d7ce46d49a23dff75196ff04644bf6645448.json",
+        "sha256": "a5bbd25361ac8f2a7998cefdcc9d900a7e1fa9367b96468fe3a4bb3380eb9000",
+        "usd": 0.0019404000000000001,
+        "time": 1793680238.2757008
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/8a/8a41a528bb31d02b79d5247e6d7038ce8ed76ede034b9e6d754c54fa5af546e4.json",
+        "sha256": "8c77263848e7e66f38bbda1cb5e910f45b33c0f188ca809408e5717f97fc7d9e",
+        "usd": 0.001723,
+        "time": 1793680310.2677612
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/00/00a3f79ee25f4e7eb8af9c9f3263ca634e7e658cc91354650fa03b619eef45e1.json",
+        "sha256": "a81fe5a3f7dde37d0d0195abf30977c8f1deb7fca39bcd6c604625cbc73f057a",
+        "usd": 0.0008315,
+        "time": 1793680241.3100193
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/29/290b30e58bcce0e3724b8d0eb7effb87382dfc39c12836036fbebc0dbd0c113b.json",
+        "sha256": "94ef2ec930895ac3570c8396e25f049656aac58e71178ec2cd68f32d7b5a88b6",
+        "usd": 0.0037944000000000003,
+        "time": 1793684052.510801
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c7/c7133c8dad0f70925991e95887e62b14ad91d2de82daa6f4fc3be94ad427f334.json",
+        "sha256": "765fb98af658af111190a7a716883864129eedeb0db20c5e240d7c4d9fd67e17",
+        "usd": 0.0029609000000000003,
+        "time": 1793683909.816438
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/95/95d365df5d7011d676407d5bc9b7314549c277fc2f272bf15b6cbca9af311e2e.json",
+        "sha256": "6756e85835af9ab512dce769f3f050d6f4c958935619add9a8ea7d5e1b8ad180",
+        "usd": 0.004842900000000001,
+        "time": 1793680236.6148436
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/95/951e9a89803be5ba13cc34cde6f7667bfc73125204c1af9145f3270422971009.json",
+        "sha256": "7d0d6167341b180f71593d6d40f97f14b6c4d9d7a86072cb96be22a985a0dbb9",
+        "usd": 0.0029459,
+        "time": 1793680301.1544418
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d2/d24b67b9a7cc03459f1d8084649dd61e4eaff58b173b48f0948b06cde3961f23.json",
+        "sha256": "77107bd8a620100add973188ab3a4e5ae101783790ced1f7fc4fa13a78b04a40",
+        "usd": 0.0015899,
+        "time": 1793680219.4281476
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d2/d2736ee61a2a24b05dc3d3d73b617ac53c6a069f8414de7fc86548affe27d238.json",
+        "sha256": "3b569fbf2b6116e118df77ea7cf3793173eb88edd4936b85ae2e15939d77473f",
+        "usd": 0.001714,
+        "time": 1793680231.3116665
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d2/d2cf2c436c9a6a9502797e9369a14306dbedccdd7b3b4574b1a8dd6c43a2878e.json",
+        "sha256": "2e301d9a284a7eaf1c76e9ed25a420736b6a92480b4d1b6c37681f279b4cacaa",
+        "usd": 0.0009594000000000001,
+        "time": 1793680350.8517218
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d2/d22319ce6b1f654588343747277c26c32c8c522f475b86399d980bbc2407cc03.json",
+        "sha256": "72700783c06c93079b64e37155d431722df3741e8fc72b7933f05b88338e0ed5",
+        "usd": 0.0010302,
+        "time": 1793684045.9084022
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a4/a41de9e1cc7a5bf3dd63610d8d1697f764b04b8a7a7ad2bf22715a5258605b6d.json",
+        "sha256": "83d1fe6f58a9a7ab6324952401aedd5259358b4793906ec5ea4a84cc4405f63f",
+        "usd": 0.0014139,
+        "time": 1793680311.8632903
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5d/5df6bcaf719f33dad55e6635635d815d17465d504419185677230750b00e5619.json",
+        "sha256": "6b7779de969272c64a4a2e96d39472c8dbfe4e9d15dd120efcbb66b6bbf675df",
+        "usd": 0.0052626,
+        "time": 1793680158.7918737
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5d/5dfb31ced1c5fea4e39ac18f0c97d9b349d7e134a734c5bb5590f8c617dc1f7f.json",
+        "sha256": "eb4f7f749b267c57a3c28940379bb8c0a20adf48a6ec7a418c86984f000b65ec",
+        "usd": 0.0019145,
+        "time": 1793680252.1825826
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/4a/4aec76b4e5303e029804fe873d6e4b64275fe5e65ff0da9c51b3a8ade5a91605.json",
+        "sha256": "2b3ce9cc170a271578315df4714f7aa5d00d213c2b59e52c12c5ae13b4472148",
+        "usd": 0.0013804000000000002,
+        "time": 1793680301.6910987
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f7/f7cb2263f62519a4336706a4f13d70546bf1bfd87622a405174db73563347752.json",
+        "sha256": "b79c3d99ecd49e93c298806c732a6f96d9d565efde51f8f4f9d8149afbf77517",
+        "usd": 0.0018299000000000002,
+        "time": 1793680335.911023
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f7/f770666b79d091253aed659bf672724731a3671dff260f2203002cc23cd65da1.json",
+        "sha256": "1d240343ff0e9d4d9dc83596db4a2165600b0c021a56b3d741aaca9abb3b2cce",
+        "usd": 0.0012951,
+        "time": 1793683923.4061003
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f7/f7793c453f0f7aa53b455f6862d6316060303387fe132d5c1f6aa2e2f4a5e42a.json",
+        "sha256": "e90d427443222b1249fdcd5aa346145d73e53e3f85f70a9e838b233a8dbed479",
+        "usd": 0.0013679,
+        "time": 1793684066.0067513
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f7/f75762edfeee1b026eedb04475f26533b030ac078ef085a53ea28caafe0e44f4.json",
+        "sha256": "d523c235d5549644052a6dd55ad8add9f26efdad18a04185f05d4ebc93911727",
+        "usd": 0.0011275999999999999,
+        "time": 1793684074.876584
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/03/038a9b6d26f82d5a6b7de51922cbe1173eab01ab78381a605f3c6d8112073bf4.json",
+        "sha256": "c1646e6c3ff1c038bc9f5c84bc22788dc5718a3e583f4737020a09f61a058ee8",
+        "usd": 0.0050025,
+        "time": 1793680309.499982
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/60/607987a0c7f45f578a8ecf47f3c2efeeb64a337a17bc15d72961e66882639aa1.json",
+        "sha256": "afbb94bad6d7e087994a1ea3d0e2885e0d7aaefea857191c3afa80e100e0034d",
+        "usd": 0.0014977,
+        "time": 1793680226.5514758
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/60/606595ccb8cd2ec130a49ece6c7a209c3967665daab42ad1a93bcb953967162c.json",
+        "sha256": "81844f590a55e38dc50d7a400050f97869488534e7a97d32332335618305d06d",
+        "usd": 0.0021303000000000003,
+        "time": 1793683944.5137165
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/eb/ebd41399ff9775b92b79a86f068638faaaf01724b373b4166833a4b481598faf.json",
+        "sha256": "8779f3738326862fa5b712c620b243352c6e644765bfa6e65ffb01a3c0fd8583",
+        "usd": 0.0020446,
+        "time": 1793680319.313691
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/eb/eb690e6390961183a183ef580b1a4c35603f3d98df71d9d83e3eb6dcfbf7a418.json",
+        "sha256": "8ce46486df547efaf61267ac4e2c6d436f98d043082e5034f283de42a91ea914",
+        "usd": 0.0031644,
+        "time": 1793680337.8276033
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ef/ef1b288c70812745aca621910403cc390c4a56ce086a899ac61749fc8360a3e7.json",
+        "sha256": "d7cbe63b17a097a4b05237e0cbb295a3a451788f81e8ad084c4d1420fd437304",
+        "usd": 0.0025581,
+        "time": 1793680189.3518422
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ef/efc8b5814fd8629fe7078726620ed6ab383efcbeac02ecca314aad6ca5139f09.json",
+        "sha256": "dab47569c3cabac477da1a81639c681ad9f26c3c66b1832c18400e7c82d14922",
+        "usd": 0.0026594,
+        "time": 1793684068.4002962
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3c/3c005e30c7da03d014fcacaeb7f9b6900bb3f7417250c5ee59b94501160a5fd2.json",
+        "sha256": "7043e767ad3d03d2f9aaaff5384b731a84f6254aa0c236fa6541c88fbfbb749c",
+        "usd": 0.00336,
+        "time": 1793680240.01318
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3c/3c9bf06ae2b57d1db029fa3864fa4d73082c280c3636d62394f4730e6017ab90.json",
+        "sha256": "1acb812a96c0606f619f2b218582dc3974e6d0f261112dcc9f5b590e29bde8a1",
+        "usd": 0.0014246,
+        "time": 1793684057.3742619
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/83/8393916671be21be58c262bce19fac0b5ed1a156747edbc8cd0c8dd2c4c86bb4.json",
+        "sha256": "2c2ad8f2aa28e65da47d9c69f7c5ad9573fa80556637dd664d9256e72e0d8d3d",
+        "usd": 0.0015962,
+        "time": 1793683940.6577282
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7e/7e093ebaf3490e7720c264325c6356920ac46ad78e660bbe12e0ee77b056a37f.json",
+        "sha256": "f224150e79b402bd4af2c4cf78ac3e3c3add427d620a5f70ec3d06fa7b958d8f",
+        "usd": 0.0013613000000000002,
+        "time": 1793684072.9738357
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/cb/cb8367e546381e3e9633ed15b75bba8bf42bae26e8753ef8019371eee3756cb7.json",
+        "sha256": "0b00c15bf2ff28ce4cab22cd1c7ae345883308ceb9b7a0cbbb9a2d43997c34ec",
+        "usd": 0.0013202,
+        "time": 1793680355.561703
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e0/e0bf0e02bf0ba49efdfc653de62578f5ea43bd751d8596a859c2c45ac65e8115.json",
+        "sha256": "8f08ff11ebd56fb46b8b800d062387cf90a2b2909408df0b956bb8b5ce894235",
+        "usd": 0.0012274,
+        "time": 1793680282.260437
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e0/e0a5ec35bbddc1e9cbef9a990976f7192068662c443fa39efb82b34d5f2c42da.json",
+        "sha256": "bbee9869b3f63ed7f6a7fa303866badc30f315533a484c28028d91c954ebee10",
+        "usd": 0.0015757,
+        "time": 1793680342.4211907
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7c/7c28d1ea89b44de5d5d496521cb9bcba841b903269017d01d4b9baf40ee6a5ca.json",
+        "sha256": "f2837f7b35a050ab6ac3059803c28f86243a2ae69e3c05fa418901432b511650",
+        "usd": 0.0016795,
+        "time": 1793680215.9867651
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7c/7c01bf325d5e901a8ac2027b6f3105d72b8603d3398ecc374af7938d999c4aad.json",
+        "sha256": "bbd5826c36b9db1283b1878142cd62b2b759241cbd0e0f272160ef9ada79f091",
+        "usd": 0.0014809,
+        "time": 1793680331.1372132
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6d/6d97dbba8189a3cb1ffe775151a4223e8aa72e9ffc0942e65d674ae2e6f82532.json",
+        "sha256": "12d50fbd568772a4dfa2ebd3d9ca6eedb5adcd033ed604fb7117ab9181be3010",
+        "usd": 0.0015826000000000002,
+        "time": 1793680217.314677
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6d/6d63b804908e62a8be2227e6854a226a07f036b1daf058e7c4ba8d4763a08a97.json",
+        "sha256": "12149c904d46bab6823d353ccc0035156a3382582f5248f9cc2765dd4a65fcab",
+        "usd": 0.0012019,
+        "time": 1793680244.3148148
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/4c/4cd1c35887079b2bd38c8f1dc49c6e7960b32a71eca9f719936268c9b94242a5.json",
+        "sha256": "3e87f8be87e2b127dc244f5098c1ab2528d3b1a7023c7020277a3f756b9913b7",
+        "usd": 0.0016996000000000001,
+        "time": 1793684043.2337155
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1b/1be4a65ff37b374cf8ee6d70b1f3000e2b452d660bfc8f8f83241366caea3425.json",
+        "sha256": "485dd79df0e3dd7fb043e1f6067166ba395a8c2b7254997d673b2666fbd4d5fa",
+        "usd": 0.0008844000000000001,
+        "time": 1793680250.4879575
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1b/1b9210c691959d51fe3541c5a982c72a58652970c112d4c8a35dda72132833cf.json",
+        "sha256": "ca4f86636c821f737441d06aa4fe8a0f9382d023b2a0a3a0bd0bdf0032ea4c24",
+        "usd": 0.0050334,
+        "time": 1793680340.8979692
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c6/c6b2c888cef9afedfc854ffa2d4a8513311ff0d66d35b80296037cbf44301502.json",
+        "sha256": "66bec004125f53de05544f55332a08f375e1885b12fa2ed82e4ec1d35febcf07",
+        "usd": 0.0018842,
+        "time": 1793680255.558185
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c6/c6fb8d61113a0b505217c02fb2ee79acf4c4c5ea4e13c3064012239a73e67823.json",
+        "sha256": "d3e3566e7e95c961caab92ebcb73fed6f9d58837321ba1db4e9a74ef37c8a3f5",
+        "usd": 0.0050406999999999995,
+        "time": 1793680280.655682
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1a/1a3321a01d95df302cab7fe80353074237317962bc9adc0a88c30e2548e65fc9.json",
+        "sha256": "8558bfc8d49475815895fad4d4f26da2d461973fcb34ddf57ab67a9ffe14814c",
+        "usd": 0.0013684,
+        "time": 1793680318.9178224
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/66/66621b6d4e7812c253135bf614e3833811667527815a8962e3836277bf567d8a.json",
+        "sha256": "af284b6eba5a0f25217c4c68561c405a92a0f97c851eeb54b6dd89c672cbc5ab",
+        "usd": 0.0036079000000000003,
+        "time": 1793680283.8517323
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/66/66ad80829fa81eb909fbf14428559b985c7f8a35966739a00b625f5024b3257b.json",
+        "sha256": "9c5412bc175b3f7b24eb746d353dcdf33532aec43390dcb2fa06c0bdda47fd54",
+        "usd": 0.0024236000000000006,
+        "time": 1793684036.4887784
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/34/34daa25db86503c7187fb4907f47b87613e3919bf4e1d328c6f6e0163160cd08.json",
+        "sha256": "6cebe45e55b8ea1874108fa81e8355bfdad402485f452571b8a74e8e0e6dba11",
+        "usd": 0.0017502000000000001,
+        "time": 1793684059.8152874
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/dd/ddcc946a1207c387f2cf4755ed27a4a9473d729f1c6b6e474cca6283fb6311d8.json",
+        "sha256": "3dd9e49ce5c68493b9b1183876d119fb3261090bf9b3c1f3a9a46a24d0b5a640",
+        "usd": 0.0050947,
+        "time": 1793680167.858638
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/dd/ddbefac897e52dc7b9c197338d85ea990d83b0e6b1853ae4a1880224997aa755.json",
+        "sha256": "28eda1dafc84b5ee81b123f74cde06d99812e85edcd88288b83fe0a1f42aa233",
+        "usd": 0.0025131,
+        "time": 1793680338.9848077
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/4e/4e68d5f552f370e913834d03446f70ab9fd2baaccb520f5aa40411c19292ad31.json",
+        "sha256": "94b83c193eecf12beb326442e1136049365e1bb90ccc3454851640a40d69f8c4",
+        "usd": 0.0010663000000000003,
+        "time": 1793683928.5069635
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/06/060106bc82d8d52a396b2a203fb2f5f64667433a9a979e68964e3bc01102583b.json",
+        "sha256": "fa939d0545a391d091869fe532657e9275467a7a00bf1102875341f1d1956818",
+        "usd": 0.0011771,
+        "time": 1793680255.5349655
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/30/30119418bb3ab06263f9c2cf55ec4a6e3b1f7427be3008539251e563e5c4a16b.json",
+        "sha256": "8bed50085f96917fbc69fcb945b25f8d0a77fa8e036190b4ac92ba4aae64b001",
+        "usd": 0.0006246,
+        "time": 1793680327.2602527
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/53/53481a67713a00203ae1dfed0ca41a0f3b80afdb267d1645dc75723347bb62cf.json",
+        "sha256": "b473a9db60ff113798cd5dd7b46fa448947a5828d452c084cf43b78f72c23b61",
+        "usd": 0.001503,
+        "time": 1793684066.4492767
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/7b/7b0e5bf6f72958bfe6aeb32b5f2f8ceae7fbe7b58d8d4a89ae3ae02e312e7e4d.json",
+        "sha256": "7daa14b822cdbaa9eb33f9f31ca0b0bce7afa845397add5e6b0b6551fb2d066b",
+        "usd": 0.0013854000000000002,
+        "time": 1793683926.3686266
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/14/14a4143f80a77bb989a12ae895cc1d290f39c17103c96ffc0a26f3f549a847aa.json",
+        "sha256": "5539a9e6278eb6f32d426e584074579ff7b28eb85785f93c5cdf2dd0d14f124a",
+        "usd": 0.0014359000000000002,
+        "time": 1793680202.5181196
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/31/3187f380b4e7a9da30edca1e81e69547ea2a0e99285a1f74d295368996a3d3e4.json",
+        "sha256": "5b4cc357eeb900feb9f7ecafa9a067e070f7920fa0bf24e784d53b2d09b3171d",
+        "usd": 0.0038754,
+        "time": 1793680169.5806065
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/31/311f07c42642f676296f1f6587c78766aa95b59ada8632e95fc52b08d05362ac.json",
+        "sha256": "91f8d8ba59eaae57e26214d4da88ae51a496f72811d742c55af1bdb673a477de",
+        "usd": 0.005881700000000001,
+        "time": 1793680366.75348
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b8/b89757fae7b0b1713ab107d7ae33af2d632775168fde8461047b5f1e7eebdfb0.json",
+        "sha256": "08b3a52686a3b2219ea0acdcc7025ebccc6f71ff34148d0c855ccd1bda2b36ea",
+        "usd": 0.0027891000000000005,
+        "time": 1793680258.2831464
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/b8/b85e65252e19d241f5904e23e9f1ab38699e2153b87bd160093a27feba050393.json",
+        "sha256": "6df83a2ebf112e8f6135ff25c72eb9ad782714749d69feb29a98ee1e190ffc54",
+        "usd": 0.0012423000000000002,
+        "time": 1793680321.2943943
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e2/e2e41830c08157dfb96e1c86d3960d52fc985d05b6d9240507bc005a48fe2205.json",
+        "sha256": "72e1c89ed75ef5f518166752feaa4ccf5d17183e5cca1be38882b07006c7a33b",
+        "usd": 0.0030684,
+        "time": 1793680235.4109304
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e2/e23a1277047a8a403be2387aeb04dddc1f52f76dcb5af511e70204772e443cac.json",
+        "sha256": "8de2855aa7eb9d006665febcbe23764157e2a39e870694807a11af3858bfd94e",
+        "usd": 0.0018815,
+        "time": 1793680347.6217659
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e2/e2269f777feb6db6051e063b36e1d5d73f74bffd5a4f29fcc5c5f2e2d9dd0b00.json",
+        "sha256": "4ed7d9c2058facc2905646ad8dfad2374b1c4bd9aeb840c6ab0b8eb149798555",
+        "usd": 0.0016244,
+        "time": 1793680348.7755783
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/de/de2979482b00ae3d264351279604942abd6a1f1b1ae5f5ec777cbfb93e6f3cae.json",
+        "sha256": "4328441a60d81c7bd96f438f756b7aaa4818d3026f7938d85eabdbdbb2bf6ffb",
+        "usd": 0.0020485,
+        "time": 1793680175.2910044
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/65/65d55c254cb235ff2c3bfcb5598c1fffc4bd964db4cceca0e552250d6a5ada69.json",
+        "sha256": "b2dea7f20a01b8e674a89b646b93624bb346ced62f666397da8470d39b7637f5",
+        "usd": 0.0046643000000000006,
+        "time": 1793680158.8838894
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6b/6b5bff259cebd28f0f8b9bc232512cbcce2bae0b5500038b1884b1bd8226fc7c.json",
+        "sha256": "59ca8387abab7a3fe9619a9320d8e8b92c95bc66cf01f37e6c52c816ece8ae31",
+        "usd": 0.0048975,
+        "time": 1793680224.4722614
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6b/6b7522ce6016759f62b3575e74dd08f5ad1ee577a763825f7bb6f8521fd6ffb6.json",
+        "sha256": "11a705389dd594f6d93d0553825f7825b727f839ab66321ae13e28f97ea8c37b",
+        "usd": 0.0013765,
+        "time": 1793680350.9436445
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/51/51ec70eee54607dfc5606d81b8fbdea107f0f3fef70b562dfdb751b2c426b1bd.json",
+        "sha256": "864d612e15cc42ecc01ebe82ddfa33808ac06dc405d0cb25cb0a0905731362f7",
+        "usd": 0.0015509,
+        "time": 1793680179.3689606
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/51/51e3da38085006e1fe18c38984a1171df7ae40d424c24389534fa3bad8148566.json",
+        "sha256": "9027f25de821cecf01b52a53bd88c4ef0bebe42e6b2647667a62ba9242b0f41a",
+        "usd": 0.0012183000000000003,
+        "time": 1793680209.366893
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fb/fbd976bfa43cd64e9af0682332566b8da0cdfd1646166bff56acf0e539984ad3.json",
+        "sha256": "74291165190100316e58312913c972b97f3d59b506d0206cd42868c516f69768",
+        "usd": 0.0010639,
+        "time": 1793680183.225146
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fb/fb1314cd3c4ff24c0457a8d51ae329e4000e2db28b00f8cc5713d60c600a4313.json",
+        "sha256": "aa4d38dc735355d6bc9ebc0224f78f151648d11759e1c91d9a068b55af092037",
+        "usd": 0.0014844,
+        "time": 1793684067.638454
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/89/89730fc683ddb476f8670b609ab91e9a6759760b9228608c677084a2bb390b87.json",
+        "sha256": "9956321713b2ed7f81422ec6365a06f2c6dd70aee964b14043312096e066bec5",
+        "usd": 0.0012125999999999999,
+        "time": 1793680199.8695107
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/89/89239acbb8231003d2d99042b8f4802436900cfc8a993a3054f2dcc4b6f08133.json",
+        "sha256": "074adce29cb09d2e7b4997c47b568a515abb449f65625bf5c24429350668a45d",
+        "usd": 0.0008141,
+        "time": 1793684066.6650198
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/37/37fb99235e23ad5efd7ce28826775155098b2c73a59c10e73f9588bb85236c60.json",
+        "sha256": "71d7f0a439e8e846fc0472aa6a57b8c604d2214f7861126d3e2e9a784ad15ae6",
+        "usd": 0.0010765999999999998,
+        "time": 1793680202.9453015
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/99/99a6b2df9d66a724f13b3f6e7676109f705eb1b5469d7f1cd5fd76065138d24f.json",
+        "sha256": "481c247cdb345ae348668866d238ceee416bb6cea81aee3e3ac8732dd16ee46f",
+        "usd": 0.001229,
+        "time": 1793680214.2281451
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/99/995c0fb801b97866844cb6e0128d576510105fe8f517db6e4dfeea239828e2bc.json",
+        "sha256": "5fb5ea10953991fea38a568d6419621bde7f70f355fcfcb6069f86365d524f08",
+        "usd": 0.0009913,
+        "time": 1793684047.727409
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d9/d9946450ae6bc672e5e7ee400d9cf20505af759bf6846ee5360ffd32d32ab5e2.json",
+        "sha256": "5e9d5b54d60c6d7386b43b81084ca64613224b2e63b20a839a64aa71524000bc",
+        "usd": 0.0010244000000000002,
+        "time": 1793680212.5469987
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3f/3f5660452e5388e0adb740af95d0aef2e82b18aa17e17bd8a7d9ef8d3dde757e.json",
+        "sha256": "86979e4df3b71514f8f236ea717b71deed9ec140620e4021ae22d5706258c489",
+        "usd": 0.0015234,
+        "time": 1793680224.954818
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/21/21dc678b4bc0c2e6216b4e0259bbdd315c43c55cf7954d46dbe9973e1b977f08.json",
+        "sha256": "b4ed0c9ce0bcd1b23519e7add78e3910e2ceacbec0b0eb174d739a04740b8830",
+        "usd": 0.0032574,
+        "time": 1793680242.9579206
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/bb/bb0999624233c2d833382e95186504c8860dc694df475d2aa6a03ac544378bf7.json",
+        "sha256": "d2d20d0618e2bfc862f8d9c81dcfb288759220715ab0a3b61063e5fb4ba2a2d1",
+        "usd": 0.0012207000000000001,
+        "time": 1793680247.239093
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/26/267a2a4eebd7cfa42093e8d01ad522b33e6140894b581af2d3e5d7aa7745ab9b.json",
+        "sha256": "3cb02f57de8287f8d4c09662c4f6a7d0d0cbb650bcc0c230666b5eee7e80869f",
+        "usd": 0.0016772,
+        "time": 1793680245.4729111
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5b/5b34871899c5b37be9c8fb41270f31547855157f11ca6df14c9ce7312b534de9.json",
+        "sha256": "7623a049f11612ef3c3c11b27ccac205c02cb35db3f6a405bbc0ed7057514695",
+        "usd": 0.0016011,
+        "time": 1793680250.359986
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5b/5bd2182d560cb25d3e0e6089df62c712844f2326914f83d7fe637539b101ce6f.json",
+        "sha256": "b54c3ee85b7cd27a928830f3a6bf528ccad60999b35de4e6d345caff537e2ecd",
+        "usd": 0.000664,
+        "time": 1793680337.7045708
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/9c/9c41463d250e5dc593f7564fce5494649fdad7385ffe34b557cd2fc0b9bd7667.json",
+        "sha256": "55167475f74709494629141a0ea3579347b425f84537aa10cf394813bcb03027",
+        "usd": 0.0013615,
+        "time": 1793680254.0842118
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/90/9087ef1aed06e9b21272ed68a41c0596484de466d51e738dd0a2da0eca6b0cf4.json",
+        "sha256": "a747981eb336ff4b70822da4228f3d0e1fc44fd3bf369aebab00504de8c17d4d",
+        "usd": 0.0025896000000000005,
+        "time": 1793680276.5441787
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6f/6f6408afe4265081b4d7b2c27ad07e81d7c66aaff5a3df961aae57c7313bb0a3.json",
+        "sha256": "73f82e43f0801c7d80b29e40ce2bb61b352839cf135083d95442eb3bfea71662",
+        "usd": 0.002087,
+        "time": 1793680279.4975142
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/19/196bbbe43df512fcf8ce3b73072ea41cab98f08027e8c5a93db1c6a3d25ee4bd.json",
+        "sha256": "f6ec2343f36b289aa2c9947062e0fc560072f1312e926854827717316d1db8fe",
+        "usd": 0.0031546000000000005,
+        "time": 1793680276.275534
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/19/1984933a2779a4ef2f0aee217537e26d0ae6dd421642567a7562d83b2a0f33e9.json",
+        "sha256": "0ae2cf123312098b1227a53ebb446b9e2a5123cb1f3edcfb27dc5b087aa7fafa",
+        "usd": 0.0017947,
+        "time": 1793680348.7312064
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/cc/cc29ce6b5d5110d23ff589994c5cbb6135247a747bbede778965e27031322110.json",
+        "sha256": "50d1246cd838759b75ba13462d79e6e06942cd0eb94d270b97de6123b90bfb90",
+        "usd": 0.000517,
+        "time": 1793680285.8910525
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/24/24cf6f0f15b296a6b21152aed5f9e922decea2d9093a629b5ef8024a9486f218.json",
+        "sha256": "9efe3262b51d3ac949cc7e985e120500a5980298354ccfbf86cfcc5bc23a3bcf",
+        "usd": 0.0016983000000000002,
+        "time": 1793680298.818193
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/24/24b5f9649c90ed450ad5bddef7e3e83dd0c842b2a23725a6887465483708fc77.json",
+        "sha256": "e8ac60618220cb85f55b552330dcc6a391d4cb588301b2dd77be3322228f094d",
+        "usd": 0.0016899,
+        "time": 1793684057.7895617
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/17/1788eb693b85b2a3a9f6556f9affe99d117155d1677da9bfb8230d23a363d9fc.json",
+        "sha256": "e84669961b5ba3cef659d448b3d2dc7016c10a81b5f10d450c406f34a3a575d6",
+        "usd": 0.001369,
+        "time": 1793680318.8391957
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f6/f6ceff8e33f70fb75f5bdff8f8a1eb539dcef58c482dabb3df6dfa0c8f942819.json",
+        "sha256": "d0d5374e51b3738f5dd3fa2afce0c95115e9f21ea79ebde479342d476ddeb90e",
+        "usd": 0.0011025,
+        "time": 1793680320.440962
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f6/f6a968b32145f2880dc296a4ea6ce00736f5624f2be41e6ee730b1763e9d579c.json",
+        "sha256": "690879d6f8493dae9c43ab4d2d903ef96e7667c6b8eb36f08a2af63271700944",
+        "usd": 0.0022818,
+        "time": 1793680355.9314904
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/cf/cfb306b0fd9975cc26d2b62f9a0c0fadd52ad4ed7f36eabc80d6b2dfec75f4c1.json",
+        "sha256": "1dd3ad73f48f318dba180aafe42b8ad98d025d0b53bcd6b215117c7216e34575",
+        "usd": 0.0015541,
+        "time": 1793680324.7329283
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/2d/2d41c7ed67308100ad849ef19b90a51679ee87ab0ebcab6d3eb9d4d4723f518c.json",
+        "sha256": "2e27e60b030351a36a090e15bd756ec17146d080842fef010841fef5aa45e10a",
+        "usd": 0.001589,
+        "time": 1793680325.1360836
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/2d/2d982457d5ccac25506e371525bd9b72ae89335922e318b87c662853633b3591.json",
+        "sha256": "7478d491f18d4cab6e7b9e713f9fbc72aff97790f3f8d7c5069eba2014aca466",
+        "usd": 0.0031985,
+        "time": 1793680350.0564246
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/aa/aa8e27f41f9563448c5030b4376788f710e4f797c1df5c83458ac04d09af8a2c.json",
+        "sha256": "7e4d9b554a444de3b85080bc544c3d8ef8c3945ca1111f5b4c4803b6fa6f3e52",
+        "usd": 0.003373,
+        "time": 1793680339.0189157
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/46/462e2d24c766a69188ca1c3137756a99d08922681df9df15aec73e57e473d7eb.json",
+        "sha256": "dcc99a726815adbebf2de1e3d27048f45073692b8fe03bc966d59f69c04ef359",
+        "usd": 0.0035497000000000003,
+        "time": 1793680337.7747061
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/44/4459a6047b86f0c73956792ef23021a64d42059e0835c542861e40e27b80548b.json",
+        "sha256": "5458e27348328d47bfd0fd53be0c727a224275bd3e41b3b9ca281d1c9812c717",
+        "usd": 0.0012205999999999999,
+        "time": 1793680343.437289
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/87/87f9cc974d55f1d257b0d813d5f41fa8ecf93b1336872d6a62fbefde7cac3006.json",
+        "sha256": "92a2c97a73c943c8f3bc20ab27ad2075c786daf1abd19f6648895275c2bc1acb",
+        "usd": 0.0012862000000000001,
+        "time": 1793680344.8836975
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/72/721e6cc92e9998419c5da49f976cfa1344b63dd1daab894383975fed4b7b8efd.json",
+        "sha256": "f053514a46900b1f8b3884114989690ef208cca3c3c4ceadbc24211002513bed",
+        "usd": 0.0012027000000000001,
+        "time": 1793680342.7790148
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/72/724a8772523c30a6cb307e4251436e0699578e2231fe5f1d9626f6e1c5a3c164.json",
+        "sha256": "647019969e5e2f01bee8beabc08a408873b79328441c96f21aacd1f457f84faa",
+        "usd": 0.0038256,
+        "time": 1793683989.6691418
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/72/72f78d0e1063e5ebdeaefc3713f3534e2610670b29f55d65b88809ac444c3c8d.json",
+        "sha256": "db953f3a2092bc6793ac773ead61343d20778856f02e520766781b6866a20e1c",
+        "usd": 0.0022175999999999997,
+        "time": 1793684047.0556703
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f8/f8b9231b5b138c0da51ba8ab99769dcf65c9ab73c6e476ffd669e392cfc53bdf.json",
+        "sha256": "428d7ab025742a0cd79a22e5a992224eab3d12fae24f609af7d60f8cad29bd6d",
+        "usd": 0.0010114000000000002,
+        "time": 1793680339.966427
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/50/50667d643b4b26b0f36f3414e92df6b632c59978098d726d59a533ff53eedbda.json",
+        "sha256": "3b9c98232ceeec9c1205c6d6b019c83a7b93a9771dfe46e8759ca335d6a33fd2",
+        "usd": 0.001361,
+        "time": 1793683917.1331751
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/50/507d1be57bd0623515ccd56eceb16402225ffdf373679e136b6acec8d6ea496d.json",
+        "sha256": "77e8d6b4f659200ca6b02244bc01b6dd268114e47a469af87a1f185395e8da33",
+        "usd": 0.0043953,
+        "time": 1793683922.2409494
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/50/50a563ab3e1d40aac788ab07f739f2791d1e6944501ab2acae504a218630d990.json",
+        "sha256": "e1288163e3a17a5fdc257752507aa8286b04076f14d262f2c931aa26eeccbb18",
+        "usd": 0.0008091,
+        "time": 1793683929.046012
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/50/50b955118648eff2f38880c658c760659679b7ef40f185d5fd0aabba8bd9caeb.json",
+        "sha256": "641a9a5dd020c7bb90c205ee29a2347aba69a57a97bc95c4e5302c8e39a266bb",
+        "usd": 0.0038304000000000003,
+        "time": 1793684033.5359936
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/6c/6ced1113169dd0bfce3c3f699eaf74d1a1f6472258815b015f2e2fb5bb29c591.json",
+        "sha256": "cd2965a847734114d14761c69bd308900064cfe732c2c96a468f165375df8903",
+        "usd": 0.0020784,
+        "time": 1793683907.747201
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/85/8535b615655f3576a49ac527bf408fb47b72a89bebf2b9d2ce55ddcb3478cdb0.json",
+        "sha256": "3253a32721117d2f911bbfcb5b13960309301c1f0f8b398adfc0af1f2960c624",
+        "usd": 0.0010723000000000002,
+        "time": 1793684069.5777743
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/2a/2a31da435ef74c5edcb4ba01b966a95a68f4c6960bf2bdfd01c7c91efcd38cb7.json",
+        "sha256": "871ef4a867500d995b1b94d2a0f8958908970df14c7683269647c4f8bcad135b",
+        "usd": 0.0026181,
+        "time": 1793683916.6844113
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/cd/cda75ea89578ec8a5d21997fda8d3f85ac087b1a2163597182a6506ca3ab2fb3.json",
+        "sha256": "9697ebb201a20a5c9055e72a87e2742ddc5f4870a352888a58792adcee3e78ab",
+        "usd": 0.0012194,
+        "time": 1793683923.3268244
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5e/5e49ea083c8be6566cd542c28f709ab10b4dfe61ccc641de3a97d814f992c2e5.json",
+        "sha256": "7543b4afc48907beea5a5ee8e8fc8e7ebadc21cce479848cf531f516bb1d6bcf",
+        "usd": 0.0009166,
+        "time": 1793684069.6003158
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f5/f583c7650511eb77fae8a828811c91f1d4d3c3593be524cb2089979a0e3a8cbf.json",
+        "sha256": "8f2e0c9863e8f55cef00d3ee9167235c658adfdf10c38b59b3801f123ffd84e1",
+        "usd": 0.005564400000000001,
+        "time": 1793683897.756609
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f5/f5b18e95673e34ce9b02546a74cada7d1efdc41fc596271ba320a4224365618d.json",
+        "sha256": "0a7e37104229ce5335245e1735eb80fb1e2b6d1b972c68885131850cd215276d",
+        "usd": 0.0012445,
+        "time": 1793683919.0080616
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/2b/2b7bd13bd3b62b7a4bb6d62fff31c9a4be6387c7786188c89f97898385d2099a.json",
+        "sha256": "8336990f5f740a5c06023f9794a79b202f88683ce3c242fe75d1c9f3fe66f942",
+        "usd": 0.005297,
+        "time": 1793684050.7512999
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f1/f1f649db43cd3642ab92574b35ba5883a6034df9e0dad6b8683a48476b718c4f.json",
+        "sha256": "f40a34570db5b66188fa5d68ca3f9fb659f8bca5cc73ba8e57d1f71b1859c1cf",
+        "usd": 0.0008748000000000001,
+        "time": 1793683926.888817
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/f1/f10a1cffee4213a5b9338a664f4974ced2db4d21914295d67f30bc1026e24b10.json",
+        "sha256": "c0ed5b368f5ef9595053624e0e1389412a6e647c17e80401ad81fb5f2b7cc80e",
+        "usd": 0.0020814,
+        "time": 1793684049.422348
+      },
+      {
+        "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/5f/5f9526aef85c8a92aee8f50934ca762b17b8a7589c92349be39d73e71fb853a9.json",
+        "sha256": "f5e9510149ee3959c3481597bb3b0b71340d4d47b9928c68749012eccf4e97fa",
+        "usd": 0.0015984,
+        "time": 1793683918.5352874
+      }
+    ]
+  },
+  "spent_usd": 4.790360500000015,
+  "reserved_usd": 0.0283837,
+  "max_usd": 10.0,
+  "budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+  "total_required_usd": 4.981747350000015
+}

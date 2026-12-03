@@ -1,0 +1,22 @@
+{
+  "report_sha256": "a4ef0fefc8850d00a00c46db1e7345454e9742110322883c3fc3f91f10be0688",
+  "report_han_characters": 8604,
+  "local_links_checked": 44,
+  "broken_links": 0,
+  "employee_trace_arithmetic_verified": true,
+  "historical_patch_decisions_verified": 17,
+  "historical_versions_verified": 4,
+  "no_gate_cache_failures": true,
+  "rq1_predictions_recomputed": true,
+  "reward_transcript_mismatch_reproduced": true,
+  "new_model_calls": 0,
+  "training_started": false,
+  "original_code_modified": false,
+  "original_results_modified": false,
+  "limitations": [
+    "Full scientist CLI not reproduced: cache gaps retained.",
+    "Original CLI threshold arguments not fully archived; replay uses current defaults.",
+    "Completion checkpoints reused saved snapshots; not rerun in historical workspaces.",
+    "Final-segment split is diagnostic; no scoring fix or corrected training curves produced."
+  ]
+}

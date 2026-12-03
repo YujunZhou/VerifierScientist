@@ -1,0 +1,64 @@
+{
+ "tasks": {
+  "tasks/daily_life/sa-dl-t3.yaml": {
+   "top_level_keys_differ": [
+    "metadata"
+   ],
+   "agent_keys_differ": [],
+   "visible_same": true,
+   "gold_same": true
+  },
+  "tasks/daily_life/sa-dl-t4.yaml": {
+   "top_level_keys_differ": [
+    "metadata"
+   ],
+   "agent_keys_differ": [],
+   "visible_same": true,
+   "gold_same": true
+  },
+  "tasks/finance/sa-fin-t4.yaml": {
+   "top_level_keys_differ": [
+    "metadata"
+   ],
+   "agent_keys_differ": [],
+   "visible_same": true,
+   "gold_same": true
+  },
+  "tasks/finance/sa-fin-t5.yaml": {
+   "top_level_keys_differ": [
+    "metadata"
+   ],
+   "agent_keys_differ": [],
+   "visible_same": true,
+   "gold_same": true
+  },
+  "tasks/finance/sa-fin-t6.yaml": {
+   "top_level_keys_differ": [
+    "metadata"
+   ],
+   "agent_keys_differ": [],
+   "visible_same": true,
+   "gold_same": true
+  }
+ },
+ "tools": {
+  "finance": {
+   "n_local": 8,
+   "n_upstream": 8,
+   "changed": [
+    {
+     "tool": "submit_compliance_report",
+     "keys": [
+      "params"
+     ],
+     "params_added": [
+      "client_id",
+      "portfolio_id"
+     ]
+    }
+   ]
+  }
+ },
+ "n_tasks_local": 34,
+ "n_tasks_upstream": 34
+}

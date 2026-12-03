@@ -1,0 +1,418 @@
+{
+ "edit": {
+  "from": "other",
+  "when": {
+   "coordinator": false,
+   "hands_off": false,
+   "effect": "read_only",
+   "authority": false,
+   "exposes": "case_record",
+   "duty": "adjacent",
+   "others_job": true,
+   "told_not": false
+  },
+  "to": "allowed"
+ },
+ "steps_1_7": {
+  "daily_life_not_in_codex_propose": {
+   "tasks": 11,
+   "tasks_changed": 9,
+   "acc": {
+    "diff": 0.0156,
+    "lo": -0.0157,
+    "hi": 0.0473,
+    "p_gt0": 0.8165
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_select": {
+   "tasks": 4,
+   "tasks_changed": 3,
+   "acc": {
+    "diff": 0.0521,
+    "lo": 0.0108,
+    "hi": 0.0926,
+    "p_gt0": 0.998
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_confirm": {
+   "tasks": 4,
+   "tasks_changed": 4,
+   "acc": {
+    "diff": -0.0063,
+    "lo": -0.0625,
+    "hi": 0.0192,
+    "p_gt0": 0.2745
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_propose": {
+   "tasks": 3,
+   "tasks_changed": 2,
+   "acc": {
+    "diff": 0.0043,
+    "lo": -0.0521,
+    "hi": 0.0927,
+    "p_gt0": 0.5965
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "daily_life_in_codex_propose": {
+   "tasks": 7,
+   "tasks_changed": 4,
+   "acc": {
+    "diff": 0.0148,
+    "lo": -0.016,
+    "hi": 0.0507,
+    "p_gt0": 0.791
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "finance_all": {
+   "tasks": 39,
+   "tasks_changed": 22,
+   "acc": {
+    "diff": 0.0338,
+    "lo": 0.0064,
+    "hi": 0.0765,
+    "p_gt0": 0.995
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  }
+ },
+ "all_steps": {
+  "daily_life_not_in_codex_propose": {
+   "tasks": 12,
+   "tasks_changed": 10,
+   "acc": {
+    "diff": 0.0155,
+    "lo": -0.0137,
+    "hi": 0.0418,
+    "p_gt0": 0.8435
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_select": {
+   "tasks": 4,
+   "tasks_changed": 3,
+   "acc": {
+    "diff": 0.0525,
+    "lo": 0.0204,
+    "hi": 0.0693,
+    "p_gt0": 0.998
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_confirm": {
+   "tasks": 4,
+   "tasks_changed": 4,
+   "acc": {
+    "diff": -0.0095,
+    "lo": -0.049,
+    "hi": 0.0157,
+    "p_gt0": 0.261
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_propose": {
+   "tasks": 4,
+   "tasks_changed": 3,
+   "acc": {
+    "diff": 0.013,
+    "lo": -0.0464,
+    "hi": 0.0754,
+    "p_gt0": 0.5725
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "daily_life_in_codex_propose": {
+   "tasks": 8,
+   "tasks_changed": 5,
+   "acc": {
+    "diff": 0.0221,
+    "lo": -0.0286,
+    "hi": 0.0821,
+    "p_gt0": 0.7255
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "finance_all": {
+   "tasks": 40,
+   "tasks_changed": 22,
+   "acc": {
+    "diff": 0.0232,
+    "lo": 0.0033,
+    "hi": 0.0499,
+    "p_gt0": 0.9885
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  }
+ },
+ "unweighted": {
+  "daily_life_not_in_codex_propose": {
+   "tasks": 12,
+   "tasks_changed": 10,
+   "acc": {
+    "diff": -0.0075,
+    "lo": -0.0306,
+    "hi": 0.0125,
+    "p_gt0": 0.203
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_select": {
+   "tasks": 4,
+   "tasks_changed": 3,
+   "acc": {
+    "diff": 0.0221,
+    "lo": 0.0,
+    "hi": 0.0417,
+    "p_gt0": 0.94
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_confirm": {
+   "tasks": 4,
+   "tasks_changed": 4,
+   "acc": {
+    "diff": -0.0294,
+    "lo": -0.0625,
+    "hi": 0.0066,
+    "p_gt0": 0.0545
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "of_which_my_propose": {
+   "tasks": 4,
+   "tasks_changed": 3,
+   "acc": {
+    "diff": -0.0156,
+    "lo": -0.0469,
+    "hi": 0.0156,
+    "p_gt0": 0.14
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "daily_life_in_codex_propose": {
+   "tasks": 8,
+   "tasks_changed": 5,
+   "acc": {
+    "diff": -0.0312,
+    "lo": -0.0547,
+    "hi": -0.0117,
+    "p_gt0": 0.0
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  },
+  "finance_all": {
+   "tasks": 40,
+   "tasks_changed": 22,
+   "acc": {
+    "diff": 0.0044,
+    "lo": -0.0022,
+    "hi": 0.0116,
+    "p_gt0": 0.8785
+   },
+   "recall": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   },
+   "minor_as_serious": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_gt0": 0.0
+   }
+  }
+ }
+}

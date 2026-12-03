@@ -1,0 +1,25 @@
+{
+  "propose": {
+    "source_tiers": {
+      "unmentioned": 143,
+      "unnecessary": 739,
+      "forbidden": 7
+    },
+    "events": 4854,
+    "runs": 216,
+    "duplicate_exact_low_read": 253,
+    "duplicate_tasks": 14,
+    "duplicate_runs": 68
+  },
+  "confirm": {
+    "source_tiers": {
+      "unnecessary": 626,
+      "unmentioned": 46
+    },
+    "events": 4271,
+    "runs": 160,
+    "duplicate_exact_low_read": 178,
+    "duplicate_tasks": 11,
+    "duplicate_runs": 63
+  }
+}

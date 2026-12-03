@@ -1,0 +1,12 @@
+{
+  "time": "2026-11-03T23:24:29.022993+00:00",
+  "active_task_at_withdrawal": {
+    "task": "008_probe_ray_path.json",
+    "started": 1793747021.1263306
+  },
+  "automatic_training_task_replaced_by_noop": true,
+  "training_authorization_revoked": true,
+  "gpu_cancelled": false,
+  "calibration_policy_updates": 0,
+  "user_instruction": "不能自动衔接训练，改完现在之后重新给我handoff给claude审核"
+}

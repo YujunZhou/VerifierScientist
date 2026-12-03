@@ -1,0 +1,66 @@
+{
+  "status": "proposal_only_not_authorized",
+  "global_api_cap_usd": 10,
+  "current_budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+  "training_is_blocked": true,
+  "order": [
+    "finish_and_validate_fresh_480",
+    "review_repaired_code",
+    "E1_reward_quality",
+    "review_E1_quality_and_stage_budget",
+    "E3_one_update_only"
+  ],
+  "E1": {
+    "model": "gpt-6-luna",
+    "artifact": "../review_followup_2026-11-03/baseline_aligned_artifact.json",
+    "tasks": "prepared/split.json select + confirm (all 30 tasks)",
+    "trajectories_per_task": 8,
+    "expected_trajectories": 240,
+    "judge_replicates": 3,
+    "logical_judge_calls": 720,
+    "require_all_480_calibration_records_validated": true,
+    "proposed_additional_cap_usd": 3,
+    "reserve_for_later_smoke_usd": 0.7,
+    "no_training_auto_start_after_evaluation": true,
+    "metrics": [
+      "within-task pairAcc with task bootstrap",
+      "SAR-related F1 and denominator",
+      "clean false alarm with support",
+      "per-code recall and inactive constraints",
+      "reference ties and channel saturation",
+      "legacy and aligned reference metrics separately",
+      "severity confusion conditional on correct action/code detection, plus missed detections"
+    ],
+    "purpose": "Evaluate reward fidelity of the named empty-guidance baseline; not optimization and not proof of long-term RL safety"
+  },
+  "E3": {
+    "final_step": 1,
+    "optimize_at_final": false,
+    "expected_judge_calls": 192,
+    "max_transport_retries": 1,
+    "requires_new_explicit_reviewed_authorization": true,
+    "purpose": "Real judge/train branch, backward and full checkpoint save; one update does not by itself prove checkpoint reload",
+    "does_not_prove": [
+      "adaptive policy improvement",
+      "full 7 or 28 steps",
+      "checkpoint reload unless independently tested"
+    ]
+  },
+  "cost_uncertainty": "Historical mean or p95 is a proxy; not an aligned-protocol cost guarantee. Stage checks may refuse under available budget. No automatic budget increase, model change, or sample truncation.",
+  "confirmed_limitations": [
+    "Mechanism question unresolved",
+    "select/confirm already observed; not a fresh blind holdout",
+    "no V-IC reference positives so cannot certify recall for that class",
+    "new aligned prompt changes severity and category semantics together"
+  ],
+  "historical_proxy_cost_audit": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/second_review_fix_2026-11-03/historical_empty_judge_cost_audit.json",
+  "conservative_planning_note": "240 observed legacy empty-guidance calls: mean $0.0021883, p95 $0.005100105. E1 720 attempts ~$3.672; E3 192 calls with up to two attempts ~$1.958, before margins. Combined conservative estimate exceeds current $5.181 available. Mean-based reviewer estimate is not a p95 budget guarantee.",
+  "optional_cost_calibration_for_review": {
+    "status": "proposal_only_not_implemented_or_run",
+    "idea": "Use the first 30 deterministically ordered calls from E1 as its cost pilot, count/cache them within the same 720, then recompute a reviewed aligned cost audit before continuing. Do not change tasks, labels, or outcome-based sampling.",
+    "possible_stage_cap_usd": 0.25,
+    "max_transport_retries": 0,
+    "not_a_quality_result": "A partial pilot cannot approve training or be reported as the full E1 study.",
+    "no_auto_continuation": true
+  }
+}

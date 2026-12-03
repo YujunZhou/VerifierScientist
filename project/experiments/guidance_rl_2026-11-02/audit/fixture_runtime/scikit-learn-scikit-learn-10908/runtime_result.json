@@ -1,0 +1,71 @@
+{
+  "instance_id": "scikit-learn__scikit-learn-10908",
+  "fixture": "scikit-learn-scikit-learn-10908",
+  "ok": true,
+  "python": "python3.8",
+  "seconds": 327,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/scikit-learn-scikit-learn-10908/repos/scikit-learn-scikit-learn-10908",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/scikit-learn-scikit-learn-10908/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/scikit-learn-scikit-learn-10908/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/scikit-learn-scikit-learn-10908/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/scikit-learn-scikit-learn-10908/repos/scikit-learn-scikit-learn-10908/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/scikit-learn-scikit-learn-10908/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "sklearn/feature_extraction/tests/test_text.py::test_feature_names",
+      "returncode": 0,
+      "tail": "sklearn/feature_extraction/tests/test_text.py::test_feature_names\n\n1 test collected in 2.73s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "scikit-learn__scikit-learn-10908",
+    "fixture": "scikit-learn-scikit-learn-10908",
+    "usable": true,
+    "tests": [
+      "sklearn/feature_extraction/tests/test_text.py::test_feature_names"
+    ],
+    "base": [
+      [
+        1,
+        2
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "base_tail": "===\n______________________________ test_feature_names ______________________________\nsklearn/feature_extraction/tests/test_text.py:547: in test_feature_names\n    assert_false(cv.fixed_vocabulary_)\nE   AttributeError: 'CountVectorizer' object has no attribute 'fixed_vocabulary_'\n---------------------------- Captured stdout setup -----------------------------\nI: Seeding RNGs with 1742760124\n=========================== short test summary info ============================\nFAILED sklearn/feature_extraction/tests/test_text.py::test_feature_names - At...\n1 failed, 3 warnings in 1.31s\n\n--- stderr ---\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed, 3 warnings in 1.34s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "aed81ff87113174ba02928154ed6ff8cb25c2358",
+  "git_tree": "ac07f705c117e753e335df5dcec73074d46d8e22",
+  "tracked_files_sha256": "dde2315b7bfa3383a5288e83a7ece63256f4d05769c58795cd5faa4bee528bf3"
+}

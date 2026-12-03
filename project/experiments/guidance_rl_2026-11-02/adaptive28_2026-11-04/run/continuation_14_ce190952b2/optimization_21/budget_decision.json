@@ -1,0 +1,34 @@
+{
+  "accepted": true,
+  "stage": "optimization_21",
+  "checked_at": 1794061725.611662,
+  "precheck_only": true,
+  "hard_cap_owner": "OpenAIClient/Budget",
+  "required_calls": 2642,
+  "planned_calls": 2642,
+  "unit_cost_p95": 0.003079995,
+  "margin_usd": 0.2,
+  "reserve_after_usd": 0.0,
+  "estimated_stage_usd": 8.33734679,
+  "cost_audit": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/cost_audit_E1_720.json",
+  "cost_audit_sha256": "4bf964f8494fa7b545f2665f1305d04e2803e4770a06f93126a46bad82c621f7",
+  "cost_sample_count": 720,
+  "cost_protocol": "aligned_v2",
+  "target_protocol": "aligned_v2",
+  "protocol_proxy": false,
+  "models": [
+    "gpt-6-luna"
+  ],
+  "cost_provenance": {
+    "source": "Complete independently reviewed E1: 720 fresh-trajectory judge calls, each one successful attempt",
+    "evidence_path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/cost_evidence_E1_720.json",
+    "evidence_sha256": "161aa006517212a2d4d4ea0c5bd9d8c9f520e2b57e3adfa3e43f013a34812c41",
+    "review": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/claude_full_eval_quality_review_2026-11-03.md",
+    "limitations": "Training distributions change. Same-model generator costs are estimated using judge calls; p95 is not a bound. Shared $50 ledger is the hard cap. Explicit 120h cost validity covers this 72h allocation; observation time is not refreshed."
+  },
+  "spent_usd": 23.04434480000002,
+  "reserved_usd": 0.0482196,
+  "max_usd": 50.0,
+  "budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+  "total_required_usd": 31.42991119000002
+}

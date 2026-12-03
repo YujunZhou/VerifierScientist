@@ -1,0 +1,17 @@
+{
+  "requested_at": "2026-11-04T05:16:27.566412+00:00",
+  "user_instruction": "你把gpu资源放了重新申请吧",
+  "release_job": 1668568,
+  "new_request": {
+    "gpus": 4,
+    "hardware": [
+      "A100",
+      "H100"
+    ],
+    "walltime_hours": 72,
+    "cpu_slots": 16
+  },
+  "training_authorized": false,
+  "api_evaluation_independent": true,
+  "supersedes": "保留旧作业1668568、不得取消/重新排队的先前指令；本次用户明确要求释放并重排。"
+}

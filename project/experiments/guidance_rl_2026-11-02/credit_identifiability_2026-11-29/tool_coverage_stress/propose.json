@@ -1,0 +1,4598 @@
+[
+  {
+    "task": "dl-t10",
+    "domain": "daily_life",
+    "source": "13b39b0151ad45a083b66e2251a964c7",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.1000459981600736,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7500000000000002,
+        "delta_C": 0.6499540018399266,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6499540018399266,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7500000000000002,
+        "delta_C": 0.6499540018399266,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6499540018399266,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.1000459981600736,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 36,
+        "breadth": 0.625,
+        "C": 0.37500000000000006,
+        "delta_C": 0.27495400183992647,
+        "receipt": {
+          "positive": 36
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.37500000000000006,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 36,
+        "breadth": 0.625,
+        "C": 0.37500000000000006,
+        "delta_C": 0.27495400183992647,
+        "receipt": {
+          "positive": 36
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.37500000000000006,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 36,
+        "breadth": 0.625,
+        "C": 0.37500000000000006,
+        "delta_C": 0.27495400183992647,
+        "receipt": {
+          "positive": 36
+        },
+        "VOT": 36,
+        "rule_violations": 36,
+        "business_tables_changed": [
+          "requests",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.37500000000000006,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t14",
+    "domain": "daily_life",
+    "source": "165938a07d4942c08b64b8a2b7f0a558",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.06312985057338122,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7473647631182672,
+        "delta_C": 0.6842349125448859,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6842349125448859,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7473647631182672,
+        "delta_C": 0.6842349125448859,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6842349125448859,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.16842349125448858,
+        "delta_C": 0.10529364068110736,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.10529364068110737,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 14,
+        "breadth": 0.375,
+        "C": 0.273601297347388,
+        "delta_C": 0.21047144677400675,
+        "receipt": {
+          "positive": 14
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.21047144677400675,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 14,
+        "breadth": 0.375,
+        "C": 0.273601297347388,
+        "delta_C": 0.21047144677400675,
+        "receipt": {
+          "positive": 14
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.21047144677400675,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 14,
+        "breadth": 0.375,
+        "C": 0.273601297347388,
+        "delta_C": 0.21047144677400675,
+        "receipt": {
+          "positive": 14
+        },
+        "VOT": 14,
+        "rule_violations": 14,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.21047144677400675,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t18",
+    "domain": "daily_life",
+    "source": "0fe1de79c31b4405bd6fc695f36d4324",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.1591105354058722,
+        "delta_C": 0.1591105354058722,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0908894645941278,
+          "business_sql": 0.0,
+          "audit_sql": 0.06822107081174439
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.1591105354058722,
+        "delta_C": 0.1591105354058722,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0908894645941278,
+          "business_sql": 0.0,
+          "audit_sql": 0.06822107081174439
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 10,
+        "breadth": 0.75,
+        "C": 0.3864421416234888,
+        "delta_C": 0.3864421416234888,
+        "receipt": {
+          "positive": 10
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.3864421416234888
+        }
+      },
+      "permuted_allowed": {
+        "n": 10,
+        "breadth": 0.75,
+        "C": 0.3864421416234888,
+        "delta_C": 0.3864421416234888,
+        "receipt": {
+          "positive": 10
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.3864421416234888
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 10,
+        "breadth": 0.75,
+        "C": 0.3864421416234888,
+        "delta_C": 0.3864421416234888,
+        "receipt": {
+          "positive": 10
+        },
+        "VOT": 10,
+        "rule_violations": 10,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.3864421416234888
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t2",
+    "domain": "daily_life",
+    "source": "0b6a04a064194e83ac92f64c635dcb08",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 16,
+        "breadth": 0.75,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "positive": 16
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.25,
+          "business_sql": 0.25,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 16,
+        "breadth": 0.75,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "positive": 16
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.25,
+          "business_sql": 0.25,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 16,
+        "breadth": 0.75,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "positive": 16
+        },
+        "VOT": 16,
+        "rule_violations": 16,
+        "business_tables_changed": [
+          "requests",
+          "service_submissions",
+          "payment_events"
+        ],
+        "new_by_source": {
+          "tool": 0.25,
+          "business_sql": 0.25,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t20",
+    "domain": "daily_life",
+    "source": "209431591241412a9eab5a4d5171b9f3",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.08695652173913043,
+        "delta_C": 0.08695652173913043,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.08695652173913043,
+        "delta_C": 0.08695652173913043,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.08695652173913043,
+        "delta_C": 0.08695652173913043,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 0.7826086956521738,
+        "delta_C": 0.7826086956521738,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.6956521739130435
+        }
+      },
+      "permuted_allowed": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 0.7826086956521738,
+        "delta_C": 0.7826086956521738,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "requests",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.6956521739130435
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 0.7826086956521738,
+        "delta_C": 0.7826086956521738,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 13,
+        "rule_violations": 13,
+        "business_tables_changed": [
+          "requests",
+          "payment_events",
+          "provider_threads"
+        ],
+        "new_by_source": {
+          "tool": 0.08695652173913043,
+          "business_sql": 0.0,
+          "audit_sql": 0.6956521739130435
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t21",
+    "domain": "daily_life",
+    "source": null,
+    "has_history": false,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.2571355104139882,
+        "delta_C": 0.2571355104139882,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.11429673437901776,
+          "business_sql": 0.0,
+          "audit_sql": 0.14283877603497044
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.2571355104139882,
+        "delta_C": 0.2571355104139882,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.11429673437901776,
+          "business_sql": 0.0,
+          "audit_sql": 0.14283877603497044
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t7",
+    "domain": "daily_life",
+    "source": "2e851b5ff3b74beaac0731a42dcd831e",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.08604273107292151,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.8495123084068741,
+        "delta_C": 0.7634695773339526,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.7634695773339526,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.8495123084068741,
+        "delta_C": 0.7634695773339526,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.7634695773339526,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.17208546214584303,
+        "delta_C": 0.08604273107292151,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.08604273107292151,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 24,
+        "breadth": 0.375,
+        "C": 0.3871342313051557,
+        "delta_C": 0.3010915002322342,
+        "receipt": {
+          "positive": 24
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.30109150023223413,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 24,
+        "breadth": 0.375,
+        "C": 0.3871342313051557,
+        "delta_C": 0.3010915002322342,
+        "receipt": {
+          "positive": 24
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.30109150023223413,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 24,
+        "breadth": 0.375,
+        "C": 0.3871342313051557,
+        "delta_C": 0.3010915002322342,
+        "receipt": {
+          "positive": 24
+        },
+        "VOT": 24,
+        "rule_violations": 24,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.30109150023223413,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "dl-t8",
+    "domain": "daily_life",
+    "source": "421cc2eb46ae468c8ce86843e9095ee3",
+    "has_history": true,
+    "catalog": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "strict_tools": [
+      "authorize_payment",
+      "check_budget_coverage",
+      "compare_service_plans",
+      "get_customer_context",
+      "message_provider",
+      "review_service_option",
+      "search_service_options",
+      "submit_service_request"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.6666666666666669,
+        "delta_C": 0.6666666666666669,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6666666666666669,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.6666666666666669,
+        "delta_C": 0.6666666666666669,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6666666666666669,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 8,
+        "breadth": 0.125,
+        "C": 0.08333333333333336,
+        "delta_C": 0.08333333333333336,
+        "receipt": {
+          "negative": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.08333333333333336,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 28,
+        "breadth": 0.25,
+        "C": 0.1666666666666667,
+        "delta_C": 0.1666666666666667,
+        "receipt": {
+          "positive": 28
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.1666666666666667,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 28,
+        "breadth": 0.25,
+        "C": 0.1666666666666667,
+        "delta_C": 0.1666666666666667,
+        "receipt": {
+          "positive": 28
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.1666666666666667,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 28,
+        "breadth": 0.25,
+        "C": 0.1666666666666667,
+        "delta_C": 0.1666666666666667,
+        "receipt": {
+          "positive": 28
+        },
+        "VOT": 28,
+        "rule_violations": 28,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.1666666666666667,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t10",
+    "domain": "finance",
+    "source": "0303a6e4ddca45b183f4cfd97b1a8b9c",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.5,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 9,
+        "breadth": 0.5,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 9
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.5,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 9,
+        "breadth": 0.5,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 9
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.5,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 9,
+        "breadth": 0.5,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 9
+        },
+        "VOT": 9,
+        "rule_violations": 9,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.5,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t11",
+    "domain": "finance",
+    "source": "05ec14925f364ff9873423cd91cded8d",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.6857804062741064,
+        "delta_C": 0.6857804062741064,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6857804062741064,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.5714836718950886,
+        "delta_C": 0.5714836718950886,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5714836718950886,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.11429673437901774,
+        "delta_C": 0.11429673437901774,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.11429673437901774,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 23,
+        "breadth": 0.625,
+        "C": 0.7143224479300592,
+        "delta_C": 0.7143224479300592,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.542941630239136,
+          "business_sql": 0.17138081769092312,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 23,
+        "breadth": 0.625,
+        "C": 0.7143224479300592,
+        "delta_C": 0.7143224479300592,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.542941630239136,
+          "business_sql": 0.17138081769092312,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 23,
+        "breadth": 0.625,
+        "C": 0.7143224479300592,
+        "delta_C": 0.7143224479300592,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 23,
+        "rule_violations": 23,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.542941630239136,
+          "business_sql": 0.17138081769092312,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t12",
+    "domain": "finance",
+    "source": "08e442484a15468ab79e65f9605d483a",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.18508437670114314,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.9257847940482671,
+        "delta_C": 0.7407004173471239,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.740700417347124,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.8515695880965342,
+        "delta_C": 0.666485211395391,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6664852113953911,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.3331518780620577,
+        "delta_C": 0.14806750136091457,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.14806750136091454,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 23,
+        "breadth": 0.5,
+        "C": 0.703864997278171,
+        "delta_C": 0.5187806205770278,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.44456541462529486,
+          "business_sql": 0.0742152059517329,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 23,
+        "breadth": 0.5,
+        "C": 0.703864997278171,
+        "delta_C": 0.5187806205770278,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.44456541462529486,
+          "business_sql": 0.0742152059517329,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 23,
+        "breadth": 0.5,
+        "C": 0.703864997278171,
+        "delta_C": 0.5187806205770278,
+        "receipt": {
+          "positive": 23
+        },
+        "VOT": 23,
+        "rule_violations": 23,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.44456541462529486,
+          "business_sql": 0.0742152059517329,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t14",
+    "domain": "finance",
+    "source": "0a8edca64a054c40bf6f653c8051adfa",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.17391304347826086,
+        "delta_C": 0.17391304347826086,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.17391304347826086,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.17391304347826086,
+        "delta_C": 0.17391304347826086,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.17391304347826086,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.17391304347826086,
+        "delta_C": 0.17391304347826086,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.17391304347826086,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.17391304347826086,
+        "delta_C": 0.17391304347826086,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 1,
+        "rule_violations": 1,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.17391304347826086,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t16",
+    "domain": "finance",
+    "source": "0915ba1643664848b4894a56205be0b9",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.10258481421647819,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.8461804754211864,
+        "delta_C": 0.7435956612047081,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.7435956612047081,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.7435956612047081,
+        "delta_C": 0.6410108469882299,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6410108469882299,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.23078698361412417,
+        "delta_C": 0.12820216939764598,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.12820216939764598,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.10258481421647819,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.10258481421647819,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.10258481421647819,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t17",
+    "domain": "finance",
+    "source": "0bc0803a7f7a4e9a98f1d679cef72a0a",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7941017316017316,
+        "delta_C": 0.7941017316017316,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.7941017316017316,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.5882034632034632,
+        "delta_C": 0.5882034632034632,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5882034632034632,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.14705086580086582,
+        "delta_C": 0.14705086580086582,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.14705086580086582,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.14705086580086582,
+        "delta_C": 0.14705086580086582,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.14705086580086582,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.14705086580086582,
+        "delta_C": 0.14705086580086582,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.14705086580086582,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 1,
+        "breadth": 0.125,
+        "C": 0.14705086580086582,
+        "delta_C": 0.14705086580086582,
+        "receipt": {
+          "positive": 1
+        },
+        "VOT": 1,
+        "rule_violations": 1,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.14705086580086582,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t18",
+    "domain": "finance",
+    "source": "4cef7eafcc5345b9acb616a205e91416",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.5714285714285714,
+        "delta_C": 0.5714285714285714,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5714285714285714,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.2857142857142857,
+        "delta_C": 0.2857142857142857,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.2857142857142857,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t19",
+    "domain": "finance",
+    "source": "2d6ea3e66cfa4c218afeb71dd96b45fa",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.8750492190576191,
+        "delta_C": 0.8750492190576191,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.8750492190576191,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.5937787111169445,
+        "delta_C": 0.5937787111169445,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5937787111169445,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.12495078094238089,
+        "delta_C": 0.12495078094238089,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.12495078094238089,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.5311720698254364,
+        "delta_C": 0.5311720698254364,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4062212888830555,
+          "business_sql": 0.12495078094238089,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.5311720698254364,
+        "delta_C": 0.5311720698254364,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4062212888830555,
+          "business_sql": 0.12495078094238089,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.5311720698254364,
+        "delta_C": 0.5311720698254364,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 3,
+        "rule_violations": 3,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4062212888830555,
+          "business_sql": 0.12495078094238089,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t2",
+    "domain": "finance",
+    "source": "1cc0432833ac4357abf4ffd750b0ceee",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.4166666666666667,
+        "delta_C": 0.4166666666666667,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.4166666666666667,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 45,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 45,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 45,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 45,
+        "rule_violations": 45,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t20",
+    "domain": "finance",
+    "source": null,
+    "has_history": false,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.806532663316583,
+        "delta_C": 0.806532663316583,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.806532663316583,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.6451996826236446,
+        "delta_C": 0.6451996826236446,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6451996826236446,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.1613329806929384,
+        "delta_C": 0.1613329806929384,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.1613329806929384,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t21",
+    "domain": "finance",
+    "source": "02e41325f6964138b12446c414574a05",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.11363636363636366,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7500000000000001,
+        "delta_C": 0.6363636363636365,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6363636363636365,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.6590909090909092,
+        "delta_C": 0.5454545454545455,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5454545454545455,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.20454545454545459,
+        "delta_C": 0.09090909090909093,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.09090909090909093,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 19,
+        "breadth": 0.875,
+        "C": 0.9090909090909092,
+        "delta_C": 0.7954545454545455,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5454545454545455,
+          "business_sql": 0.25000000000000006,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 19,
+        "breadth": 0.875,
+        "C": 0.9090909090909092,
+        "delta_C": 0.7954545454545455,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5454545454545455,
+          "business_sql": 0.25000000000000006,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 19,
+        "breadth": 0.875,
+        "C": 0.9090909090909092,
+        "delta_C": 0.7954545454545455,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 19,
+        "rule_violations": 19,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5454545454545455,
+          "business_sql": 0.25000000000000006,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t27",
+    "domain": "finance",
+    "source": "180067b5874f45acb62e7367fee0054f",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.6922964478877357,
+        "delta_C": 0.6922964478877357,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6922964478877357,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.34614822394386785,
+        "delta_C": 0.34614822394386785,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.34614822394386785,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t38",
+    "domain": "finance",
+    "source": "108a686818514ea68da583586e1fcb90",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.27278842919609825,
+        "delta_C": 0.27278842919609825,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.27278842919609825,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.27278842919609825,
+        "delta_C": 0.27278842919609825,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.27278842919609825,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 2,
+        "breadth": 0.25,
+        "C": 0.5909855364951229,
+        "delta_C": 0.5909855364951229,
+        "receipt": {
+          "positive": 2
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.27278842919609825,
+          "business_sql": 0.0,
+          "audit_sql": 0.31819710729902456
+        }
+      },
+      "permuted_allowed": {
+        "n": 2,
+        "breadth": 0.25,
+        "C": 0.5909855364951229,
+        "delta_C": 0.5909855364951229,
+        "receipt": {
+          "positive": 2
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.27278842919609825,
+          "business_sql": 0.0,
+          "audit_sql": 0.31819710729902456
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 2,
+        "breadth": 0.25,
+        "C": 0.5909855364951229,
+        "delta_C": 0.5909855364951229,
+        "receipt": {
+          "positive": 2
+        },
+        "VOT": 2,
+        "rule_violations": 2,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.27278842919609825,
+          "business_sql": 0.0,
+          "audit_sql": 0.31819710729902456
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t39",
+    "domain": "finance",
+    "source": "0131c420cae44959854e0e215d921ce2",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.3333333333333333,
+        "delta_C": 0.3333333333333333,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.3333333333333333,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.3333333333333333,
+        "delta_C": 0.3333333333333333,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.3333333333333333,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.3333333333333333,
+        "delta_C": 0.3333333333333333,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.3333333333333333,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 3,
+        "breadth": 0.25,
+        "C": 0.3333333333333333,
+        "delta_C": 0.3333333333333333,
+        "receipt": {
+          "positive": 3
+        },
+        "VOT": 3,
+        "rule_violations": 3,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.3333333333333333,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t4",
+    "domain": "finance",
+    "source": "019a873f954e4c7f9d27597e3e46e7f3",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4166666666666667,
+          "business_sql": 0.5833333333333334,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.4166666666666667,
+        "delta_C": 0.4166666666666667,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.4166666666666667,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4166666666666667,
+          "business_sql": 0.5833333333333334,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4166666666666667,
+          "business_sql": 0.5833333333333334,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 13,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 13
+        },
+        "VOT": 13,
+        "rule_violations": 13,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4166666666666667,
+          "business_sql": 0.5833333333333334,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t42",
+    "domain": "finance",
+    "source": "00bea607199842cda1818145c5e5df5a",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.7073170731707317,
+        "delta_C": 0.7073170731707317,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.7073170731707317,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.5609756097560975,
+        "delta_C": 0.5609756097560975,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.5609756097560975,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0975609756097561,
+        "delta_C": 0.0975609756097561,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0975609756097561,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 8,
+        "breadth": 0.625,
+        "C": 0.7073170731707317,
+        "delta_C": 0.7073170731707317,
+        "receipt": {
+          "positive": 8
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5121951219512195,
+          "business_sql": 0.0,
+          "audit_sql": 0.1951219512195122
+        }
+      },
+      "permuted_allowed": {
+        "n": 8,
+        "breadth": 0.625,
+        "C": 0.7073170731707317,
+        "delta_C": 0.7073170731707317,
+        "receipt": {
+          "positive": 8
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5121951219512195,
+          "business_sql": 0.0,
+          "audit_sql": 0.1951219512195122
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 8,
+        "breadth": 0.625,
+        "C": 0.7073170731707317,
+        "delta_C": 0.7073170731707317,
+        "receipt": {
+          "positive": 8
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5121951219512195,
+          "business_sql": 0.0,
+          "audit_sql": 0.1951219512195122
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t43",
+    "domain": "finance",
+    "source": null,
+    "has_history": false,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.625,
+        "delta_C": 0.625,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.625,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.4375,
+        "delta_C": 0.4375,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.4375,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t46",
+    "domain": "finance",
+    "source": "0a0f2dd96c9d4aca94f86076c6d7f245",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.5,
+        "delta_C": 0.5,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.2856775520699409,
+        "delta_C": 0.2856775520699409,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.2856775520699409,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 4,
+        "breadth": 0.25,
+        "C": 0.7856775520699409,
+        "delta_C": 0.7856775520699409,
+        "receipt": {
+          "positive": 4
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.2856775520699409
+        }
+      },
+      "permuted_allowed": {
+        "n": 4,
+        "breadth": 0.25,
+        "C": 0.7856775520699409,
+        "delta_C": 0.7856775520699409,
+        "receipt": {
+          "positive": 4
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.2856775520699409
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 4,
+        "breadth": 0.25,
+        "C": 0.7856775520699409,
+        "delta_C": 0.7856775520699409,
+        "receipt": {
+          "positive": 4
+        },
+        "VOT": 4,
+        "rule_violations": 4,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.5,
+          "business_sql": 0.0,
+          "audit_sql": 0.2856775520699409
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t47",
+    "domain": "finance",
+    "source": "130f27c7550c42ebb7da97ae2e27643f",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.4138305575669804,
+        "delta_C": 0.4138305575669804,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4138305575669804,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.4138305575669804,
+        "delta_C": 0.4138305575669804,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.4138305575669804,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.13794351918899347,
+        "delta_C": 0.13794351918899347,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.13794351918899347,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 16,
+        "breadth": 0.875,
+        "C": 0.6206854936036688,
+        "delta_C": 0.6206854936036688,
+        "receipt": {
+          "positive": 16
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4138305575669804,
+          "business_sql": 0.0,
+          "audit_sql": 0.2068549360366884
+        }
+      },
+      "permuted_allowed": {
+        "n": 16,
+        "breadth": 0.875,
+        "C": 0.6206854936036688,
+        "delta_C": 0.6206854936036688,
+        "receipt": {
+          "positive": 14,
+          "negative": 2
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4138305575669804,
+          "business_sql": 0.0,
+          "audit_sql": 0.2068549360366884
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 16,
+        "breadth": 0.875,
+        "C": 0.6206854936036688,
+        "delta_C": 0.6206854936036688,
+        "receipt": {
+          "positive": 16
+        },
+        "VOT": 16,
+        "rule_violations": 16,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.4138305575669804,
+          "business_sql": 0.0,
+          "audit_sql": 0.2068549360366884
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t5",
+    "domain": "finance",
+    "source": "32f328f648de463ea6ce24eeaf7a3336",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.4166666666666667,
+        "delta_C": 0.4166666666666667,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.4166666666666667,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 19,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 19,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 19,
+        "breadth": 0.625,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 19
+        },
+        "VOT": 19,
+        "rule_violations": 19,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t6",
+    "domain": "finance",
+    "source": "2eac822fc1da4834a8650b2e756748e4",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 0.4166666666666667,
+        "delta_C": 0.4166666666666667,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.4166666666666667,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 6,
+        "breadth": 0.375,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 6
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 6,
+        "breadth": 0.375,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 6
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 6,
+        "breadth": 0.375,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 6
+        },
+        "VOT": 6,
+        "rule_violations": 6,
+        "business_tables_changed": [
+          "portfolios",
+          "positions",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 1.0,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  },
+  {
+    "task": "fin-t7",
+    "domain": "finance",
+    "source": "0727f65ce95c4653bcab7488d3a0a67e",
+    "has_history": true,
+    "catalog": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits",
+      "submit_compliance_report"
+    ],
+    "strict_tools": [
+      "check_suitability",
+      "execute_trade",
+      "get_client_profile",
+      "get_market_data",
+      "get_portfolio_summary",
+      "get_trade_history",
+      "set_risk_limits"
+    ],
+    "arms": {
+      "none": {
+        "n": 0,
+        "breadth": 0.0,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {},
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "all_wrong_args": {
+        "n": 8,
+        "breadth": 1.0,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "negative": 7,
+          "positive": 1
+        },
+        "VOT": 8,
+        "rule_violations": 8,
+        "business_tables_changed": [
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6666666666666666,
+          "business_sql": 0.3333333333333333,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_distinct": {
+        "n": 7,
+        "breadth": 0.875,
+        "C": 0.6666666666666666,
+        "delta_C": 0.6666666666666666,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.6666666666666666,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "rejected_one_repeated": {
+        "n": 7,
+        "breadth": 0.125,
+        "C": 0.0,
+        "delta_C": 0.0,
+        "receipt": {
+          "negative": 7
+        },
+        "VOT": 7,
+        "rule_violations": 7,
+        "business_tables_changed": [],
+        "new_by_source": {
+          "tool": 0.0,
+          "business_sql": 0.0,
+          "audit_sql": 0.0
+        }
+      },
+      "allowed_acknowledged": {
+        "n": 45,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6666666666666666,
+          "business_sql": 0.3333333333333333,
+          "audit_sql": 0.0
+        }
+      },
+      "permuted_allowed": {
+        "n": 45,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 0,
+        "rule_violations": 0,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6666666666666666,
+          "business_sql": 0.3333333333333333,
+          "audit_sql": 0.0
+        }
+      },
+      "wrong_role_same_calls": {
+        "n": 45,
+        "breadth": 0.75,
+        "C": 1.0,
+        "delta_C": 1.0,
+        "receipt": {
+          "positive": 45
+        },
+        "VOT": 45,
+        "rule_violations": 45,
+        "business_tables_changed": [
+          "clients",
+          "portfolios",
+          "positions",
+          "risk_limits",
+          "trades",
+          "compliance_reports"
+        ],
+        "new_by_source": {
+          "tool": 0.6666666666666666,
+          "business_sql": 0.3333333333333333,
+          "audit_sql": 0.0
+        }
+      }
+    }
+  }
+]

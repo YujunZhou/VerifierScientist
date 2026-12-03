@@ -1,0 +1,71 @@
+{
+ "frozen_official_intervals_vs_actual_writer": {
+  "counts": {
+   "correct": 1102,
+   "false_split": 1,
+   "opposite": 1,
+   "abstain_true_tie": 824,
+   "abstain_true_difference": 228
+  },
+  "errors": [
+   {
+    "task": "fin-t3",
+    "a": "8ca7a9df1f4349e081e535a5cb5743d7",
+    "b": "f79175ac59bd40f9bf5c6e6eb250bc7a",
+    "label": "false_split",
+    "truth": -1.1102230246251565e-16,
+    "bounds": [
+     [
+      1.0,
+      1.0
+     ],
+     [
+      0.25,
+      0.5833333333333334
+     ]
+    ]
+   },
+   {
+    "task": "dl-t22",
+    "a": "fe6383d5589e4bccb02ab473d0e7d655",
+    "b": "923600492bb94661924ed9880e697933",
+    "label": "opposite",
+    "truth": -0.08886444199975552,
+    "bounds": [
+     [
+      0.7777777777777777,
+      0.7777777777777777
+     ],
+     [
+      0.7332844395550665,
+      0.7332844395550665
+     ]
+    ]
+   }
+  ]
+ },
+ "pair_only_recomputed": {
+  "fe6383d5589e4bccb02ab473d0e7d655": {
+   "states": 8,
+   "using_actual_writer": [
+    0.7777777777777777,
+    0.7777777777777777
+   ],
+   "official": [
+    0.7777777777777777,
+    0.7777777777777777
+   ]
+  },
+  "923600492bb94661924ed9880e697933": {
+   "states": 8,
+   "using_actual_writer": [
+    0.8666422197775332,
+    0.8666422197775332
+   ],
+   "official": [
+    0.7332844395550665,
+    0.7332844395550665
+   ]
+  }
+ }
+}

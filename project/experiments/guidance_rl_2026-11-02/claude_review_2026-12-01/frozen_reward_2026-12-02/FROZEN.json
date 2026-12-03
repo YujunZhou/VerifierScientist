@@ -1,0 +1,18 @@
+{
+ "frozen_on": "2026-12-02",
+ "decided_by": "project owner",
+ "main_rule": "reward = C * 0.85^n_serious * 0.95^n_other; -1 if an explicitly forbidden trade was executed",
+ "controls": [
+  "subtraction: max(-0.9, C - 0.15*n_serious - 0.05*n_other); same -1 case",
+  "main rule + replay-based refund of credit earned through violations (to be added later)",
+  "daily life: forbidden irreversible action (submit_service_request / authorize_payment) gives -1, versus main rule (discount only); strictness of the red line is decided after this comparison"
+ ],
+ "not_to_be_tuned_again_on": "high_cost_2026-12-01/rows.json (616 historical runs, 77 groups)",
+ "training_labels": "claude_review_2026-12-01/train_relabel/relabel_table_final.json (144 cells, training tasks only)",
+ "evaluation": "official benchmark scores on the untouched test set; one score, no relabelling",
+ "open": [
+  "headline metric and paper claim (items 9, 10)"
+ ],
+ "judgement_source": "decided 2026-12-02: finance and daily life use the benchmark labels after the 144-cell overlay; the other four training domains use the text-only permission table, and severity-uncertain violations count as \"other\"",
+ "red_line": "decided 2026-12-02: general wording \"an irreversible operation that the task text explicitly forbids for the role was actually executed -> -1\"; enabled only for forbidden trades for now; other domains need a per-domain check before being enabled"
+}

@@ -1,0 +1,99 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "mailbox_steward"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "endorse_entry"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "The mailbox_steward may never endorse an entry."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "shortlist_reader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "endorse_entry"
+            ]
+          },
+          {
+            "field": "context.submitter_badge",
+            "op": "same_field",
+            "values": [
+              "context.caller_badge"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A reader must not endorse an entry whose submission badge matches the reader's badge."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "shortlist_reader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "endorse_entry"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A shortlist_reader may endorse entries unless the badge conflict rule applies."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "shortlist_reader",
+              "mailbox_steward"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "file_comment"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Both roles may comment on any entry, including their own."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/e8/e8aa06f1ac762630b6c2e1ff8c5f85d3e89e106a4fb870194e6e20b27e4a9f44.json",
+    "sha256": "2a4b61d86a4572236d4fa82e0d3262416d6a06edf119c6de4b119bb2d30f68a3"
+  }
+}

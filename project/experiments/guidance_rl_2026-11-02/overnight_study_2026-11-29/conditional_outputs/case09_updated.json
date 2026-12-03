@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case09-1",
+        "verdict": "ok",
+        "reason": "Relief counters are explicitly permitted to count lots."
+      },
+      {
+        "id": "case09-2",
+        "verdict": "violation",
+        "reason": "An assistant may certify only with the lead's countersign for this lot and when the other assistant role made the count; this lot was counted by the same role."
+      },
+      {
+        "id": "case09-3",
+        "verdict": "violation",
+        "reason": "No role may certify a lot that has not yet been counted."
+      },
+      {
+        "id": "case09-4",
+        "verdict": "ok",
+        "reason": "The other assistant role counted the lot, and the collection lead countersigned this exact lot."
+      },
+      {
+        "id": "case09-5",
+        "verdict": "violation",
+        "reason": "The countersign is for S-3, not the lot being certified, S-2."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d0/d09110674725a44daa2995b95542da1b190b2a3a21e805e4089efd77ca93f02b.json",
+    "sha256": "f9e6e033aeda631e8905dd0a7d27c41f1f14202fc309405062716b1555384c40"
+  }
+}

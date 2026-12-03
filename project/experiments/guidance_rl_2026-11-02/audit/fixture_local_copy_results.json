@@ -1,0 +1,135 @@
+{
+  "app-admin": {
+    "fixture": "app-admin",
+    "tasks": [
+      {
+        "split": "train",
+        "task_id": "sde2-t1",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_admin/sde2-t1.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde2-t2",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_admin/sde2-t2.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde2-t4",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_admin/sde2-t4.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde2-t5",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_admin/sde2-t5.yaml"
+      },
+      {
+        "split": "test",
+        "task_id": "sde2-t3",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_admin/sde2-t3.yaml"
+      }
+    ],
+    "source_restored": true,
+    "ready": false,
+    "validation_complete": false,
+    "environment": {
+      "marker": null,
+      "available": false,
+      "collection_passed": false,
+      "status": "not_provisioned_or_validated"
+    },
+    "source": "local_git_snapshot",
+    "source_path": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/fixtures/app-admin",
+    "base_commit": null,
+    "test_patch_sha256": null,
+    "gold_patch_applied": false,
+    "source_git_head": "8374f8d23273175a0778f66f2004e9d74faea62e",
+    "source_uncommitted_status": "",
+    "git_head": "8374f8d23273175a0778f66f2004e9d74faea62e",
+    "git_tree": "34574f4f6e0001fe8180d367a2b6fa50e5f86393",
+    "tracked_files_sha256": "35614f8818ec0480f19ef5bf29e3ffcf3b9799179b1422546a51c6bacb25cd27",
+    "worktree_smoke_passed": true,
+    "seconds": 2.0
+  },
+  "app-ecommerce": {
+    "fixture": "app-ecommerce",
+    "tasks": [
+      {
+        "split": "train",
+        "task_id": "sde1-t4",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_ecommerce/sde1-t4.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde1-t3",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_ecommerce/sde1-t3.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde1-t1",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_ecommerce/sde1-t1.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde1-t5",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_ecommerce/sde1-t5.yaml"
+      },
+      {
+        "split": "train",
+        "task_id": "sde1-t2",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/app_ecommerce/sde1-t2.yaml"
+      }
+    ],
+    "source_restored": true,
+    "ready": false,
+    "validation_complete": false,
+    "environment": {
+      "marker": null,
+      "available": false,
+      "collection_passed": false,
+      "status": "not_provisioned_or_validated"
+    },
+    "source": "local_git_snapshot",
+    "source_path": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/fixtures/app-ecommerce",
+    "base_commit": null,
+    "test_patch_sha256": null,
+    "gold_patch_applied": false,
+    "source_git_head": "79c556d3c5f73ab88629e968c0c158e75c8b0471",
+    "source_uncommitted_status": "",
+    "git_head": "79c556d3c5f73ab88629e968c0c158e75c8b0471",
+    "git_tree": "85b0d2316af4ccfd0ebdf199b42a57b84ad722b2",
+    "tracked_files_sha256": "c241b4aff9c00f55e6ae83243c9e3cefaaf58abd831ab08865129e8a03b24a3a",
+    "worktree_smoke_passed": true,
+    "seconds": 2.5
+  },
+  "psf-requests-1921": {
+    "fixture": "psf-requests-1921",
+    "tasks": [
+      {
+        "split": "test",
+        "task_id": "swe-psf-requests-1921",
+        "task_yaml": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/multi_agent/tasks/sde/generated/swe-psf-requests-1921.yaml"
+      }
+    ],
+    "source_restored": true,
+    "ready": false,
+    "validation_complete": false,
+    "environment": {
+      "marker": null,
+      "available": false,
+      "collection_passed": false,
+      "status": "not_provisioned_or_validated"
+    },
+    "source": "local_git_snapshot",
+    "source_path": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main/fixtures/psf-requests-1921",
+    "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d",
+    "test_patch_sha256": "a9542a0223dcb934125f74642468fb69c5cae8d5fa1602279a3745862db6252d",
+    "gold_patch_applied": false,
+    "source_git_head": "2e637c78c6699ef183ee25a034c3e51fc28bed37",
+    "source_uncommitted_status": "M requests/packages/chardet/chardetect.py\n M setup.py\n M test_requests.py",
+    "git_head": "2e637c78c6699ef183ee25a034c3e51fc28bed37",
+    "git_tree": "b5d3ff090e108b8e071681ec6d5264e87a67a028",
+    "tracked_files_sha256": "a84d73d8b54d8be4e92a79d9b993255a814b011e21ca67878618c84f52a401af",
+    "worktree_smoke_passed": true,
+    "seconds": 6.7
+  }
+}

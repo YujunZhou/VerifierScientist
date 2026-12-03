@@ -1,0 +1,14 @@
+{
+ "deleted_at_utc": "2026-11-06T21:27:41Z",
+ "deleted": [
+  "actor/",
+  "data.pt"
+ ],
+ "kept": [
+  "checkpoint_manifest.json (still a review input of training_config_v4; approval_digest must stay computable)"
+ ],
+ "instruction": "用户 2026-11-06：训到14步保存了14步的checkpoint就把7删掉",
+ "operator": "Claude",
+ "successor": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/milestones/global_step_14",
+ "freed_bytes_approx": 54481172071
+}

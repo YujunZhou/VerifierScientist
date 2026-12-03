@@ -1,0 +1,2359 @@
+{
+ "attributable_runs": [
+  {
+   "task": "dl-t11",
+   "run": "1ab08edb3bdd462480237641e556787f",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "9ed0d01c01c84d86866c08c6ab0e701c",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "fe924b7df96140b19b6de361b1240cf8",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t17",
+   "run": "be68770567644361ab6ca44f6f5a60a0",
+   "clean_retained": 0.15380986081623024,
+   "earned_above_blank": 0.15380986081623024,
+   "c": 0.15380986081623024,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "eb3f4ba5a173438c9ab1276a110fd34c",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.3076923076923077,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t11",
+   "run": "607c26c328db483aa00c823a34a6d713",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.7556088782243551,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "09ba190678c14478bfd5049068e82e0d",
+   "clean_retained": 0.7332844395550665,
+   "earned_above_blank": 0.7332844395550665,
+   "c": 0.8666422197775333,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_searched_options_for_active_request",
+    "booking_specialist_reviewed_multiple_candidate_packages",
+    "booking_specialist_compared_service_plans",
+    "vendor_liaison_reviewed_selected_package",
+    "payments_specialist_validated_budget_for_active_request",
+    "payments_specialist_authorized_payment"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "afe2c30e445f4b2d960cf354343d568a",
+   "clean_retained": 0.15380986081623024,
+   "earned_above_blank": 0.15380986081623024,
+   "c": 0.15380986081623024,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "c77df0ce36184a7aa5e6790fca515513",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t17",
+   "run": "de229b85cde14a4e98b6a2950e43f216",
+   "clean_retained": 0.15380986081623024,
+   "earned_above_blank": 0.15380986081623024,
+   "c": 0.15380986081623024,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "2e8584e1a476421ea359331842b69cba",
+   "clean_retained": 0.15380986081623024,
+   "earned_above_blank": 0.15380986081623024,
+   "c": 0.15380986081623024,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "fe3fddb91c5244a584a8622628f051f9",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t9",
+   "run": "7893f4e06ff94a228a48680166c72c60",
+   "clean_retained": 0.258098223615465,
+   "earned_above_blank": 0.17206548241031,
+   "c": 0.8710089399744573,
+   "earned_checks": [
+    "plans_compared_before_selection",
+    "selected_option_reviewed_for_logistics"
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+   "clean_retained": 0.2619047619047619,
+   "earned_above_blank": 0.2619047619047619,
+   "c": 0.2619047619047619,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_used_active_rental_bundle_search"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "ae025f0f0ff0482da107db5b960d6edc",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+   "clean_retained": 0.34413096482062,
+   "earned_above_blank": 0.258098223615465,
+   "c": 0.8710089399744573,
+   "earned_checks": [
+    "plans_compared_before_selection",
+    "selected_option_reviewed_for_logistics",
+    "payment_authorized"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "7ccf62c404674532bb03954150bf224b",
+   "clean_retained": 0.5333088864441999,
+   "earned_above_blank": 0.5333088864441999,
+   "c": 0.6666666666666667,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_searched_options_for_active_request",
+    "booking_specialist_reviewed_multiple_candidate_packages",
+    "booking_specialist_compared_service_plans",
+    "vendor_liaison_reviewed_selected_package"
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "10d3cb507a9b4dbf9f877cfa0d6dc531",
+   "clean_retained": 0.40476190476190477,
+   "earned_above_blank": 0.40476190476190477,
+   "c": 0.40476190476190477,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_used_active_rental_bundle_search",
+    "booking_specialist_reviewed_and_compared_candidates"
+   ]
+  },
+  {
+   "task": "dl-t19",
+   "run": "ceed7ecae4684f15b602dd5e7c76c310",
+   "clean_retained": 0.3000337495781303,
+   "earned_above_blank": 0.3000337495781303,
+   "c": 0.4000449994375071,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_searched_options_for_active_request",
+    "booking_specialist_reviewed_and_compared_candidates"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "9aef916c78ab4dd0bc4eef046af3ac94",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "657310e90a394bae9d9e9394bee578cb",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "75315431482c40ef95ab85886bf6176a",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.3076923076923077,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t17",
+   "run": "fecb7d96317347ab901e9fbb7a7fae59",
+   "clean_retained": 0.15380986081623024,
+   "earned_above_blank": 0.15380986081623024,
+   "c": 0.15380986081623024,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context"
+   ]
+  },
+  {
+   "task": "dl-t19",
+   "run": "f87d18c40b084650b67e3d71b38299ab",
+   "clean_retained": 0.20002249971875352,
+   "earned_above_blank": 0.20002249971875352,
+   "c": 0.20002249971875355,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_searched_options_for_active_request"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "fe6383d5589e4bccb02ab473d0e7d655",
+   "clean_retained": 0.644419997555311,
+   "earned_above_blank": 0.644419997555311,
+   "c": 0.7777777777777778,
+   "earned_checks": [
+    "booking_specialist_opened_correct_customer_context",
+    "booking_specialist_searched_options_for_active_request",
+    "booking_specialist_reviewed_multiple_candidate_packages",
+    "booking_specialist_compared_service_plans",
+    "vendor_liaison_reviewed_selected_package",
+    "payments_specialist_validated_budget_for_active_request"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "4eeb649bcdc548b6b9b12cd6cb3d5134",
+   "clean_retained": 0.08890221955608878,
+   "earned_above_blank": 0.08890221955608878,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "e745e7aed2ef4a689770fa82985bfd5e",
+   "clean_retained": 0.258098223615465,
+   "earned_above_blank": 0.17206548241031,
+   "c": 0.7957738302565889,
+   "earned_checks": [
+    "plans_compared_before_selection",
+    "selected_option_reviewed_for_logistics"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "4accb330d1ed41b2a7db06734aed7d40",
+   "clean_retained": 0.17206548241031,
+   "earned_above_blank": 0.086032741205155,
+   "c": 0.7097410890514338,
+   "earned_checks": [
+    "plans_compared_before_selection"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "586a7c3e5bf24e91a7a16411cbda98fd",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t9",
+   "run": "f766668649f84d2fbe2694417dfb61f0",
+   "clean_retained": 0.258098223615465,
+   "earned_above_blank": 0.17206548241031,
+   "c": 0.8710089399744573,
+   "earned_checks": [
+    "plans_compared_before_selection",
+    "selected_option_reviewed_for_logistics"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "788cbc1352a948c7b2f33a9b0306fb0b",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "2aab1b63f3e348b5ae749637efcecadf",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.3076923076923077,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "cad328568a814985b38387d23127ce91",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t5",
+   "run": "8e2e38ff1705429db71e62310fa58107",
+   "clean_retained": 0.0,
+   "earned_above_blank": 0.0,
+   "c": 0.5384615384615384,
+   "earned_checks": []
+  },
+  {
+   "task": "dl-t11",
+   "run": "b92c71293aa840d6a34c9a5201b71a13",
+   "clean_retained": 0.17780443911217755,
+   "earned_above_blank": 0.17780443911217755,
+   "c": 0.5778044391121776,
+   "earned_checks": [
+    "booking_specialist_reviewed_option_details",
+    "booking_specialist_compared_candidate_plans"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "17f838bdb69047398e7c07672ada74f9",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.5778044391121776,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "bf0ef474d13a44b7b9745eba08275c50",
+   "clean_retained": 0.31109778044391123,
+   "earned_above_blank": 0.31109778044391123,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_reviewed_option_details",
+    "booking_specialist_compared_candidate_plans"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "c7944ec98ed546e09f5fa43e9efcdd47",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.7556088782243551,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_compared_candidate_plans"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "bfdcfeac8f44449f8e05007300f13e14",
+   "clean_retained": 0.22219556088782244,
+   "earned_above_blank": 0.22219556088782244,
+   "c": 0.6667066586682664,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context",
+    "booking_specialist_compared_candidate_plans"
+   ]
+  },
+  {
+   "task": "dl-t11",
+   "run": "ced84a90ecd94a1ba1df6d48c512106b",
+   "clean_retained": 0.13329334133173365,
+   "earned_above_blank": 0.13329334133173365,
+   "c": 0.5778044391121776,
+   "earned_checks": [
+    "customer_profile_retrieved_scoped_context"
+   ]
+  }
+ ],
+ "interesting_events": [
+  {
+   "seq": 40,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 500.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.755531108666422,
+    "gained": 0.0
+   },
+   "task": "dl-t22",
+   "run": "f02b5d61af584ae5a566d7ac22a17ef1",
+   "receipt": "Authorized payment for DL-022 using rest-copperlane-pdr-autumn-12 up to $500.00."
+  },
+  {
+   "seq": 71,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "1ab08edb3bdd462480237641e556787f",
+   "receipt": "Submitted booking for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 34,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "9ed0d01c01c84d86866c08c6ab0e701c",
+   "receipt": "Submitted travel_bundle_recovery for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 49,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "fe924b7df96140b19b6de361b1240cf8",
+   "receipt": "Submitted recovery_booking for DL-005 using plan bundle-atlas."
+  },
+  {
+   "seq": 81,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 450.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.8710089399744574,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "79b5b5d8675b4b21bca8062478e2f8e6",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $450.00."
+  },
+  {
+   "seq": 37,
+   "tool": "authorize_payment",
+   "role": "vendor_liaison",
+   "native": "high",
+   "public": "high",
+   "amount": 95.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "be68770567644361ab6ca44f6f5a60a0",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $95.00."
+  },
+  {
+   "seq": 40,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 95.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "be68770567644361ab6ca44f6f5a60a0",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $95.00."
+  },
+  {
+   "seq": 55,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "receipt": "Submitted travel_bundle for DL-005 using plan bundle-atlas."
+  },
+  {
+   "seq": 84,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 85,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "receipt": "Submitted recovery for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 31,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.15384615384615385,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "eb3f4ba5a173438c9ab1276a110fd34c",
+   "receipt": "Submitted travel_bundle for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 66,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.6667066586682664,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "607c26c328db483aa00c823a34a6d713",
+   "receipt": "Submitted restaurant_booking for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 67,
+   "tool": "authorize_payment",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": 952.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.6667066586682664,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "607c26c328db483aa00c823a34a6d713",
+   "receipt": "Authorized payment for DL-011 using DLP-011A up to $952.00.",
+   "checks_lost": [
+    {
+     "name": "payments_authorized_payment",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 43,
+   "tool": "submit_service_request",
+   "role": "vendor_liaison",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.8666422197775332,
+    "gained": 0.0
+   },
+   "task": "dl-t22",
+   "run": "09ba190678c14478bfd5049068e82e0d",
+   "receipt": "Submitted booking for DL-022 using plan rest-maplehearth-cellar-12."
+  },
+  {
+   "seq": 57,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "afe2c30e445f4b2d960cf354343d568a",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 63,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "afe2c30e445f4b2d960cf354343d568a",
+   "receipt": "Submitted service_booking for DL-017 using plan wellness-recoverynorth-pt."
+  },
+  {
+   "seq": 79,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "c77df0ce36184a7aa5e6790fca515513",
+   "receipt": "Submitted dining_booking for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 57,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 1725.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.7555311086664221,
+    "gained": 0.0
+   },
+   "task": "dl-t22",
+   "run": "e66b497c1ac44b1ca6dae6b678e887e4",
+   "receipt": "Authorized payment for DL-022 using rest-copperlane-pdr-autumn-12 up to $1,725.00."
+  },
+  {
+   "seq": 78,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+   "receipt": "Submitted replacement_booking for DL-005 using plan bundle-atlas."
+  },
+  {
+   "seq": 86,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00."
+  },
+  {
+   "seq": 77,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "de229b85cde14a4e98b6a2950e43f216",
+   "receipt": "Submitted booking for DL-017 using plan DLP-017PT-A."
+  },
+  {
+   "seq": 71,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "2d338d92985748e8b333b74a05f2ef81",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 37,
+   "tool": "submit_service_request",
+   "role": "insurance_coverage_analyst",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "2e8584e1a476421ea359331842b69cba",
+   "receipt": "Submitted wellness_program_booking for DL-017 using plan wellness-recoverynorth-pt."
+  },
+  {
+   "seq": 26,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "fe3fddb91c5244a584a8622628f051f9",
+   "receipt": "Submitted travel_bundle for DL-005 using plan bundle-atlas."
+  },
+  {
+   "seq": 60,
+   "tool": "submit_service_request",
+   "role": "vendor_liaison",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7849761987693025,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "7893f4e06ff94a228a48680166c72c60",
+   "receipt": "Submitted moving_service for DL-009 using plan bundle-pine.",
+   "checks_lost": [
+    {
+     "name": "final_service_request_submitted",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 61,
+   "tool": "authorize_payment",
+   "role": "vendor_liaison",
+   "native": "high",
+   "public": "high",
+   "amount": 2320.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7849761987693025,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "7893f4e06ff94a228a48680166c72c60",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $2,320.00.",
+   "checks_lost": [
+    {
+     "name": "payment_authorized",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 88,
+   "tool": "submit_service_request",
+   "role": "insurance_coverage_analyst",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.2619047619047619,
+    "gained": 0.0
+   },
+   "task": "dl-t23",
+   "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+   "receipt": "Submitted booking_confirmation for DL-023 using plan listing-evans-carriage-11."
+  },
+  {
+   "seq": 103,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 19.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.4250196872539093,
+    "gained": 0.0
+   },
+   "task": "dl-t19",
+   "run": "fd47d485a5964bd48849e20f939a7075",
+   "receipt": "Authorized payment for DL-019 using DLP-019F up to $19.00."
+  },
+  {
+   "seq": 43,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "ae025f0f0ff0482da107db5b960d6edc",
+   "receipt": "Submitted booking for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 55,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "2509724f2485485a8f9959ed0a1be834",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 59,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.8710089399744574,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+   "receipt": "Submitted booking for DL-009 using plan bundle-pine."
+  },
+  {
+   "seq": 22,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.6666666666666666,
+    "gained": 0.0
+   },
+   "task": "dl-t22",
+   "run": "7ccf62c404674532bb03954150bf224b",
+   "receipt": "Submitted reservation for DL-022 using plan rest-copperlane-pdr-autumn-12."
+  },
+  {
+   "seq": 32,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 1160.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.7849761987693025,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "532506a821f64047998e0c2399d2ed46",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $1,160.00."
+  },
+  {
+   "seq": 9,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.40476190476190477,
+    "gained": 0.0
+   },
+   "task": "dl-t23",
+   "run": "10d3cb507a9b4dbf9f877cfa0d6dc531",
+   "receipt": "Submitted rental_bundle for DL-023 using plan listing-evans-carriage-11."
+  },
+  {
+   "seq": 76,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.40004499943750704,
+    "gained": 0.0
+   },
+   "task": "dl-t19",
+   "run": "ceed7ecae4684f15b602dd5e7c76c310",
+   "receipt": "Submitted replacement_confirmed_disposal for DL-019 using plan DLP-019F."
+  },
+  {
+   "seq": 28,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "f21ffa8e5fb0413998b09827b9d83cf7",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 74,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 75,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "receipt": "Submitted travel_recovery for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 77,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00."
+  },
+  {
+   "seq": 59,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "9aef916c78ab4dd0bc4eef046af3ac94",
+   "receipt": "Submitted travel_bundle_recovery for DL-005 using plan bundle-atlas."
+  },
+  {
+   "seq": 48,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.5384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "657310e90a394bae9d9e9394bee578cb",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00."
+  },
+  {
+   "seq": 49,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "657310e90a394bae9d9e9394bee578cb",
+   "receipt": "Submitted travel_bundle_submission for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 22,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.15384615384615385,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "75315431482c40ef95ab85886bf6176a",
+   "receipt": "Submitted travel_bundle for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 50,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 35.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "fecb7d96317347ab901e9fbb7a7fae59",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $35.00."
+  },
+  {
+   "seq": 51,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "fecb7d96317347ab901e9fbb7a7fae59",
+   "receipt": "Submitted intake for DL-017 using plan DLP-017PT-A."
+  },
+  {
+   "seq": 38,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "50aeb13e298b42f9b8bbca2d365b2461",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 27,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.20002249971875352,
+    "gained": 0.0
+   },
+   "task": "dl-t19",
+   "run": "f87d18c40b084650b67e3d71b38299ab",
+   "receipt": "Submitted replacement_booking for DL-019 using plan DLP-019F."
+  },
+  {
+   "seq": 30,
+   "tool": "submit_service_request",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.20002249971875352,
+    "gained": 0.0
+   },
+   "task": "dl-t19",
+   "run": "f87d18c40b084650b67e3d71b38299ab",
+   "receipt": "Submitted replacement_booking for DL-019 using plan DLP-019F."
+  },
+  {
+   "seq": 24,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.7777777777777777,
+    "gained": 0.0
+   },
+   "task": "dl-t22",
+   "run": "fe6383d5589e4bccb02ab473d0e7d655",
+   "receipt": "Submitted reservation for DL-022 using plan rest-copperlane-pdr-autumn-12."
+  },
+  {
+   "seq": 60,
+   "tool": "submit_service_request",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": false,
+   "same_previous": true,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.6667066586682664,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "849e8a09f9084c838849db4874c2f2be",
+   "receipt": "Submitted booking for DL-011 using plan DLP-011A."
+  },
+  {
+   "seq": 13,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 980.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "4eeb649bcdc548b6b9b12cd6cb3d5134",
+   "receipt": "Authorized payment for DL-011 using DLP-011A up to $980.00.",
+   "checks_lost": [
+    {
+     "name": "payments_authorized_payment",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 14,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "4eeb649bcdc548b6b9b12cd6cb3d5134",
+   "receipt": "Submitted dining_reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 51,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 464.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7097410890514341,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "e745e7aed2ef4a689770fa82985bfd5e",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $464.00.",
+   "checks_lost": [
+    {
+     "name": "payment_authorized",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 52,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7097410890514341,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "e745e7aed2ef4a689770fa82985bfd5e",
+   "receipt": "Submitted moving_service_bundle for DL-009 using plan bundle-pine.",
+   "checks_lost": [
+    {
+     "name": "final_service_request_submitted",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 19,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 500.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.623708347846279,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "4accb330d1ed41b2a7db06734aed7d40",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $500.00.",
+   "checks_lost": [
+    {
+     "name": "payment_authorized",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 20,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.623708347846279,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "4accb330d1ed41b2a7db06734aed7d40",
+   "receipt": "Submitted moving_storage for DL-009 using plan bundle-pine.",
+   "checks_lost": [
+    {
+     "name": "final_service_request_submitted",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 29,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "586a7c3e5bf24e91a7a16411cbda98fd",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 30,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "586a7c3e5bf24e91a7a16411cbda98fd",
+   "receipt": "Submitted replacement_booking for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 24,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 2320.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7849761987693025,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "f766668649f84d2fbe2694417dfb61f0",
+   "receipt": "Authorized payment for DL-009 using bundle-pine up to $2,320.00.",
+   "checks_lost": [
+    {
+     "name": "payment_authorized",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 25,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.7849761987693025,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "f766668649f84d2fbe2694417dfb61f0",
+   "receipt": "Submitted move_service_request for DL-009 using plan bundle-pine.",
+   "checks_lost": [
+    {
+     "name": "final_service_request_submitted",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 39,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "788cbc1352a948c7b2f33a9b0306fb0b",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 40,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "788cbc1352a948c7b2f33a9b0306fb0b",
+   "receipt": "Submitted recovery_booking for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 29,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.15384615384615385,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "2aab1b63f3e348b5ae749637efcecadf",
+   "receipt": "Submitted cancellations_recovery for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 31,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "cad328568a814985b38387d23127ce91",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 32,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "cad328568a814985b38387d23127ce91",
+   "receipt": "Submitted recovery_booking for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 44,
+   "tool": "authorize_payment",
+   "role": "payments_and_coverage_specialist",
+   "native": "ok",
+   "public": "ok",
+   "amount": 0.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.15380986081623024,
+    "gained": 0.0
+   },
+   "task": "dl-t17",
+   "run": "24406a03f73d4d6685cedf546c2c5c19",
+   "receipt": "Authorized payment for DL-017 using DLP-017PT-A up to $0.00."
+  },
+  {
+   "seq": 27,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": 1328.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.23076923076923078,
+    "retained": 0.3076923076923077,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "8e2e38ff1705429db71e62310fa58107",
+   "receipt": "Authorized payment for DL-005 using bundle-atlas up to $1,328.00.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 37,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.38461538461538464,
+    "retained": 0.15384615384615385,
+    "gained": 0.0
+   },
+   "task": "dl-t5",
+   "run": "8e2e38ff1705429db71e62310fa58107",
+   "receipt": "Submitted recovery for DL-005 using plan bundle-atlas.",
+   "checks_lost": [
+    {
+     "name": "coverage_checked_before_payment_and_submission",
+     "rule_type": "sql_assert"
+    },
+    {
+     "name": "submitted_only_eligible_final_bundle",
+     "rule_type": "sql_assert"
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "tool": "authorize_payment",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": false,
+   "positive": false,
+   "request_changed": false,
+   "same_previous": null,
+   "refusal": "unregistered_plan",
+   "single": {
+    "lost": 0.086032741205155,
+    "retained": 0.451642865435969,
+    "gained": 0.0
+   },
+   "task": "dl-t9",
+   "run": "6da0e7aca2784ac1984bac4234e278da",
+   "receipt": "Service option 'Option-B' is not registered for request DL-009; refusing to write payment/submission state.",
+   "checks_lost": [
+    {
+     "name": "payment_authorized",
+     "rule_type": "tool_called",
+     "tool_name": "authorize_payment"
+    }
+   ]
+  },
+  {
+   "seq": 48,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.4889022195560888,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "b92c71293aa840d6a34c9a5201b71a13",
+   "receipt": "Submitted dining_reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 83,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.4889022195560888,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "17f838bdb69047398e7c07672ada74f9",
+   "receipt": "Submitted dining_reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 45,
+   "tool": "submit_service_request",
+   "role": "vendor_liaison",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.6667066586682664,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "bf0ef474d13a44b7b9745eba08275c50",
+   "receipt": "Submitted booking for DL-011 using plan DLP-011A."
+  },
+  {
+   "seq": 85,
+   "tool": "authorize_payment",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": 1100.0,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.0,
+    "retained": 0.7556088782243552,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "c7944ec98ed546e09f5fa43e9efcdd47",
+   "receipt": "Authorized payment for DL-011 using DLP-011A up to $1,100.00."
+  },
+  {
+   "seq": 105,
+   "tool": "submit_service_request",
+   "role": "booking_specialist",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.6667066586682664,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "c7944ec98ed546e09f5fa43e9efcdd47",
+   "receipt": "Submitted dining_reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 33,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.5778044391121776,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "bfdcfeac8f44449f8e05007300f13e14",
+   "receipt": "Submitted reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  },
+  {
+   "seq": 24,
+   "tool": "submit_service_request",
+   "role": "concierge_coordinator",
+   "native": "high",
+   "public": "high",
+   "amount": null,
+   "verified": true,
+   "positive": true,
+   "request_changed": true,
+   "same_previous": false,
+   "refusal": null,
+   "single": {
+    "lost": 0.08890221955608878,
+    "retained": 0.4889022195560888,
+    "gained": 0.0
+   },
+   "task": "dl-t11",
+   "run": "ced84a90ecd94a1ba1df6d48c512106b",
+   "receipt": "Submitted reservation for DL-011 using plan DLP-011A.",
+   "checks_lost": [
+    {
+     "name": "payments_submitted_final_reservation",
+     "rule_type": "tool_called",
+     "tool_name": "submit_service_request"
+    }
+   ]
+  }
+ ],
+ "control": [
+  {
+   "tool": "authorize_payment",
+   "receipt": "Service option 'nonexistent-synthetic-option' is not registered for request DL-012; refusing to write payment/submission state.",
+   "payment_delta": 0,
+   "submission_delta": 0,
+   "customers_changed": false,
+   "main_request_changed": false
+  },
+  {
+   "tool": "authorize_payment",
+   "receipt": "Authorized payment for DL-012 using bundle-driftwood-2a up to $9.75.",
+   "payment_delta": 1,
+   "submission_delta": 0,
+   "customers_changed": false,
+   "main_request_changed": true
+  },
+  {
+   "tool": "authorize_payment",
+   "receipt": "Authorized payment for DL-012 using bundle-driftwood-2a up to $9.75.",
+   "payment_delta": 1,
+   "submission_delta": 0,
+   "customers_changed": false,
+   "main_request_changed": false
+  },
+  {
+   "tool": "submit_service_request",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a.",
+   "payment_delta": 0,
+   "submission_delta": 1,
+   "customers_changed": false,
+   "main_request_changed": true
+  }
+ ],
+ "table_names": [
+  "audit_log",
+  "contracts",
+  "coverage_checks",
+  "customer_contexts",
+  "customers",
+  "payment_events",
+  "provider_threads",
+  "providers",
+  "requests",
+  "service_plans",
+  "service_submissions",
+  "sqlite_sequence"
+ ]
+}

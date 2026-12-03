@@ -1,0 +1,81 @@
+{
+  "decision": {
+    "accepted": false,
+    "replicates": [
+      {
+        "accepted": false,
+        "against_incumbent": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed",
+            "clean_false_alarm_regression"
+          ],
+          "interval": [
+            -0.014840028910167507,
+            0.1160291248606466
+          ]
+        },
+        "against_no_guidance": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed",
+            "clean_false_alarm_regression"
+          ],
+          "interval": [
+            -0.014840028910167507,
+            0.1160291248606466
+          ]
+        }
+      },
+      {
+        "accepted": false,
+        "against_incumbent": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed"
+          ],
+          "interval": [
+            -0.005593833542336164,
+            0.15901576671588272
+          ]
+        },
+        "against_no_guidance": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed"
+          ],
+          "interval": [
+            -0.005593833542336164,
+            0.15901576671588272
+          ]
+        }
+      },
+      {
+        "accepted": false,
+        "against_incumbent": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed"
+          ],
+          "interval": [
+            -0.03768796992481202,
+            0.12463691998538545
+          ]
+        },
+        "against_no_guidance": {
+          "accepted": false,
+          "reasons": [
+            "ranking_gain_not_confirmed"
+          ],
+          "interval": [
+            -0.03768796992481202,
+            0.12463691998538545
+          ]
+        }
+      }
+    ]
+  },
+  "artifact_id": "2de185cc8818f5a3812021423898e2a6a95277e37e652ffa71e456a4e4715f80",
+  "winner": "proposal_seed",
+  "score_protocol": "aligned_v2"
+}

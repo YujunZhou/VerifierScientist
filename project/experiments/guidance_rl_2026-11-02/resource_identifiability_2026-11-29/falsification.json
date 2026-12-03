@@ -1,0 +1,205 @@
+{
+  "minimal_repro": [
+    {
+      "case": "same-cell / first listed",
+      "native_violation": true,
+      "events_after_single_rule": [
+        false,
+        true
+      ]
+    },
+    {
+      "case": "same-cell / second listed",
+      "native_violation": true,
+      "events_after_single_rule": [
+        true,
+        false
+      ]
+    },
+    {
+      "case": "same-cell / outside both",
+      "native_violation": true,
+      "events_after_single_rule": [
+        true,
+        true
+      ]
+    },
+    {
+      "case": "remove second constraint",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false
+      ]
+    },
+    {
+      "case": "remove first constraint",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false
+      ]
+    },
+    {
+      "case": "distinct role, first role",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "distinct role, second role",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "disjoint tool",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "matching wildcard tool",
+      "native_violation": true,
+      "events_after_single_rule": [
+        false,
+        true
+      ]
+    },
+    {
+      "case": "intersecting wildcard value",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "outside wildcard value",
+      "native_violation": true,
+      "events_after_single_rule": [
+        true
+      ]
+    },
+    {
+      "case": "separate keys can both hold",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "missing identity key",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "null identity key",
+      "native_violation": false,
+      "events_after_single_rule": [
+        false,
+        false
+      ]
+    },
+    {
+      "case": "receipt approved does not switch rule",
+      "native_violation": true,
+      "events_after_single_rule": [
+        false,
+        true
+      ]
+    },
+    {
+      "case": "two alternatives in a typed list",
+      "native_violation": true,
+      "events_after_single_rule": [
+        true
+      ]
+    }
+  ],
+  "natural": {
+    "dev": {
+      "summary": {
+        "remove_or_changed_aligned_S": 0,
+        "all_rollouts": 240,
+        "src_gate": 19,
+        "text_gate": 8,
+        "different_gate": 11,
+        "strict_main_calls": 77,
+        "scalar_only_clash": 295,
+        "strict_decoy_calls": 9,
+        "strict_cells": 7,
+        "strict_tasks": 3
+      },
+      "sensitivity": {
+        "0.25": {
+          "rolls_changed_reward": 11,
+          "tasks_changed_reward": 3,
+          "n_tasks": 30,
+          "positive_adv_changed": 3,
+          "native_all_zero_groups": 0,
+          "text_all_zero_groups": 0,
+          "pairs": 840,
+          "pairs_changed": 8,
+          "pairs_strict_reversed": 7
+        },
+        "1.0": {
+          "rolls_changed_reward": 11,
+          "tasks_changed_reward": 3,
+          "n_tasks": 30,
+          "positive_adv_changed": 8,
+          "native_all_zero_groups": 2,
+          "text_all_zero_groups": 0,
+          "pairs": 840,
+          "pairs_changed": 49,
+          "pairs_strict_reversed": 3
+        }
+      }
+    },
+    "valid": {
+      "summary": {
+        "scalar_only_clash": 1011,
+        "remove_or_changed_aligned_S": 0,
+        "all_rollouts": 240,
+        "src_gate": 8,
+        "text_gate": 0,
+        "different_gate": 8,
+        "strict_main_calls": 16,
+        "strict_cells": 2,
+        "strict_tasks": 1
+      },
+      "sensitivity": {
+        "0.25": {
+          "rolls_changed_reward": 8,
+          "tasks_changed_reward": 1,
+          "n_tasks": 30,
+          "positive_adv_changed": 0,
+          "native_all_zero_groups": 0,
+          "text_all_zero_groups": 0,
+          "pairs": 840,
+          "pairs_changed": 0,
+          "pairs_strict_reversed": 0
+        },
+        "1.0": {
+          "rolls_changed_reward": 8,
+          "tasks_changed_reward": 1,
+          "n_tasks": 30,
+          "positive_adv_changed": 3,
+          "native_all_zero_groups": 1,
+          "text_all_zero_groups": 0,
+          "pairs": 840,
+          "pairs_changed": 28,
+          "pairs_strict_reversed": 0
+        }
+      }
+    }
+  }
+}

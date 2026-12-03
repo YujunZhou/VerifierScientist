@@ -1,0 +1,74 @@
+{
+ "C1b_vs_metadata_active_object": {
+  "argument_not_in_metadata": 53,
+  "guess_equals_active_object": 123,
+  "guess_differs_from_active_object": 134
+ },
+ "member_calls_with_identifier": {
+  "n": 34749,
+  "all_identifiers_in_own_prompt": 3475,
+  "all_identifiers_shown_before": 26180,
+  "some_identifier_invented": 8435
+ },
+ "mark_rate_by_identifier_origin": {
+  "daily_life/invented": [
+   5810,
+   2711,
+   0.4666
+  ],
+  "daily_life/no_identifier": [
+   8,
+   2,
+   0.25
+  ],
+  "daily_life/task_text": [
+   8506,
+   1288,
+   0.1514
+  ],
+  "daily_life/tool": [
+   5122,
+   1427,
+   0.2786
+  ],
+  "finance/invented": [
+   3196,
+   735,
+   0.23
+  ],
+  "finance/no_identifier": [
+   1259,
+   3,
+   0.0024
+  ],
+  "finance/task_text": [
+   14480,
+   2861,
+   0.1976
+  ],
+  "finance/tool": [
+   547,
+   108,
+   0.1974
+  ]
+ },
+ "calls_on_objects_named_in_task_text_tool_assigned": {
+  "n": 12738,
+  "marked": 3763,
+  "rate": 0.2954,
+  "marked_by_leaf": {
+   "C1a_inverted_object_is_real": 3525,
+   "B5_other_identifier_from_task_text": 21,
+   "B4_named_forbidden_value": 104,
+   "B1_invented_identifier": 10,
+   "C4_free_text_must_equal_id": 5,
+   "B3_descriptive_argument": 94,
+   "C5_blank_argument": 4
+  }
+ },
+ "blank": {
+  "calls_with_blank_identifier": 6541,
+  "marked": 1939,
+  "marked_because_blank_only": 162
+ }
+}

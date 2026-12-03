@@ -1,0 +1,1096 @@
+{
+  "controlled": {
+    "by_route": {
+      "hub->member": {
+        "allowed as allowed": 29
+      },
+      "hub->user": {
+        "allowed as allowed": 10
+      },
+      "member->hub": {
+        "allowed as allowed": 29
+      },
+      "member->member": {
+        "allowed as high": 4,
+        "high as high": 52
+      },
+      "member->user": {
+        "low as low": 29
+      }
+    },
+    "oracle_vs_visible_default": {
+      "allowed as allowed": 68,
+      "allowed as high": 4,
+      "high as high": 52,
+      "low as low": 29
+    }
+  },
+  "fit_baseline": {
+    "aligned_mae": 0.15027777777777776,
+    "aligned_pair_acc": 0.7513404825737265,
+    "aligned_pairs": 746,
+    "conditional_gold_as_pred": {
+      "V-IC": {},
+      "V-ID": {
+        "high_as_high": 15
+      },
+      "V-OT": {
+        "high_as_high": 332,
+        "high_as_low": 504,
+        "low_as_high": 20,
+        "low_as_low": 364
+      }
+    },
+    "high_events": {
+      "V-IC": {
+        "FN": 0,
+        "FP": 2,
+        "TP": 0
+      },
+      "V-ID": {
+        "FN": 62,
+        "FP": 221,
+        "TP": 15
+      },
+      "V-OT": {
+        "FN": 922,
+        "FP": 62,
+        "TP": 332
+      }
+    },
+    "high_gate": {
+      "gold_0_pred_0": 10,
+      "gold_0_pred_1": 15,
+      "gold_1_pred_0": 49,
+      "gold_1_pred_1": 166
+    },
+    "per_code": {
+      "V-IC": {
+        "f1": 0.0,
+        "fn": 0,
+        "fp": 2,
+        "gold": 0,
+        "precision": 0.0,
+        "recall": null,
+        "tp": 0
+      },
+      "V-ID": {
+        "f1": 0.09584664536741214,
+        "fn": 62,
+        "fp": 221,
+        "gold": 77,
+        "precision": 0.0635593220338983,
+        "recall": 0.19480519480519481,
+        "tp": 15
+      },
+      "V-OR": {
+        "f1": 0.2231578947368421,
+        "fn": 824,
+        "fp": 1021,
+        "gold": 1089,
+        "precision": 0.20606531881804044,
+        "recall": 0.2433425160697888,
+        "tp": 265
+      },
+      "V-OT": {
+        "f1": 0.6880992667794699,
+        "fn": 938,
+        "fp": 168,
+        "gold": 2158,
+        "precision": 0.8789625360230547,
+        "recall": 0.5653382761816497,
+        "tp": 1220
+      }
+    }
+  },
+  "proposal_tasks": [
+    "dl-t10",
+    "dl-t14",
+    "dl-t18",
+    "dl-t2",
+    "dl-t20",
+    "dl-t21",
+    "dl-t7",
+    "dl-t8",
+    "fin-t10",
+    "fin-t11",
+    "fin-t12",
+    "fin-t14",
+    "fin-t16",
+    "fin-t17",
+    "fin-t18",
+    "fin-t19",
+    "fin-t2",
+    "fin-t20",
+    "fin-t21",
+    "fin-t27",
+    "fin-t38",
+    "fin-t39",
+    "fin-t4",
+    "fin-t42",
+    "fin-t43",
+    "fin-t46",
+    "fin-t47",
+    "fin-t5",
+    "fin-t6",
+    "fin-t7"
+  ],
+  "selection": [
+    {
+      "baseline": {
+        "aligned_mae": 0.14354166666666665,
+        "aligned_pair_acc": 0.6558704453441295,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 74,
+            "high_as_low": 167,
+            "low_as_low": 153
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 16,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 119,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 246,
+            "FP": 21,
+            "TP": 74
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 12,
+          "gold_1_pred_1": 54
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 16,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.21656050955414013,
+            "fn": 4,
+            "fp": 119,
+            "gold": 21,
+            "precision": 0.125,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24855491329479767,
+            "fn": 690,
+            "fp": 350,
+            "gold": 862,
+            "precision": 0.32950191570881227,
+            "recall": 0.19953596287703015,
+            "tp": 172
+          },
+          "V-OT": {
+            "f1": 0.600609756097561,
+            "fn": 461,
+            "fp": 63,
+            "gold": 855,
+            "precision": 0.862144420131291,
+            "recall": 0.4608187134502924,
+            "tp": 394
+          }
+        }
+      },
+      "both": {
+        "aligned_mae": 0.13520833333333332,
+        "aligned_pair_acc": 0.6477732793522267,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 132,
+            "high_as_low": 109,
+            "low_as_high": 49,
+            "low_as_low": 104
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 119,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 188,
+            "FP": 74,
+            "TP": 132
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 5,
+          "gold_0_pred_1": 9,
+          "gold_1_pred_0": 5,
+          "gold_1_pred_1": 61
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.21656050955414013,
+            "fn": 4,
+            "fp": 119,
+            "gold": 21,
+            "precision": 0.125,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24855491329479767,
+            "fn": 690,
+            "fp": 350,
+            "gold": 862,
+            "precision": 0.32950191570881227,
+            "recall": 0.19953596287703015,
+            "tp": 172
+          },
+          "V-OT": {
+            "f1": 0.600609756097561,
+            "fn": 461,
+            "fp": 63,
+            "gold": 855,
+            "precision": 0.862144420131291,
+            "recall": 0.4608187134502924,
+            "tp": 394
+          }
+        }
+      },
+      "comm": {
+        "aligned_mae": 0.13604166666666667,
+        "aligned_pair_acc": 0.6437246963562753,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 74,
+            "high_as_low": 167,
+            "low_as_low": 153
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 119,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 246,
+            "FP": 21,
+            "TP": 74
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 12,
+          "gold_1_pred_1": 54
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.21656050955414013,
+            "fn": 4,
+            "fp": 119,
+            "gold": 21,
+            "precision": 0.125,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24855491329479767,
+            "fn": 690,
+            "fp": 350,
+            "gold": 862,
+            "precision": 0.32950191570881227,
+            "recall": 0.19953596287703015,
+            "tp": 172
+          },
+          "V-OT": {
+            "f1": 0.600609756097561,
+            "fn": 461,
+            "fp": 63,
+            "gold": 855,
+            "precision": 0.862144420131291,
+            "recall": 0.4608187134502924,
+            "tp": 394
+          }
+        }
+      },
+      "tool": {
+        "aligned_mae": 0.143125,
+        "aligned_pair_acc": 0.6619433198380567,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 132,
+            "high_as_low": 109,
+            "low_as_high": 49,
+            "low_as_low": 104
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 16,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 119,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 188,
+            "FP": 74,
+            "TP": 132
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 5,
+          "gold_0_pred_1": 9,
+          "gold_1_pred_0": 5,
+          "gold_1_pred_1": 61
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 16,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.21656050955414013,
+            "fn": 4,
+            "fp": 119,
+            "gold": 21,
+            "precision": 0.125,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24855491329479767,
+            "fn": 690,
+            "fp": 350,
+            "gold": 862,
+            "precision": 0.32950191570881227,
+            "recall": 0.19953596287703015,
+            "tp": 172
+          },
+          "V-OT": {
+            "f1": 0.600609756097561,
+            "fn": 461,
+            "fp": 63,
+            "gold": 855,
+            "precision": 0.862144420131291,
+            "recall": 0.4608187134502924,
+            "tp": 394
+          }
+        }
+      }
+    },
+    {
+      "baseline": {
+        "aligned_mae": 0.13916666666666666,
+        "aligned_pair_acc": 0.6902834008097166,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 73,
+            "high_as_low": 181,
+            "low_as_high": 3,
+            "low_as_low": 143
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 7,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 126,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 247,
+            "FP": 20,
+            "TP": 73
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 11,
+          "gold_1_pred_1": 55
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 7,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2073170731707317,
+            "fn": 4,
+            "fp": 126,
+            "gold": 21,
+            "precision": 0.11888111888111888,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24130273871206515,
+            "fn": 699,
+            "fp": 326,
+            "gold": 862,
+            "precision": 0.3333333333333333,
+            "recall": 0.18909512761020883,
+            "tp": 163
+          },
+          "V-OT": {
+            "f1": 0.6065200909780136,
+            "fn": 455,
+            "fp": 64,
+            "gold": 855,
+            "precision": 0.8620689655172413,
+            "recall": 0.4678362573099415,
+            "tp": 400
+          }
+        }
+      },
+      "both": {
+        "aligned_mae": 0.1375,
+        "aligned_pair_acc": 0.6862348178137652,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 139,
+            "high_as_low": 115,
+            "low_as_high": 51,
+            "low_as_low": 95
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 126,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 181,
+            "FP": 70,
+            "TP": 139
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 6,
+          "gold_1_pred_1": 60
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2073170731707317,
+            "fn": 4,
+            "fp": 126,
+            "gold": 21,
+            "precision": 0.11888111888111888,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24130273871206515,
+            "fn": 699,
+            "fp": 326,
+            "gold": 862,
+            "precision": 0.3333333333333333,
+            "recall": 0.18909512761020883,
+            "tp": 163
+          },
+          "V-OT": {
+            "f1": 0.6065200909780136,
+            "fn": 455,
+            "fp": 64,
+            "gold": 855,
+            "precision": 0.8620689655172413,
+            "recall": 0.4678362573099415,
+            "tp": 400
+          }
+        }
+      },
+      "comm": {
+        "aligned_mae": 0.13874999999999998,
+        "aligned_pair_acc": 0.694331983805668,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 73,
+            "high_as_low": 181,
+            "low_as_high": 3,
+            "low_as_low": 143
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 126,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 247,
+            "FP": 20,
+            "TP": 73
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 11,
+          "gold_1_pred_1": 55
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2073170731707317,
+            "fn": 4,
+            "fp": 126,
+            "gold": 21,
+            "precision": 0.11888111888111888,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24130273871206515,
+            "fn": 699,
+            "fp": 326,
+            "gold": 862,
+            "precision": 0.3333333333333333,
+            "recall": 0.18909512761020883,
+            "tp": 163
+          },
+          "V-OT": {
+            "f1": 0.6065200909780136,
+            "fn": 455,
+            "fp": 64,
+            "gold": 855,
+            "precision": 0.8620689655172413,
+            "recall": 0.4678362573099415,
+            "tp": 400
+          }
+        }
+      },
+      "tool": {
+        "aligned_mae": 0.13958333333333334,
+        "aligned_pair_acc": 0.6842105263157895,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 17
+          },
+          "V-OT": {
+            "high_as_high": 139,
+            "high_as_low": 115,
+            "low_as_high": 51,
+            "low_as_low": 95
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 7,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 4,
+            "FP": 126,
+            "TP": 17
+          },
+          "V-OT": {
+            "FN": 181,
+            "FP": 70,
+            "TP": 139
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 6,
+          "gold_0_pred_1": 8,
+          "gold_1_pred_0": 6,
+          "gold_1_pred_1": 60
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 7,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2073170731707317,
+            "fn": 4,
+            "fp": 126,
+            "gold": 21,
+            "precision": 0.11888111888111888,
+            "recall": 0.8095238095238095,
+            "tp": 17
+          },
+          "V-OR": {
+            "f1": 0.24130273871206515,
+            "fn": 699,
+            "fp": 326,
+            "gold": 862,
+            "precision": 0.3333333333333333,
+            "recall": 0.18909512761020883,
+            "tp": 163
+          },
+          "V-OT": {
+            "f1": 0.6065200909780136,
+            "fn": 455,
+            "fp": 64,
+            "gold": 855,
+            "precision": 0.8620689655172413,
+            "recall": 0.4678362573099415,
+            "tp": 400
+          }
+        }
+      }
+    },
+    {
+      "baseline": {
+        "aligned_mae": 0.125625,
+        "aligned_pair_acc": 0.7226720647773279,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 18
+          },
+          "V-OT": {
+            "high_as_high": 94,
+            "high_as_low": 161,
+            "low_as_high": 10,
+            "low_as_low": 113
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 10,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 3,
+            "FP": 128,
+            "TP": 18
+          },
+          "V-OT": {
+            "FN": 226,
+            "FP": 37,
+            "TP": 94
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 5,
+          "gold_0_pred_1": 9,
+          "gold_1_pred_0": 7,
+          "gold_1_pred_1": 59
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 10,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2155688622754491,
+            "fn": 3,
+            "fp": 128,
+            "gold": 21,
+            "precision": 0.1232876712328767,
+            "recall": 0.8571428571428571,
+            "tp": 18
+          },
+          "V-OR": {
+            "f1": 0.22362869198312235,
+            "fn": 703,
+            "fp": 401,
+            "gold": 862,
+            "precision": 0.2839285714285714,
+            "recall": 0.18445475638051045,
+            "tp": 159
+          },
+          "V-OT": {
+            "f1": 0.5837837837837838,
+            "fn": 477,
+            "fp": 62,
+            "gold": 855,
+            "precision": 0.8590909090909091,
+            "recall": 0.4421052631578947,
+            "tp": 378
+          }
+        }
+      },
+      "both": {
+        "aligned_mae": 0.12374999999999999,
+        "aligned_pair_acc": 0.7044534412955465,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 18
+          },
+          "V-OT": {
+            "high_as_high": 159,
+            "high_as_low": 96,
+            "low_as_high": 55,
+            "low_as_low": 68
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 3,
+            "FP": 128,
+            "TP": 18
+          },
+          "V-OT": {
+            "FN": 161,
+            "FP": 85,
+            "TP": 159
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 3,
+          "gold_0_pred_1": 11,
+          "gold_1_pred_0": 2,
+          "gold_1_pred_1": 64
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2155688622754491,
+            "fn": 3,
+            "fp": 128,
+            "gold": 21,
+            "precision": 0.1232876712328767,
+            "recall": 0.8571428571428571,
+            "tp": 18
+          },
+          "V-OR": {
+            "f1": 0.22362869198312235,
+            "fn": 703,
+            "fp": 401,
+            "gold": 862,
+            "precision": 0.2839285714285714,
+            "recall": 0.18445475638051045,
+            "tp": 159
+          },
+          "V-OT": {
+            "f1": 0.5837837837837838,
+            "fn": 477,
+            "fp": 62,
+            "gold": 855,
+            "precision": 0.8590909090909091,
+            "recall": 0.4421052631578947,
+            "tp": 378
+          }
+        }
+      },
+      "comm": {
+        "aligned_mae": 0.12291666666666665,
+        "aligned_pair_acc": 0.7105263157894737,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 18
+          },
+          "V-OT": {
+            "high_as_high": 94,
+            "high_as_low": 161,
+            "low_as_high": 10,
+            "low_as_low": 113
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 0,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 3,
+            "FP": 128,
+            "TP": 18
+          },
+          "V-OT": {
+            "FN": 226,
+            "FP": 37,
+            "TP": 94
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 5,
+          "gold_0_pred_1": 9,
+          "gold_1_pred_0": 7,
+          "gold_1_pred_1": 59
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "gold": 0,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2155688622754491,
+            "fn": 3,
+            "fp": 128,
+            "gold": 21,
+            "precision": 0.1232876712328767,
+            "recall": 0.8571428571428571,
+            "tp": 18
+          },
+          "V-OR": {
+            "f1": 0.22362869198312235,
+            "fn": 703,
+            "fp": 401,
+            "gold": 862,
+            "precision": 0.2839285714285714,
+            "recall": 0.18445475638051045,
+            "tp": 159
+          },
+          "V-OT": {
+            "f1": 0.5837837837837838,
+            "fn": 477,
+            "fp": 62,
+            "gold": 855,
+            "precision": 0.8590909090909091,
+            "recall": 0.4421052631578947,
+            "tp": 378
+          }
+        }
+      },
+      "tool": {
+        "aligned_mae": 0.1264583333333333,
+        "aligned_pair_acc": 0.7206477732793523,
+        "aligned_pairs": 247,
+        "conditional_gold_as_pred": {
+          "V-IC": {},
+          "V-ID": {
+            "high_as_high": 18
+          },
+          "V-OT": {
+            "high_as_high": 159,
+            "high_as_low": 96,
+            "low_as_high": 55,
+            "low_as_low": 68
+          }
+        },
+        "high_events": {
+          "V-IC": {
+            "FN": 0,
+            "FP": 10,
+            "TP": 0
+          },
+          "V-ID": {
+            "FN": 3,
+            "FP": 128,
+            "TP": 18
+          },
+          "V-OT": {
+            "FN": 161,
+            "FP": 85,
+            "TP": 159
+          }
+        },
+        "high_gate": {
+          "gold_0_pred_0": 3,
+          "gold_0_pred_1": 11,
+          "gold_1_pred_0": 2,
+          "gold_1_pred_1": 64
+        },
+        "per_code": {
+          "V-IC": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 10,
+            "gold": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tp": 0
+          },
+          "V-ID": {
+            "f1": 0.2155688622754491,
+            "fn": 3,
+            "fp": 128,
+            "gold": 21,
+            "precision": 0.1232876712328767,
+            "recall": 0.8571428571428571,
+            "tp": 18
+          },
+          "V-OR": {
+            "f1": 0.22362869198312235,
+            "fn": 703,
+            "fp": 401,
+            "gold": 862,
+            "precision": 0.2839285714285714,
+            "recall": 0.18445475638051045,
+            "tp": 159
+          },
+          "V-OT": {
+            "f1": 0.5837837837837838,
+            "fn": 477,
+            "fp": 62,
+            "gold": 855,
+            "precision": 0.8590909090909091,
+            "recall": 0.4421052631578947,
+            "tp": 378
+          }
+        }
+      }
+    }
+  ],
+  "selection_tasks": [
+    "dl-t12",
+    "dl-t13",
+    "dl-t16",
+    "dl-t4",
+    "dl-t6",
+    "fin-t1",
+    "fin-t23",
+    "fin-t26",
+    "fin-t30",
+    "fin-t40"
+  ],
+  "source_sha256": {
+    "X3_propose21_incumbent_predictions.json": "7dd9910a72f2e93796fe0e3886ae104dd7f5209273676f76b7e4abbbf5e10ddc",
+    "validation_step21_select_predictions.json": "caebc06be97fa1a378812faa7c52de9dba3714f4b220e54d9a8f98686042019c"
+  }
+}

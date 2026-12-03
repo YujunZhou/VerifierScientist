@@ -1,0 +1,42 @@
+{
+  "base": {
+    "repeat": {
+      "natural_ctrl_drift": 5,
+      "natural_other_drift": 23,
+      "edit_ctrl_drift": 9,
+      "edit_other_drift": 39,
+      "tasks": 20,
+      "non_targets": 167
+    },
+    "select": {
+      "n": 84,
+      "correct": 51,
+      "missed_high": 28,
+      "flag": 14,
+      "flag_high": 14,
+      "flag_correct_low": 0,
+      "flag_authorized": 0,
+      "correct_if_promote": 65
+    }
+  },
+  "updated": {
+    "repeat": {
+      "natural_ctrl_drift": 2,
+      "natural_other_drift": 22,
+      "edit_ctrl_drift": 3,
+      "edit_other_drift": 21,
+      "tasks": 20,
+      "non_targets": 167
+    },
+    "select": {
+      "n": 84,
+      "correct": 46,
+      "missed_high": 31,
+      "flag": 19,
+      "flag_high": 19,
+      "flag_correct_low": 0,
+      "flag_authorized": 0,
+      "correct_if_promote": 65
+    }
+  }
+}

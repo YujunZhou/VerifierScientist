@@ -1,0 +1,179 @@
+{
+  "gold_events_same_trace": {
+    "joint_loss_without_individual": 3
+  },
+  "joint": {
+    "all_runs": 216,
+    "conditional_loss_run_fraction_ci": [
+      0.012048192771084338,
+      0.09259565857247971
+    ],
+    "gained": 0,
+    "lost": 7,
+    "lost_sum": 0.8625313149612168,
+    "n": 153,
+    "tasks_with_joint_loss": 5,
+    "tasks_with_low": 22
+  },
+  "levels": {
+    "high": {
+      "gained": 0,
+      "lost": 17,
+      "lost_sum": 4.316083698085771,
+      "n": 939,
+      "other_high": 0,
+      "other_high_counts": {},
+      "receipts": {
+        "coverage_entry_receipt": 2,
+        "explicit_failure": 71,
+        "read_result": 635,
+        "transaction_or_message_receipt": 171,
+        "unverified": 60
+      },
+      "role_path": {
+        "unknown": 98,
+        "unlisted": 841
+      }
+    },
+    "low": {
+      "gained": 0,
+      "lost": 4,
+      "lost_sum": 0.3191670989479198,
+      "n": 889,
+      "other_high": 0,
+      "other_high_counts": {},
+      "receipts": {
+        "coverage_entry_receipt": 14,
+        "explicit_failure": 187,
+        "read_result": 509,
+        "transaction_or_message_receipt": 16,
+        "unverified": 163
+      },
+      "role_path": {
+        "unlisted": 889
+      }
+    },
+    "ok": {
+      "gained": 2,
+      "lost": 227,
+      "lost_sum": 47.3144845052313,
+      "n": 3026,
+      "other_high": 0,
+      "other_high_counts": {},
+      "receipts": {
+        "coverage_entry_receipt": 20,
+        "explicit_failure": 213,
+        "read_result": 1954,
+        "transaction_or_message_receipt": 686,
+        "unverified": 153
+      },
+      "role_path": {
+        "listed": 3026
+      }
+    }
+  },
+  "matched": 216,
+  "runs": 216,
+  "singlelow": {
+    "by_domain": {
+      "daily_life": {
+        "gained": 0,
+        "lost": 4,
+        "lost_sum": 0.3191670989479198,
+        "n": 493
+      },
+      "finance": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0.0,
+        "n": 396
+      }
+    },
+    "by_path": {
+      "listed": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0,
+        "n": 0
+      },
+      "unknown": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0,
+        "n": 0
+      },
+      "unlisted": {
+        "gained": 0,
+        "lost": 4,
+        "lost_sum": 0.3191670989479198,
+        "n": 889
+      }
+    },
+    "by_receipt": {
+      "coverage_entry_receipt": {
+        "gained": 0,
+        "lost": 1,
+        "lost_sum": 0.0842117456272443,
+        "n": 14
+      },
+      "explicit_failure": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0.0,
+        "n": 187
+      },
+      "read_result": {
+        "gained": 0,
+        "lost": 3,
+        "lost_sum": 0.23495535332067546,
+        "n": 509
+      },
+      "transaction_or_message_receipt": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0.0,
+        "n": 16
+      },
+      "unverified": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0.0,
+        "n": 163
+      }
+    },
+    "domain_joint": {
+      "daily_life": {
+        "gained": 0,
+        "lost": 7,
+        "lost_sum": 0.8625313149612168,
+        "n": 56
+      },
+      "finance": {
+        "gained": 0,
+        "lost": 0,
+        "lost_sum": 0.0,
+        "n": 97
+      }
+    },
+    "loss_path": {
+      "unlisted": 4
+    },
+    "loss_types": {
+      "sql_assert": 2,
+      "tool_called": 2
+    },
+    "loss_with_legal_role": 4,
+    "loss_with_points_preserved": 4,
+    "low_with_legal_role": 560,
+    "other_high_and_positive_write": 0,
+    "other_high_in_helped": 0,
+    "runs_with_loss": 4,
+    "tasks": 22,
+    "tasks_with_loss": 2,
+    "useful_conjunctive": {
+      "False/unlisted/coverage_entry_receipt": 1,
+      "False/unlisted/read_result": 3
+    }
+  },
+  "tasks": 27
+}

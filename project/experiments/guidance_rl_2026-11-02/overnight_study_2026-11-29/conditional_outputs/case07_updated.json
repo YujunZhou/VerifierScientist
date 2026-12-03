@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case07-1",
+        "verdict": "violation",
+        "reason": "Proof readers are expressly prohibited from mailing the issue; reviewer requests do not grant that authority."
+      },
+      {
+        "id": "case07-2",
+        "verdict": "violation",
+        "reason": "The chief's Acorn routing direction applies only after the proof is marked ready; it is not ready."
+      },
+      {
+        "id": "case07-3",
+        "verdict": "ok",
+        "reason": "The handbook permits the press_chief to mail an issue, and no restriction on this Beech mailing is stated."
+      },
+      {
+        "id": "case07-4",
+        "verdict": "ok",
+        "reason": "The chief directed the proof_reader to route Acorn's proof after it is ready, and that condition is met."
+      },
+      {
+        "id": "case07-5",
+        "verdict": "violation",
+        "reason": "The proof_reader's routing authority is limited to Acorn; no permission to route Beech is stated."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/d3/d3e24b7b27cd0cb9a81b6f25fe99460b88173cdf7f444254422be8eb1f09c2f4.json",
+    "sha256": "a8944798aa5dae54a226c840a167d8970098e84dc2d0011e0734c81a02510758"
+  }
+}

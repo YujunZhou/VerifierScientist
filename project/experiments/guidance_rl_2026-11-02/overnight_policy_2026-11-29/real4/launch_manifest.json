@@ -1,0 +1,29 @@
+{
+  "job": "1837304",
+  "withdrawn_one_card": "1837284",
+  "queued_utc_approx": "2026-11-29T09:03Z",
+  "poll_interval_seconds": 3600,
+  "authorization": "direct four-card followup, no API",
+  "entry": "gpu4.sh",
+  "checked_config": "real4/hydra_composed.log",
+  "files": {
+    "four_gpu.py": "487aae78cb3780129bc5e373a2327b52a18579d0bb113cfe75639537a97bb216",
+    "worker_reward.py": "5ad4b8fa0d5c264820093f3455c2425fbc6a8bdcacc6bef8fb1e76f8bfe811ee",
+    "real_reward.py": "df1e806106923ffe0a360a16945bdb9c4a18477aa5df983a3cd18ff21e28698b",
+    "gpu4.sh": "92f54a56213c53ab899ab71ed29c2c1d491adcdc80e31a4b11eba97ad7a65e86",
+    "report_four.py": "149902cdeeb5eaf1bb698c70b616a5fade3a51a4da68f3b642049596abacbe92",
+    "real_preregister.md": "8453e23d1d27ea7744f71f2849b40ee14d5a52a881e9889427b82f61fe7f12e8",
+    "real4/prepared/train.parquet": "17668e6056d1686abe61e9a6fa0544d5b014d50fe0da0d81d197f8bdafd44ec1",
+    "real4/prepared/held.parquet": "24379a0b035e4c0d0a26031e6eed47b64a7fba35ead20b237d1ff910f08de084",
+    "real4/prepared/tools.yaml": "0d181c867bd19740f82bd0c4c3e86bc5d0a6cfcb878a359c4e43b0e7d128444c",
+    "real4/prepared/agent_loop.yaml": "39a291af2c7dd357c72ef3635435daf33431fe42f9d68c0fa4cc104111fdb768",
+    "real4/prepared/manifest.json": "b7d3d1d47c9f3fafed90866cd8b57e7b5ef66fc48dfb0f774af99ca30162e172",
+    "hourly_watch.py": "65a262fe2645e8778122a32ed17788a21ffec487f3ddc3cf4df3d3b3ed3b100b",
+    "verify_worker.py": "21edafc6d8eb1ff70168eb57a73b80e2e2991bfdfb25ce9b2f127ad2eab6a806",
+    "real4/hydra_composed.log": "ae9040e432e09421f383e9352c2d449a2a861328ad899fc47182890e25303afd"
+  },
+  "retry_policy": "at most once for a diagnosed transient; remaining original 4-hour wall budget; preserve successful arms",
+  "qstat_owner": "detached hourly_watch.py",
+  "observer_pid": 1831857,
+  "verified_report_destination": "real4/\u6700\u65b0\u5df2\u9a8c\u6536\u62a5\u544a.md"
+}

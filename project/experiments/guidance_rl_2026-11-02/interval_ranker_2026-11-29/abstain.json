@@ -1,0 +1,518 @@
+{
+ "with_C": {
+  "total": {
+   "model": {
+    "pairs": 2156,
+    "true_non_ties": 1294,
+    "declared": 525,
+    "correct": 439,
+    "wrong_tie": 67,
+    "reverse": 19
+   },
+   "direct_C": {
+    "pairs": 2156,
+    "true_non_ties": 1294,
+    "declared": 509,
+    "correct": 436,
+    "wrong_tie": 43,
+    "reverse": 30
+   }
+  },
+  "details": {
+   "0-model": {
+    "calibrating": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "test": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 2.296808794063729,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 276,
+     "declared": 222,
+     "correct": 170,
+     "wrong_tie": 34,
+     "reverse": 18
+    }
+   },
+   "0-direct_C": {
+    "calibrating": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "test": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 0.09683037269244166,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 276,
+     "declared": 192,
+     "correct": 163,
+     "wrong_tie": 12,
+     "reverse": 17
+    }
+   },
+   "1-model": {
+    "calibrating": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "test": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 5.1559476604786365,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 222,
+     "declared": 77,
+     "correct": 71,
+     "wrong_tie": 5,
+     "reverse": 1
+    }
+   },
+   "1-direct_C": {
+    "calibrating": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "test": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 0.312536330168572,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 222,
+     "declared": 56,
+     "correct": 50,
+     "wrong_tie": 4,
+     "reverse": 2
+    }
+   },
+   "2-model": {
+    "calibrating": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "test": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 6.454771169114103,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 196,
+     "declared": 61,
+     "correct": 59,
+     "wrong_tie": 2,
+     "reverse": 0
+    }
+   },
+   "2-direct_C": {
+    "calibrating": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "test": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 0.41666666666666663,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 196,
+     "declared": 35,
+     "correct": 33,
+     "wrong_tie": 2,
+     "reverse": 0
+    }
+   },
+   "3-model": {
+    "calibrating": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "test": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 5.274142599040599,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 290,
+     "declared": 142,
+     "correct": 116,
+     "wrong_tie": 26,
+     "reverse": 0
+    }
+   },
+   "3-direct_C": {
+    "calibrating": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "test": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 0.08890221955608868,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 290,
+     "declared": 226,
+     "correct": 190,
+     "wrong_tie": 25,
+     "reverse": 11
+    }
+   },
+   "4-model": {
+    "calibrating": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "test": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 8.41780849420134,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 310,
+     "declared": 23,
+     "correct": 23,
+     "wrong_tie": 0,
+     "reverse": 0
+    }
+   },
+   "4-direct_C": {
+    "calibrating": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "test": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "calibration_pairs": 420,
+    "threshold": null,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 310
+    }
+   }
+  }
+ },
+ "without_C": {
+  "total": {
+   "model": {
+    "pairs": 2156,
+    "true_non_ties": 1294,
+    "declared": 263,
+    "correct": 221,
+    "wrong_tie": 38,
+    "reverse": 4
+   },
+   "direct_C": {
+    "pairs": 2156,
+    "true_non_ties": 1294,
+    "declared": 509,
+    "correct": 436,
+    "wrong_tie": 43,
+    "reverse": 30
+   }
+  },
+  "details": {
+   "0-model": {
+    "calibrating": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "test": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 5.058394735711135,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 276,
+     "declared": 27,
+     "correct": 24,
+     "wrong_tie": 3,
+     "reverse": 0
+    }
+   },
+   "0-direct_C": {
+    "calibrating": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "test": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 0.09683037269244166,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 276,
+     "declared": 192,
+     "correct": 163,
+     "wrong_tie": 12,
+     "reverse": 17
+    }
+   },
+   "1-model": {
+    "calibrating": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "test": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 5.582169353629926,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 222,
+     "declared": 18,
+     "correct": 18,
+     "wrong_tie": 0,
+     "reverse": 0
+    }
+   },
+   "1-direct_C": {
+    "calibrating": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "test": [
+     "dl-t9",
+     "fin-t13",
+     "fin-t15",
+     "fin-t45"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 0.312536330168572,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 222,
+     "declared": 56,
+     "correct": 50,
+     "wrong_tie": 4,
+     "reverse": 2
+    }
+   },
+   "2-model": {
+    "calibrating": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "test": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 5.051102780599196,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 196,
+     "declared": 56,
+     "correct": 44,
+     "wrong_tie": 12,
+     "reverse": 0
+    }
+   },
+   "2-direct_C": {
+    "calibrating": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "test": [
+     "dl-t17",
+     "dl-t5",
+     "fin-t33",
+     "fin-t44"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 0.41666666666666663,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 196,
+     "declared": 35,
+     "correct": 33,
+     "wrong_tie": 2,
+     "reverse": 0
+    }
+   },
+   "3-model": {
+    "calibrating": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "test": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 8.077659871689509,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 290,
+     "declared": 69,
+     "correct": 59,
+     "wrong_tie": 9,
+     "reverse": 1
+    }
+   },
+   "3-direct_C": {
+    "calibrating": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "test": [
+     "fin-t3",
+     "fin-t36",
+     "fin-t41",
+     "fin-t48"
+    ],
+    "calibration_pairs": 448,
+    "threshold": 0.08890221955608868,
+    "counts": {
+     "pairs": 420,
+     "true_non_ties": 290,
+     "declared": 226,
+     "correct": 190,
+     "wrong_tie": 25,
+     "reverse": 11
+    }
+   },
+   "4-model": {
+    "calibrating": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "test": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "calibration_pairs": 420,
+    "threshold": 5.069743920202322,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 310,
+     "declared": 93,
+     "correct": 76,
+     "wrong_tie": 14,
+     "reverse": 3
+    }
+   },
+   "4-direct_C": {
+    "calibrating": [
+     "dl-t19",
+     "fin-t35",
+     "fin-t8",
+     "fin-t9"
+    ],
+    "test": [
+     "dl-t11",
+     "dl-t22",
+     "dl-t23",
+     "fin-t37"
+    ],
+    "calibration_pairs": 420,
+    "threshold": null,
+    "counts": {
+     "pairs": 448,
+     "true_non_ties": 310
+    }
+   }
+  }
+ }
+}

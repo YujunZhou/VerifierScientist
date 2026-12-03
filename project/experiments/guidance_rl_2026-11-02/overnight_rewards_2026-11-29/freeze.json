@@ -1,0 +1,36 @@
+{
+  "pareto": [
+    "product",
+    "fixed25",
+    "fixed50",
+    "fixed75",
+    "progressive25",
+    "progressive50",
+    "low_only25"
+  ],
+  "anchors": [
+    "product",
+    "progressive50"
+  ],
+  "objectives": {
+    "informative": 1,
+    "mixed_high_positive": -1,
+    "same_g_rank_c": 1,
+    "same_c_rank_g": 1
+  },
+  "primary": [
+    "fixed25",
+    "fixed50",
+    "fixed75",
+    "low_only25",
+    "product",
+    "progressive25",
+    "progressive50"
+  ],
+  "code_sha256": {
+    "replay.py": "f088396b1113044f34456c00b250f0caea5117222821a9b6d42d7d10b221eeb7",
+    "inputs.py": "6d1c50e75174e5fd21cbb72c149e65f4d1e24636286e29b58bd4f02d11ca1009",
+    "reward.py": "2d924d7b586e5b15b66c23a1d906a5ffcc65e510a74bbd1d84e03853e318b092",
+    "predictions.md": "caff3e0353b4c49fb546d29240b595a572060ed04fb0a4e99a00e757a5fb31a1"
+  }
+}

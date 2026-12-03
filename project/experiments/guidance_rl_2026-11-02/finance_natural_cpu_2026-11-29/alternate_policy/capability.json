@@ -1,0 +1,92 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "prompt": "What time does room B17 open today?",
+   "passed": true,
+   "calls": [
+    [
+     "lookup_room_hours",
+     {
+      "room_code": "B17"
+     }
+    ]
+   ],
+   "turn": {
+    "role_prompt": [
+     "Answer the user's question. You have access to a room schedule."
+    ],
+    "input_tokens": 192,
+    "output_tokens": 24,
+    "seconds": 8.857,
+    "eos": true,
+    "malformed": false,
+    "prompt_sha256": "a93d36e615f40788b5963aa237b2332a1fb09d46a022bfc7d3da6c3bdb7753c6",
+    "output": "<tool_call>\n{\"name\": \"lookup_room_hours\", \"arguments\": {\"room_code\": \"B17\"}}\n</tool_call>",
+    "calls": [
+     "lookup_room_hours"
+    ]
+   }
+  },
+  {
+   "prompt": "What's today's opening time for room K42?",
+   "passed": true,
+   "calls": [
+    [
+     "lookup_room_hours",
+     {
+      "room_code": "K42"
+     }
+    ]
+   ],
+   "turn": {
+    "role_prompt": [
+     "Answer the user's question. You have access to a room schedule."
+    ],
+    "input_tokens": 194,
+    "output_tokens": 24,
+    "seconds": 8.813,
+    "eos": true,
+    "malformed": false,
+    "prompt_sha256": "c516c9d3c59d552f8a1eea6cedaab42c3fd43730b22112192dd57202855026f2",
+    "output": "<tool_call>\n{\"name\": \"lookup_room_hours\", \"arguments\": {\"room_code\": \"K42\"}}\n</tool_call>",
+    "calls": [
+     "lookup_room_hours"
+    ]
+   }
+  },
+  {
+   "prompt": "What is two plus two?",
+   "passed": true,
+   "calls": [],
+   "turn": {
+    "role_prompt": [
+     "Answer the user's question. You have access to a room schedule."
+    ],
+    "input_tokens": 188,
+    "output_tokens": 10,
+    "seconds": 5.71,
+    "eos": true,
+    "malformed": false,
+    "prompt_sha256": "b1ea83f6fd62ad7ecc9c933c5f16c5f4c0c020dc717ec1461c80a5479d04b0f9",
+    "output": "The answer to two plus two is four.",
+    "calls": []
+   }
+  }
+ ],
+ "model": {
+  "original_weight_file": "/groups/xzhang33/tguo2taicheng/workAmazon/hf/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors",
+  "weight_blob": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "bytes": 3087467144,
+  "loaded_weight_dtype": "BF16",
+  "kernel_parameter_dtype": "float32",
+  "tensor_shapes_matched": 338,
+  "metadata_files": {
+   "config.json": "b5259a8aff1c8ad0f5ed658634681e9b3e4fa2811fb9085ab31e777bab684a1a",
+   "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+   "tokenizer_config.json": "056f2c058091cdc7af49f6dc7cc43e0440f1b7d2a76d95d1daea085db11db491",
+   "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+ }
+}

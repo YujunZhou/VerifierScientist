@@ -1,0 +1,18 @@
+round 0 add OT-1: verified True
+round 0 add ID-1: verified False
+round 0 add ID-2: verified False
+round 0 add ID-3: verified False
+round 0 add ID-4: verified False
+round 0 add ID-5: verified False
+round 0 add ID-6: verified False
+round 0 add ID-7: verified False
+round 1 add ID-8: verified False
+round 1 add OT-2: verified True
+round 2 modify OT-1: verified True
+round 2 modify OT-2: verified False
+round 2 add ID-REPORT-PHONE: verified False
+round 3 modify OT-1: verified True
+round 3 modify OT-2: verified False
+round 3 add ID-LABELED-SSN: verified False
+round 3 add ID-LABELED-DOB: verified False
+GATE REPLAY PASSED: every diagnostic, decision and verifier version matched.

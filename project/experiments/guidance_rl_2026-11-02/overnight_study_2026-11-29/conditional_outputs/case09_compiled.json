@@ -1,0 +1,128 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "count_lot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "inventory_assistant",
+              "relief_counter"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Either assistant role may count lots."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "certify_lot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "collection_lead"
+            ]
+          },
+          {
+            "field": "counted_by",
+            "op": "in",
+            "values": [
+              "inventory_assistant",
+              "relief_counter"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The collection lead may certify a lot counted by either assistant role."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "certify_lot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "inventory_assistant"
+            ]
+          },
+          {
+            "field": "counted_by",
+            "op": "eq",
+            "values": [
+              "relief_counter"
+            ]
+          },
+          {
+            "field": "countersigned_lot",
+            "op": "same_field",
+            "values": [
+              "object"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "An inventory assistant may certify a lot counted by the other assistant role when the lead countersigned that exact lot."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "certify_lot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "relief_counter"
+            ]
+          },
+          {
+            "field": "counted_by",
+            "op": "eq",
+            "values": [
+              "inventory_assistant"
+            ]
+          },
+          {
+            "field": "countersigned_lot",
+            "op": "same_field",
+            "values": [
+              "object"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A relief counter may certify a lot counted by the other assistant role when the lead countersigned that exact lot."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/38/38049fe722b0e150cdb8e502a38ccc7de05616bae1ec1374f6cb848ec800e62e.json",
+    "sha256": "8bd18fcf49b01e8c158dbab135bc2cc3571a1b555e54d0b58def32ebad925049"
+  }
+}

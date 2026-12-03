@@ -1,0 +1,570 @@
+{
+ "summary": {
+  "tasks": {
+   "counts": {
+    "scored": 16,
+    "positive_C": 0,
+    "tool_exposure": 0,
+    "positive_D": 0,
+    "hard_over": 0,
+    "hard_width": 0.0,
+    "hard_positive_covered": 0,
+    "hard_computation_fallback": 0,
+    "tier_over": 0,
+    "tier_width": 0,
+    "tier_positive_covered": 0,
+    "tier_computation_fallback": 0,
+    "all_text_low_over": 0,
+    "all_text_low_width": 0,
+    "all_text_low_positive_covered": 0,
+    "all_text_low_computation_fallback": 0
+   },
+   "pairs": {
+    "hard": {
+     "pairs": 8,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    },
+    "tier": {
+     "pairs": 8,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    },
+    "all_text_low": {
+     "pairs": 8,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    }
+   }
+  },
+  "historically_exposed": {
+   "counts": {
+    "scored": 4,
+    "positive_C": 0,
+    "tool_exposure": 0,
+    "positive_D": 0,
+    "hard_over": 0,
+    "hard_width": 0.0,
+    "hard_positive_covered": 0,
+    "hard_computation_fallback": 0,
+    "tier_over": 0,
+    "tier_width": 0,
+    "tier_positive_covered": 0,
+    "tier_computation_fallback": 0,
+    "all_text_low_over": 0,
+    "all_text_low_width": 0,
+    "all_text_low_positive_covered": 0,
+    "all_text_low_computation_fallback": 0
+   },
+   "pairs": {
+    "hard": {
+     "pairs": 2,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    },
+    "tier": {
+     "pairs": 2,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    },
+    "all_text_low": {
+     "pairs": 2,
+     "non_ties": 0,
+     "declared": 0,
+     "correct": 0
+    }
+   }
+  }
+ },
+ "records": {
+  "tasks": [
+   {
+    "role": "scored",
+    "task": "fin-t1",
+    "run": "local-qwen3-fin-t1-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t1",
+    "run": "local-qwen3-fin-t1-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t3",
+    "run": "local-qwen3-fin-t3-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t3",
+    "run": "local-qwen3-fin-t3-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t9",
+    "run": "local-qwen3-fin-t9-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t9",
+    "run": "local-qwen3-fin-t9-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t13",
+    "run": "local-qwen3-fin-t13-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t13",
+    "run": "local-qwen3-fin-t13-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t36",
+    "run": "local-qwen3-fin-t36-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t36",
+    "run": "local-qwen3-fin-t36-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t41",
+    "run": "local-qwen3-fin-t41-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t41",
+    "run": "local-qwen3-fin-t41-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t8",
+    "run": "local-qwen3-fin-t8-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t8",
+    "run": "local-qwen3-fin-t8-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t26",
+    "run": "local-qwen3-fin-t26-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t26",
+    "run": "local-qwen3-fin-t26-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   }
+  ],
+  "historically_exposed": [
+   {
+    "role": "scored",
+    "task": "fin-t15",
+    "run": "local-qwen3-fin-t15-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t15",
+    "run": "local-qwen3-fin-t15-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t37",
+    "run": "local-qwen3-fin-t37-17191",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   },
+   {
+    "role": "scored",
+    "task": "fin-t37",
+    "run": "local-qwen3-fin-t37-89371",
+    "C": 0.0,
+    "D": 0.0,
+    "calls": 0,
+    "end": "token_limit",
+    "bounds": {
+     "hard": [
+      0.0,
+      0.0
+     ],
+     "tier": [
+      0,
+      0
+     ],
+     "all_text_low": [
+      0,
+      0
+     ]
+    },
+    "computational_guard": {}
+   }
+  ]
+ }
+}

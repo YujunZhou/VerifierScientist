@@ -1,0 +1,13 @@
+{
+  "jobs": [
+    {"job": "1840017", "name": "vs-dl-evidence", "after": "1837304", "purpose": "Consume accepted primary GPU output"},
+    {"job": "1840020", "name": "vs-dl-aftercare", "after": "1839906", "purpose": "Consume accepted output recovered by the existing successor"}
+  ],
+  "evidence": "qsub returned both IDs; qstat -j independently verified each actual jid_predecessor_list, long queue, h_rt=1200 and after_job.sh",
+  "queue": "long",
+  "slots_per_job": 1,
+  "gpu_request": 0,
+  "polling": false,
+  "wall_seconds_per_job": 1200,
+  "after_job.sh": "Read the pre-existing accepted-report link once and run frozen local replay. A repeated trigger verifies the previously published immutable result."
+}

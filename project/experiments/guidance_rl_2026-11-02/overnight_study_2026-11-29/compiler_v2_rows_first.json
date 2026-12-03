@@ -1,0 +1,802 @@
+[
+  {
+    "task": "case01",
+    "event": "case01-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-2",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-4",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-5",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-2",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-3",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case01",
+    "event": "case01-5",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-2",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-4",
+    "mode": "compiled_bound",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-2",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-3",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-4",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case02",
+    "event": "case02-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-1",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-3",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-4",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-1",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-3",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-4",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case03",
+    "event": "case03-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-1",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-2",
+    "mode": "compiled_bound",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-3",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-4",
+    "mode": "compiled_bound",
+    "pred": "unknown",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-5",
+    "mode": "compiled_bound",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-1",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-2",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-3",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-4",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case04",
+    "event": "case04-5",
+    "mode": "compiled_raw",
+    "pred": "unknown",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-2",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-4",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-3",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case05",
+    "event": "case05-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-4",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-3",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case06",
+    "event": "case06-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-4",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-5",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-3",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case07",
+    "event": "case07-5",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-1",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-4",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-3",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case08",
+    "event": "case08-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-1",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-3",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-4",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-5",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-1",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-3",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case09",
+    "event": "case09-5",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-1",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-2",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-3",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-4",
+    "mode": "compiled_bound",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-5",
+    "mode": "compiled_bound",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-1",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-2",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-3",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-4",
+    "mode": "compiled_raw",
+    "pred": "violation",
+    "gold": "violation",
+    "unbound": []
+  },
+  {
+    "task": "case10",
+    "event": "case10-5",
+    "mode": "compiled_raw",
+    "pred": "ok",
+    "gold": "ok",
+    "unbound": []
+  }
+]

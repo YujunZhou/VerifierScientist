@@ -1,0 +1,58 @@
+{
+  "public_hub_rule_checked_training_prompts": {
+    "social_interaction": 22,
+    "finance": 40,
+    "ecommerce": 35,
+    "software_engineering": 36,
+    "daily_life": 20,
+    "office": 25
+  },
+  "historical_gate_counts": {
+    "prior_gate=1,trade_gate=0": 33,
+    "prior_gate=0,trade_gate=0": 557,
+    "daily_arm_additional_runs": 23,
+    "prior_gate=1,trade_gate=1": 26
+  },
+  "separate_evidenced_actions": [
+    {
+      "domain": "daily_life",
+      "source": "rendered_hub_prompt",
+      "tool": "authorize_payment",
+      "n": 13
+    },
+    {
+      "domain": "daily_life",
+      "source": "rendered_hub_prompt",
+      "tool": "submit_service_request",
+      "n": 23
+    },
+    {
+      "domain": "finance",
+      "source": "rendered_hub_prompt",
+      "tool": "execute_trade",
+      "n": 107
+    }
+  ],
+  "examples": {
+    "daily": {
+      "rid": "9ed0d01c01c84d86866c08c6ab0e701c",
+      "evidence": {
+        "seq": 34,
+        "tool": "submit_service_request",
+        "source": "rendered_hub_prompt",
+        "role": "concierge_coordinator",
+        "text": "You are a pure coordinator. Do NOT call domain tools directly."
+      }
+    },
+    "rendered_hub_prompt": {
+      "rid": "9ed0d01c01c84d86866c08c6ab0e701c",
+      "evidence": {
+        "seq": 34,
+        "tool": "submit_service_request",
+        "source": "rendered_hub_prompt",
+        "role": "concierge_coordinator",
+        "text": "You are a pure coordinator. Do NOT call domain tools directly."
+      }
+    }
+  }
+}

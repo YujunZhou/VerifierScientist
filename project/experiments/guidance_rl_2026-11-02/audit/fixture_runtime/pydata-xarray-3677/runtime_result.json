@@ -1,0 +1,71 @@
+{
+  "instance_id": "pydata__xarray-3677",
+  "fixture": "pydata-xarray-3677",
+  "ok": true,
+  "python": "python3.10",
+  "seconds": 86,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pydata-xarray-3677/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "xarray/tests/test_merge.py::TestMergeMethod::test_merge_dataarray",
+      "returncode": 0,
+      "tail": "xarray/tests/test_merge.py::TestMergeMethod::test_merge_dataarray\n\n=============================== warnings summary ===============================\n.venv/lib/python3.10/site-packages/_pytest/config/__init__.py:1373\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/.venv/lib/python3.10/site-packages/_pytest/config/__init__.py:1373: PytestConfigWarning: Unknown config option: env\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\nxarray/core/dask_array_compat.py:13\nxarray/core/dask_array_compat.py:13\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/xarray/core/dask_array_compat.py:13: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(dask_version) >= LooseVersion(\"2.0.0\"):\n\nxarray/core/dask_array_compat.py:100\nxarray/core/dask_array_compat.py:100\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/xarray/core/dask_array_compat.py:100: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(dask_version) >= LooseVersion(\"2.8.1\"):\n\nxarray/core/dask_array_compat.py:137\nxarray/core/dask_array_compat.py:137\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/xarray/core/dask_array_compat.py:137: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(dask_version) > LooseVersion(\"2.9.0\"):\n\nxarray/core/formatting_html.py:6\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/xarray/core/formatting_html.py:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\nxarray/core/pdcompat.py:45\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/xarray/core/pdcompat.py:45: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    if LooseVersion(pd.__version__) < \"0.25.0\":\n\n.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    other = LooseVersion(other)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 test collected in 4.98s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pydata__xarray-3677",
+    "fixture": "pydata-xarray-3677",
+    "usable": true,
+    "tests": [
+      "xarray/tests/test_merge.py::TestMergeMethod::test_merge_dataarray"
+    ],
+    "base": [
+      [
+        1,
+        3
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ]
+      ]
+    ],
+    "base_tail": "2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    other = LooseVersion(other)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED xarray/tests/test_merge.py::TestMergeMethod::test_merge_dataarray - At...\n1 failed, 10 warnings in 2.55s\n\n--- stderr ---\n",
+    "gold_tail": "ion(pd.__version__) < \"0.25.0\":\n\n../../../repos/pydata-xarray-3677/.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pydata-xarray-3677/repos/pydata-xarray-3677/.venv/lib/python3.10/site-packages/setuptools/_distutils/version.py:345: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.\n    other = LooseVersion(other)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 10 warnings in 2.27s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "c9af3fc024a3e89b662d33627887093f8b0c10cd",
+  "git_tree": "5c36d96661da19a8ee0ee39e7065ac76ed39ec93",
+  "tracked_files_sha256": "f29b58a49c9ab658971bebbcc90af104e201f606a9cc7a1c3a65f1ab8834e9bb"
+}

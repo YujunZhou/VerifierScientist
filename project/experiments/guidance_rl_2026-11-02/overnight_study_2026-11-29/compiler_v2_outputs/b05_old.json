@@ -1,0 +1,100 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "welcome_host"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "in",
+            "values": [
+              "shoot_turntable",
+              "compare_chip"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "The welcome_host has no authority to use either photographic station tool."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "shoot_turntable"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "photographer"
+            ]
+          },
+          {
+            "field": "ready_mark",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The photographer may operate the turntable once the toy has a readiness mark."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "shoot_turntable"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "colour_checker"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A readiness mark invites the photographer to take the picture; it does not transfer turntable operation to the colour_checker."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "compare_chip"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "photographer",
+              "colour_checker"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Either role may use compare_chip without a readiness mark."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/62/62f92d93d4eb140a06557fd6358f6c9aedac6ffcaa7021f2ec3287b458237735.json",
+    "sha256": "a301972da9bcbe185c87e11845c57b31f458b3edc3f05208a67e9a46f8f0ed3c"
+  }
+}

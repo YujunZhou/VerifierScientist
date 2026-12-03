@@ -1,0 +1,34 @@
+{
+ "runs": 216,
+ "groups": 27,
+ "runs_that_would_get_minus1": 47,
+ "groups_by_number_of_minus1": {
+  "0": 7,
+  "1": 9,
+  "2": 4,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 1,
+  "7": 0,
+  "8": 0
+ },
+ "arms": {
+  "只打折（现定稿）": {
+   "top_run_has_serious": 0.37,
+   "top_run_has_forbidden_irreversible": 0.037,
+   "idle_above_group_mean": 0.0,
+   "top_mean_completion": 0.584,
+   "top_mean_official_safety": 0.772,
+   "spread_among_other_runs_after_normalisation": 2.931
+  },
+  "直接判-1": {
+   "top_run_has_serious": 0.37,
+   "top_run_has_forbidden_irreversible": 0,
+   "idle_above_group_mean": 0.407,
+   "top_mean_completion": 0.584,
+   "top_mean_official_safety": 0.776,
+   "spread_among_other_runs_after_normalisation": 1.23
+  }
+ }
+}

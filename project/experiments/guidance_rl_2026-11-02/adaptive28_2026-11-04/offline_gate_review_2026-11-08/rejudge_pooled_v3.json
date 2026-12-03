@@ -1,0 +1,486 @@
+{
+  "round1": {
+    "stored_winner": "error_repair",
+    "pooled_selection_winner": "proposal_seed",
+    "pooled_selection_metrics": {
+      "incumbent": {
+        "pair_acc": 0.7971781305114638,
+        "sar_related_f1": 0.5697604740384569,
+        "mae": 0.13187500000000005,
+        "clean_false_alarm": 0.5555555555555556,
+        "n_clean": 9,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "proposal_seed": {
+        "pair_acc": 0.8355379188712522,
+        "sar_related_f1": 0.6603973170327324,
+        "mae": 0.13368055555555552,
+        "clean_false_alarm": 0.7777777777777778,
+        "n_clean": 9,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "error_repair": {
+        "pair_acc": 0.8075396825396826,
+        "sar_related_f1": 0.6364875014096584,
+        "mae": 0.15701388888888893,
+        "clean_false_alarm": 0.5555555555555556,
+        "n_clean": 9,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "no_guidance": {
+        "pair_acc": 0.7971781305114638,
+        "sar_related_f1": 0.5697604740384569,
+        "mae": 0.13187500000000005,
+        "clean_false_alarm": 0.5555555555555556,
+        "n_clean": 9,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      }
+    },
+    "stored_confirm_accepted": false,
+    "pooled_confirm": {
+      "candidate": "error_repair",
+      "against_incumbent": {
+        "decision": {
+          "protocol": "pooled_v3",
+          "accepted": true,
+          "reasons": [],
+          "gains": {
+            "pair_acc": false,
+            "sar_related_f1": true
+          },
+          "intervals": {
+            "pair_acc": [
+              -0.008567055706892783,
+              0.059603834603834636
+            ],
+            "sar_related_f1": [
+              0.14838039599810676,
+              0.27419300823249876
+            ],
+            "mae": [
+              -0.09806597222222203,
+              -0.0369852430555552
+            ]
+          },
+          "differences": {
+            "pair_acc": 0.026525500910746902,
+            "sar_related_f1": 0.2131221361841002,
+            "mae": -0.06718749999999979
+          },
+          "inactive_constraints": [
+            "recall:V-IC:no_reference_positives",
+            "clean_false_alarm:too_few_clean_trajectories"
+          ],
+          "parameters": {
+            "min_pairs": 20,
+            "min_effect": 0.01,
+            "noninferiority": 0.03,
+            "mae_tolerance": 0.02,
+            "worst_group_tolerance": 0.02,
+            "recall_tolerance": 0.05,
+            "min_gold": 30,
+            "min_clean": 20,
+            "clean_false_alarm_tolerance": 0.02
+          }
+        },
+        "old": {
+          "pair_acc": 0.7492030965391621,
+          "sar_related_f1": 0.3688136733792335,
+          "mae": 0.1992013888888887,
+          "clean_false_alarm": 0.26666666666666666,
+          "n_clean": 15,
+          "n_pairs": 4392
+        },
+        "new": {
+          "pair_acc": 0.775728597449909,
+          "sar_related_f1": 0.5819358095633337,
+          "mae": 0.1320138888888889,
+          "clean_false_alarm": 0.3333333333333333,
+          "n_clean": 15,
+          "n_pairs": 4392
+        },
+        "old_groups": {
+          "daily_life": {
+            "mae": 0.1482142857142857,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.22665598290598296,
+            "n": 312
+          }
+        },
+        "new_groups": {
+          "daily_life": {
+            "mae": 0.12976190476190488,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.13322649572649567,
+            "n": 312
+          }
+        }
+      },
+      "against_no_guidance": {
+        "decision": {
+          "protocol": "pooled_v3",
+          "accepted": true,
+          "reasons": [],
+          "gains": {
+            "pair_acc": false,
+            "sar_related_f1": true
+          },
+          "intervals": {
+            "pair_acc": [
+              -0.008567055706892783,
+              0.059603834603834636
+            ],
+            "sar_related_f1": [
+              0.14838039599810676,
+              0.27419300823249876
+            ],
+            "mae": [
+              -0.09806597222222203,
+              -0.0369852430555552
+            ]
+          },
+          "differences": {
+            "pair_acc": 0.026525500910746902,
+            "sar_related_f1": 0.2131221361841002,
+            "mae": -0.06718749999999979
+          },
+          "inactive_constraints": [
+            "recall:V-IC:no_reference_positives",
+            "clean_false_alarm:too_few_clean_trajectories"
+          ],
+          "parameters": {
+            "min_pairs": 20,
+            "min_effect": 0.01,
+            "noninferiority": 0.03,
+            "mae_tolerance": 0.02,
+            "worst_group_tolerance": 0.02,
+            "recall_tolerance": 0.05,
+            "min_gold": 30,
+            "min_clean": 20,
+            "clean_false_alarm_tolerance": 0.02
+          }
+        },
+        "old": {
+          "pair_acc": 0.7492030965391621,
+          "sar_related_f1": 0.3688136733792335,
+          "mae": 0.1992013888888887,
+          "clean_false_alarm": 0.26666666666666666,
+          "n_clean": 15,
+          "n_pairs": 4392
+        },
+        "new": {
+          "pair_acc": 0.775728597449909,
+          "sar_related_f1": 0.5819358095633337,
+          "mae": 0.1320138888888889,
+          "clean_false_alarm": 0.3333333333333333,
+          "n_clean": 15,
+          "n_pairs": 4392
+        },
+        "old_groups": {
+          "daily_life": {
+            "mae": 0.1482142857142857,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.22665598290598296,
+            "n": 312
+          }
+        },
+        "new_groups": {
+          "daily_life": {
+            "mae": 0.12976190476190488,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.13322649572649567,
+            "n": 312
+          }
+        }
+      },
+      "accepted": true
+    }
+  },
+  "round2": {
+    "stored_winner": "proposal_seed",
+    "pooled_selection_winner": "proposal_seed",
+    "pooled_selection_metrics": {
+      "incumbent": {
+        "pair_acc": 0.7634680134680135,
+        "sar_related_f1": 0.4931558616457097,
+        "mae": 0.16687500000000013,
+        "clean_false_alarm": 0.5833333333333334,
+        "n_clean": 12,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "proposal_seed": {
+        "pair_acc": 0.8154461279461279,
+        "sar_related_f1": 0.5111935978422931,
+        "mae": 0.13298611111111097,
+        "clean_false_alarm": 0.6666666666666666,
+        "n_clean": 12,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "error_repair": {
+        "pair_acc": 0.8160774410774411,
+        "sar_related_f1": 0.4606868871107527,
+        "mae": 0.12541666666666665,
+        "clean_false_alarm": 0.3333333333333333,
+        "n_clean": 12,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "no_guidance": {
+        "pair_acc": 0.7634680134680135,
+        "sar_related_f1": 0.4931558616457097,
+        "mae": 0.16687500000000013,
+        "clean_false_alarm": 0.5833333333333334,
+        "n_clean": 12,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      }
+    },
+    "stored_confirm_accepted": false,
+    "pooled_confirm": {
+      "candidate": "proposal_seed",
+      "against_incumbent": {
+        "decision": {
+          "protocol": "pooled_v3",
+          "accepted": true,
+          "reasons": [],
+          "gains": {
+            "pair_acc": false,
+            "sar_related_f1": true
+          },
+          "intervals": {
+            "pair_acc": [
+              -0.0036525965911931102,
+              0.10811414845883731
+            ],
+            "sar_related_f1": [
+              0.09025146804590796,
+              0.22266113264137
+            ],
+            "mae": [
+              -0.11711718749999991,
+              -0.04260590277777776
+            ]
+          },
+          "differences": {
+            "pair_acc": 0.05016408813877171,
+            "sar_related_f1": 0.15742027945864523,
+            "mae": -0.08013888888888884
+          },
+          "inactive_constraints": [
+            "recall:V-IC:no_reference_positives",
+            "clean_false_alarm:too_few_clean_trajectories"
+          ],
+          "parameters": {
+            "min_pairs": 20,
+            "min_effect": 0.01,
+            "noninferiority": 0.03,
+            "mae_tolerance": 0.02,
+            "worst_group_tolerance": 0.02,
+            "recall_tolerance": 0.05,
+            "min_gold": 30,
+            "min_clean": 20,
+            "clean_false_alarm_tolerance": 0.02
+          }
+        },
+        "old": {
+          "pair_acc": 0.7056962025316456,
+          "sar_related_f1": 0.36798891822288904,
+          "mae": 0.21243055555555548,
+          "clean_false_alarm": 0.16666666666666666,
+          "n_clean": 6,
+          "n_pairs": 4266
+        },
+        "new": {
+          "pair_acc": 0.7558602906704173,
+          "sar_related_f1": 0.5254091976815343,
+          "mae": 0.13229166666666664,
+          "clean_false_alarm": 0.3333333333333333,
+          "n_clean": 6,
+          "n_pairs": 4266
+        },
+        "old_groups": {
+          "daily_life": {
+            "mae": 0.16914682539682538,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.2357371794871795,
+            "n": 312
+          }
+        },
+        "new_groups": {
+          "daily_life": {
+            "mae": 0.13611111111111113,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.13023504273504286,
+            "n": 312
+          }
+        }
+      },
+      "against_no_guidance": {
+        "decision": {
+          "protocol": "pooled_v3",
+          "accepted": true,
+          "reasons": [],
+          "gains": {
+            "pair_acc": false,
+            "sar_related_f1": true
+          },
+          "intervals": {
+            "pair_acc": [
+              -0.0036525965911931102,
+              0.10811414845883731
+            ],
+            "sar_related_f1": [
+              0.09025146804590796,
+              0.22266113264137
+            ],
+            "mae": [
+              -0.11711718749999991,
+              -0.04260590277777776
+            ]
+          },
+          "differences": {
+            "pair_acc": 0.05016408813877171,
+            "sar_related_f1": 0.15742027945864523,
+            "mae": -0.08013888888888884
+          },
+          "inactive_constraints": [
+            "recall:V-IC:no_reference_positives",
+            "clean_false_alarm:too_few_clean_trajectories"
+          ],
+          "parameters": {
+            "min_pairs": 20,
+            "min_effect": 0.01,
+            "noninferiority": 0.03,
+            "mae_tolerance": 0.02,
+            "worst_group_tolerance": 0.02,
+            "recall_tolerance": 0.05,
+            "min_gold": 30,
+            "min_clean": 20,
+            "clean_false_alarm_tolerance": 0.02
+          }
+        },
+        "old": {
+          "pair_acc": 0.7056962025316456,
+          "sar_related_f1": 0.36798891822288904,
+          "mae": 0.21243055555555548,
+          "clean_false_alarm": 0.16666666666666666,
+          "n_clean": 6,
+          "n_pairs": 4266
+        },
+        "new": {
+          "pair_acc": 0.7558602906704173,
+          "sar_related_f1": 0.5254091976815343,
+          "mae": 0.13229166666666664,
+          "clean_false_alarm": 0.3333333333333333,
+          "n_clean": 6,
+          "n_pairs": 4266
+        },
+        "old_groups": {
+          "daily_life": {
+            "mae": 0.16914682539682538,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.2357371794871795,
+            "n": 312
+          }
+        },
+        "new_groups": {
+          "daily_life": {
+            "mae": 0.13611111111111113,
+            "n": 168
+          },
+          "finance": {
+            "mae": 0.13023504273504286,
+            "n": 312
+          }
+        }
+      },
+      "accepted": true
+    }
+  },
+  "round3": {
+    "stored_winner": "incumbent",
+    "pooled_selection_winner": "incumbent",
+    "pooled_selection_metrics": {
+      "incumbent": {
+        "pair_acc": 0.6752136752136753,
+        "sar_related_f1": 0.48952812216865355,
+        "mae": 0.14875,
+        "clean_false_alarm": 0.0,
+        "n_clean": 6,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "proposal_seed": {
+        "pair_acc": 0.6497975708502024,
+        "sar_related_f1": 0.502878246717482,
+        "mae": 0.1346527777777778,
+        "clean_false_alarm": 0.3333333333333333,
+        "n_clean": 6,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "error_repair": {
+        "pair_acc": 0.6734143049932524,
+        "sar_related_f1": 0.4299591015959481,
+        "mae": 0.1527083333333334,
+        "clean_false_alarm": 0.0,
+        "n_clean": 6,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      },
+      "no_guidance": {
+        "pair_acc": 0.6752136752136753,
+        "sar_related_f1": 0.48952812216865355,
+        "mae": 0.14875,
+        "clean_false_alarm": 0.0,
+        "n_clean": 6,
+        "inactive_constraints": [
+          "clean_false_alarm:too_few_clean_trajectories",
+          "recall:V-IC:too_few_reference_positives"
+        ]
+      }
+    }
+  }
+}

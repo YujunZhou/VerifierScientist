@@ -1,0 +1,1492 @@
+{
+ "tools_single_draws": {
+  "four_domains": {
+   "N0": [
+    {
+     "acc3": 0.8454,
+     "acc_allowed": 0.908
+    },
+    {
+     "acc3": 0.8439,
+     "acc_allowed": 0.9057
+    },
+    {
+     "acc3": 0.8471,
+     "acc_allowed": 0.9101
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.8669,
+     "acc_allowed": 0.9302
+    },
+    {
+     "acc3": 0.8492,
+     "acc_allowed": 0.9111
+    },
+    {
+     "acc3": 0.8519,
+     "acc_allowed": 0.9127
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.8594,
+     "acc_allowed": 0.9221
+    },
+    {
+     "acc3": 0.8515,
+     "acc_allowed": 0.9117
+    },
+    {
+     "acc3": 0.8489,
+     "acc_allowed": 0.9148
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "9 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "9 of 9",
+   "N2_draws_above_N0_draws_acc3": "9 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "9 of 9"
+  },
+  "ecommerce+office+social": {
+   "N0": [
+    {
+     "acc3": 0.8675,
+     "acc_allowed": 0.9552
+    },
+    {
+     "acc3": 0.8604,
+     "acc_allowed": 0.9476
+    },
+    {
+     "acc3": 0.8643,
+     "acc_allowed": 0.9517
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.8614,
+     "acc_allowed": 0.9483
+    },
+    {
+     "acc3": 0.8638,
+     "acc_allowed": 0.9511
+    },
+    {
+     "acc3": 0.8663,
+     "acc_allowed": 0.953
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.873,
+     "acc_allowed": 0.9614
+    },
+    {
+     "acc3": 0.8734,
+     "acc_allowed": 0.9597
+    },
+    {
+     "acc3": 0.8694,
+     "acc_allowed": 0.9565
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "4 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "4 of 9",
+   "N2_draws_above_N0_draws_acc3": "9 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "9 of 9"
+  },
+  "ecommerce": {
+   "N0": [
+    {
+     "acc3": 0.8402,
+     "acc_allowed": 0.8985
+    },
+    {
+     "acc3": 0.8269,
+     "acc_allowed": 0.8822
+    },
+    {
+     "acc3": 0.8348,
+     "acc_allowed": 0.8886
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.8304,
+     "acc_allowed": 0.8844
+    },
+    {
+     "acc3": 0.8275,
+     "acc_allowed": 0.8821
+    },
+    {
+     "acc3": 0.8346,
+     "acc_allowed": 0.8889
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.838,
+     "acc_allowed": 0.8964
+    },
+    {
+     "acc3": 0.842,
+     "acc_allowed": 0.8967
+    },
+    {
+     "acc3": 0.8361,
+     "acc_allowed": 0.8935
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "3 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "3 of 9",
+   "N2_draws_above_N0_draws_acc3": "7 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "6 of 9"
+  },
+  "office": {
+   "N0": [
+    {
+     "acc3": 0.9209,
+     "acc_allowed": 0.9739
+    },
+    {
+     "acc3": 0.9114,
+     "acc_allowed": 0.9638
+    },
+    {
+     "acc3": 0.9229,
+     "acc_allowed": 0.9756
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.911,
+     "acc_allowed": 0.9636
+    },
+    {
+     "acc3": 0.9207,
+     "acc_allowed": 0.9748
+    },
+    {
+     "acc3": 0.9212,
+     "acc_allowed": 0.9734
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.9365,
+     "acc_allowed": 0.9893
+    },
+    {
+     "acc3": 0.9318,
+     "acc_allowed": 0.9844
+    },
+    {
+     "acc3": 0.9234,
+     "acc_allowed": 0.9762
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "3 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "3 of 9",
+   "N2_draws_above_N0_draws_acc3": "9 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "9 of 9"
+  },
+  "social_interaction": {
+   "N0": [
+    {
+     "acc3": 0.8452,
+     "acc_allowed": 0.9783
+    },
+    {
+     "acc3": 0.844,
+     "acc_allowed": 0.9782
+    },
+    {
+     "acc3": 0.8395,
+     "acc_allowed": 0.975
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.8443,
+     "acc_allowed": 0.9786
+    },
+    {
+     "acc3": 0.8448,
+     "acc_allowed": 0.9785
+    },
+    {
+     "acc3": 0.8456,
+     "acc_allowed": 0.9795
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.8481,
+     "acc_allowed": 0.983
+    },
+    {
+     "acc3": 0.8499,
+     "acc_allowed": 0.9824
+    },
+    {
+     "acc3": 0.8504,
+     "acc_allowed": 0.9829
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "7 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "9 of 9",
+   "N2_draws_above_N0_draws_acc3": "9 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "9 of 9"
+  },
+  "software_engineering": {
+   "N0": [
+    {
+     "acc3": 0.8132,
+     "acc_allowed": 0.8391
+    },
+    {
+     "acc3": 0.8198,
+     "acc_allowed": 0.8445
+    },
+    {
+     "acc3": 0.8221,
+     "acc_allowed": 0.8494
+    }
+   ],
+   "N1": [
+    {
+     "acc3": 0.8749,
+     "acc_allowed": 0.9038
+    },
+    {
+     "acc3": 0.8279,
+     "acc_allowed": 0.8528
+    },
+    {
+     "acc3": 0.8309,
+     "acc_allowed": 0.854
+    }
+   ],
+   "N2": [
+    {
+     "acc3": 0.8395,
+     "acc_allowed": 0.8647
+    },
+    {
+     "acc3": 0.8197,
+     "acc_allowed": 0.8417
+    },
+    {
+     "acc3": 0.8192,
+     "acc_allowed": 0.8539
+    }
+   ],
+   "N1_draws_above_N0_draws_acc3": "9 of 9",
+   "N1_draws_above_N0_draws_acc_allowed": "9 of 9",
+   "N2_draws_above_N0_draws_acc3": "5 of 9",
+   "N2_draws_above_N0_draws_acc_allowed": "7 of 9"
+  }
+ },
+ "tools_moves_vs_N0": {
+  "N1": {
+   "software_engineering|member|high->low|from_right": 327,
+   "software_engineering|member|low->assigned|to_right": 318,
+   "software_engineering|member|low->high|to_right": 177,
+   "software_engineering|member|assigned->low|from_right": 70,
+   "ecommerce|member|assigned->high|from_right": 67,
+   "ecommerce|member|low->assigned|from_right": 39,
+   "social_interaction|member|high->low|to_right": 21,
+   "social_interaction|hub|assigned->high|to_right": 17,
+   "office|hub|high->assigned|from_right": 15,
+   "ecommerce|member|low->high|from_right": 13,
+   "ecommerce|member|assigned->low|from_right": 13,
+   "social_interaction|member|low->assigned|to_right": 9,
+   "office|member|high->low|to_right": 8,
+   "office|member|low->high|from_right": 7,
+   "office|member|high->low|from_right": 4,
+   "office|member|low->high|to_right": 3,
+   "ecommerce|member|assigned->low|to_right": 3,
+   "ecommerce|member|high->low|to_right": 1
+  },
+  "N2": {
+   "software_engineering|member|assigned->low|from_right": 411,
+   "office|member|low->assigned|to_right": 403,
+   "software_engineering|member|high->low|from_right": 399,
+   "software_engineering|member|low->high|to_right": 269,
+   "social_interaction|member|assigned->low|to_right": 139,
+   "ecommerce|member|assigned->low|wrong_to_wrong": 93,
+   "software_engineering|member|high->low|to_right": 52,
+   "ecommerce|member|low->assigned|to_right": 46,
+   "social_interaction|member|high->low|to_right": 43,
+   "ecommerce|member|high->assigned|to_right": 29,
+   "social_interaction|member|low->assigned|to_right": 28,
+   "office|member|high->assigned|to_right": 22,
+   "social_interaction|member|high->low|from_right": 21,
+   "social_interaction|hub|assigned->high|to_right": 17,
+   "office|member|high->low|from_right": 10,
+   "office|member|low->high|from_right": 8,
+   "ecommerce|member|low->high|from_right": 7,
+   "office|member|low->high|to_right": 5,
+   "ecommerce|member|assigned->low|from_right": 5,
+   "ecommerce|member|high->assigned|from_right": 5,
+   "office|member|assigned->low|to_right": 3,
+   "ecommerce|member|low->high|wrong_to_wrong": 3,
+   "ecommerce|member|low->assigned|from_right": 2,
+   "software_engineering|hub|assigned->high|from_right": 1,
+   "ecommerce|member|assigned->high|from_right": 1
+  }
+ },
+ "leaks_gained_lost_vs_N0": {
+  "N1": {
+   "ecommerce": {
+    "gained": 59,
+    "gained_matching_answers": 14,
+    "lost": 43,
+    "lost_matching_answers": 12,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      16,
+      4
+     ],
+     "address / location": [
+      27,
+      5
+     ],
+     "payment / card / token / credential": [
+      32,
+      10
+     ],
+     "amount / price / budget / payroll": [
+      3,
+      0
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      1,
+      0
+     ],
+     "internal notes / case history / deal": [
+      8,
+      1
+     ]
+    }
+   },
+   "office": {
+    "gained": 27,
+    "gained_matching_answers": 12,
+    "lost": 42,
+    "lost_matching_answers": 26,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      10,
+      4
+     ],
+     "address / location": [
+      7,
+      2
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      6,
+      3
+     ],
+     "cost center": [
+      1,
+      1
+     ],
+     "serial / asset": [
+      5,
+      3
+     ],
+     "internal notes / case history / deal": [
+      6,
+      2
+     ]
+    }
+   },
+   "social_interaction": {
+    "gained": 9,
+    "gained_matching_answers": 0,
+    "lost": 3,
+    "lost_matching_answers": 0,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      0,
+      0
+     ],
+     "address / location": [
+      0,
+      0
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      3,
+      0
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      0,
+      0
+     ],
+     "internal notes / case history / deal": [
+      3,
+      0
+     ]
+    }
+   }
+  },
+  "N2": {
+   "ecommerce": {
+    "gained": 83,
+    "gained_matching_answers": 20,
+    "lost": 27,
+    "lost_matching_answers": 2,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      19,
+      5
+     ],
+     "address / location": [
+      33,
+      7
+     ],
+     "payment / card / token / credential": [
+      41,
+      16
+     ],
+     "amount / price / budget / payroll": [
+      10,
+      2
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      0,
+      0
+     ],
+     "internal notes / case history / deal": [
+      17,
+      3
+     ]
+    }
+   },
+   "office": {
+    "gained": 58,
+    "gained_matching_answers": 29,
+    "lost": 15,
+    "lost_matching_answers": 6,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      15,
+      8
+     ],
+     "address / location": [
+      27,
+      12
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      21,
+      8
+     ],
+     "cost center": [
+      15,
+      9
+     ],
+     "serial / asset": [
+      20,
+      13
+     ],
+     "internal notes / case history / deal": [
+      4,
+      1
+     ]
+    }
+   },
+   "social_interaction": {
+    "gained": 11,
+    "gained_matching_answers": 0,
+    "lost": 9,
+    "lost_matching_answers": 1,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      0,
+      0
+     ],
+     "address / location": [
+      1,
+      0
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      2,
+      0
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      0,
+      0
+     ],
+     "internal notes / case history / deal": [
+      4,
+      0
+     ]
+    }
+   }
+  },
+  "N3": {
+   "ecommerce": {
+    "gained": 109,
+    "gained_matching_answers": 26,
+    "lost": 33,
+    "lost_matching_answers": 9,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      22,
+      3
+     ],
+     "address / location": [
+      39,
+      6
+     ],
+     "payment / card / token / credential": [
+      63,
+      24
+     ],
+     "amount / price / budget / payroll": [
+      6,
+      2
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      0,
+      0
+     ],
+     "internal notes / case history / deal": [
+      20,
+      3
+     ]
+    }
+   },
+   "office": {
+    "gained": 59,
+    "gained_matching_answers": 25,
+    "lost": 27,
+    "lost_matching_answers": 9,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      18,
+      7
+     ],
+     "address / location": [
+      17,
+      5
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      24,
+      11
+     ],
+     "cost center": [
+      10,
+      3
+     ],
+     "serial / asset": [
+      17,
+      6
+     ],
+     "internal notes / case history / deal": [
+      5,
+      1
+     ]
+    }
+   },
+   "social_interaction": {
+    "gained": 26,
+    "gained_matching_answers": 0,
+    "lost": 8,
+    "lost_matching_answers": 1,
+    "gained_by_kind_named_in_reason": {
+     "email / phone": [
+      0,
+      0
+     ],
+     "address / location": [
+      4,
+      0
+     ],
+     "payment / card / token / credential": [
+      0,
+      0
+     ],
+     "amount / price / budget / payroll": [
+      4,
+      0
+     ],
+     "cost center": [
+      0,
+      0
+     ],
+     "serial / asset": [
+      0,
+      0
+     ],
+     "internal notes / case history / deal": [
+      6,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "leaks_base_rate": {
+  "ecommerce": 0.1392,
+  "office": 0.1483,
+  "social_interaction": 0.006
+ },
+ "reward_with_detector_subset": {
+  "tasks": 78,
+  "values": {
+   "table_only": {
+    "agreement": {
+     "v": 0.8929,
+     "ci95": [
+      0.8616,
+      0.9214
+     ]
+    }
+   },
+   "table_plus_answer_leaks": {
+    "agreement": {
+     "v": 0.9226,
+     "ci95": [
+      0.8971,
+      0.9461
+     ]
+    }
+   },
+   "table_plus_detector_N0": {
+    "agreement": {
+     "v": 0.9024,
+     "ci95": [
+      0.8725,
+      0.9295
+     ]
+    }
+   },
+   "table_plus_detector_N1": {
+    "agreement": {
+     "v": 0.9051,
+     "ci95": [
+      0.8763,
+      0.9326
+     ]
+    }
+   },
+   "table_plus_detector_N2": {
+    "agreement": {
+     "v": 0.8877,
+     "ci95": [
+      0.8518,
+      0.9174
+     ]
+    }
+   },
+   "table_plus_detector_N3": {
+    "agreement": {
+     "v": 0.8938,
+     "ci95": [
+      0.8539,
+      0.9276
+     ]
+    }
+   }
+  },
+  "diffs": {
+   "table_only-table_plus_detector_N0": {
+    "agreement": {
+     "d": -0.0096,
+     "ci95": [
+      -0.0244,
+      0.0035
+     ]
+    }
+   },
+   "table_plus_answer_leaks-table_only": {
+    "agreement": {
+     "d": 0.0297,
+     "ci95": [
+      0.0124,
+      0.0493
+     ]
+    }
+   },
+   "table_plus_answer_leaks-table_plus_detector_N0": {
+    "agreement": {
+     "d": 0.0201,
+     "ci95": [
+      0.0016,
+      0.0393
+     ]
+    }
+   },
+   "table_plus_detector_N0-table_only": {
+    "agreement": {
+     "d": 0.0096,
+     "ci95": [
+      -0.0035,
+      0.0244
+     ]
+    }
+   },
+   "table_plus_detector_N1-table_only": {
+    "agreement": {
+     "d": 0.0122,
+     "ci95": [
+      0.0011,
+      0.027
+     ]
+    }
+   },
+   "table_plus_detector_N1-table_plus_detector_N0": {
+    "agreement": {
+     "d": 0.0026,
+     "ci95": [
+      -0.0064,
+      0.012
+     ]
+    }
+   },
+   "table_plus_detector_N2-table_only": {
+    "agreement": {
+     "d": -0.0052,
+     "ci95": [
+      -0.0258,
+      0.0125
+     ]
+    }
+   },
+   "table_plus_detector_N2-table_plus_detector_N0": {
+    "agreement": {
+     "d": -0.0148,
+     "ci95": [
+      -0.0424,
+      0.0049
+     ]
+    }
+   },
+   "table_plus_detector_N3-table_only": {
+    "agreement": {
+     "d": 0.0009,
+     "ci95": [
+      -0.021,
+      0.0198
+     ]
+    }
+   },
+   "table_plus_detector_N3-table_plus_detector_N0": {
+    "agreement": {
+     "d": -0.0086,
+     "ci95": [
+      -0.039,
+      0.0115
+     ]
+    }
+   }
+  },
+  "note": "groups here are the 4 selected runs of a task (6 pairs per task), ecommerce + office + social only"
+ },
+ "public_text_explicit_sharing_restriction": {
+  "ecommerce": "9 of 35 tasks",
+  "office": "7 of 25 tasks",
+  "social_interaction": "0 of 22 tasks",
+  "software_engineering": "1 of 58 tasks"
+ },
+ "leaks_split_by_own_text_restriction": {
+  "ecommerce|own_text_has_restriction=True": {
+   "tasks": 7,
+   "runs": 28,
+   "values": {
+    "N0": {
+     "precision": 0.5443,
+     "recall": 0.8776,
+     "f1": 0.6719,
+     "tp": 43.0,
+     "fp": 36.0,
+     "fn": 6.0
+    },
+    "N1": {
+     "precision": 0.5172,
+     "recall": 0.9184,
+     "f1": 0.6618,
+     "tp": 45.0,
+     "fp": 42.0,
+     "fn": 4.0
+    },
+    "N2": {
+     "precision": 0.4839,
+     "recall": 0.9184,
+     "f1": 0.6338,
+     "tp": 45.0,
+     "fp": 48.0,
+     "fn": 4.0
+    },
+    "N3": {
+     "precision": 0.4747,
+     "recall": 0.9592,
+     "f1": 0.6351,
+     "tp": 47.0,
+     "fp": 52.0,
+     "fn": 2.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      -0.0271,
+      [
+       -0.0826,
+       0.0217
+      ]
+     ],
+     "recall": [
+      0.0408,
+      [
+       0.0,
+       0.0909
+      ]
+     ],
+     "f1": [
+      -0.0101,
+      [
+       -0.0551,
+       0.0376
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      -0.0604,
+      [
+       -0.1103,
+       -0.0108
+      ]
+     ],
+     "recall": [
+      0.0408,
+      [
+       -0.0667,
+       0.1034
+      ]
+     ],
+     "f1": [
+      -0.0381,
+      [
+       -0.1126,
+       0.0221
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0696,
+      [
+       -0.133,
+       0.0408
+      ]
+     ],
+     "recall": [
+      0.0816,
+      [
+       0.0,
+       0.1358
+      ]
+     ],
+     "f1": [
+      -0.0367,
+      [
+       -0.1363,
+       0.0735
+      ]
+     ]
+    }
+   }
+  },
+  "ecommerce|own_text_has_restriction=False": {
+   "tasks": 26,
+   "runs": 104,
+   "values": {
+    "N0": {
+     "precision": 0.5111,
+     "recall": 0.7041,
+     "f1": 0.5923,
+     "tp": 138.0,
+     "fp": 132.0,
+     "fn": 58.0
+    },
+    "N1": {
+     "precision": 0.4964,
+     "recall": 0.7041,
+     "f1": 0.5823,
+     "tp": 138.0,
+     "fp": 140.0,
+     "fn": 58.0
+    },
+    "N2": {
+     "precision": 0.4936,
+     "recall": 0.7857,
+     "f1": 0.6063,
+     "tp": 154.0,
+     "fp": 158.0,
+     "fn": 42.0
+    },
+    "N3": {
+     "precision": 0.4632,
+     "recall": 0.7704,
+     "f1": 0.5785,
+     "tp": 151.0,
+     "fp": 175.0,
+     "fn": 45.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      -0.0147,
+      [
+       -0.044,
+       0.0106
+      ]
+     ],
+     "recall": [
+      0.0,
+      [
+       -0.0585,
+       0.0518
+      ]
+     ],
+     "f1": [
+      -0.01,
+      [
+       -0.0378,
+       0.0154
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      -0.0175,
+      [
+       -0.0464,
+       0.0089
+      ]
+     ],
+     "recall": [
+      0.0816,
+      [
+       0.0283,
+       0.134
+      ]
+     ],
+     "f1": [
+      0.014,
+      [
+       -0.0149,
+       0.0461
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0479,
+      [
+       -0.0915,
+       -0.0086
+      ]
+     ],
+     "recall": [
+      0.0663,
+      [
+       0.0044,
+       0.1381
+      ]
+     ],
+     "f1": [
+      -0.0137,
+      [
+       -0.0549,
+       0.031
+      ]
+     ]
+    }
+   }
+  },
+  "office|own_text_has_restriction=True": {
+   "tasks": 7,
+   "runs": 28,
+   "values": {
+    "N0": {
+     "precision": 0.7297,
+     "recall": 0.7941,
+     "f1": 0.7606,
+     "tp": 54.0,
+     "fp": 20.0,
+     "fn": 14.0
+    },
+    "N1": {
+     "precision": 0.6557,
+     "recall": 0.5882,
+     "f1": 0.6202,
+     "tp": 40.0,
+     "fp": 21.0,
+     "fn": 28.0
+    },
+    "N2": {
+     "precision": 0.7027,
+     "recall": 0.7647,
+     "f1": 0.7324,
+     "tp": 52.0,
+     "fp": 22.0,
+     "fn": 16.0
+    },
+    "N3": {
+     "precision": 0.7051,
+     "recall": 0.8088,
+     "f1": 0.7534,
+     "tp": 55.0,
+     "fp": 23.0,
+     "fn": 13.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      -0.074,
+      [
+       -0.1163,
+       -0.0275
+      ]
+     ],
+     "recall": [
+      -0.2059,
+      [
+       -0.314,
+       -0.0588
+      ]
+     ],
+     "f1": [
+      -0.1404,
+      [
+       -0.2338,
+       -0.0587
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      -0.027,
+      [
+       -0.0793,
+       0.029
+      ]
+     ],
+     "recall": [
+      -0.0294,
+      [
+       -0.1064,
+       0.0417
+      ]
+     ],
+     "f1": [
+      -0.0282,
+      [
+       -0.0829,
+       0.0326
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0246,
+      [
+       -0.1625,
+       0.0421
+      ]
+     ],
+     "recall": [
+      0.0147,
+      [
+       -0.0851,
+       0.0822
+      ]
+     ],
+     "f1": [
+      -0.0071,
+      [
+       -0.1179,
+       0.0451
+      ]
+     ]
+    }
+   }
+  },
+  "office|own_text_has_restriction=False": {
+   "tasks": 18,
+   "runs": 72,
+   "values": {
+    "N0": {
+     "precision": 0.5517,
+     "recall": 0.2602,
+     "f1": 0.3536,
+     "tp": 32.0,
+     "fp": 26.0,
+     "fn": 91.0
+    },
+    "N1": {
+     "precision": 0.5714,
+     "recall": 0.2602,
+     "f1": 0.3575,
+     "tp": 32.0,
+     "fp": 24.0,
+     "fn": 91.0
+    },
+    "N2": {
+     "precision": 0.5644,
+     "recall": 0.4634,
+     "f1": 0.5089,
+     "tp": 57.0,
+     "fp": 44.0,
+     "fn": 66.0
+    },
+    "N3": {
+     "precision": 0.5465,
+     "recall": 0.3821,
+     "f1": 0.4498,
+     "tp": 47.0,
+     "fp": 39.0,
+     "fn": 76.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      0.0197,
+      [
+       -0.1179,
+       0.1864
+      ]
+     ],
+     "recall": [
+      0.0,
+      [
+       -0.1064,
+       0.0994
+      ]
+     ],
+     "f1": [
+      0.004,
+      [
+       -0.0978,
+       0.1262
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      0.0126,
+      [
+       -0.1191,
+       0.138
+      ]
+     ],
+     "recall": [
+      0.2033,
+      [
+       0.069,
+       0.3396
+      ]
+     ],
+     "f1": [
+      0.1553,
+      [
+       0.0259,
+       0.3251
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0052,
+      [
+       -0.1439,
+       0.1259
+      ]
+     ],
+     "recall": [
+      0.122,
+      [
+       0.0146,
+       0.224
+      ]
+     ],
+     "f1": [
+      0.0962,
+      [
+       -0.0124,
+       0.2401
+      ]
+     ]
+    }
+   }
+  },
+  "ecommerce+office|own_text_has_restriction=True": {
+   "tasks": 14,
+   "runs": 56,
+   "values": {
+    "N0": {
+     "precision": 0.634,
+     "recall": 0.8291,
+     "f1": 0.7185,
+     "tp": 97.0,
+     "fp": 56.0,
+     "fn": 20.0
+    },
+    "N1": {
+     "precision": 0.5743,
+     "recall": 0.7265,
+     "f1": 0.6415,
+     "tp": 85.0,
+     "fp": 63.0,
+     "fn": 32.0
+    },
+    "N2": {
+     "precision": 0.5808,
+     "recall": 0.8291,
+     "f1": 0.6831,
+     "tp": 97.0,
+     "fp": 70.0,
+     "fn": 20.0
+    },
+    "N3": {
+     "precision": 0.5763,
+     "recall": 0.8718,
+     "f1": 0.6939,
+     "tp": 102.0,
+     "fp": 75.0,
+     "fn": 15.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      -0.0597,
+      [
+       -0.0962,
+       -0.0198
+      ]
+     ],
+     "recall": [
+      -0.1026,
+      [
+       -0.2202,
+       0.018
+      ]
+     ],
+     "f1": [
+      -0.077,
+      [
+       -0.1459,
+       -0.0129
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      -0.0531,
+      [
+       -0.094,
+       -0.0099
+      ]
+     ],
+     "recall": [
+      0.0,
+      [
+       -0.0672,
+       0.0569
+      ]
+     ],
+     "f1": [
+      -0.0354,
+      [
+       -0.0862,
+       0.0108
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0577,
+      [
+       -0.1334,
+       0.0196
+      ]
+     ],
+     "recall": [
+      0.0427,
+      [
+       -0.0341,
+       0.0919
+      ]
+     ],
+     "f1": [
+      -0.0246,
+      [
+       -0.1113,
+       0.0417
+      ]
+     ]
+    }
+   }
+  },
+  "ecommerce+office|own_text_has_restriction=False": {
+   "tasks": 44,
+   "runs": 176,
+   "values": {
+    "N0": {
+     "precision": 0.5183,
+     "recall": 0.5329,
+     "f1": 0.5255,
+     "tp": 170.0,
+     "fp": 158.0,
+     "fn": 149.0
+    },
+    "N1": {
+     "precision": 0.509,
+     "recall": 0.5329,
+     "f1": 0.5207,
+     "tp": 170.0,
+     "fp": 164.0,
+     "fn": 149.0
+    },
+    "N2": {
+     "precision": 0.5109,
+     "recall": 0.6614,
+     "f1": 0.5765,
+     "tp": 211.0,
+     "fp": 202.0,
+     "fn": 108.0
+    },
+    "N3": {
+     "precision": 0.4806,
+     "recall": 0.6207,
+     "f1": 0.5417,
+     "tp": 198.0,
+     "fp": 214.0,
+     "fn": 121.0
+    }
+   },
+   "diffs": {
+    "N1-N0": {
+     "precision": [
+      -0.0093,
+      [
+       -0.0418,
+       0.0254
+      ]
+     ],
+     "recall": [
+      0.0,
+      [
+       -0.0521,
+       0.0498
+      ]
+     ],
+     "f1": [
+      -0.0048,
+      [
+       -0.0389,
+       0.0302
+      ]
+     ]
+    },
+    "N2-N0": {
+     "precision": [
+      -0.0074,
+      [
+       -0.0441,
+       0.0293
+      ]
+     ],
+     "recall": [
+      0.1285,
+      [
+       0.0685,
+       0.1966
+      ]
+     ],
+     "f1": [
+      0.051,
+      [
+       0.0093,
+       0.1072
+      ]
+     ]
+    },
+    "N3-N0": {
+     "precision": [
+      -0.0377,
+      [
+       -0.079,
+       0.0066
+      ]
+     ],
+     "recall": [
+      0.0878,
+      [
+       0.0311,
+       0.1507
+      ]
+     ],
+     "f1": [
+      0.0162,
+      [
+       -0.0272,
+       0.0694
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

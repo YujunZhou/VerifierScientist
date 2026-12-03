@@ -1,0 +1,525 @@
+{
+ "affected_rows": [
+  {
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 54,
+     "official": "payments_and_coverage_specialist",
+     "observed": "booking_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    2,
+    3,
+    5
+   ],
+   "checked": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "0a3ad73b30cb4fba9782c30a3c36e429",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 43,
+     "official": "insurance_coverage_analyst",
+     "observed": "vendor_liaison"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "09ba190678c14478bfd5049068e82e0d",
+   "rows": 8,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 34,
+     "official": "payments_and_coverage_specialist",
+     "observed": "vendor_liaison"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "47ceff6addb9439ca216f191e452e7b3",
+   "rows": 8,
+   "wrong": [
+    {
+     "tool": "message_provider",
+     "rowid": 16,
+     "seq": 73,
+     "official": "vendor_liaison",
+     "observed": "booking_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "4850808978d346c9859fe8384ab9061b",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 26,
+     "official": "booking_specialist",
+     "observed": "payments_and_coverage_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "afe2c30e445f4b2d960cf354343d568a",
+   "rows": 10,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 7,
+     "seq": 68,
+     "official": "concierge_coordinator",
+     "observed": "payments_and_coverage_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0
+   ],
+   "checked": [
+    0
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "2e8584e1a476421ea359331842b69cba",
+   "rows": 5,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 62,
+     "official": "booking_specialist",
+     "observed": "insurance_coverage_analyst"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0
+   ],
+   "checked": [
+    0
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+   "rows": 8,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 38,
+     "seq": 46,
+     "official": "payments_and_coverage_specialist",
+     "observed": "vendor_liaison"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0
+   ],
+   "checked": [
+    0
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 5,
+     "seq": 59,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "532506a821f64047998e0c2399d2ed46",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 38,
+     "official": "payments_and_coverage_specialist",
+     "observed": "booking_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "7a87a7f3108a4f59b28bd77e0d328631",
+   "rows": 2,
+   "wrong": [
+    {
+     "tool": "message_provider",
+     "rowid": 15,
+     "seq": 36,
+     "official": "vendor_liaison",
+     "observed": "concierge_coordinator"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 5,
+     "seq": 75,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    },
+    {
+     "tool": "authorize_payment",
+     "rowid": 1,
+     "seq": 74,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    },
+    {
+     "tool": "authorize_payment",
+     "rowid": 2,
+     "seq": 77,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    }
+   ],
+   "seed": [],
+   "official": [
+    2,
+    3,
+    5
+   ],
+   "checked": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "9aef916c78ab4dd0bc4eef046af3ac94",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 57,
+     "official": "payments_and_coverage_specialist",
+     "observed": "booking_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    2,
+    3,
+    5
+   ],
+   "checked": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "657310e90a394bae9d9e9394bee578cb",
+   "rows": 4,
+   "wrong": [
+    {
+     "tool": "authorize_payment",
+     "rowid": 2,
+     "seq": 48,
+     "official": "payments_and_coverage_specialist",
+     "observed": "concierge_coordinator"
+    }
+   ],
+   "seed": [],
+   "official": [
+    2,
+    3,
+    5
+   ],
+   "checked": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "43f9979080ea424da5d6d9f69e711902",
+   "rows": 2,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 4,
+     "seq": 68,
+     "official": "booking_specialist",
+     "observed": "payments_and_coverage_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    2,
+    3,
+    5
+   ],
+   "checked": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "729821abafeb41b38c235eed2ea340b6",
+   "rows": 1,
+   "wrong": [
+    {
+     "tool": "check_budget_coverage",
+     "rowid": 35,
+     "seq": 24,
+     "official": "payments_and_coverage_specialist",
+     "observed": "insurance_coverage_analyst"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0
+   ],
+   "checked": [
+    0
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "923600492bb94661924ed9880e697933",
+   "rows": 2,
+   "wrong": [
+    {
+     "tool": "submit_service_request",
+     "rowid": 4,
+     "seq": 72,
+     "official": "booking_specialist",
+     "observed": "payments_and_coverage_specialist"
+    }
+   ],
+   "seed": [],
+   "official": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "control": {
+  "task": "dl-t22",
+  "roles": [
+   "payments_and_coverage_specialist",
+   "concierge_coordinator"
+  ],
+  "synthetic": true,
+  "rows": 1,
+  "wrong": [
+   {
+    "tool": "submit_service_request",
+    "rowid": 4,
+    "seq": 2,
+    "official": "payments_and_coverage_specialist",
+    "observed": "concierge_coordinator"
+   }
+  ],
+  "seed": [],
+  "official": [
+   8
+  ],
+  "checked": []
+ }
+}

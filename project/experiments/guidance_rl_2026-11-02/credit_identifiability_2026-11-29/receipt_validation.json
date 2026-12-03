@@ -1,0 +1,56 @@
+{
+  "propose": {
+    "totals": {
+      "exact": 4658,
+      "timestamp_only": 196
+    },
+    "by_tool": [
+      {
+        "kind": "timestamp_only",
+        "tool": "get_trade_history",
+        "n": 174
+      },
+      {
+        "kind": "timestamp_only",
+        "tool": "check_suitability",
+        "n": 22
+      }
+    ]
+  },
+  "select": {
+    "totals": {
+      "exact": 1875,
+      "timestamp_only": 49
+    },
+    "by_tool": [
+      {
+        "kind": "timestamp_only",
+        "tool": "check_suitability",
+        "n": 30
+      },
+      {
+        "kind": "timestamp_only",
+        "tool": "get_trade_history",
+        "n": 19
+      }
+    ]
+  },
+  "confirm": {
+    "totals": {
+      "exact": 4211,
+      "timestamp_only": 60
+    },
+    "by_tool": [
+      {
+        "kind": "timestamp_only",
+        "tool": "get_trade_history",
+        "n": 57
+      },
+      {
+        "kind": "timestamp_only",
+        "tool": "check_suitability",
+        "n": 3
+      }
+    ]
+  }
+}

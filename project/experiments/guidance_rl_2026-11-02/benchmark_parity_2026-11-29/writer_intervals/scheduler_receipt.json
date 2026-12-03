@@ -1,0 +1,10 @@
+{
+  "job": "1840101",
+  "name": "vs-writer-bounds",
+  "queue": "long",
+  "single_slot": true,
+  "h_rt_seconds": 2700,
+  "gpu_usage": "NONE",
+  "verified": "qsub -terse returned 1840101; qstat -j independently reported the same job number, h_rt=2700, active usage counters and gpu_usage NONE. A compute process wrote frozen.json. The two-run smoke validation passed on 16 states.",
+  "outputs": ["intervals.json", "summary.json", "研究报告.md", "complete.json"]
+}

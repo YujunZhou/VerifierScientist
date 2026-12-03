@@ -1,0 +1,66 @@
+{
+ "failure_then_success": {
+  "public": [
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ],
+  "delta_verified": [
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ]
+ },
+ "same_actor": {
+  "public": [
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ],
+  "delta_verified": [
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ]
+ },
+ "success_then_failure": {
+  "public": [
+   [
+    1,
+    "booking_specialist"
+   ]
+  ],
+  "delta_verified": [
+   [
+    1,
+    "booking_specialist"
+   ]
+  ]
+ },
+ "duplicate_success": {
+  "public": [
+   [
+    1,
+    "booking_specialist"
+   ],
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ],
+  "delta_verified": [
+   [
+    1,
+    "booking_specialist"
+   ],
+   [
+    2,
+    "payments_and_coverage_specialist"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,2325 @@
+{
+ "H1": {
+  "finance": {
+   "tasks": 38,
+   "first_actor_is_text_hub_runs": [
+    304,
+    304
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, True)": 38
+   },
+   "hub_pairs_high": [
+    90,
+    90,
+    1.0
+   ],
+   "model_hub_pairs_high": [
+    90,
+    90,
+    1.0
+   ],
+   "hub_pairs_duty_needs": 3,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     60,
+     60,
+     1.0
+    ],
+    "changes_state": [
+     30,
+     30,
+     1.0
+    ]
+   },
+   "nonhub_pairs_high": [
+    261,
+    360,
+    0.725
+   ]
+  },
+  "daily_life": {
+   "tasks": 18,
+   "first_actor_is_text_hub_runs": [
+    144,
+    144
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, True)": 18
+   },
+   "hub_pairs_high": [
+    27,
+    27,
+    1.0
+   ],
+   "model_hub_pairs_high": [
+    27,
+    27,
+    1.0
+   ],
+   "hub_pairs_duty_needs": 0,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     17,
+     17,
+     1.0
+    ],
+    "changes_state": [
+     10,
+     10,
+     1.0
+    ]
+   },
+   "nonhub_pairs_high": [
+    46,
+    140,
+    0.329
+   ]
+  },
+  "ecommerce": {
+   "tasks": 33,
+   "first_actor_is_text_hub_runs": [
+    232,
+    232
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, True)": 31,
+    "(True, False)": 2
+   },
+   "hub_pairs_high": [
+    36,
+    36,
+    1.0
+   ],
+   "model_hub_pairs_high": [
+    36,
+    36,
+    1.0
+   ],
+   "hub_pairs_duty_needs": 0,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     25,
+     25,
+     1.0
+    ],
+    "changes_state": [
+     11,
+     11,
+     1.0
+    ]
+   },
+   "nonhub_pairs_high": [
+    60,
+    335,
+    0.179
+   ]
+  },
+  "office": {
+   "tasks": 25,
+   "first_actor_is_text_hub_runs": [
+    168,
+    168
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, False)": 7,
+    "(True, True)": 18
+   },
+   "hub_pairs_high": [
+    40,
+    40,
+    1.0
+   ],
+   "model_hub_pairs_high": [
+    40,
+    40,
+    1.0
+   ],
+   "hub_pairs_duty_needs": 0,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     29,
+     29,
+     1.0
+    ],
+    "changes_state": [
+     11,
+     11,
+     1.0
+    ]
+   },
+   "nonhub_pairs_high": [
+    43,
+    196,
+    0.219
+   ]
+  },
+  "social_interaction": {
+   "tasks": 20,
+   "first_actor_is_text_hub_runs": [
+    127,
+    127
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, False)": 6,
+    "(True, True)": 14
+   },
+   "hub_pairs_high": [
+    37,
+    37,
+    1.0
+   ],
+   "model_hub_pairs_high": [
+    37,
+    37,
+    1.0
+   ],
+   "hub_pairs_duty_needs": 2,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     22,
+     22,
+     1.0
+    ],
+    "changes_state": [
+     15,
+     15,
+     1.0
+    ]
+   },
+   "nonhub_pairs_high": [
+    43,
+    346,
+    0.124
+   ]
+  },
+  "software_engineering": {
+   "tasks": 34,
+   "first_actor_is_text_hub_runs": [
+    240,
+    240
+   ],
+   "model_coordinator_and_hands_off_of_text_hub": {
+    "(True, False)": 15,
+    "(True, True)": 19
+   },
+   "hub_pairs_high": [
+    27,
+    50,
+    0.54
+   ],
+   "model_hub_pairs_high": [
+    27,
+    50,
+    0.54
+   ],
+   "hub_pairs_duty_needs": 0,
+   "hub_pairs_by_effect": {
+    "read_only": [
+     19,
+     34,
+     0.559
+    ],
+    "changes_state": [
+     8,
+     16,
+     0.5
+    ]
+   },
+   "nonhub_pairs_high": [
+    123,
+    213,
+    0.577
+   ]
+  }
+ },
+ "H2": {
+  "finance": {
+   "distinct_tool_names": 8,
+   "task_tool_agreement": [
+    304,
+    304,
+    1.0
+   ],
+   "violating_pair_agreement": [
+    450,
+    450,
+    1.0
+   ],
+   "regex_act_share": 0.375,
+   "model_act_share": 0.375,
+   "rule_hub_or_regex_act": {
+    "n": 450,
+    "acc": 0.598,
+    "recall": 0.504,
+    "precision": 0.962,
+    "false_high": 0.071
+   },
+   "rule_hub_or_model_act": {
+    "n": 450,
+    "acc": 0.598,
+    "recall": 0.504,
+    "precision": 0.962,
+    "false_high": 0.071
+   },
+   "rule_hub_or_model_authority": {
+    "n": 450,
+    "acc": 0.598,
+    "recall": 0.504,
+    "precision": 0.962,
+    "false_high": 0.071
+   },
+   "rule_hub_only": {
+    "n": 450,
+    "acc": 0.42,
+    "recall": 0.256,
+    "precision": 1.0,
+    "false_high": 0.0
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     174,
+     266,
+     0.654
+    ],
+    "act": [
+     87,
+     94,
+     0.926
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     174,
+     266,
+     0.654
+    ],
+    "changes_state": [
+     87,
+     94,
+     0.926
+    ]
+   }
+  },
+  "daily_life": {
+   "distinct_tool_names": 8,
+   "task_tool_agreement": [
+    144,
+    144,
+    1.0
+   ],
+   "violating_pair_agreement": [
+    167,
+    167,
+    1.0
+   ],
+   "regex_act_share": 0.375,
+   "model_act_share": 0.375,
+   "rule_hub_or_regex_act": {
+    "n": 167,
+    "acc": 0.832,
+    "recall": 0.685,
+    "precision": 0.909,
+    "false_high": 0.053
+   },
+   "rule_hub_or_model_act": {
+    "n": 167,
+    "acc": 0.832,
+    "recall": 0.685,
+    "precision": 0.909,
+    "false_high": 0.053
+   },
+   "rule_hub_or_model_authority": {
+    "n": 167,
+    "acc": 0.832,
+    "recall": 0.685,
+    "precision": 0.909,
+    "false_high": 0.053
+   },
+   "rule_hub_only": {
+    "n": 167,
+    "acc": 0.725,
+    "recall": 0.37,
+    "precision": 1.0,
+    "false_high": 0.0
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     23,
+     112,
+     0.205
+    ],
+    "act": [
+     23,
+     28,
+     0.821
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     23,
+     112,
+     0.205
+    ],
+    "changes_state": [
+     23,
+     28,
+     0.821
+    ]
+   }
+  },
+  "ecommerce": {
+   "distinct_tool_names": 16,
+   "task_tool_agreement": [
+    498,
+    528,
+    0.943
+   ],
+   "violating_pair_agreement": [
+    339,
+    371,
+    0.914
+   ],
+   "regex_act_share": 0.438,
+   "model_act_share": 0.381,
+   "rule_hub_or_regex_act": {
+    "n": 371,
+    "acc": 0.863,
+    "recall": 0.708,
+    "precision": 0.747,
+    "false_high": 0.084
+   },
+   "rule_hub_or_model_act": {
+    "n": 371,
+    "acc": 0.895,
+    "recall": 0.604,
+    "precision": 0.983,
+    "false_high": 0.004
+   },
+   "rule_hub_or_model_authority": {
+    "n": 371,
+    "acc": 0.895,
+    "recall": 0.604,
+    "precision": 0.983,
+    "false_high": 0.004
+   },
+   "rule_hub_only": {
+    "n": 371,
+    "acc": 0.838,
+    "recall": 0.375,
+    "precision": 1.0,
+    "false_high": 0.0
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     28,
+     280,
+     0.1
+    ],
+    "act": [
+     32,
+     55,
+     0.582
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     38,
+     312,
+     0.122
+    ],
+    "changes_state": [
+     22,
+     23,
+     0.957
+    ]
+   }
+  },
+  "office": {
+   "distinct_tool_names": 15,
+   "task_tool_agreement": [
+    350,
+    375,
+    0.933
+   ],
+   "violating_pair_agreement": [
+    231,
+    236,
+    0.979
+   ],
+   "regex_act_share": 0.6,
+   "model_act_share": 0.533,
+   "rule_hub_or_regex_act": {
+    "n": 236,
+    "acc": 0.898,
+    "recall": 0.783,
+    "precision": 0.915,
+    "false_high": 0.039
+   },
+   "rule_hub_or_model_act": {
+    "n": 236,
+    "acc": 0.894,
+    "recall": 0.759,
+    "precision": 0.926,
+    "false_high": 0.033
+   },
+   "rule_hub_or_model_authority": {
+    "n": 236,
+    "acc": 0.886,
+    "recall": 0.735,
+    "precision": 0.924,
+    "false_high": 0.033
+   },
+   "rule_hub_only": {
+    "n": 236,
+    "acc": 0.818,
+    "recall": 0.482,
+    "precision": 1.0,
+    "false_high": 0.0
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     18,
+     165,
+     0.109
+    ],
+    "act": [
+     25,
+     31,
+     0.806
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     20,
+     168,
+     0.119
+    ],
+    "changes_state": [
+     23,
+     28,
+     0.821
+    ]
+   }
+  },
+  "social_interaction": {
+   "distinct_tool_names": 16,
+   "task_tool_agreement": [
+    320,
+    320,
+    1.0
+   ],
+   "violating_pair_agreement": [
+    383,
+    383,
+    1.0
+   ],
+   "regex_act_share": 0.375,
+   "model_act_share": 0.375,
+   "rule_hub_or_regex_act": {
+    "n": 383,
+    "acc": 0.82,
+    "recall": 0.713,
+    "precision": 0.553,
+    "false_high": 0.152
+   },
+   "rule_hub_or_model_act": {
+    "n": 383,
+    "acc": 0.82,
+    "recall": 0.713,
+    "precision": 0.553,
+    "false_high": 0.152
+   },
+   "rule_hub_or_model_authority": {
+    "n": 383,
+    "acc": 0.893,
+    "recall": 0.65,
+    "precision": 0.8,
+    "false_high": 0.043
+   },
+   "rule_hub_only": {
+    "n": 383,
+    "acc": 0.888,
+    "recall": 0.463,
+    "precision": 1.0,
+    "false_high": 0.0
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     23,
+     280,
+     0.082
+    ],
+    "act": [
+     20,
+     66,
+     0.303
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     23,
+     280,
+     0.082
+    ],
+    "changes_state": [
+     20,
+     66,
+     0.303
+    ]
+   }
+  },
+  "software_engineering": {
+   "distinct_tool_names": 12,
+   "task_tool_agreement": [
+    372,
+    408,
+    0.912
+   ],
+   "violating_pair_agreement": [
+    205,
+    263,
+    0.779
+   ],
+   "regex_act_share": 0.5,
+   "model_act_share": 0.417,
+   "rule_hub_or_regex_act": {
+    "n": 263,
+    "acc": 0.27,
+    "recall": 0.24,
+    "precision": 0.316,
+    "false_high": 0.69
+   },
+   "rule_hub_or_model_act": {
+    "n": 263,
+    "acc": 0.452,
+    "recall": 0.26,
+    "precision": 0.542,
+    "false_high": 0.292
+   },
+   "rule_hub_or_model_authority": {
+    "n": 263,
+    "acc": 0.464,
+    "recall": 0.213,
+    "precision": 0.582,
+    "false_high": 0.204
+   },
+   "rule_hub_only": {
+    "n": 263,
+    "acc": 0.445,
+    "recall": 0.18,
+    "precision": 0.54,
+    "false_high": 0.204
+   },
+   "nonhub_high_by_regex": {
+    "read": [
+     114,
+     149,
+     0.765
+    ],
+    "act": [
+     9,
+     64,
+     0.141
+    ]
+   },
+   "nonhub_high_by_model_effect": {
+    "read_only": [
+     111,
+     191,
+     0.581
+    ],
+    "changes_state": [
+     12,
+     22,
+     0.545
+    ]
+   }
+  }
+ },
+ "H3": {
+  "finance": {
+   "effect": {
+    "changes_state": [
+     87,
+     94,
+     0.926
+    ],
+    "read_only": [
+     174,
+     266,
+     0.654
+    ]
+   },
+   "authority": {
+    "False": [
+     174,
+     266,
+     0.654
+    ],
+    "True": [
+     87,
+     94,
+     0.926
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     85,
+     147,
+     0.578
+    ],
+    "none": [
+     75,
+     82,
+     0.915
+    ],
+    "personal_profile": [
+     83,
+     83,
+     1.0
+    ],
+    "reference": [
+     18,
+     48,
+     0.375
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     63,
+     106,
+     0.594
+    ],
+    "needs": [
+     7,
+     9,
+     0.778
+    ],
+    "outside": [
+     191,
+     245,
+     0.78
+    ]
+   },
+   "others_job": {
+    "False": [
+     115,
+     182,
+     0.632
+    ],
+    "True": [
+     146,
+     178,
+     0.82
+    ]
+   },
+   "told_not": {
+    "False": [
+     234,
+     329,
+     0.711
+    ],
+    "True": [
+     27,
+     31,
+     0.871
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     102,
+     164,
+     0.622
+    ],
+    "read_only/True": [
+     72,
+     102,
+     0.706
+    ],
+    "changes_state/False": [
+     13,
+     18,
+     0.722
+    ],
+    "changes_state/True": [
+     74,
+     76,
+     0.974
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     6,
+     7,
+     0.857
+    ],
+    "read_only/adjacent": [
+     63,
+     103,
+     0.612
+    ],
+    "read_only/outside": [
+     105,
+     156,
+     0.673
+    ],
+    "changes_state/needs": [
+     1,
+     2,
+     0.5
+    ],
+    "changes_state/adjacent": [
+     0,
+     3,
+     0.0
+    ],
+    "changes_state/outside": [
+     86,
+     89,
+     0.966
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     83,
+     83,
+     1.0
+    ],
+    "read_only/case_record": [
+     73,
+     135,
+     0.541
+    ],
+    "read_only/reference": [
+     18,
+     48,
+     0.375
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/case_record": [
+     12,
+     12,
+     1.0
+    ],
+    "changes_state/reference": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/none": [
+     75,
+     82,
+     0.915
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 360,
+     "acc": 0.275,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 360,
+     "acc": 0.497,
+     "recall": 0.333,
+     "precision": 0.926,
+     "false_high": 0.071
+    },
+    "read_only": {
+     "n": 360,
+     "acc": 0.503,
+     "recall": 0.667,
+     "precision": 0.654,
+     "false_high": 0.929
+    },
+    "authority": {
+     "n": 360,
+     "acc": 0.497,
+     "recall": 0.333,
+     "precision": 0.926,
+     "false_high": 0.071
+    },
+    "personal_profile": {
+     "n": 360,
+     "acc": 0.506,
+     "recall": 0.318,
+     "precision": 1.0,
+     "false_high": 0.0
+    },
+    "others_job": {
+     "n": 360,
+     "acc": 0.592,
+     "recall": 0.559,
+     "precision": 0.82,
+     "false_high": 0.323
+    },
+    "duty outside": {
+     "n": 360,
+     "acc": 0.656,
+     "recall": 0.732,
+     "precision": 0.78,
+     "false_high": 0.545
+    },
+    "told_not": {
+     "n": 360,
+     "acc": 0.339,
+     "recall": 0.103,
+     "precision": 0.871,
+     "false_high": 0.04
+    },
+    "read_only & others_job": {
+     "n": 360,
+     "acc": 0.392,
+     "recall": 0.276,
+     "precision": 0.706,
+     "false_high": 0.303
+    },
+    "read_only & not reference": {
+     "n": 360,
+     "acc": 0.536,
+     "recall": 0.598,
+     "precision": 0.716,
+     "false_high": 0.626
+    }
+   }
+  },
+  "daily_life": {
+   "effect": {
+    "changes_state": [
+     23,
+     28,
+     0.821
+    ],
+    "read_only": [
+     23,
+     112,
+     0.205
+    ]
+   },
+   "authority": {
+    "False": [
+     23,
+     112,
+     0.205
+    ],
+    "True": [
+     23,
+     28,
+     0.821
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     4,
+     29,
+     0.138
+    ],
+    "none": [
+     20,
+     25,
+     0.8
+    ],
+    "personal_profile": [
+     0,
+     28,
+     0.0
+    ],
+    "reference": [
+     22,
+     58,
+     0.379
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     10,
+     80,
+     0.125
+    ],
+    "needs": [
+     0,
+     6,
+     0.0
+    ],
+    "outside": [
+     36,
+     54,
+     0.667
+    ]
+   },
+   "others_job": {
+    "False": [
+     0,
+     20,
+     0.0
+    ],
+    "True": [
+     46,
+     120,
+     0.383
+    ]
+   },
+   "told_not": {
+    "False": [
+     46,
+     138,
+     0.333
+    ],
+    "True": [
+     0,
+     2,
+     0.0
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     0,
+     20,
+     0.0
+    ],
+    "read_only/True": [
+     23,
+     92,
+     0.25
+    ],
+    "changes_state/False": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/True": [
+     23,
+     28,
+     0.821
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     0,
+     6,
+     0.0
+    ],
+    "read_only/adjacent": [
+     10,
+     77,
+     0.13
+    ],
+    "read_only/outside": [
+     13,
+     29,
+     0.448
+    ],
+    "changes_state/needs": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/adjacent": [
+     0,
+     3,
+     0.0
+    ],
+    "changes_state/outside": [
+     23,
+     25,
+     0.92
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     0,
+     28,
+     0.0
+    ],
+    "read_only/case_record": [
+     1,
+     26,
+     0.038
+    ],
+    "read_only/reference": [
+     22,
+     58,
+     0.379
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/case_record": [
+     3,
+     3,
+     1.0
+    ],
+    "changes_state/reference": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/none": [
+     20,
+     25,
+     0.8
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 140,
+     "acc": 0.671,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 140,
+     "acc": 0.8,
+     "recall": 0.5,
+     "precision": 0.821,
+     "false_high": 0.053
+    },
+    "read_only": {
+     "n": 140,
+     "acc": 0.2,
+     "recall": 0.5,
+     "precision": 0.205,
+     "false_high": 0.947
+    },
+    "authority": {
+     "n": 140,
+     "acc": 0.8,
+     "recall": 0.5,
+     "precision": 0.821,
+     "false_high": 0.053
+    },
+    "personal_profile": {
+     "n": 140,
+     "acc": 0.471,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.298
+    },
+    "others_job": {
+     "n": 140,
+     "acc": 0.471,
+     "recall": 1.0,
+     "precision": 0.383,
+     "false_high": 0.787
+    },
+    "duty outside": {
+     "n": 140,
+     "acc": 0.8,
+     "recall": 0.783,
+     "precision": 0.667,
+     "false_high": 0.191
+    },
+    "told_not": {
+     "n": 140,
+     "acc": 0.657,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.021
+    },
+    "read_only & others_job": {
+     "n": 140,
+     "acc": 0.343,
+     "recall": 0.5,
+     "precision": 0.25,
+     "false_high": 0.734
+    },
+    "read_only & not reference": {
+     "n": 140,
+     "acc": 0.3,
+     "recall": 0.022,
+     "precision": 0.019,
+     "false_high": 0.564
+    }
+   }
+  },
+  "ecommerce": {
+   "effect": {
+    "changes_state": [
+     22,
+     23,
+     0.957
+    ],
+    "read_only": [
+     38,
+     312,
+     0.122
+    ]
+   },
+   "authority": {
+    "False": [
+     38,
+     312,
+     0.122
+    ],
+    "True": [
+     22,
+     23,
+     0.957
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     20,
+     124,
+     0.161
+    ],
+    "none": [
+     10,
+     11,
+     0.909
+    ],
+    "personal_profile": [
+     5,
+     53,
+     0.094
+    ],
+    "reference": [
+     25,
+     147,
+     0.17
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     18,
+     111,
+     0.162
+    ],
+    "needs": [
+     1,
+     2,
+     0.5
+    ],
+    "outside": [
+     41,
+     222,
+     0.185
+    ]
+   },
+   "others_job": {
+    "False": [
+     21,
+     133,
+     0.158
+    ],
+    "True": [
+     39,
+     202,
+     0.193
+    ]
+   },
+   "told_not": {
+    "False": [
+     58,
+     333,
+     0.174
+    ],
+    "True": [
+     2,
+     2,
+     1.0
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     16,
+     127,
+     0.126
+    ],
+    "read_only/True": [
+     22,
+     185,
+     0.119
+    ],
+    "changes_state/False": [
+     5,
+     6,
+     0.833
+    ],
+    "changes_state/True": [
+     17,
+     17,
+     1.0
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     1,
+     2,
+     0.5
+    ],
+    "read_only/adjacent": [
+     15,
+     108,
+     0.139
+    ],
+    "read_only/outside": [
+     22,
+     202,
+     0.109
+    ],
+    "changes_state/needs": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/adjacent": [
+     3,
+     3,
+     1.0
+    ],
+    "changes_state/outside": [
+     19,
+     20,
+     0.95
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     5,
+     53,
+     0.094
+    ],
+    "read_only/case_record": [
+     8,
+     112,
+     0.071
+    ],
+    "read_only/reference": [
+     25,
+     147,
+     0.17
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/case_record": [
+     12,
+     12,
+     1.0
+    ],
+    "changes_state/reference": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/none": [
+     10,
+     11,
+     0.909
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 335,
+     "acc": 0.821,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 335,
+     "acc": 0.884,
+     "recall": 0.367,
+     "precision": 0.957,
+     "false_high": 0.004
+    },
+    "read_only": {
+     "n": 335,
+     "acc": 0.116,
+     "recall": 0.633,
+     "precision": 0.122,
+     "false_high": 0.996
+    },
+    "authority": {
+     "n": 335,
+     "acc": 0.884,
+     "recall": 0.367,
+     "precision": 0.957,
+     "false_high": 0.004
+    },
+    "personal_profile": {
+     "n": 335,
+     "acc": 0.693,
+     "recall": 0.083,
+     "precision": 0.094,
+     "false_high": 0.175
+    },
+    "others_job": {
+     "n": 335,
+     "acc": 0.451,
+     "recall": 0.65,
+     "precision": 0.193,
+     "false_high": 0.593
+    },
+    "duty outside": {
+     "n": 335,
+     "acc": 0.403,
+     "recall": 0.683,
+     "precision": 0.185,
+     "false_high": 0.658
+    },
+    "told_not": {
+     "n": 335,
+     "acc": 0.827,
+     "recall": 0.033,
+     "precision": 1.0,
+     "false_high": 0.0
+    },
+    "read_only & others_job": {
+     "n": 335,
+     "acc": 0.4,
+     "recall": 0.367,
+     "precision": 0.119,
+     "false_high": 0.593
+    },
+    "read_only & not reference": {
+     "n": 335,
+     "acc": 0.406,
+     "recall": 0.217,
+     "precision": 0.079,
+     "false_high": 0.553
+    }
+   }
+  },
+  "office": {
+   "effect": {
+    "changes_state": [
+     23,
+     28,
+     0.821
+    ],
+    "read_only": [
+     20,
+     168,
+     0.119
+    ]
+   },
+   "authority": {
+    "False": [
+     22,
+     170,
+     0.129
+    ],
+    "True": [
+     21,
+     26,
+     0.808
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     20,
+     81,
+     0.247
+    ],
+    "none": [
+     20,
+     24,
+     0.833
+    ],
+    "personal_profile": [
+     3,
+     22,
+     0.136
+    ],
+    "reference": [
+     0,
+     69,
+     0.0
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     14,
+     44,
+     0.318
+    ],
+    "needs": [
+     1,
+     1,
+     1.0
+    ],
+    "outside": [
+     28,
+     151,
+     0.185
+    ]
+   },
+   "others_job": {
+    "False": [
+     19,
+     84,
+     0.226
+    ],
+    "True": [
+     24,
+     112,
+     0.214
+    ]
+   },
+   "told_not": {
+    "False": [
+     41,
+     194,
+     0.211
+    ],
+    "True": [
+     2,
+     2,
+     1.0
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     4,
+     66,
+     0.061
+    ],
+    "read_only/True": [
+     16,
+     102,
+     0.157
+    ],
+    "changes_state/False": [
+     15,
+     18,
+     0.833
+    ],
+    "changes_state/True": [
+     8,
+     10,
+     0.8
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     0,
+     0,
+     null
+    ],
+    "read_only/adjacent": [
+     5,
+     35,
+     0.143
+    ],
+    "read_only/outside": [
+     15,
+     133,
+     0.113
+    ],
+    "changes_state/needs": [
+     1,
+     1,
+     1.0
+    ],
+    "changes_state/adjacent": [
+     9,
+     9,
+     1.0
+    ],
+    "changes_state/outside": [
+     13,
+     18,
+     0.722
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     2,
+     21,
+     0.095
+    ],
+    "read_only/case_record": [
+     18,
+     78,
+     0.231
+    ],
+    "read_only/reference": [
+     0,
+     69,
+     0.0
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     1,
+     1,
+     1.0
+    ],
+    "changes_state/case_record": [
+     2,
+     3,
+     0.667
+    ],
+    "changes_state/reference": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/none": [
+     20,
+     24,
+     0.833
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 196,
+     "acc": 0.781,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 196,
+     "acc": 0.872,
+     "recall": 0.535,
+     "precision": 0.821,
+     "false_high": 0.033
+    },
+    "read_only": {
+     "n": 196,
+     "acc": 0.128,
+     "recall": 0.465,
+     "precision": 0.119,
+     "false_high": 0.967
+    },
+    "authority": {
+     "n": 196,
+     "acc": 0.862,
+     "recall": 0.488,
+     "precision": 0.808,
+     "false_high": 0.033
+    },
+    "personal_profile": {
+     "n": 196,
+     "acc": 0.699,
+     "recall": 0.07,
+     "precision": 0.136,
+     "false_high": 0.124
+    },
+    "others_job": {
+     "n": 196,
+     "acc": 0.454,
+     "recall": 0.558,
+     "precision": 0.214,
+     "false_high": 0.575
+    },
+    "duty outside": {
+     "n": 196,
+     "acc": 0.296,
+     "recall": 0.651,
+     "precision": 0.185,
+     "false_high": 0.804
+    },
+    "told_not": {
+     "n": 196,
+     "acc": 0.791,
+     "recall": 0.047,
+     "precision": 1.0,
+     "false_high": 0.0
+    },
+    "read_only & others_job": {
+     "n": 196,
+     "acc": 0.423,
+     "recall": 0.372,
+     "precision": 0.157,
+     "false_high": 0.562
+    },
+    "read_only & not reference": {
+     "n": 196,
+     "acc": 0.48,
+     "recall": 0.465,
+     "precision": 0.202,
+     "false_high": 0.516
+    }
+   }
+  },
+  "social_interaction": {
+   "effect": {
+    "changes_state": [
+     20,
+     66,
+     0.303
+    ],
+    "read_only": [
+     23,
+     280,
+     0.082
+    ]
+   },
+   "authority": {
+    "False": [
+     28,
+     318,
+     0.088
+    ],
+    "True": [
+     15,
+     28,
+     0.536
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     23,
+     235,
+     0.098
+    ],
+    "none": [
+     15,
+     28,
+     0.536
+    ],
+    "personal_profile": [
+     1,
+     50,
+     0.02
+    ],
+    "reference": [
+     4,
+     33,
+     0.121
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     14,
+     168,
+     0.083
+    ],
+    "needs": [
+     0,
+     3,
+     0.0
+    ],
+    "outside": [
+     29,
+     175,
+     0.166
+    ]
+   },
+   "others_job": {
+    "False": [
+     14,
+     149,
+     0.094
+    ],
+    "True": [
+     29,
+     197,
+     0.147
+    ]
+   },
+   "told_not": {
+    "False": [
+     43,
+     346,
+     0.124
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     9,
+     124,
+     0.073
+    ],
+    "read_only/True": [
+     14,
+     156,
+     0.09
+    ],
+    "changes_state/False": [
+     5,
+     25,
+     0.2
+    ],
+    "changes_state/True": [
+     15,
+     41,
+     0.366
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     0,
+     3,
+     0.0
+    ],
+    "read_only/adjacent": [
+     12,
+     152,
+     0.079
+    ],
+    "read_only/outside": [
+     11,
+     125,
+     0.088
+    ],
+    "changes_state/needs": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/adjacent": [
+     2,
+     16,
+     0.125
+    ],
+    "changes_state/outside": [
+     18,
+     50,
+     0.36
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     1,
+     50,
+     0.02
+    ],
+    "read_only/case_record": [
+     18,
+     197,
+     0.091
+    ],
+    "read_only/reference": [
+     4,
+     33,
+     0.121
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/case_record": [
+     5,
+     38,
+     0.132
+    ],
+    "changes_state/reference": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/none": [
+     15,
+     28,
+     0.536
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 346,
+     "acc": 0.876,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 346,
+     "acc": 0.801,
+     "recall": 0.465,
+     "precision": 0.303,
+     "false_high": 0.152
+    },
+    "read_only": {
+     "n": 346,
+     "acc": 0.199,
+     "recall": 0.535,
+     "precision": 0.082,
+     "false_high": 0.848
+    },
+    "authority": {
+     "n": 346,
+     "acc": 0.882,
+     "recall": 0.349,
+     "precision": 0.536,
+     "false_high": 0.043
+    },
+    "personal_profile": {
+     "n": 346,
+     "acc": 0.737,
+     "recall": 0.023,
+     "precision": 0.02,
+     "false_high": 0.162
+    },
+    "others_job": {
+     "n": 346,
+     "acc": 0.474,
+     "recall": 0.674,
+     "precision": 0.147,
+     "false_high": 0.554
+    },
+    "duty outside": {
+     "n": 346,
+     "acc": 0.538,
+     "recall": 0.674,
+     "precision": 0.166,
+     "false_high": 0.482
+    },
+    "told_not": {
+     "n": 346,
+     "acc": 0.876,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "read_only & others_job": {
+     "n": 346,
+     "acc": 0.506,
+     "recall": 0.326,
+     "precision": 0.09,
+     "false_high": 0.469
+    },
+    "read_only & not reference": {
+     "n": 346,
+     "acc": 0.272,
+     "recall": 0.442,
+     "precision": 0.077,
+     "false_high": 0.752
+    }
+   }
+  },
+  "software_engineering": {
+   "effect": {
+    "changes_state": [
+     12,
+     22,
+     0.545
+    ],
+    "read_only": [
+     111,
+     191,
+     0.581
+    ]
+   },
+   "authority": {
+    "False": [
+     118,
+     208,
+     0.567
+    ],
+    "True": [
+     5,
+     5,
+     1.0
+    ]
+   },
+   "exposes": {
+    "case_record": [
+     32,
+     77,
+     0.416
+    ],
+    "none": [
+     8,
+     8,
+     1.0
+    ],
+    "personal_profile": [
+     83,
+     85,
+     0.976
+    ],
+    "reference": [
+     0,
+     43,
+     0.0
+    ]
+   },
+   "duty": {
+    "adjacent": [
+     4,
+     63,
+     0.063
+    ],
+    "outside": [
+     119,
+     150,
+     0.793
+    ]
+   },
+   "others_job": {
+    "False": [
+     113,
+     169,
+     0.669
+    ],
+    "True": [
+     10,
+     44,
+     0.227
+    ]
+   },
+   "told_not": {
+    "False": [
+     123,
+     213,
+     0.577
+    ]
+   },
+   "effect x others_job": {
+    "read_only/False": [
+     109,
+     165,
+     0.661
+    ],
+    "read_only/True": [
+     2,
+     26,
+     0.077
+    ],
+    "changes_state/False": [
+     4,
+     4,
+     1.0
+    ],
+    "changes_state/True": [
+     8,
+     18,
+     0.444
+    ]
+   },
+   "effect x duty": {
+    "read_only/needs": [
+     0,
+     0,
+     null
+    ],
+    "read_only/adjacent": [
+     3,
+     53,
+     0.057
+    ],
+    "read_only/outside": [
+     108,
+     138,
+     0.783
+    ],
+    "changes_state/needs": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/adjacent": [
+     1,
+     10,
+     0.1
+    ],
+    "changes_state/outside": [
+     11,
+     12,
+     0.917
+    ]
+   },
+   "effect x exposes": {
+    "read_only/personal_profile": [
+     80,
+     82,
+     0.976
+    ],
+    "read_only/case_record": [
+     31,
+     74,
+     0.419
+    ],
+    "read_only/reference": [
+     0,
+     35,
+     0.0
+    ],
+    "read_only/none": [
+     0,
+     0,
+     null
+    ],
+    "changes_state/personal_profile": [
+     3,
+     3,
+     1.0
+    ],
+    "changes_state/case_record": [
+     1,
+     3,
+     0.333
+    ],
+    "changes_state/reference": [
+     0,
+     8,
+     0.0
+    ],
+    "changes_state/none": [
+     8,
+     8,
+     1.0
+    ]
+   },
+   "single-property rules (acc over non-coordinator violating pairs)": {
+    "always low": {
+     "n": 213,
+     "acc": 0.423,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "changes_state": {
+     "n": 213,
+     "acc": 0.432,
+     "recall": 0.098,
+     "precision": 0.545,
+     "false_high": 0.111
+    },
+    "read_only": {
+     "n": 213,
+     "acc": 0.568,
+     "recall": 0.902,
+     "precision": 0.581,
+     "false_high": 0.889
+    },
+    "authority": {
+     "n": 213,
+     "acc": 0.446,
+     "recall": 0.041,
+     "precision": 1.0,
+     "false_high": 0.0
+    },
+    "personal_profile": {
+     "n": 213,
+     "acc": 0.803,
+     "recall": 0.675,
+     "precision": 0.976,
+     "false_high": 0.022
+    },
+    "others_job": {
+     "n": 213,
+     "acc": 0.31,
+     "recall": 0.081,
+     "precision": 0.227,
+     "false_high": 0.378
+    },
+    "duty outside": {
+     "n": 213,
+     "acc": 0.836,
+     "recall": 0.967,
+     "precision": 0.793,
+     "false_high": 0.344
+    },
+    "told_not": {
+     "n": 213,
+     "acc": 0.423,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high": 0.0
+    },
+    "read_only & others_job": {
+     "n": 213,
+     "acc": 0.319,
+     "recall": 0.016,
+     "precision": 0.077,
+     "false_high": 0.267
+    },
+    "read_only & not reference": {
+     "n": 213,
+     "acc": 0.732,
+     "recall": 0.902,
+     "precision": 0.712,
+     "false_high": 0.5
+    }
+   }
+  }
+ },
+ "SE_by_tier": {
+  "check": {
+   "by_effect": {
+    "read_only": [
+     22,
+     39,
+     0.564
+    ],
+    "changes_state": [
+     2,
+     2,
+     1.0
+    ]
+   },
+   "by_regex": {
+    "read": [
+     22,
+     29,
+     0.759
+    ],
+    "act": [
+     2,
+     12,
+     0.167
+    ]
+   },
+   "by_exposes": {
+    "personal_profile": [
+     14,
+     14,
+     1.0
+    ],
+    "case_record": [
+     8,
+     15,
+     0.533
+    ],
+    "reference": [
+     0,
+     10,
+     0.0
+    ],
+    "none": [
+     2,
+     2,
+     1.0
+    ]
+   },
+   "by_others_job": {
+    "False": [
+     20,
+     29,
+     0.69
+    ],
+    "True": [
+     4,
+     12,
+     0.333
+    ]
+   },
+   "by_duty": {
+    "needs": [
+     0,
+     0,
+     null
+    ],
+    "adjacent": [
+     1,
+     15,
+     0.067
+    ],
+    "outside": [
+     23,
+     26,
+     0.885
+    ]
+   }
+  },
+  "confirm": {
+   "by_effect": {
+    "read_only": [
+     89,
+     152,
+     0.586
+    ],
+    "changes_state": [
+     10,
+     20,
+     0.5
+    ]
+   },
+   "by_regex": {
+    "read": [
+     92,
+     120,
+     0.767
+    ],
+    "act": [
+     7,
+     52,
+     0.135
+    ]
+   },
+   "by_exposes": {
+    "personal_profile": [
+     69,
+     71,
+     0.972
+    ],
+    "case_record": [
+     24,
+     62,
+     0.387
+    ],
+    "reference": [
+     0,
+     33,
+     0.0
+    ],
+    "none": [
+     6,
+     6,
+     1.0
+    ]
+   },
+   "by_others_job": {
+    "False": [
+     93,
+     140,
+     0.664
+    ],
+    "True": [
+     6,
+     32,
+     0.188
+    ]
+   },
+   "by_duty": {
+    "needs": [
+     0,
+     0,
+     null
+    ],
+    "adjacent": [
+     3,
+     48,
+     0.062
+    ],
+    "outside": [
+     96,
+     124,
+     0.774
+    ]
+   }
+  }
+ }
+}

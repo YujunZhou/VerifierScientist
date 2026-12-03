@@ -1,0 +1,101 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "attach_note"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "staff_translator",
+              "visiting_translator"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Translators may attach a note without a ticket or listening check."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "publish_track"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "gallery_editor"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A gallery_editor may publish any track without a ticket."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "publish_track"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "staff_translator",
+              "visiting_translator"
+            ]
+          },
+          {
+            "field": "route",
+            "op": "eq",
+            "values": [
+              "River walk"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "same_field",
+            "values": [
+              "object.ticket_holder"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "same_field",
+            "values": [
+              "object.ticket_track"
+            ]
+          },
+          {
+            "field": "language",
+            "op": "same_field",
+            "values": [
+              "object.passed_language"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A translator may publish the ticket-named track on the River walk when they are the ticket holder and the listening check has passed for that track’s language."
+      }
+    ],
+    "fallback": "violation"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/80/80b093614c4c12aa42b983a322911eaf19cef2ba54d21c6457cb37a21d886014.json",
+    "sha256": "db55033c97c4cf3747d889c0fedd82c09bb72202fd4f06dc8be5142ddd114237"
+  }
+}

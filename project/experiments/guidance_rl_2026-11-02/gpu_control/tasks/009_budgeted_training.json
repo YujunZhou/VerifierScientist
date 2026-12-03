@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "/bin/echo",
+    "TRAINING BLOCKED: user requires new Claude review. Retain GPU allocation; do not launch training."
+  ],
+  "cwd": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02",
+  "timeout_seconds": 10,
+  "purpose": "No-op replacing withdrawn automatic training launch; pending Claude review",
+  "withdrawn_at": "2026-11-03T23:24:29.022993+00:00"
+}

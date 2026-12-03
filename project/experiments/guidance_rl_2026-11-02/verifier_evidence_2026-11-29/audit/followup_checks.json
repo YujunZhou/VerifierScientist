@@ -1,0 +1,25 @@
+{
+  "dictionary": {
+    "controls": 4,
+    "delta": 0.020833333333333332,
+    "interval": [
+      -0.08235294117647059,
+      0.125
+    ],
+    "natural_cells": 84,
+    "natural_tasks": 10
+  },
+  "exact_repeat": {
+    "distinct_remote_ids": 60,
+    "distinct_task_requests": 20,
+    "summary": {
+      "first": 104,
+      "high_low": 70,
+      "majority": 103,
+      "n": 187,
+      "persistent": 54,
+      "unanimous": 150,
+      "unanimous_wrong": 61
+    }
+  }
+}

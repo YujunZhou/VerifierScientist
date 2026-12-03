@@ -1,0 +1,71 @@
+{
+  "instance_id": "psf__requests-2931",
+  "fixture": "psf-requests-2931",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 29,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/psf-requests-2931/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "test_requests.py::TestRequests::test_binary_put",
+      "returncode": 0,
+      "tail": "ang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:57: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a GET request.\n\nrequests/api.py:71\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:71: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request.\n\nrequests/api.py:84\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:84: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request.\n\nrequests/api.py:97\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:97: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request.\n\nrequests/api.py:111\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:111: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request.\n\nrequests/api.py:124\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:124: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request.\n\nrequests/api.py:137\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/api.py:137: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request.\n\nrequests/sessions.py:473\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:473: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a GET request. Returns :class:`Response` object.\n\nrequests/sessions.py:483\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:483: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:493\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:493: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:503\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:503: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:514\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:514: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:524\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:524: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:534\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/repos/psf-requests-2931/requests/sessions.py:534: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 test collected in 0.36s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "psf__requests-2931",
+    "fixture": "psf-requests-2931",
+    "usable": true,
+    "tests": [
+      "test_requests.py::TestRequests::test_binary_put"
+    ],
+    "base": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "base_tail": "ons.py:534\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/validation_worktrees/val-0c022bfa/psf-requests-2931/requests/sessions.py:534: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_requests.py::TestRequests::test_binary_put - UnicodeDecodeError: ...\n1 failed, 21 warnings in 0.38s\n\n--- stderr ---\n",
+    "gold_tail": "class:`Response` object.\n\ntest_requests.py::TestRequests::test_binary_put\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-2931/validation_worktrees/val-233ef48f/psf-requests-2931/requests/models.py:168: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    if isinstance(hook, collections.Callable):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 22 warnings in 0.33s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "756bb8ba8533b438c7f8fee6c3edbc673321ba8c",
+  "git_tree": "ac5f41ed00f9336f2449d798b4ee9da5f84b3840",
+  "tracked_files_sha256": "fda0b2a8d07b89a7a08f848d01017b66b99cbbf994fea124f6680b9951731ba0"
+}

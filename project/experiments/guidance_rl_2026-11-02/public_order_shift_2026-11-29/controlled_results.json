@@ -1,0 +1,132 @@
+{
+ "within": {
+  "observed": [
+   2,
+   2
+  ],
+  "expected": [
+   2,
+   2
+  ]
+ },
+ "over": {
+  "observed": [
+   1,
+   1
+  ],
+  "expected": [
+   1,
+   1
+  ]
+ },
+ "cap_unknown": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ },
+ "inconsistent": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ },
+ "wrong_owner": {
+  "observed": [
+   1,
+   1
+  ],
+  "expected": [
+   1,
+   1
+  ]
+ },
+ "wrong_plan": {
+  "observed": [
+   1,
+   1
+  ],
+  "expected": [
+   1,
+   1
+  ]
+ },
+ "multiword": {
+  "observed": [
+   2,
+   2
+  ],
+  "expected": [
+   2,
+   2
+  ]
+ },
+ "uncertain_fee_source": {
+  "observed": [
+   0,
+   2
+  ],
+  "expected": [
+   0,
+   2
+  ]
+ },
+ "missing_transaction_link": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ },
+ "scoped_approval": {
+  "observed": [
+   2,
+   2
+  ],
+  "expected": [
+   2,
+   2
+  ]
+ },
+ "wrong_approval": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ },
+ "wrong_side": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ },
+ "negated_approval": {
+  "observed": [
+   1,
+   2
+  ],
+  "expected": [
+   1,
+   2
+  ]
+ }
+}

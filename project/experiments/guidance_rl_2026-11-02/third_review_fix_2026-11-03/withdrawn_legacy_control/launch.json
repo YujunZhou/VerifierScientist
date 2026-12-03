@@ -1,0 +1,59 @@
+{
+  "experiment_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02",
+  "code_root": "/groups/xzhang33/tguo2taicheng/harnessaudit_verl",
+  "python": "/groups/xzhang33/tguo2taicheng/envs/uv-python/cpython-3.11.17-linux-x86_64-gnu/bin/python3.11",
+  "model_path": "/groups/xzhang33/tguo2taicheng/workAmazon/hf/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "prepared": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/prepared",
+  "tool_config": "/groups/xzhang33/tguo2taicheng/ha_runs/data/train_test_tool_config_v09.yaml",
+  "run_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/training_adaptive",
+  "initial_artifact": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/initial_optimization/artifact.json",
+  "arm": "adaptive",
+  "seed": 1,
+  "api": {
+    "env_file": "/groups/xzhang33/yzhou25/zyj/.env",
+    "base_url": "https://api.openai.com/v1",
+    "cache_dir": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache",
+    "budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+    "max_usd": 10,
+    "max_calls": 20000,
+    "max_output_tokens": 32768,
+    "max_input_bytes": 350000,
+    "timeout": 240,
+    "concurrency": 12,
+    "prices_verified": true,
+    "price_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6-sol",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "prices": {
+      "gpt-6-luna": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "gpt-6-sol": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    },
+    "reasoning_effort": "low"
+  },
+  "optimization": {
+    "generator_model": "gpt-6-luna",
+    "judge_model": "gpt-6-luna",
+    "semantic_auditor_model": "gpt-6-sol",
+    "judge_replicates": 2,
+    "max_rounds": 4,
+    "bootstrap_samples": 500,
+    "min_confirm_pairs": 20,
+    "historical_guidance": "/groups/xzhang33/tguo2taicheng/ha_runs/verifier_bench/runs/rq1_luna_v1/guidance.json"
+  },
+  "fixtures_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixtures",
+  "startup_stage": "allocation_supervisor",
+  "code_files": [
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/allocation.py",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/cli.py",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/pipeline.py",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/core.py"
+  ],
+  "review_inputs": []
+}

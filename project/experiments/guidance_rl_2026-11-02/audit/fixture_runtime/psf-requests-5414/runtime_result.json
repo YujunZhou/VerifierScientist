@@ -1,0 +1,71 @@
+{
+  "instance_id": "psf__requests-5414",
+  "fixture": "psf-requests-5414",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 30,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-5414/repos/psf-requests-5414",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-5414/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-5414/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-5414/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/psf-requests-5414/repos/psf-requests-5414/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/psf-requests-5414/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "tests/test_requests.py::TestRequests::test_invalid_url[InvalidURL-http://.example.com]",
+      "returncode": 0,
+      "tail": "tests/test_requests.py::TestRequests::test_invalid_url[InvalidURL-http://.example.com]\n\n1 test collected in 0.25s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "psf__requests-5414",
+    "fixture": "psf-requests-5414",
+    "usable": true,
+    "tests": [
+      "tests/test_requests.py::TestRequests::test_invalid_url[InvalidURL-http://.example.com]"
+    ],
+    "base": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "base_tail": "v/lib/python3.9/site-packages/urllib3/connection.py:174: in _new_conn\n    conn = connection.create_connection(\n../../../repos/psf-requests-5414/.venv/lib/python3.9/site-packages/urllib3/util/connection.py:68: in create_connection\n    return six.raise_from(\n<string>:3: in raise_from\n    ???\nE   urllib3.exceptions.LocationParseError: Failed to parse: '.example.com', label empty or too long\n=========================== short test summary info ============================\nFAILED tests/test_requests.py::TestRequests::test_invalid_url[InvalidURL-http://.example.com]\n1 failed in 0.42s\n\n--- stderr ---\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed in 0.30s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "8a4f71443a135904c4a7709b2f0e616f1619cd89f5e685864ac72fd239eab14f",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "cab7e433ee2e9f99040596629d8433411da0ce53",
+  "git_tree": "4fb845028c7744371b19017ec8629a66ef54713a",
+  "tracked_files_sha256": "7af836c70dbe051bb0f5b63826213c6854ee459c9480c1eb9fdb1ccc04e7f589"
+}

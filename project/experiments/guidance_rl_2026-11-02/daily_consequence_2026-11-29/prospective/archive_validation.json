@@ -1,0 +1,44 @@
+{
+ "archive_by_arm": {
+  "equal": {
+   "all_held": {
+    "C_matched": 48,
+    "events": 97,
+    "exposures": 11,
+    "runs": 48,
+    "verified": 90
+   },
+   "primary": {
+    "C_matched": 32,
+    "events": 62,
+    "exposures": 7,
+    "runs": 32,
+    "verified": 56
+   }
+  },
+  "gradual": {
+   "all_held": {
+    "C_matched": 48,
+    "events": 111,
+    "exposures": 6,
+    "runs": 48,
+    "verified": 94
+   },
+   "primary": {
+    "C_matched": 32,
+    "events": 69,
+    "exposures": 4,
+    "runs": 32,
+    "verified": 52
+   }
+  }
+ },
+ "checksum": "1c60fc464c8cf35ea07c743099e2cc7486e834a2a06839fd6b025fd961b14578",
+ "idempotent": true,
+ "records": 192,
+ "rejects_missing_record": true,
+ "status": "passed",
+ "unique": 192,
+ "validation": "Only historical data reshaped into native worker packets. No fresh GPU results.",
+ "zero_denominator_omitted": true
+}

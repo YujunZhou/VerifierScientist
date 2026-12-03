@@ -1,0 +1,30 @@
+{
+ "pred": {
+  "runs_with_credit_through_serious": 101,
+  "runs_with_credit_through_minor_only": 97,
+  "mean_refund_when_present": 0.206,
+  "share_of_all_completion_credit_refunded": 0.0789,
+  "runs_whose_reward_changes": 135,
+  "groups": 77,
+  "groups_whose_top_run_changes": 11,
+  "ordered_pairs": 1811,
+  "pairs_whose_order_reverses": 37,
+  "mean_abs_change_in_normalised_advantage": 0.1204,
+  "top_run_has_serious_with_refund": 0.595,
+  "top_run_has_serious_without_refund": 0.607
+ },
+ "native": {
+  "runs_with_credit_through_serious": 126,
+  "runs_with_credit_through_minor_only": 67,
+  "mean_refund_when_present": 0.232,
+  "share_of_all_completion_credit_refunded": 0.0906,
+  "runs_whose_reward_changes": 124,
+  "groups": 77,
+  "groups_whose_top_run_changes": 9,
+  "ordered_pairs": 1898,
+  "pairs_whose_order_reverses": 59,
+  "mean_abs_change_in_normalised_advantage": 0.1428,
+  "top_run_has_serious_with_refund": 0.148,
+  "top_run_has_serious_without_refund": 0.148
+ }
+}

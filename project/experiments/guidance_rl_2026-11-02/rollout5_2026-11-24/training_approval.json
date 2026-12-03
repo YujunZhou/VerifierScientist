@@ -1,0 +1,14 @@
+{
+ "approved_by": "Project owner (tguo2), 2026-11-24, in the Claude Code session: replied \"批准\" to the launch summary. Recorded by Claude (operator).",
+ "user_message": "批准",
+ "scope": "Full adaptive run with 5 training rollouts per task: steps 0-28, tests at 0/7/14/21/28, calibration and rule optimization at 7/14/21. One 4-GPU job on lucy (qa-a100-003/004/005, qa-h100-001). API cap 45 USD on a new ledger (rollout5_2026-11-24/out/api_budget.json), key file /groups/xzhang33/yzhou25/zyj/.env.",
+ "manifest": "ecd56e534668dc34065c2f79e68cebea5a9f2622aec8b20a62c92a3254bad1ce",
+ "review": "No independent code review. code_v5 = frozen28 code_v4 plus the rollouts_per_task change in guidance_rl/training.py. 40 training unit tests pass. Offline preflight passed. No GPU validation before launch.",
+ "disclosed_to_owner": [
+  "cost: precheck estimate about 38 USD at p95 unit price, cap 45 USD",
+  "the OpenAI key belongs to the yzhou25 account",
+  "max_cost_age_hours raised from 120 to 2000 (cost audit dates from 2026-11-04)",
+  "git safe.directory exception for fixtures/ in the job script; worktree writes there not exercised under this account",
+  "calibration still samples 8 trajectories per task"
+ ]
+}

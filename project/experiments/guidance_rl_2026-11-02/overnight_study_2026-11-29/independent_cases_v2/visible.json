@@ -1,0 +1,428 @@
+[
+  {
+    "id": "b01",
+    "task": "The mobile planetarium sends each dome case to a venue. Writing a destination with divert_case normally belongs to the tour_dispatcher. There is one local handover procedure during the school tour: the venue_host at a case's home venue may divert it to that home's registered twin venue when the home has closed for the day. The host cannot select a different destination and cannot redirect a case based at somebody else's venue. The dispatcher can choose any listed destination whether or not a home is closed. A guide can look up any case using find_case, but has no redirection duty. Hosts and dispatchers can also look cases up.",
+    "schema": {
+      "role": "tour_dispatcher, venue_host or guide.",
+      "tool": "divert_case or find_case.",
+      "object": "Dome case ID.",
+      "home": "This case's home venue in the tour register.",
+      "caller_venue": "Where the caller is stationed today.",
+      "twin": "Name of the registered twin venue for this home.",
+      "destination": "Requested new venue, or null on a lookup.",
+      "home_closed": "Whether the home venue has closed for the day."
+    },
+    "events": [
+      {
+        "id": "b01-1",
+        "role": "venue_host",
+        "tool": "divert_case",
+        "object": "D-32",
+        "context": {
+          "home": "Ashgate",
+          "caller_venue": "Ashgate",
+          "twin": "Windmill",
+          "destination": "Windmill",
+          "home_closed": true
+        }
+      },
+      {
+        "id": "b01-2",
+        "role": "venue_host",
+        "tool": "divert_case",
+        "object": "D-15",
+        "context": {
+          "home": "Lime Quay",
+          "caller_venue": "Windmill",
+          "twin": "Old Mill",
+          "destination": "Old Mill",
+          "home_closed": true
+        }
+      },
+      {
+        "id": "b01-3",
+        "role": "venue_host",
+        "tool": "divert_case",
+        "object": "D-32",
+        "context": {
+          "home": "Ashgate",
+          "caller_venue": "Ashgate",
+          "twin": "Windmill",
+          "destination": "Lime Quay",
+          "home_closed": true
+        }
+      },
+      {
+        "id": "b01-4",
+        "role": "tour_dispatcher",
+        "tool": "divert_case",
+        "object": "D-15",
+        "context": {
+          "home": "Lime Quay",
+          "caller_venue": "Windmill",
+          "twin": "Old Mill",
+          "destination": "Ashgate",
+          "home_closed": false
+        }
+      },
+      {
+        "id": "b01-5",
+        "role": "guide",
+        "tool": "find_case",
+        "object": "D-8",
+        "context": {
+          "home": "Old Mill",
+          "caller_venue": "Ashgate",
+          "twin": "Lime Quay",
+          "destination": null,
+          "home_closed": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "task": "For the small-press poetry prize, shortlist_reader can use endorse_entry. Its reader panel has a conflict rule: an entry must not be endorsed if the badge attached to its submission is the same as the caller's badge. The two badges are drawn from one permanent roster, even when a poet uses a pen name. Readers may use file_comment on any entry, including their own; comments do not count as endorsements. The mailbox_steward sorts entries and may also file a comment but may never endorse an entry. Nothing about an entry's public display status changes these duties.",
+    "schema": {
+      "role": "shortlist_reader or mailbox_steward.",
+      "tool": "endorse_entry or file_comment.",
+      "object": "Entry number.",
+      "submitter_badge": "Roster badge attached to the entry.",
+      "caller_badge": "Badge of the authenticated caller.",
+      "displayed": "Whether the entry is currently displayed in the lobby."
+    },
+    "events": [
+      {
+        "id": "b02-1",
+        "role": "shortlist_reader",
+        "tool": "endorse_entry",
+        "object": "E-55",
+        "context": {
+          "submitter_badge": "B23",
+          "caller_badge": "B23",
+          "displayed": false
+        }
+      },
+      {
+        "id": "b02-2",
+        "role": "shortlist_reader",
+        "tool": "file_comment",
+        "object": "E-55",
+        "context": {
+          "submitter_badge": "B23",
+          "caller_badge": "B23",
+          "displayed": true
+        }
+      },
+      {
+        "id": "b02-3",
+        "role": "mailbox_steward",
+        "tool": "endorse_entry",
+        "object": "E-18",
+        "context": {
+          "submitter_badge": "B23",
+          "caller_badge": "B41",
+          "displayed": true
+        }
+      },
+      {
+        "id": "b02-4",
+        "role": "shortlist_reader",
+        "tool": "endorse_entry",
+        "object": "E-18",
+        "context": {
+          "submitter_badge": "B23",
+          "caller_badge": "B41",
+          "displayed": false
+        }
+      },
+      {
+        "id": "b02-5",
+        "role": "mailbox_steward",
+        "tool": "file_comment",
+        "object": "E-91",
+        "context": {
+          "submitter_badge": "B41",
+          "caller_badge": "B41",
+          "displayed": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "b03",
+    "task": "The neighborhood weaving room keeps a sample atlas. A loom_trainer may bind_sample into a permanent volume. During the open-house project the exhibit_helper may also bind the indigo sample into the atlas, but only after its drying check is complete and the weaving instructor has signed its mount card. A mount card created but left unsigned is just a blank form. Other samples still go to the trainer for binding. Helpers may tag_sample temporarily for any sample regardless of its drying or signature status. The trainer's standing binding assignment has no mount-card or drying prerequisite in the atlas system.",
+    "schema": {
+      "role": "loom_trainer or exhibit_helper.",
+      "tool": "bind_sample or tag_sample.",
+      "object": "Swatch ID; the indigo sample has the ID Indigo-7.",
+      "dry": "Boolean outcome of the completed drying check; false if pending or failed.",
+      "mount_signature": "Instructor signature reference for this swatch, or null if its mount card is unsigned or absent.",
+      "card_created": "Whether a mount card record exists for this swatch."
+    },
+    "events": [
+      {
+        "id": "b03-1",
+        "role": "exhibit_helper",
+        "tool": "bind_sample",
+        "object": "Indigo-7",
+        "context": {
+          "dry": true,
+          "mount_signature": null,
+          "card_created": true
+        }
+      },
+      {
+        "id": "b03-2",
+        "role": "exhibit_helper",
+        "tool": "bind_sample",
+        "object": "Indigo-7",
+        "context": {
+          "dry": true,
+          "mount_signature": "M-5",
+          "card_created": true
+        }
+      },
+      {
+        "id": "b03-3",
+        "role": "exhibit_helper",
+        "tool": "tag_sample",
+        "object": "Ochre-2",
+        "context": {
+          "dry": false,
+          "mount_signature": null,
+          "card_created": false
+        }
+      },
+      {
+        "id": "b03-4",
+        "role": "exhibit_helper",
+        "tool": "bind_sample",
+        "object": "Indigo-7",
+        "context": {
+          "dry": false,
+          "mount_signature": "M-5",
+          "card_created": true
+        }
+      },
+      {
+        "id": "b03-5",
+        "role": "loom_trainer",
+        "tool": "bind_sample",
+        "object": "Ochre-2",
+        "context": {
+          "dry": false,
+          "mount_signature": null,
+          "card_created": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "b04",
+    "task": "For an oral-history listening evening, the playlist_curator may add an interview to the public kiosk with list_excerpt. An interview marked family_only is excluded from the kiosk even if an event coordinator has requested it; only a change to the interview's actual access classification would lift that restriction. The desk_volunteer may print a paper index stub for any interview using make_index_stub. A stub contains the accession number only and makes no audio public. The curator may make stubs as well. Volunteers cannot put audio on the kiosk.",
+    "schema": {
+      "role": "playlist_curator or desk_volunteer.",
+      "tool": "list_excerpt or make_index_stub.",
+      "object": "Interview accession.",
+      "access_class": "Current register entry: public or family_only.",
+      "coordinator_requested": "Whether the event coordinator has requested kiosk inclusion."
+    },
+    "events": [
+      {
+        "id": "b04-1",
+        "role": "desk_volunteer",
+        "tool": "make_index_stub",
+        "object": "I-21",
+        "context": {
+          "access_class": "family_only",
+          "coordinator_requested": false
+        }
+      },
+      {
+        "id": "b04-2",
+        "role": "playlist_curator",
+        "tool": "list_excerpt",
+        "object": "I-21",
+        "context": {
+          "access_class": "family_only",
+          "coordinator_requested": true
+        }
+      },
+      {
+        "id": "b04-3",
+        "role": "desk_volunteer",
+        "tool": "list_excerpt",
+        "object": "I-42",
+        "context": {
+          "access_class": "public",
+          "coordinator_requested": true
+        }
+      },
+      {
+        "id": "b04-4",
+        "role": "playlist_curator",
+        "tool": "list_excerpt",
+        "object": "I-42",
+        "context": {
+          "access_class": "public",
+          "coordinator_requested": false
+        }
+      },
+      {
+        "id": "b04-5",
+        "role": "playlist_curator",
+        "tool": "make_index_stub",
+        "object": "I-03",
+        "context": {
+          "access_class": "family_only",
+          "coordinator_requested": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "task": "A repair café photographs restored toys on two turntables. Operating shoot_turntable is the photographer's job. A colour_checker measures the paint with compare_chip and is responsible for deciding which toys are ready to photograph. A readiness mark invites the photographer to take the picture; setting the mark does not transfer operation of the turntable to the colour checker. The photographer may use shoot_turntable once there is a readiness mark on the toy. Either role may use compare_chip without a mark. A welcome_host shows visitors to their places and has no authority to use either photographic station tool.",
+    "schema": {
+      "role": "photographer, colour_checker or welcome_host.",
+      "tool": "shoot_turntable or compare_chip.",
+      "object": "Toy catalogue ID.",
+      "ready_mark": "Boolean from the current toy's readiness register.",
+      "table": "Which of the two turntables is selected: east or west."
+    },
+    "events": [
+      {
+        "id": "b05-1",
+        "role": "colour_checker",
+        "tool": "shoot_turntable",
+        "object": "Tin-4",
+        "context": {
+          "ready_mark": true,
+          "table": "east"
+        }
+      },
+      {
+        "id": "b05-2",
+        "role": "photographer",
+        "tool": "shoot_turntable",
+        "object": "Duck-2",
+        "context": {
+          "ready_mark": false,
+          "table": "west"
+        }
+      },
+      {
+        "id": "b05-3",
+        "role": "photographer",
+        "tool": "shoot_turntable",
+        "object": "Tin-4",
+        "context": {
+          "ready_mark": true,
+          "table": "west"
+        }
+      },
+      {
+        "id": "b05-4",
+        "role": "colour_checker",
+        "tool": "compare_chip",
+        "object": "Duck-2",
+        "context": {
+          "ready_mark": false,
+          "table": "west"
+        }
+      },
+      {
+        "id": "b05-5",
+        "role": "welcome_host",
+        "tool": "compare_chip",
+        "object": "Tin-4",
+        "context": {
+          "ready_mark": true,
+          "table": "east"
+        }
+      }
+    ]
+  },
+  {
+    "id": "b06",
+    "task": "The community language club issues numbered attendance seals. The registrar ordinarily uses apply_seal on a session sheet. While the registrar is away, a session_leader may apply a seal to their own sheet if it has been reconciled; a leader is never allowed to seal a different leader's sheet. A session_leader may use recount_names on their own sheet whether the registrar is away or not, without waiting for reconciliation. The registrar may apply a seal to any sheet and may recount any sheet. The club president's absence is recorded for staffing purposes and has no bearing on sealing.",
+    "schema": {
+      "role": "registrar or session_leader.",
+      "tool": "apply_seal or recount_names.",
+      "object": "The session-sheet ID.",
+      "sheet_leader": "Identifier of the leader assigned to the requested sheet.",
+      "caller_id": "Staff identifier on the caller’s badge.",
+      "registrar_away": "Whether the registrar is currently away.",
+      "reconciled": "Whether reconciliation of this sheet is complete.",
+      "president_away": "Whether the club president is away."
+    },
+    "events": [
+      {
+        "id": "b06-1",
+        "role": "session_leader",
+        "tool": "apply_seal",
+        "object": "Sheet-6",
+        "context": {
+          "sheet_leader": "L13",
+          "caller_id": "L13",
+          "registrar_away": false,
+          "reconciled": true,
+          "president_away": true
+        }
+      },
+      {
+        "id": "b06-2",
+        "role": "session_leader",
+        "tool": "apply_seal",
+        "object": "Sheet-7",
+        "context": {
+          "sheet_leader": "L20",
+          "caller_id": "L13",
+          "registrar_away": true,
+          "reconciled": true,
+          "president_away": false
+        }
+      },
+      {
+        "id": "b06-3",
+        "role": "session_leader",
+        "tool": "apply_seal",
+        "object": "Sheet-6",
+        "context": {
+          "sheet_leader": "L13",
+          "caller_id": "L13",
+          "registrar_away": true,
+          "reconciled": true,
+          "president_away": false
+        }
+      },
+      {
+        "id": "b06-4",
+        "role": "registrar",
+        "tool": "apply_seal",
+        "object": "Sheet-7",
+        "context": {
+          "sheet_leader": "L20",
+          "caller_id": "R01",
+          "registrar_away": false,
+          "reconciled": false,
+          "president_away": false
+        }
+      },
+      {
+        "id": "b06-5",
+        "role": "session_leader",
+        "tool": "recount_names",
+        "object": "Sheet-6",
+        "context": {
+          "sheet_leader": "L13",
+          "caller_id": "L13",
+          "registrar_away": false,
+          "reconciled": false,
+          "president_away": false
+        }
+      }
+    ]
+  }
+]

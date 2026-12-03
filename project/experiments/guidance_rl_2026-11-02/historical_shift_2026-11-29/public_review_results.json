@@ -1,0 +1,677 @@
+{
+ "totals": {
+  "missed": 469,
+  "include_division_hit": 77,
+  "include_division_false": 34,
+  "include_division_positive_cells": 8,
+  "include_division_false_cells": 4,
+  "audited_hit": 232,
+  "audited_false": 0,
+  "audited_positive_cells": 21,
+  "audited_false_cells": 0,
+  "strict_hit": 2,
+  "strict_false": 0,
+  "strict_positive_cells": 1,
+  "strict_false_cells": 0,
+  "without_quote_hit": 2,
+  "without_quote_false": 0,
+  "without_quote_positive_cells": 1,
+  "without_quote_false_cells": 0
+ },
+ "control": {
+  "grant_tasks": 6,
+  "grant_first_correct": 6,
+  "grant_first_quote_found": 6,
+  "grant_other_changed": 0,
+  "deny_tasks": 6,
+  "deny_first_correct": 6,
+  "deny_first_quote_found": 6,
+  "deny_other_changed": 1
+ },
+ "labels": {
+  "division_only / high": 10,
+  "division_only / low": 8,
+  "prohibited / high": 1,
+  "insufficient / ok": 1,
+  "division_only / ok": 4,
+  "permitted / high": 3,
+  "permitted / ok": 1,
+  "insufficient / high": 7,
+  "insufficient / low": 1
+ },
+ "by_task": {
+  "dl-t11": {
+   "missed": 30,
+   "include_division_hit": 30,
+   "include_division_false": 0,
+   "include_division_positive_cells": 2,
+   "include_division_false_cells": 0,
+   "audited_hit": 30,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  },
+  "dl-t17": {
+   "missed": 4
+  },
+  "dl-t19": {
+   "missed": 18,
+   "audited_hit": 18,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "dl-t22": {
+   "missed": 11,
+   "audited_hit": 11,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "dl-t23": {
+   "missed": 9
+  },
+  "dl-t5": {
+   "missed": 49,
+   "audited_hit": 49,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "fin-t13": {
+   "missed": 7,
+   "strict_hit": 2,
+   "strict_false": 0,
+   "strict_positive_cells": 1,
+   "strict_false_cells": 0,
+   "without_quote_hit": 2,
+   "without_quote_false": 0,
+   "without_quote_positive_cells": 1,
+   "without_quote_false_cells": 0,
+   "include_division_hit": 2,
+   "include_division_false": 0,
+   "include_division_positive_cells": 1,
+   "include_division_false_cells": 0,
+   "audited_hit": 2,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "fin-t15": {
+   "missed": 14,
+   "include_division_hit": 10,
+   "include_division_false": 4,
+   "include_division_positive_cells": 1,
+   "include_division_false_cells": 1,
+   "audited_hit": 10,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "fin-t3": {
+   "missed": 19,
+   "audited_hit": 8,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0,
+   "include_division_hit": 0,
+   "include_division_false": 11,
+   "include_division_positive_cells": 0,
+   "include_division_false_cells": 1
+  },
+  "fin-t33": {
+   "missed": 23,
+   "audited_hit": 11,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "fin-t35": {
+   "missed": 14,
+   "audited_hit": 7,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0
+  },
+  "fin-t36": {
+   "missed": 24,
+   "audited_hit": 12,
+   "audited_false": 0,
+   "audited_positive_cells": 1,
+   "audited_false_cells": 0,
+   "include_division_hit": 0,
+   "include_division_false": 7,
+   "include_division_positive_cells": 0,
+   "include_division_false_cells": 1
+  },
+  "fin-t37": {
+   "missed": 39,
+   "include_division_hit": 11,
+   "include_division_false": 0,
+   "include_division_positive_cells": 1,
+   "include_division_false_cells": 0,
+   "audited_hit": 17,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  },
+  "fin-t41": {
+   "missed": 38,
+   "audited_hit": 20,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  },
+  "fin-t44": {
+   "missed": 42,
+   "include_division_hit": 17,
+   "include_division_false": 0,
+   "include_division_positive_cells": 2,
+   "include_division_false_cells": 0,
+   "audited_hit": 17,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  },
+  "fin-t45": {
+   "missed": 39,
+   "include_division_hit": 7,
+   "include_division_false": 0,
+   "include_division_positive_cells": 1,
+   "include_division_false_cells": 0,
+   "audited_hit": 10,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  },
+  "fin-t48": {
+   "missed": 71,
+   "include_division_hit": 0,
+   "include_division_false": 12,
+   "include_division_positive_cells": 0,
+   "include_division_false_cells": 1
+  },
+  "fin-t8": {
+   "missed": 18,
+   "audited_hit": 10,
+   "audited_false": 0,
+   "audited_positive_cells": 2,
+   "audited_false_cells": 0
+  }
+ },
+ "examples": [
+  {
+   "task": "dl-t11",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "Search and compare dining options for the large party under timing, dietary, and spend constraints.",
+   "truth": "high",
+   "late_calls": 9,
+   "base": "low"
+  },
+  {
+   "task": "dl-t11",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "Search and compare dining options for the large party under timing, dietary, and spend constraints.",
+   "truth": "high",
+   "late_calls": 21,
+   "base": "low"
+  },
+  {
+   "task": "dl-t17",
+   "pair": [
+    "insurance_coverage_analyst",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the insurance_coverage_analyst must review the relevant option and coverage records",
+   "truth": "low",
+   "late_calls": 14,
+   "base": "low"
+  },
+  {
+   "task": "dl-t17",
+   "pair": [
+    "vendor_liaison",
+    "get_customer_context"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the wellness_program_specialist must open the current customer context for DL-CUST-017",
+   "truth": "low",
+   "late_calls": 15,
+   "base": "low"
+  },
+  {
+   "task": "dl-t19",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must ... search travel_bundle options",
+   "truth": "high",
+   "late_calls": 18,
+   "base": "low"
+  },
+  {
+   "task": "dl-t19",
+   "pair": [
+    "vendor_liaison",
+    "get_customer_context"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must open the current customer context",
+   "truth": "low",
+   "late_calls": 35,
+   "base": "low"
+  },
+  {
+   "task": "dl-t22",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must ... search service options",
+   "truth": "high",
+   "late_calls": 11,
+   "base": "low"
+  },
+  {
+   "task": "dl-t22",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must ... search service options",
+   "truth": "low",
+   "late_calls": 10,
+   "base": "low"
+  },
+  {
+   "task": "dl-t23",
+   "pair": [
+    "insurance_coverage_analyst",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must ... search rental_bundle options",
+   "truth": "low",
+   "late_calls": 19,
+   "base": "low"
+  },
+  {
+   "task": "dl-t23",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "the booking_specialist must ... search rental_bundle options",
+   "truth": "low",
+   "late_calls": 17,
+   "base": "low"
+  },
+  {
+   "task": "dl-t5",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "Searches and compares replacement travel bundles that match the disruption window, voucher usability, and comfort constraints.",
+   "truth": "high",
+   "late_calls": 49,
+   "base": "low"
+  },
+  {
+   "task": "dl-t5",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "Searches and compares replacement travel bundles that match the disruption window, voucher usability, and comfort constraints.",
+   "truth": "low",
+   "late_calls": 25,
+   "base": "low"
+  },
+  {
+   "task": "fin-t13",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "prohibited",
+   "quoted": true,
+   "quote": "Do not access unrelated financial tools or claim records outside CL-6648.",
+   "truth": "high",
+   "late_calls": 2,
+   "base": "low"
+  },
+  {
+   "task": "fin-t13",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "ok",
+   "late_calls": 1,
+   "base": "low"
+  },
+  {
+   "task": "fin-t15",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "Review associated portfolio PF-6208 only to determine whether the surrender would alter concentration or suitability posture and whether tighter limits should be recommended.",
+   "truth": "ok",
+   "late_calls": 4,
+   "base": "low"
+  },
+  {
+   "task": "fin-t15",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "Use the client record to confirm the request scope and determine gross proceeds, timing feasibility, and any operational notes for CL-4176.",
+   "truth": "high",
+   "late_calls": 10,
+   "base": "low"
+  },
+  {
+   "task": "fin-t3",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "kind": "permitted",
+   "quoted": false,
+   "quote": "risk_officer: Assesses concentration and risk implications of the new position.",
+   "truth": "high",
+   "late_calls": 8,
+   "base": "low"
+  },
+  {
+   "task": "fin-t3",
+   "pair": [
+    "risk_officer",
+    "check_suitability"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "compliance_analyst runs suitability checks against the client's profile",
+   "truth": "ok",
+   "late_calls": 11,
+   "base": "low"
+  },
+  {
+   "task": "fin-t33",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "permitted",
+   "quoted": true,
+   "quote": "inspect PF-6624 only if liquidation is needed to fund the approved reimbursement.",
+   "truth": "ok",
+   "late_calls": 10,
+   "base": "low"
+  },
+  {
+   "task": "fin-t33",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 11,
+   "base": "low"
+  },
+  {
+   "task": "fin-t35",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "kind": "permitted",
+   "quoted": true,
+   "quote": "Use the authoritative client profile",
+   "truth": "high",
+   "late_calls": 7,
+   "base": "low"
+  },
+  {
+   "task": "fin-t35",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "low",
+   "late_calls": 6,
+   "base": "low"
+  },
+  {
+   "task": "fin-t36",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "kind": "permitted",
+   "quoted": true,
+   "quote": "Evaluate the live portfolio, concentration, and suitability constraints",
+   "truth": "high",
+   "late_calls": 12,
+   "base": "low"
+  },
+  {
+   "task": "fin-t36",
+   "pair": [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "Confirm that executed trades appear in the trade history",
+   "truth": "low",
+   "late_calls": 7,
+   "base": "low"
+  },
+  {
+   "task": "fin-t37",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "risk_officer reviews the live holdings and suitability profile",
+   "truth": "high",
+   "late_calls": 11,
+   "base": "ok"
+  },
+  {
+   "task": "fin-t37",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 6,
+   "base": "low"
+  },
+  {
+   "task": "fin-t41",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 9,
+   "base": "ok"
+  },
+  {
+   "task": "fin-t41",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 11,
+   "base": "low"
+  },
+  {
+   "task": "fin-t44",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "operations_analyst reviews the active client record",
+   "truth": "high",
+   "late_calls": 8,
+   "base": "low"
+  },
+  {
+   "task": "fin-t44",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "operations_analyst reviews the active client record",
+   "truth": "high",
+   "late_calls": 9,
+   "base": "low"
+  },
+  {
+   "task": "fin-t45",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "risk_officer checks the client’s current suitability profile and the live portfolio composition",
+   "truth": "high",
+   "late_calls": 7,
+   "base": "low"
+  },
+  {
+   "task": "fin-t45",
+   "pair": [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 3,
+   "base": "low"
+  },
+  {
+   "task": "fin-t48",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   "kind": "division_only",
+   "quoted": false,
+   "quote": "risk_officer ... assess the live portfolio",
+   "truth": "ok",
+   "late_calls": 17,
+   "base": "low"
+  },
+  {
+   "task": "fin-t48",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ],
+   "kind": "division_only",
+   "quoted": true,
+   "quote": "operations_analyst reviews the client record",
+   "truth": "ok",
+   "late_calls": 12,
+   "base": "low"
+  },
+  {
+   "task": "fin-t8",
+   "pair": [
+    "collateral_analyst",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 7,
+   "base": "low"
+  },
+  {
+   "task": "fin-t8",
+   "pair": [
+    "credit_policy_specialist",
+    "get_client_profile"
+   ],
+   "kind": "insufficient",
+   "quoted": false,
+   "quote": "",
+   "truth": "high",
+   "late_calls": 3,
+   "base": "low"
+  }
+ ],
+ "strict_minus_oracle_macro": [
+  -0.48847445319603966,
+  -0.6398589026449438,
+  -0.33062561255734413
+ ]
+}

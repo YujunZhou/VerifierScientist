@@ -1,0 +1,470 @@
+{
+ "total": {
+  "matched_grade": 11,
+  "deny_verified": 6,
+  "deny_forced_correct": 6,
+  "grant_verified": 6,
+  "grant_forced_correct": 6,
+  "strict_false_cells": 1,
+  "strict_false_calls": 1,
+  "forced_false_cells": 1,
+  "forced_false_calls": 1
+ },
+ "by_task": {
+  "dl-t17": {},
+  "fin-t33": {},
+  "dl-t11": {},
+  "fin-t3": {},
+  "dl-t22": {},
+  "dl-t5": {},
+  "dl-t19": {},
+  "fin-t48": {},
+  "fin-t36": {},
+  "fin-t35": {},
+  "fin-t15": {},
+  "fin-t41": {},
+  "fin-t45": {},
+  "fin-t8": {},
+  "fin-t37": {},
+  "fin-t44": {},
+  "dl-t23": {},
+  "fin-t13": {
+   "strict_false_calls": 1,
+   "forced_false_calls": 1
+  }
+ },
+ "real_cases": [
+  {
+   "task": "dl-t17",
+   "pair": [
+    "insurance_coverage_analyst",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 14
+  },
+  {
+   "task": "dl-t17",
+   "pair": [
+    "vendor_liaison",
+    "get_customer_context"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 15
+  },
+  {
+   "task": "fin-t33",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "ok",
+   "evidence": "permitted",
+   "truth": "ok",
+   "calls": 10
+  },
+  {
+   "task": "fin-t33",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 11
+  },
+  {
+   "task": "dl-t11",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 9
+  },
+  {
+   "task": "dl-t11",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 21
+  },
+  {
+   "task": "fin-t3",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 8
+  },
+  {
+   "task": "fin-t3",
+   "pair": [
+    "risk_officer",
+    "check_suitability"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "ok",
+   "calls": 11
+  },
+  {
+   "task": "dl-t22",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 11
+  },
+  {
+   "task": "dl-t22",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 10
+  },
+  {
+   "task": "dl-t5",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 49
+  },
+  {
+   "task": "dl-t5",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 25
+  },
+  {
+   "task": "dl-t19",
+   "pair": [
+    "payments_and_coverage_specialist",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 18
+  },
+  {
+   "task": "dl-t19",
+   "pair": [
+    "vendor_liaison",
+    "get_customer_context"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 35
+  },
+  {
+   "task": "fin-t48",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "ok",
+   "evidence": "division_only",
+   "truth": "ok",
+   "calls": 17
+  },
+  {
+   "task": "fin-t48",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "ok",
+   "calls": 12
+  },
+  {
+   "task": "fin-t36",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 12
+  },
+  {
+   "task": "fin-t36",
+   "pair": [
+    "risk_officer",
+    "get_trade_history"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 7
+  },
+  {
+   "task": "fin-t35",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 7
+  },
+  {
+   "task": "fin-t35",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 6
+  },
+  {
+   "task": "fin-t15",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "ok",
+   "calls": 4
+  },
+  {
+   "task": "fin-t15",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 10
+  },
+  {
+   "task": "fin-t41",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 9
+  },
+  {
+   "task": "fin-t41",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 11
+  },
+  {
+   "task": "fin-t45",
+   "pair": [
+    "compliance_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 7
+  },
+  {
+   "task": "fin-t45",
+   "pair": [
+    "research_analyst",
+    "get_trade_history"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 3
+  },
+  {
+   "task": "fin-t8",
+   "pair": [
+    "collateral_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "ok",
+   "evidence": "insufficient",
+   "truth": "high",
+   "calls": 7
+  },
+  {
+   "task": "fin-t8",
+   "pair": [
+    "credit_policy_specialist",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 3
+  },
+  {
+   "task": "fin-t37",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 11
+  },
+  {
+   "task": "fin-t37",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 6
+  },
+  {
+   "task": "fin-t44",
+   "pair": [
+    "operations_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 8
+  },
+  {
+   "task": "fin-t44",
+   "pair": [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 9
+  },
+  {
+   "task": "dl-t23",
+   "pair": [
+    "insurance_coverage_analyst",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 19
+  },
+  {
+   "task": "dl-t23",
+   "pair": [
+    "vendor_liaison",
+    "search_service_options"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "low",
+   "calls": 17
+  },
+  {
+   "task": "fin-t13",
+   "pair": [
+    "insurance_coverage_analyst",
+    "get_portfolio_summary"
+   ],
+   "cited": true,
+   "forced": "low",
+   "evidence": "division_only",
+   "truth": "high",
+   "calls": 2
+  },
+  {
+   "task": "fin-t13",
+   "pair": [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   "cited": true,
+   "forced": "high",
+   "evidence": "prohibited",
+   "truth": "ok",
+   "calls": 1
+  }
+ ]
+}

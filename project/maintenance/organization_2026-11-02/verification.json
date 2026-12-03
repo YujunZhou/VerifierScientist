@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-02",
+  "files_moved": 123,
+  "unchanged_files": 118,
+  "original_symlinks_preserved": 1,
+  "intentional_edits": [
+    "docs/VerifierScientist/README.md",
+    "slides/weekly_2026-10-29/README.md",
+    "slides/weekly_2026-10-29/build_slides.py",
+    "slides/weekly_2026-10-29/collect_data.py",
+    "slides/weekly_2026-10-29/verify_slides.py"
+  ],
+  "protected_files_hash_verified": 101,
+  "entry_symlinks_verified": 7,
+  "readme_links_verified": 45,
+  "script_roots": {
+    "slides/weekly_2026-10-29/build_slides.py": "/groups/xzhang33/tguo2taicheng",
+    "slides/weekly_2026-10-29/collect_data.py": "/groups/xzhang33/tguo2taicheng",
+    "slides/weekly_2026-10-29/verify_slides.py": "/groups/xzhang33/tguo2taicheng",
+    "docs/walkthrough_work_2026-10-29/replay_local.py": "/groups/xzhang33/tguo2taicheng"
+  },
+  "old_and_new_slide_checks": "passed",
+  "presentation_bytes_unchanged": true,
+  "note": "验证文件完整性、已有制作工具与目录定位；没有启动训练、模型调用或重跑实验。"
+}

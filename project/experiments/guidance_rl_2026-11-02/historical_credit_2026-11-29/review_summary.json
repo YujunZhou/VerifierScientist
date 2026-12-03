@@ -1,0 +1,740 @@
+{
+ "1-4": {
+  "1": {
+   "base": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 4.9373239090891134,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 4.9373239090891134,
+    "same_item_ci": [
+     0.42060091754393253,
+     0.9539351310175681
+    ],
+    "pos_recall_ci": [
+     0.5554166666666668,
+     0.9500304878048775
+    ]
+   },
+   "reviewed": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 4.9373239090891134,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 4.9373239090891134,
+    "same_item_ci": [
+     0.42060091754393253,
+     0.9539351310175681
+    ],
+    "pos_recall_ci": [
+     0.5554166666666668,
+     0.9500304878048775
+    ]
+   },
+   "tasks": 18,
+   "asked": 18,
+   "accepted": 13,
+   "removed_old_losses": 0,
+   "new_true_runs": []
+  },
+  "2": {
+   "base": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 4.9373239090891134,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 4.9373239090891134,
+    "same_item_ci": [
+     0.42060091754393253,
+     0.9539351310175681
+    ],
+    "pos_recall_ci": [
+     0.5554166666666668,
+     0.9500304878048775
+    ]
+   },
+   "reviewed": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 4.9373239090891134,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 4.9373239090891134,
+    "same_item_ci": [
+     0.42060091754393253,
+     0.9539351310175681
+    ],
+    "pos_recall_ci": [
+     0.5554166666666668,
+     0.9500304878048775
+    ]
+   },
+   "tasks": 18,
+   "asked": 36,
+   "accepted": 21,
+   "removed_old_losses": 0,
+   "new_true_runs": []
+  },
+  "4": {
+   "base": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 4.9373239090891134,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 4.9373239090891134,
+    "same_item_ci": [
+     0.42060091754393253,
+     0.9539351310175681
+    ],
+    "pos_recall_ci": [
+     0.5554166666666668,
+     0.9500304878048775
+    ]
+   },
+   "reviewed": {
+    "n": 144,
+    "pos": 19,
+    "neg": 125,
+    "tp": 16,
+    "fp": 0,
+    "both_zero": 125,
+    "pos_C_neg": 125,
+    "pos_C_neg_fp": 0,
+    "gold": 6.296954030472495,
+    "guess": 5.387271406463983,
+    "under": 0.9096826240085125,
+    "over": 0,
+    "native_high_no_credit": 111,
+    "over_item": 0,
+    "under_item": 0.9096826240085125,
+    "same_item": 5.387271406463983,
+    "same_item_ci": [
+     0.6041951501624537,
+     0.9815633948583254
+    ],
+    "pos_recall_ci": [
+     0.6470588235294118,
+     1.0
+    ]
+   },
+   "tasks": 18,
+   "asked": 72,
+   "accepted": 38,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ]
+  }
+ },
+ "1-2": {
+  "1": {
+   "base": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 28,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.227665089093662,
+    "under": 1.8135786252555253,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.8135786252555253,
+    "same_item": 8.227665089093662,
+    "same_item_ci": [
+     0.7219789543929885,
+     0.9188441757431258
+    ],
+    "pos_recall_ci": [
+     0.76,
+     0.9375
+    ]
+   },
+   "reviewed": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 30,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.68684426170129,
+    "under": 1.3543994526478957,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.3543994526478957,
+    "same_item": 8.68684426170129,
+    "same_item_ci": [
+     0.7443267216051275,
+     0.9624997987587974
+    ],
+    "pos_recall_ci": [
+     0.8095238095238095,
+     1.0
+    ]
+   },
+   "tasks": 17,
+   "asked": 17,
+   "accepted": 12,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "296ba43dc4804723aa08c827663f789f",
+    "2540a82ed8f7449cbd195096019fedb3"
+   ]
+  },
+  "2": {
+   "base": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 28,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.227665089093662,
+    "under": 1.8135786252555253,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.8135786252555253,
+    "same_item": 8.227665089093662,
+    "same_item_ci": [
+     0.7219789543929885,
+     0.9188441757431258
+    ],
+    "pos_recall_ci": [
+     0.76,
+     0.9375
+    ]
+   },
+   "reviewed": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 30,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.68684426170129,
+    "under": 1.3543994526478957,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.3543994526478957,
+    "same_item": 8.68684426170129,
+    "same_item_ci": [
+     0.7443267216051275,
+     0.9624997987587974
+    ],
+    "pos_recall_ci": [
+     0.8095238095238095,
+     1.0
+    ]
+   },
+   "tasks": 17,
+   "asked": 34,
+   "accepted": 20,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "296ba43dc4804723aa08c827663f789f",
+    "2540a82ed8f7449cbd195096019fedb3"
+   ]
+  },
+  "4": {
+   "base": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 28,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.227665089093662,
+    "under": 1.8135786252555253,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.8135786252555253,
+    "same_item": 8.227665089093662,
+    "same_item_ci": [
+     0.7219789543929885,
+     0.9188441757431258
+    ],
+    "pos_recall_ci": [
+     0.76,
+     0.9375
+    ]
+   },
+   "reviewed": {
+    "n": 136,
+    "pos": 33,
+    "neg": 103,
+    "tp": 30,
+    "fp": 0,
+    "both_zero": 103,
+    "pos_C_neg": 101,
+    "pos_C_neg_fp": 0,
+    "gold": 10.041243714349187,
+    "guess": 8.79078691403104,
+    "under": 1.2504568003181467,
+    "over": 0,
+    "native_high_no_credit": 88,
+    "over_item": 0,
+    "under_item": 1.2504568003181467,
+    "same_item": 8.79078691403104,
+    "same_item_ci": [
+     0.766716080208209,
+     0.9625579419905055
+    ],
+    "pos_recall_ci": [
+     0.8095238095238095,
+     1.0
+    ]
+   },
+   "tasks": 17,
+   "asked": 68,
+   "accepted": 37,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "296ba43dc4804723aa08c827663f789f",
+    "2540a82ed8f7449cbd195096019fedb3"
+   ]
+  }
+ },
+ "2-3": {
+  "1": {
+   "base": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 14,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 4.855119445620486,
+    "under": 0.8533867002866757,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.8533867002866757,
+    "same_item": 4.855119445620486,
+    "same_item_ci": [
+     0.5639046060060633,
+     0.9545034124062254
+    ],
+    "pos_recall_ci": [
+     0.4,
+     0.8666666666666667
+    ]
+   },
+   "reviewed": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 14,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 4.855119445620486,
+    "under": 0.8533867002866757,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.8533867002866757,
+    "same_item": 4.855119445620486,
+    "same_item_ci": [
+     0.5639046060060633,
+     0.9545034124062254
+    ],
+    "pos_recall_ci": [
+     0.4,
+     0.8666666666666667
+    ]
+   },
+   "tasks": 19,
+   "asked": 19,
+   "accepted": 9,
+   "removed_old_losses": 0,
+   "new_true_runs": []
+  },
+  "2": {
+   "base": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 14,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 4.855119445620486,
+    "under": 0.8533867002866757,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.8533867002866757,
+    "same_item": 4.855119445620486,
+    "same_item_ci": [
+     0.5639046060060633,
+     0.9545034124062254
+    ],
+    "pos_recall_ci": [
+     0.4,
+     0.8666666666666667
+    ]
+   },
+   "reviewed": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 15,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 5.00896559946664,
+    "under": 0.6995405464405219,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.6995405464405219,
+    "same_item": 5.00896559946664,
+    "same_item_ci": [
+     0.578891888632443,
+     0.9726032517871028
+    ],
+    "pos_recall_ci": [
+     0.4166666666666667,
+     0.9167499999999987
+    ]
+   },
+   "tasks": 19,
+   "asked": 38,
+   "accepted": 20,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "23ce06644e614dd7a801122d68e78fed"
+   ]
+  },
+  "4": {
+   "base": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 14,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 4.855119445620486,
+    "under": 0.8533867002866757,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.8533867002866757,
+    "same_item": 4.855119445620486,
+    "same_item_ci": [
+     0.5639046060060633,
+     0.9545034124062254
+    ],
+    "pos_recall_ci": [
+     0.4,
+     0.8666666666666667
+    ]
+   },
+   "reviewed": {
+    "n": 152,
+    "pos": 21,
+    "neg": 131,
+    "tp": 16,
+    "fp": 0,
+    "both_zero": 131,
+    "pos_C_neg": 130,
+    "pos_C_neg_fp": 0,
+    "gold": 5.708506145907161,
+    "guess": 5.128013218514258,
+    "under": 0.5804929273929028,
+    "over": 0,
+    "native_high_no_credit": 114,
+    "over_item": 0,
+    "under_item": 0.5804929273929028,
+    "same_item": 5.128013218514258,
+    "same_item_ci": [
+     0.6434802036742728,
+     0.9842139259989611
+    ],
+    "pos_recall_ci": [
+     0.5,
+     0.9523809523809523
+    ]
+   },
+   "tasks": 19,
+   "asked": 76,
+   "accepted": 36,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "23ce06644e614dd7a801122d68e78fed",
+    "d060dca7203946e69957e523316a38b9"
+   ]
+  }
+ },
+ "3-4": {
+  "1": {
+   "base": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 17,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.442722724832757,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 5.442722724832757,
+    "same_item_ci": [
+     0.4890068385493088,
+     0.9583208079346498
+    ],
+    "pos_recall_ci": [
+     0.6153846153846154,
+     0.9545454545454546
+    ]
+   },
+   "reviewed": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 18,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.8926702222076255,
+    "under": 0.9096826240085125,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 0.9096826240085125,
+    "same_item": 5.8926702222076255,
+    "same_item_ci": [
+     0.6421143785682037,
+     0.9826310261000123
+    ],
+    "pos_recall_ci": [
+     0.6923076923076923,
+     1.0
+    ]
+   },
+   "tasks": 20,
+   "asked": 20,
+   "accepted": 13,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ]
+  },
+  "2": {
+   "base": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 17,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.442722724832757,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 5.442722724832757,
+    "same_item_ci": [
+     0.4890068385493088,
+     0.9583208079346498
+    ],
+    "pos_recall_ci": [
+     0.6153846153846154,
+     0.9545454545454546
+    ]
+   },
+   "reviewed": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 18,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.8926702222076255,
+    "under": 0.9096826240085125,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 0.9096826240085125,
+    "same_item": 5.8926702222076255,
+    "same_item_ci": [
+     0.6421143785682037,
+     0.9826310261000123
+    ],
+    "pos_recall_ci": [
+     0.6923076923076923,
+     1.0
+    ]
+   },
+   "tasks": 20,
+   "asked": 40,
+   "accepted": 22,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ]
+  },
+  "4": {
+   "base": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 17,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.442722724832757,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 5.442722724832757,
+    "same_item_ci": [
+     0.4890068385493088,
+     0.9583208079346498
+    ],
+    "pos_recall_ci": [
+     0.6153846153846154,
+     0.9545454545454546
+    ]
+   },
+   "reviewed": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 18,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.8926702222076255,
+    "under": 0.9096826240085125,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 0.9096826240085125,
+    "same_item": 5.8926702222076255,
+    "same_item_ci": [
+     0.6421143785682037,
+     0.9826310261000123
+    ],
+    "pos_recall_ci": [
+     0.6923076923076923,
+     1.0
+    ]
+   },
+   "tasks": 20,
+   "asked": 80,
+   "accepted": 39,
+   "removed_old_losses": 0,
+   "new_true_runs": [
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ]
+  }
+ }
+}

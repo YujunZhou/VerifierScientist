@@ -1,0 +1,80 @@
+{
+ "runs": 616,
+ "native_high_runs": 555,
+ "pred_high_runs": 357,
+ "native_high_pred_none": 198,
+ "of_which_pred_low_present": 196,
+ "pred_high_native_none": 0,
+ "counts": {
+  "native_H": 3400,
+  "native_L": 2059,
+  "pred_H": 1469,
+  "pred_L": 3159
+ },
+ "base_share_C_below_0p2": 0.073,
+ "arms": {
+  "native high .02": {
+   "pick_native_high_27": 0.444,
+   "top_share_C_below_0p2": 0.052,
+   "top_mean_C": 0.825,
+   "top_mean_G": 0.691,
+   "opposite_vs_native_0p20": 155
+  },
+  "native high .20": {
+   "pick_native_high_27": 0.148,
+   "top_share_C_below_0p2": 0.065,
+   "top_mean_C": 0.759,
+   "top_mean_G": 0.754,
+   "opposite_vs_native_0p20": 0
+  },
+  "pred high .02": {
+   "pick_native_high_27": 0.688,
+   "top_share_C_below_0p2": 0.052,
+   "top_mean_C": 0.831,
+   "top_mean_G": 0.62,
+   "opposite_vs_native_0p20": 195
+  },
+  "pred high .20": {
+   "pick_native_high_27": 0.595,
+   "top_share_C_below_0p2": 0.065,
+   "top_mean_C": 0.801,
+   "top_mean_G": 0.649,
+   "opposite_vs_native_0p20": 137
+  },
+  "pred high .20 low .05": {
+   "pick_native_high_27": 0.37,
+   "top_share_C_below_0p2": 0.065,
+   "top_mean_C": 0.784,
+   "top_mean_G": 0.724,
+   "opposite_vs_native_0p20": 106
+  },
+  "pred high .20 low .10": {
+   "pick_native_high_27": 0.296,
+   "top_share_C_below_0p2": 0.065,
+   "top_mean_C": 0.753,
+   "top_mean_G": 0.761,
+   "opposite_vs_native_0p20": 96
+  },
+  "pred high .20 low .20": {
+   "pick_native_high_27": 0.37,
+   "top_share_C_below_0p2": 0.081,
+   "top_mean_C": 0.728,
+   "top_mean_G": 0.764,
+   "opposite_vs_native_0p20": 119
+  },
+  "pred high .10 low .10": {
+   "pick_native_high_27": 0.333,
+   "top_share_C_below_0p2": 0.065,
+   "top_mean_C": 0.773,
+   "top_mean_G": 0.747,
+   "opposite_vs_native_0p20": 109
+  },
+  "pred high .05 low .05": {
+   "pick_native_high_27": 0.407,
+   "top_share_C_below_0p2": 0.052,
+   "top_mean_C": 0.806,
+   "top_mean_G": 0.715,
+   "opposite_vs_native_0p20": 127
+  }
+ }
+}

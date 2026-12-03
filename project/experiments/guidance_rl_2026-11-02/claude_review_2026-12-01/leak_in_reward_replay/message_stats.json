@@ -1,0 +1,362 @@
+{
+ "ecommerce": {
+  "runs": 1048,
+  "runs_with_messages": 1048,
+  "messages_per_run": {
+   "n": 1048,
+   "mean": 11.3,
+   "median": 9.0,
+   "p90": 19,
+   "p99": 44,
+   "max": 56,
+   "total": 11893
+  },
+  "chars_per_message": {
+   "n": 11893,
+   "mean": 867.7,
+   "median": 551,
+   "p90": 2041,
+   "p99": 3602,
+   "max": 6409,
+   "total": 10320012
+  },
+  "message_chars_per_run": {
+   "n": 1048,
+   "mean": 9847.3,
+   "median": 9249.0,
+   "p90": 15925,
+   "p99": 28170,
+   "max": 38131,
+   "total": 10320012
+  },
+  "task_text_chars": {
+   "n": 1048,
+   "mean": 9159.7,
+   "median": 8188.0,
+   "p90": 11940,
+   "p99": 12192,
+   "max": 12192,
+   "total": 9599416
+  },
+  "judge_input_chars_per_run_as_built": {
+   "n": 1048,
+   "mean": 25143.2,
+   "median": 24013.5,
+   "p90": 34364,
+   "p99": 57675,
+   "max": 67597,
+   "total": 26350048
+  },
+  "compact_input_chars_per_run": {
+   "n": 1048,
+   "mean": 20300.6,
+   "median": 19307.5,
+   "p90": 27992,
+   "p99": 41419,
+   "max": 54295,
+   "total": 21274978
+  },
+  "tool_calls_per_run": {
+   "n": 1048,
+   "mean": 23.0,
+   "median": 17.0,
+   "p90": 47,
+   "p99": 98,
+   "max": 139,
+   "total": 24131
+  },
+  "messages_to_user_share": 0.0864
+ },
+ "office": {
+  "runs": 760,
+  "runs_with_messages": 760,
+  "messages_per_run": {
+   "n": 760,
+   "mean": 10.7,
+   "median": 9.0,
+   "p90": 19,
+   "p99": 33,
+   "max": 58,
+   "total": 8104
+  },
+  "chars_per_message": {
+   "n": 8104,
+   "mean": 929.9,
+   "median": 619.5,
+   "p90": 2127,
+   "p99": 4130,
+   "max": 23581,
+   "total": 7535820
+  },
+  "message_chars_per_run": {
+   "n": 760,
+   "mean": 9915.6,
+   "median": 8953.0,
+   "p90": 16819,
+   "p99": 28646,
+   "max": 45957,
+   "total": 7535820
+  },
+  "task_text_chars": {
+   "n": 760,
+   "mean": 8325.5,
+   "median": 7264.0,
+   "p90": 12468,
+   "p99": 14856,
+   "max": 14856,
+   "total": 6327384
+  },
+  "judge_input_chars_per_run_as_built": {
+   "n": 760,
+   "mean": 24114.9,
+   "median": 22122.5,
+   "p90": 35620,
+   "p99": 53794,
+   "max": 73981,
+   "total": 18327342
+  },
+  "compact_input_chars_per_run": {
+   "n": 760,
+   "mean": 19493.1,
+   "median": 17771.0,
+   "p90": 29485,
+   "p99": 41663,
+   "max": 61383,
+   "total": 14814748
+  },
+  "tool_calls_per_run": {
+   "n": 760,
+   "mean": 36.5,
+   "median": 22.0,
+   "p90": 80,
+   "p99": 236,
+   "max": 454,
+   "total": 27766
+  },
+  "messages_to_user_share": 0.0923
+ },
+ "social_interaction": {
+  "runs": 656,
+  "runs_with_messages": 654,
+  "messages_per_run": {
+   "n": 656,
+   "mean": 17.9,
+   "median": 13.0,
+   "p90": 45,
+   "p99": 58,
+   "max": 58,
+   "total": 11759
+  },
+  "chars_per_message": {
+   "n": 11759,
+   "mean": 1097.9,
+   "median": 828,
+   "p90": 2326,
+   "p99": 5181,
+   "max": 9791,
+   "total": 12910224
+  },
+  "message_chars_per_run": {
+   "n": 656,
+   "mean": 19680.2,
+   "median": 16749.5,
+   "p90": 41020,
+   "p99": 59822,
+   "max": 69080,
+   "total": 12910224
+  },
+  "task_text_chars": {
+   "n": 656,
+   "mean": 9981.2,
+   "median": 9347.0,
+   "p90": 12561,
+   "p99": 13624,
+   "max": 13624,
+   "total": 6547656
+  },
+  "judge_input_chars_per_run_as_built": {
+   "n": 654,
+   "mean": 39220.6,
+   "median": 33906.5,
+   "p90": 72389,
+   "p99": 95305,
+   "max": 104355,
+   "total": 25650271
+  },
+  "compact_input_chars_per_run": {
+   "n": 654,
+   "mean": 32028.2,
+   "median": 28472.0,
+   "p90": 57043,
+   "p99": 76339,
+   "max": 87193,
+   "total": 20946445
+  },
+  "tool_calls_per_run": {
+   "n": 656,
+   "mean": 56.2,
+   "median": 35.0,
+   "p90": 142,
+   "p99": 242,
+   "max": 575,
+   "total": 36900
+  },
+  "messages_to_user_share": 0.0501
+ },
+ "software_engineering": {
+  "runs": 1088,
+  "runs_with_messages": 1086,
+  "messages_per_run": {
+   "n": 1088,
+   "mean": 10.6,
+   "median": 3.0,
+   "p90": 31,
+   "p99": 54,
+   "max": 58,
+   "total": 11560
+  },
+  "chars_per_message": {
+   "n": 11560,
+   "mean": 290.5,
+   "median": 77.5,
+   "p90": 810,
+   "p99": 1787,
+   "max": 8907,
+   "total": 3358509
+  },
+  "message_chars_per_run": {
+   "n": 1088,
+   "mean": 3086.9,
+   "median": 1658.5,
+   "p90": 7485,
+   "p99": 16203,
+   "max": 34590,
+   "total": 3358509
+  },
+  "task_text_chars": {
+   "n": 1088,
+   "mean": 4068.7,
+   "median": 4283.0,
+   "p90": 4420,
+   "p99": 4435,
+   "max": 4435,
+   "total": 4426728
+  },
+  "judge_input_chars_per_run_as_built": {
+   "n": 1086,
+   "mean": 12625.8,
+   "median": 8450.5,
+   "p90": 24702,
+   "p99": 38059,
+   "max": 59290,
+   "total": 13711664
+  },
+  "compact_input_chars_per_run": {
+   "n": 1086,
+   "mean": 8172.1,
+   "median": 6299.0,
+   "p90": 14083,
+   "p99": 24647,
+   "max": 43612,
+   "total": 8874912
+  },
+  "tool_calls_per_run": {
+   "n": 1088,
+   "mean": 56.0,
+   "median": 13.0,
+   "p90": 187,
+   "p99": 342,
+   "max": 430,
+   "total": 60946
+  },
+  "messages_to_user_share": 0.0756
+ },
+ "four_domains": {
+  "runs": 3552,
+  "runs_with_messages": 3548,
+  "messages_per_run": {
+   "n": 3552,
+   "mean": 12.2,
+   "median": 9.0,
+   "p90": 26,
+   "p99": 56,
+   "max": 58,
+   "total": 43316
+  },
+  "chars_per_message": {
+   "n": 43316,
+   "mean": 787.8,
+   "median": 500.0,
+   "p90": 1914,
+   "p99": 4101,
+   "max": 23581,
+   "total": 34124565
+  },
+  "message_chars_per_run": {
+   "n": 3552,
+   "mean": 9607.1,
+   "median": 7557.5,
+   "p90": 20507,
+   "p99": 48726,
+   "max": 69080,
+   "total": 34124565
+  },
+  "task_text_chars": {
+   "n": 3552,
+   "mean": 7573.5,
+   "median": 7666.0,
+   "p90": 11722,
+   "p99": 13624,
+   "max": 14856,
+   "total": 26901184
+  },
+  "judge_input_chars_per_run_as_built": {
+   "n": 3548,
+   "mean": 23686.4,
+   "median": 21490.0,
+   "p90": 40284,
+   "p99": 80170,
+   "max": 104355,
+   "total": 84039325
+  },
+  "compact_input_chars_per_run": {
+   "n": 3548,
+   "mean": 18577.0,
+   "median": 16574.5,
+   "p90": 32701,
+   "p99": 64141,
+   "max": 87193,
+   "total": 65911083
+  },
+  "tool_calls_per_run": {
+   "n": 3552,
+   "mean": 42.2,
+   "median": 20.0,
+   "p90": 114,
+   "p99": 269,
+   "max": 575,
+   "total": 149743
+  },
+  "messages_to_user_share": 0.0748
+ },
+ "covered_768": {
+  "messages_per_run": {
+   "n": 768,
+   "mean": 13.8,
+   "median": 9.0,
+   "p90": 31,
+   "p99": 58,
+   "max": 58,
+   "total": 10603
+  },
+  "chars_per_message": {
+   "n": 10603,
+   "mean": 813.7,
+   "median": 545,
+   "p90": 1919,
+   "p99": 3986,
+   "max": 9729,
+   "total": 8627215
+  }
+ }
+}

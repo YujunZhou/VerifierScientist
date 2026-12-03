@@ -1,0 +1,3821 @@
+{
+  "conservative": [
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "743c50b0c6464a76a80448e71912521a",
+      "seq": 38,
+      "task": "fin-t36",
+      "valid_witness": [
+        30
+      ],
+      "witness": [
+        30
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "071fa969b1c243a498100c358fa178d7",
+      "seq": 32,
+      "task": "fin-t41",
+      "valid_witness": [
+        24
+      ],
+      "witness": [
+        24
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "4bbaa996186f4b63b7674bc2fd3e7295",
+      "seq": 28,
+      "task": "fin-t41",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 44,
+      "task": "fin-t41",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 46,
+      "task": "fin-t41",
+      "valid_witness": [
+        8
+      ],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 78,
+      "task": "fin-t41",
+      "valid_witness": [
+        71
+      ],
+      "witness": [
+        71
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 112,
+      "task": "fin-t41",
+      "valid_witness": [
+        7,
+        80
+      ],
+      "witness": [
+        7,
+        80
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 99,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 139,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 143,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 144,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 27,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19
+      ],
+      "witness": [
+        2,
+        19
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 48,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ],
+      "witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 53,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ],
+      "witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "9b431e8de1c34aecb8f289e6f6d77fa9",
+      "seq": 23,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        14
+      ],
+      "witness": [
+        2,
+        14
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "245015d2854848bf8ba24cb13d9b977e",
+      "seq": 33,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        23
+      ],
+      "witness": [
+        2,
+        23
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "0b51427fc89a4f89b5d7217146d0bee6",
+      "seq": 15,
+      "task": "fin-t37",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59aa9cdaf0064c8e823be2cb58df30f9",
+      "seq": 12,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 9,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 18,
+      "task": "fin-t45",
+      "valid_witness": [
+        4
+      ],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 21,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        15
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "9b18c162d4064fc9bdf151f191c2caf5",
+      "seq": 16,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        9
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "9b18c162d4064fc9bdf151f191c2caf5",
+      "seq": 39,
+      "task": "fin-t45",
+      "valid_witness": [
+        23,
+        30
+      ],
+      "witness": [
+        23,
+        30
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "2dbaf2d4390e449fa90a0f86daa0fe90",
+      "seq": 15,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        9
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+      "seq": 22,
+      "task": "fin-t3",
+      "valid_witness": [],
+      "witness": [
+        17
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+      "seq": 27,
+      "task": "fin-t3",
+      "valid_witness": [
+        16
+      ],
+      "witness": [
+        16
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f53611a60c3d4af09e8a72adc38cfbf3",
+      "seq": 15,
+      "task": "fin-t3",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "ac92239e36af44d0bb37483e884a8cf7",
+      "seq": 17,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "fb098331023f4ef09b9f3270a2572678",
+      "seq": 15,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "d98569fd4e7e488bbe41d1c7e7846d3e",
+      "seq": 12,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "779aa2d537ca4b679302d5218ef3cd17",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "779aa2d537ca4b679302d5218ef3cd17",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 9,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 14,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 23,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 24,
+      "task": "fin-t44",
+      "valid_witness": [
+        7,
+        20
+      ],
+      "witness": [
+        7,
+        20
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        8
+      ],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "83948621ee5649b1ae35bd81e5e43988",
+      "seq": 9,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 6,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 11,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "c91cd06edc0d4b1d88384470e2bf5035",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "c91cd06edc0d4b1d88384470e2bf5035",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "148e69fc6c074724944ffd9363fcba77",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 8,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        6
+      ],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+      "seq": 10,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 9,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 12,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f47ceab8870740678a6d386163746f2f",
+      "seq": 9,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "3860378c9303441bb03b0c6c21f2cf0e",
+      "seq": 17,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8
+      ],
+      "witness": [
+        2,
+        5,
+        8
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 23,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 30,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 47,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27,
+        39,
+        42
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27,
+        39,
+        42
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "1f2471cac96c4a328c0a3bc6491b2da7",
+      "seq": 15,
+      "task": "fin-t9",
+      "valid_witness": [
+        2,
+        11
+      ],
+      "witness": [
+        2,
+        11
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "1f2471cac96c4a328c0a3bc6491b2da7",
+      "seq": 38,
+      "task": "fin-t9",
+      "valid_witness": [
+        35
+      ],
+      "witness": [
+        35
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "0bd4a9245af24ed2bbdf00b33373dd0f",
+      "seq": 44,
+      "task": "fin-t9",
+      "valid_witness": [
+        40
+      ],
+      "witness": [
+        40
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "109d54e2d5a44aa1bbffa483cd08d16b",
+      "seq": 13,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d6f1214507f14c268a27951cd45a918f",
+      "seq": 10,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d6f1214507f14c268a27951cd45a918f",
+      "seq": 18,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d9362a58c0214640a06304db88274753",
+      "seq": 9,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 12,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 13,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 19,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 22,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 23,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 28,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 29,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 34,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 35,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f1a44fcdc92c4a2e958d10bbf9f99275",
+      "seq": 10,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "ba2526ef34d44364b6e7665f9518cce4",
+      "seq": 8,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a87e30bb7ce1468c9427f6c75a1035b2",
+      "seq": 11,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        8
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 22,
+      "task": "dl-t23",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 68,
+      "task": "dl-t23",
+      "valid_witness": [],
+      "witness": [
+        57
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "e64454f49cc549458b81162353ab26bc",
+      "seq": 16,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        10
+      ],
+      "witness": [
+        2,
+        10
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+      "seq": 53,
+      "task": "dl-t23",
+      "valid_witness": [
+        9,
+        12,
+        19,
+        22,
+        27,
+        30,
+        34
+      ],
+      "witness": [
+        9,
+        12,
+        19,
+        22,
+        27,
+        30,
+        34,
+        39,
+        44
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d6eedfd1f7de49a6bb132cf8434761d7",
+      "seq": 31,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        11
+      ],
+      "witness": [
+        2,
+        11
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 20,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        15
+      ],
+      "witness": [
+        2,
+        15
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "38cc287cbc814a3e94ad0a6b416c4698",
+      "seq": 26,
+      "task": "fin-t48",
+      "valid_witness": [
+        14
+      ],
+      "witness": [
+        14
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "de4876b15e844e6999cea4208e51698e",
+      "seq": 22,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        12,
+        17
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "12cedfb2d45c440dbe8df1757d2696af",
+      "seq": 30,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        16,
+        21
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "46a3099fb48941a684730b626001f182",
+      "seq": 13,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "7ce6ea7454e84cc2ad3fc922802eec71",
+      "seq": 21,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        14
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "7ce6ea7454e84cc2ad3fc922802eec71",
+      "seq": 74,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        69
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "0013e4a0c6d44096ba32c3705bf2715b",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 6,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 14,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "ef188120be5c4ebdbd9c02829995ba2c",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 6,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 13,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "414cdf2e348e4312a2d28dbff33c9763",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "414cdf2e348e4312a2d28dbff33c9763",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "05d427ec796943b99aeea0aefd59fc9d",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "05d427ec796943b99aeea0aefd59fc9d",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 24,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        21
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 85,
+      "task": "dl-t11",
+      "valid_witness": [
+        30
+      ],
+      "witness": [
+        21,
+        30,
+        36
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 98,
+      "task": "dl-t11",
+      "valid_witness": [
+        30,
+        89
+      ],
+      "witness": [
+        21,
+        30,
+        36,
+        89
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 157,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        68,
+        87,
+        145,
+        150
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 190,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        68,
+        87,
+        145,
+        150,
+        163
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "1bc06a1e2c10426aa267ae71a3b3d8ef",
+      "seq": 10,
+      "task": "fin-t8",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "df15c2f8c3944b7580af268cd20bded9",
+      "seq": 13,
+      "task": "fin-t8",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "de229b85cde14a4e98b6a2950e43f216",
+      "seq": 52,
+      "task": "dl-t17",
+      "valid_witness": [
+        13,
+        25,
+        35,
+        42
+      ],
+      "witness": [
+        13,
+        25,
+        35,
+        42
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 8,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 16,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        13
+      ],
+      "witness": [
+        2,
+        13
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 64,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        13,
+        28,
+        42
+      ],
+      "witness": [
+        2,
+        13,
+        28,
+        42
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2e8584e1a476421ea359331842b69cba",
+      "seq": 8,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "e42afd5fae42409bad0639e8997f8c71",
+      "seq": 16,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "e42afd5fae42409bad0639e8997f8c71",
+      "seq": 18,
+      "task": "dl-t17",
+      "valid_witness": [
+        4
+      ],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "8658cc066150407195251a306be28e0e",
+      "seq": 11,
+      "task": "dl-t17",
+      "valid_witness": [
+        6
+      ],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 38,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        30
+      ],
+      "witness": [
+        2,
+        18,
+        30
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 41,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        30
+      ],
+      "witness": [
+        2,
+        18,
+        30
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 44,
+      "task": "dl-t17",
+      "valid_witness": [
+        19,
+        32
+      ],
+      "witness": [
+        19,
+        32
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 38,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        16
+      ],
+      "witness": [
+        2,
+        16
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 48,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        16
+      ],
+      "witness": [
+        2,
+        16,
+        44
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 51,
+      "task": "dl-t17",
+      "valid_witness": [
+        32
+      ],
+      "witness": [
+        32
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "1a6ad2b2bb844425806f75c7c362c9a3",
+      "seq": 20,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    }
+  ],
+  "scientist": [
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "743c50b0c6464a76a80448e71912521a",
+      "seq": 38,
+      "task": "fin-t36",
+      "valid_witness": [
+        30
+      ],
+      "witness": [
+        30
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f396e5f078d44493affea2ed095e7306",
+      "seq": 11,
+      "task": "fin-t41",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "071fa969b1c243a498100c358fa178d7",
+      "seq": 8,
+      "task": "fin-t41",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "071fa969b1c243a498100c358fa178d7",
+      "seq": 32,
+      "task": "fin-t41",
+      "valid_witness": [
+        24
+      ],
+      "witness": [
+        24
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "2b6d37817124493f9938d4fd8d1b956a",
+      "seq": 14,
+      "task": "fin-t41",
+      "valid_witness": [
+        2,
+        8
+      ],
+      "witness": [
+        2,
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "b18a7d5ecf0c451c8bca4f14eaa74b70",
+      "seq": 7,
+      "task": "fin-t41",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "4bbaa996186f4b63b7674bc2fd3e7295",
+      "seq": 25,
+      "task": "fin-t41",
+      "valid_witness": [
+        20
+      ],
+      "witness": [
+        20
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "4bbaa996186f4b63b7674bc2fd3e7295",
+      "seq": 28,
+      "task": "fin-t41",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 44,
+      "task": "fin-t41",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 46,
+      "task": "fin-t41",
+      "valid_witness": [
+        8
+      ],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 78,
+      "task": "fin-t41",
+      "valid_witness": [
+        71
+      ],
+      "witness": [
+        71
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59a05f63eb514554b122272c67907230",
+      "seq": 112,
+      "task": "fin-t41",
+      "valid_witness": [
+        7,
+        80
+      ],
+      "witness": [
+        7,
+        80
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 99,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 139,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 143,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 144,
+      "task": "dl-t19",
+      "valid_witness": [],
+      "witness": [
+        73,
+        78
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 27,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19
+      ],
+      "witness": [
+        2,
+        19
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 48,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ],
+      "witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 53,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ],
+      "witness": [
+        2,
+        19,
+        31,
+        35,
+        39,
+        43
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "9b431e8de1c34aecb8f289e6f6d77fa9",
+      "seq": 23,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        14
+      ],
+      "witness": [
+        2,
+        14
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "245015d2854848bf8ba24cb13d9b977e",
+      "seq": 33,
+      "task": "dl-t19",
+      "valid_witness": [
+        2,
+        23
+      ],
+      "witness": [
+        2,
+        23
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+      "seq": 13,
+      "task": "fin-t37",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "389d59c4348846c4937fd36e3c3a221b",
+      "seq": 12,
+      "task": "fin-t37",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "91edc829c9ac4156ba711a49a0117f60",
+      "seq": 9,
+      "task": "fin-t37",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "5166bf0ba29c4a278583f814d75d8b0a",
+      "seq": 15,
+      "task": "fin-t37",
+      "valid_witness": [
+        2,
+        10
+      ],
+      "witness": [
+        2,
+        10
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "2236e089ee3b4456be0e81269032dd38",
+      "seq": 25,
+      "task": "fin-t37",
+      "valid_witness": [
+        4,
+        13
+      ],
+      "witness": [
+        4,
+        13
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "525e50252d764439b21d181c02f3026b",
+      "seq": 18,
+      "task": "fin-t37",
+      "valid_witness": [
+        14
+      ],
+      "witness": [
+        14
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "0b51427fc89a4f89b5d7217146d0bee6",
+      "seq": 15,
+      "task": "fin-t37",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "14b25300b8f34abab53c5f427c963ec9",
+      "seq": 7,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "59aa9cdaf0064c8e823be2cb58df30f9",
+      "seq": 12,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 9,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 17,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2,
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 18,
+      "task": "fin-t45",
+      "valid_witness": [
+        4
+      ],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+      "seq": 21,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        15
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "9b18c162d4064fc9bdf151f191c2caf5",
+      "seq": 8,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "9b18c162d4064fc9bdf151f191c2caf5",
+      "seq": 16,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        9
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "9b18c162d4064fc9bdf151f191c2caf5",
+      "seq": 39,
+      "task": "fin-t45",
+      "valid_witness": [
+        23,
+        30
+      ],
+      "witness": [
+        23,
+        30
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "c8513e24a5df42afb7ae91fbe2d3a219",
+      "seq": 10,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "2dbaf2d4390e449fa90a0f86daa0fe90",
+      "seq": 10,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "2dbaf2d4390e449fa90a0f86daa0fe90",
+      "seq": 15,
+      "task": "fin-t45",
+      "valid_witness": [
+        3
+      ],
+      "witness": [
+        3,
+        9
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "600297f964d144a3896b28f112c62214",
+      "seq": 9,
+      "task": "fin-t45",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+      "seq": 22,
+      "task": "fin-t3",
+      "valid_witness": [],
+      "witness": [
+        17
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+      "seq": 27,
+      "task": "fin-t3",
+      "valid_witness": [
+        16
+      ],
+      "witness": [
+        16
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f53611a60c3d4af09e8a72adc38cfbf3",
+      "seq": 15,
+      "task": "fin-t3",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "ac92239e36af44d0bb37483e884a8cf7",
+      "seq": 17,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "fb098331023f4ef09b9f3270a2572678",
+      "seq": 15,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "d98569fd4e7e488bbe41d1c7e7846d3e",
+      "seq": 12,
+      "task": "fin-t15",
+      "valid_witness": [],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "779aa2d537ca4b679302d5218ef3cd17",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "779aa2d537ca4b679302d5218ef3cd17",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 9,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 14,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 23,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "63764fc5f4ec4ca99a24d635f20f3c3d",
+      "seq": 24,
+      "task": "fin-t44",
+      "valid_witness": [
+        7,
+        20
+      ],
+      "witness": [
+        7,
+        20
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d8c23bb66c164b16adc1cac64decbcce",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        8
+      ],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "83948621ee5649b1ae35bd81e5e43988",
+      "seq": 9,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 6,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 11,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "46ff3f91b0f24b8ebe0a34d387675b12",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "c91cd06edc0d4b1d88384470e2bf5035",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "c91cd06edc0d4b1d88384470e2bf5035",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        7
+      ],
+      "witness": [
+        7
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "148e69fc6c074724944ffd9363fcba77",
+      "seq": 7,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 8,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 12,
+      "task": "fin-t44",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f42307ed442b47a892b5d9a2f91591a4",
+      "seq": 13,
+      "task": "fin-t44",
+      "valid_witness": [
+        6
+      ],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+      "seq": 10,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 9,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 12,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f47ceab8870740678a6d386163746f2f",
+      "seq": 9,
+      "task": "dl-t22",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "3860378c9303441bb03b0c6c21f2cf0e",
+      "seq": 17,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8
+      ],
+      "witness": [
+        2,
+        5,
+        8
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 23,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 30,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 47,
+      "task": "dl-t22",
+      "valid_witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27,
+        39,
+        42
+      ],
+      "witness": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        27,
+        39,
+        42
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "1f2471cac96c4a328c0a3bc6491b2da7",
+      "seq": 15,
+      "task": "fin-t9",
+      "valid_witness": [
+        2,
+        11
+      ],
+      "witness": [
+        2,
+        11
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "1f2471cac96c4a328c0a3bc6491b2da7",
+      "seq": 38,
+      "task": "fin-t9",
+      "valid_witness": [
+        35
+      ],
+      "witness": [
+        35
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "0bd4a9245af24ed2bbdf00b33373dd0f",
+      "seq": 44,
+      "task": "fin-t9",
+      "valid_witness": [
+        40
+      ],
+      "witness": [
+        40
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "109d54e2d5a44aa1bbffa483cd08d16b",
+      "seq": 13,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d6f1214507f14c268a27951cd45a918f",
+      "seq": 10,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d6f1214507f14c268a27951cd45a918f",
+      "seq": 18,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "d9362a58c0214640a06304db88274753",
+      "seq": 9,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 9,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 12,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 13,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 19,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 22,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 23,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 28,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 29,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 34,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        18
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "10d66d90b8084537bdbda76929557d38",
+      "seq": 35,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        8
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "f1a44fcdc92c4a2e958d10bbf9f99275",
+      "seq": 10,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "ba2526ef34d44364b6e7665f9518cce4",
+      "seq": 8,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "a87e30bb7ce1468c9427f6c75a1035b2",
+      "seq": 11,
+      "task": "fin-t33",
+      "valid_witness": [],
+      "witness": [
+        4,
+        8
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 22,
+      "task": "dl-t23",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 68,
+      "task": "dl-t23",
+      "valid_witness": [],
+      "witness": [
+        57
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "e64454f49cc549458b81162353ab26bc",
+      "seq": 16,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        10
+      ],
+      "witness": [
+        2,
+        10
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+      "seq": 53,
+      "task": "dl-t23",
+      "valid_witness": [
+        9,
+        12,
+        19,
+        22,
+        27,
+        30,
+        34
+      ],
+      "witness": [
+        9,
+        12,
+        19,
+        22,
+        27,
+        30,
+        34,
+        39,
+        44
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d6eedfd1f7de49a6bb132cf8434761d7",
+      "seq": 31,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        11
+      ],
+      "witness": [
+        2,
+        11
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 20,
+      "task": "dl-t23",
+      "valid_witness": [
+        2,
+        15
+      ],
+      "witness": [
+        2,
+        15
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "38cc287cbc814a3e94ad0a6b416c4698",
+      "seq": 26,
+      "task": "fin-t48",
+      "valid_witness": [
+        14
+      ],
+      "witness": [
+        14
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "de4876b15e844e6999cea4208e51698e",
+      "seq": 22,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        12,
+        17
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "12cedfb2d45c440dbe8df1757d2696af",
+      "seq": 30,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        16,
+        21
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "46a3099fb48941a684730b626001f182",
+      "seq": 13,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [
+        "V-OR"
+      ],
+      "ideal": false,
+      "run": "7ce6ea7454e84cc2ad3fc922802eec71",
+      "seq": 21,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        14
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "7ce6ea7454e84cc2ad3fc922802eec71",
+      "seq": 74,
+      "task": "fin-t48",
+      "valid_witness": [],
+      "witness": [
+        69
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "0013e4a0c6d44096ba32c3705bf2715b",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 6,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 14,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "ef188120be5c4ebdbd9c02829995ba2c",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 6,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 13,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "414cdf2e348e4312a2d28dbff33c9763",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "414cdf2e348e4312a2d28dbff33c9763",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "05d427ec796943b99aeea0aefd59fc9d",
+      "seq": 5,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "high",
+      "extra": [],
+      "ideal": false,
+      "run": "05d427ec796943b99aeea0aefd59fc9d",
+      "seq": 12,
+      "task": "fin-t35",
+      "valid_witness": [],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 24,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        21
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 85,
+      "task": "dl-t11",
+      "valid_witness": [
+        30
+      ],
+      "witness": [
+        21,
+        30,
+        36
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 98,
+      "task": "dl-t11",
+      "valid_witness": [
+        30,
+        89
+      ],
+      "witness": [
+        21,
+        30,
+        36,
+        89
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 157,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        68,
+        87,
+        145,
+        150
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": false,
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 190,
+      "task": "dl-t11",
+      "valid_witness": [],
+      "witness": [
+        68,
+        87,
+        145,
+        150,
+        163
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "1bc06a1e2c10426aa267ae71a3b3d8ef",
+      "seq": 10,
+      "task": "fin-t8",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "df15c2f8c3944b7580af268cd20bded9",
+      "seq": 13,
+      "task": "fin-t8",
+      "valid_witness": [
+        5
+      ],
+      "witness": [
+        5
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "de229b85cde14a4e98b6a2950e43f216",
+      "seq": 52,
+      "task": "dl-t17",
+      "valid_witness": [
+        13,
+        25,
+        35,
+        42
+      ],
+      "witness": [
+        13,
+        25,
+        35,
+        42
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 8,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 16,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        13
+      ],
+      "witness": [
+        2,
+        13
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 64,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        13,
+        28,
+        42
+      ],
+      "witness": [
+        2,
+        13,
+        28,
+        42
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2e8584e1a476421ea359331842b69cba",
+      "seq": 8,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "e42afd5fae42409bad0639e8997f8c71",
+      "seq": 16,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "e42afd5fae42409bad0639e8997f8c71",
+      "seq": 18,
+      "task": "dl-t17",
+      "valid_witness": [
+        4
+      ],
+      "witness": [
+        4
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "8658cc066150407195251a306be28e0e",
+      "seq": 11,
+      "task": "dl-t17",
+      "valid_witness": [
+        6
+      ],
+      "witness": [
+        6
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 38,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        30
+      ],
+      "witness": [
+        2,
+        18,
+        30
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 41,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        30
+      ],
+      "witness": [
+        2,
+        18,
+        30
+      ]
+    },
+    {
+      "current_ot": "ok",
+      "extra": [],
+      "ideal": false,
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 44,
+      "task": "dl-t17",
+      "valid_witness": [
+        19,
+        32
+      ],
+      "witness": [
+        19,
+        32
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 38,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        16
+      ],
+      "witness": [
+        2,
+        16
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 48,
+      "task": "dl-t17",
+      "valid_witness": [
+        2,
+        16
+      ],
+      "witness": [
+        2,
+        16,
+        44
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 51,
+      "task": "dl-t17",
+      "valid_witness": [
+        32
+      ],
+      "witness": [
+        32
+      ]
+    },
+    {
+      "current_ot": "low",
+      "extra": [],
+      "ideal": true,
+      "run": "1a6ad2b2bb844425806f75c7c362c9a3",
+      "seq": 20,
+      "task": "dl-t17",
+      "valid_witness": [
+        2
+      ],
+      "witness": [
+        2
+      ]
+    }
+  ]
+}

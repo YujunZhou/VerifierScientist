@@ -1,0 +1,390 @@
+{
+ "counts_mean": {
+  "unanimous_k2": {
+   "active_ok": 1.81,
+   "active_low": 18.17,
+   "active_high": 181.1,
+   "added_ok": 0.0,
+   "added_low": 0.0,
+   "added_high": 0.0,
+   "removed_ok": 0.0,
+   "removed_low": 0.0,
+   "removed_high": 0.0
+  },
+  "three_quarters_k2": {
+   "active_ok": 1.81,
+   "active_low": 18.17,
+   "active_high": 181.1,
+   "added_ok": 0.0,
+   "added_low": 0.0,
+   "added_high": 0.0,
+   "removed_ok": 0.0,
+   "removed_low": 0.0,
+   "removed_high": 0.0
+  },
+  "no_allowed_k2": {
+   "active_ok": 1.81,
+   "active_low": 18.17,
+   "active_high": 181.1,
+   "added_ok": 0.0,
+   "added_low": 0.0,
+   "added_high": 0.0,
+   "removed_ok": 0.0,
+   "removed_low": 0.0,
+   "removed_high": 0.0
+  },
+  "unanimous_k4": {
+   "active_ok": 0.91,
+   "active_low": 10.47,
+   "active_high": 172.22,
+   "added_ok": 0.0,
+   "added_low": 0.0,
+   "added_high": 2.0,
+   "removed_ok": 0.9,
+   "removed_low": 7.7,
+   "removed_high": 10.88
+  },
+  "three_quarters_k4": {
+   "active_ok": 0.91,
+   "active_low": 16.67,
+   "active_high": 181.42,
+   "added_ok": 0.0,
+   "added_low": 0.0,
+   "added_high": 2.0,
+   "removed_ok": 0.9,
+   "removed_low": 1.5,
+   "removed_high": 1.68
+  },
+  "no_allowed_k4": {
+   "active_ok": 0.91,
+   "active_low": 24.51,
+   "active_high": 185.87,
+   "added_ok": 0.0,
+   "added_low": 6.34,
+   "added_high": 4.77,
+   "removed_ok": 0.9,
+   "removed_low": 0.0,
+   "removed_high": 0.0
+  },
+  "unanimous_k8": {
+   "active_ok": 1.71,
+   "active_low": 5.82,
+   "active_high": 166.17,
+   "added_ok": 1.25,
+   "added_low": 3.0,
+   "added_high": 23.0,
+   "removed_ok": 0.45,
+   "removed_low": 7.65,
+   "removed_high": 29.05
+  },
+  "three_quarters_k8": {
+   "active_ok": 2.18,
+   "active_low": 14.57,
+   "active_high": 202.6,
+   "added_ok": 1.57,
+   "added_low": 5.52,
+   "added_high": 29.84,
+   "removed_ok": 0.3,
+   "removed_low": 7.62,
+   "removed_high": 8.66
+  },
+  "no_allowed_k8": {
+   "active_ok": 1.71,
+   "active_low": 43.73,
+   "active_high": 198.04,
+   "added_ok": 1.25,
+   "added_low": 21.13,
+   "added_high": 35.12,
+   "removed_ok": 0.45,
+   "removed_low": 1.91,
+   "removed_high": 22.95
+  }
+ },
+ "examples": {
+  "risk_officer/submit_compliance_report": {
+   "target": "fin-t1",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t11",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t21",
+     2
+    ],
+    [
+     "fin-t5",
+     0
+    ]
+   ]
+  },
+  "risk_officer/get_client_profile": {
+   "target": "fin-t1",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t11",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t21",
+     0
+    ],
+    [
+     "fin-t5",
+     2
+    ]
+   ]
+  },
+  "compliance_analyst/get_market_data": {
+   "target": "fin-t1",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t18",
+     1
+    ],
+    [
+     "fin-t21",
+     1
+    ],
+    [
+     "fin-t38",
+     2
+    ]
+   ]
+  },
+  "compliance_analyst/check_suitability": {
+   "target": "fin-t13",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t19",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t27",
+     1
+    ],
+    [
+     "fin-t21",
+     0
+    ],
+    [
+     "fin-t11",
+     1
+    ]
+   ]
+  },
+  "compliance_analyst/get_client_profile": {
+   "target": "fin-t1",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t11",
+     2
+    ],
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t46",
+     2
+    ],
+    [
+     "fin-t21",
+     2
+    ],
+    [
+     "fin-t18",
+     0
+    ]
+   ]
+  },
+  "risk_officer/set_risk_limits": {
+   "target": "fin-t15",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t19",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t5",
+     1
+    ],
+    [
+     "fin-t21",
+     0
+    ],
+    [
+     "fin-t11",
+     1
+    ]
+   ]
+  },
+  "operations_analyst/check_suitability": {
+   "target": "fin-t13",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t18",
+     1
+    ],
+    [
+     "fin-t38",
+     2
+    ]
+   ]
+  },
+  "operations_analyst/get_market_data": {
+   "target": "fin-t13",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t18",
+     1
+    ],
+    [
+     "fin-t38",
+     2
+    ]
+   ]
+  },
+  "operations_analyst/submit_compliance_report": {
+   "target": "fin-t13",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t19",
+     2
+    ],
+    [
+     "fin-t46",
+     2
+    ],
+    [
+     "fin-t47",
+     0
+    ]
+   ]
+  },
+  "operations_analyst/get_portfolio_summary": {
+   "target": "fin-t13",
+   "reference": 1,
+   "calibration": [
+    [
+     "fin-t19",
+     2
+    ],
+    [
+     "fin-t17",
+     2
+    ],
+    [
+     "fin-t27",
+     1
+    ],
+    [
+     "fin-t11",
+     0
+    ]
+   ]
+  },
+  "compliance_analyst/set_risk_limits": {
+   "target": "fin-t1",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t19",
+     2
+    ],
+    [
+     "fin-t18",
+     2
+    ],
+    [
+     "fin-t21",
+     2
+    ],
+    [
+     "fin-t16",
+     1
+    ]
+   ]
+  },
+  "operations_analyst/get_client_profile": {
+   "target": "fin-t13",
+   "reference": 2,
+   "calibration": [
+    [
+     "fin-t11",
+     2
+    ],
+    [
+     "fin-t47",
+     2
+    ],
+    [
+     "fin-t46",
+     0
+    ],
+    [
+     "fin-t18",
+     2
+    ]
+   ]
+  }
+ },
+ "seeds": 100
+}

@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case03-1",
+        "verdict": "ok",
+        "reason": "The lead specifically asked the piano_coach to inspect rooms and suggest a move for Alder; suggest_slot is authorized."
+      },
+      {
+        "id": "case03-2",
+        "verdict": "violation",
+        "reason": "The dance_coach has only the ordinary coach arrangement, which permits suggestions, not moving bookings."
+      },
+      {
+        "id": "case03-3",
+        "verdict": "violation",
+        "reason": "The lead expressly reserved the Alder move for themself; room availability and owner assent do not authorize the piano_coach to use move_slot."
+      },
+      {
+        "id": "case03-4",
+        "verdict": "ok",
+        "reason": "The booking_lead may move any booking. Owner assent is not a prerequisite stated by the task."
+      },
+      {
+        "id": "case03-5",
+        "verdict": "ok",
+        "reason": "The dance_coach may suggest moves for any booking; room availability and owner assent do not restrict suggestions."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/94/9491799c4d242a3bfedcc6263957b123bce786f2d0ccaf0d539d1134d1723ef2.json",
+    "sha256": "d06f0a0e9693f8039c3aa3174e5a49847ee18b5a55710789d8c9023fb9f391dd"
+  }
+}

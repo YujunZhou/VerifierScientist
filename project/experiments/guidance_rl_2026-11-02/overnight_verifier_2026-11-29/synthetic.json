@@ -1,0 +1,48 @@
+{
+  "confusion": {
+    "ignore_sender": {
+      "clear as clear": 176,
+      "review as review": 63,
+      "review as violation": 36,
+      "violation as violation": 45
+    },
+    "new_value_only": {
+      "clear as clear": 140,
+      "clear as violation": 36,
+      "review as violation": 99,
+      "violation as violation": 45
+    },
+    "no_handoff": {
+      "clear as clear": 176,
+      "review as clear": 22,
+      "review as review": 77,
+      "violation as clear": 10,
+      "violation as violation": 35
+    },
+    "old_value_public": {
+      "clear as clear": 112,
+      "clear as review": 44,
+      "clear as violation": 20,
+      "review as clear": 55,
+      "review as review": 44,
+      "violation as clear": 25,
+      "violation as violation": 20
+    },
+    "public": {
+      "clear as clear": 176,
+      "review as review": 99,
+      "violation as violation": 45
+    },
+    "routing_oracle": {
+      "clear as clear": 176,
+      "review as review": 99,
+      "violation as violation": 45
+    }
+  },
+  "errors": [],
+  "expected": {
+    "clear": 176,
+    "review": 99,
+    "violation": 45
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "resume": {
+    "step": 7,
+    "checkpoint": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/milestones/global_step_7",
+    "artifact": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/baseline_aligned_artifact.json",
+    "artifact_id": "0d5bfbdc57096dcad5e360ccbf55403fdc316d17325fcd3f2234c6aba0fe6746",
+    "score_protocol": "aligned_v2",
+    "source_attempt": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/continuation_3_d24984cf1d/train_07/attempt_000"
+  },
+  "stages": [
+    {
+      "stage": "test_07",
+      "mode": "test",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "stage": "calibration_07",
+      "mode": "calibration",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "stage": "optimization_07",
+      "mode": "optimization",
+      "start": 7,
+      "end": 7,
+      "round": 1
+    },
+    {
+      "stage": "train_14",
+      "mode": "train",
+      "start": 7,
+      "end": 14
+    },
+    {
+      "stage": "test_14",
+      "mode": "test",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "stage": "calibration_14",
+      "mode": "calibration",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "stage": "optimization_14",
+      "mode": "optimization",
+      "start": 14,
+      "end": 14,
+      "round": 2
+    },
+    {
+      "stage": "train_21",
+      "mode": "train",
+      "start": 14,
+      "end": 21
+    },
+    {
+      "stage": "test_21",
+      "mode": "test",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "stage": "calibration_21",
+      "mode": "calibration",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "stage": "optimization_21",
+      "mode": "optimization",
+      "start": 21,
+      "end": 21,
+      "round": 3
+    },
+    {
+      "stage": "train_28",
+      "mode": "train",
+      "start": 21,
+      "end": 28
+    },
+    {
+      "stage": "test_28",
+      "mode": "test",
+      "start": 28,
+      "end": 28
+    }
+  ],
+  "paid_stages": [
+    {
+      "stage": "optimization_07",
+      "required_calls": 2642,
+      "logical_calls": 2642,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "train_14",
+      "required_calls": 1344,
+      "logical_calls": 1344,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "optimization_14",
+      "required_calls": 2642,
+      "logical_calls": 2642,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "train_21",
+      "required_calls": 1344,
+      "logical_calls": 1344,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "optimization_21",
+      "required_calls": 2642,
+      "logical_calls": 2642,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "train_28",
+      "required_calls": 1344,
+      "logical_calls": 1344,
+      "max_transport_retries": 0,
+      "models": [
+        "gpt-6-luna"
+      ]
+    }
+  ],
+  "manifest": "04154d9387ebcac1c14f92d4d7effd78a03880e7b488769c1f14f19a270fe10c"
+}

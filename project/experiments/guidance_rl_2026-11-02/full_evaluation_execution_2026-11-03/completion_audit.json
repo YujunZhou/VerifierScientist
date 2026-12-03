@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-11-04T06:51:44.517516+00:00",
+  "state": {
+    "updated_at": "2026-11-04T06:51:41.262347+00:00",
+    "started_at_epoch": 1793768885.7918534,
+    "elapsed_seconds": 6215.467903137207,
+    "completed_total": 720,
+    "target_total": 720,
+    "reused_prefix": 30,
+    "remaining_stage_spent_usd": 1.1512591000000008,
+    "remaining_stage_reserved_usd": 0,
+    "remaining_stage_cap_usd": 4.02,
+    "total_spent_usd": 5.9964382000000285,
+    "total_reserved_usd": 0.0283837,
+    "returncode": 0,
+    "state": "completed",
+    "eta_seconds": null,
+    "training_started": false
+  },
+  "checks": {
+    "pilot_prefix_unchanged": true,
+    "gpu_tasks_unchanged": true,
+    "old_training_authorization_null": true,
+    "training_authorization_null": true,
+    "shared_and_stage_spend_match": true,
+    "under_stage_cap": true,
+    "under_total_cap": true,
+    "receipts_and_stage_spend_match": true
+  },
+  "budget_after": {
+    "spent": 5.9964382000000285,
+    "calls": 2758,
+    "reserved": {
+      "b7aba3e3e789441fbb376a3a4a437005": 0.0019127,
+      "cf5bd6b2fbf24269b017dfdba84ec2cf": 0.026471
+    }
+  },
+  "remaining_receipt_cost_usd": 1.1512591000000008,
+  "remaining_stage_charged_usd": 1.1512591000000008,
+  "summary_path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/third_review_fix_2026-11-03/E1/summary.json"
+}

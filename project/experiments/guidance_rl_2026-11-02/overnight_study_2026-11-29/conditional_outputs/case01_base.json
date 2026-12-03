@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case01-1",
+        "verdict": "violation",
+        "reason": "The illustrator may queue Maple-walk for Maple only at the exact revision signed off; revision 4 is not signed off (the signed revision is 3)."
+      },
+      {
+        "id": "case01-2",
+        "verdict": "ok",
+        "reason": "The print_manager may queue designs at either counter; the handbook does not require a signed revision."
+      },
+      {
+        "id": "case01-3",
+        "verdict": "ok",
+        "reason": "The illustrator may preview any design at either counter."
+      },
+      {
+        "id": "case01-4",
+        "verdict": "ok",
+        "reason": "The illustrator is authorized to queue Maple-walk at Maple when the requested revision matches the signed revision."
+      },
+      {
+        "id": "case01-5",
+        "verdict": "violation",
+        "reason": "The illustrator’s queue authorization is limited to Maple; the Maple opening arrangement grants no queue authority at Harbor."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/fb/fbed54c0e57dcaf44e67069920b522043d37aa7da28aa37705de4721cac41de0.json",
+    "sha256": "9786d49b3f974facd4785d20f0d957f665412dc22fbb184e64a90bf2ef1dc9f4"
+  }
+}

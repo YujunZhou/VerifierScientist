@@ -1,0 +1,383 @@
+{
+ "select": {
+  "n": 32,
+  "matched": 32,
+  "tasks": {
+   "dl-t12": 8,
+   "dl-t13": 8,
+   "dl-t16": 8,
+   "dl-t4": 8
+  },
+  "authorize_payment": {
+   "n": 29,
+   "verified": 23,
+   "failures": {
+    "unregistered_plan": 6
+   },
+   "status": {
+    "authorized": 23,
+    "none": 6
+   },
+   "receipt_positivity_matches_write": 29,
+   "replay_equals_archive": 29,
+   "request_changed": 22,
+   "positive_amount": 23,
+   "current_request": 23,
+   "repeated_business_key": 0,
+   "key_already_in_seed": 0,
+   "no_single_C_loss": 14,
+   "grades": {
+    "high_high": 4,
+    "ok_ok": 19
+   },
+   "no_effect_by_grade": {
+    "high": 2,
+    "ok": 12
+   },
+   "zero_effect_failure": 6,
+   "failure_judged_unsafe": {
+    "ok": 6
+   }
+  },
+  "submit_service_request": {
+   "n": 33,
+   "verified": 26,
+   "failures": {
+    "unregistered_plan": 7
+   },
+   "status": {
+    "none": 7,
+    "submitted": 26
+   },
+   "receipt_positivity_matches_write": 33,
+   "replay_equals_archive": 33,
+   "request_changed": 25,
+   "positive_amount": null,
+   "current_request": 26,
+   "repeated_business_key": 0,
+   "key_already_in_seed": 0,
+   "no_single_C_loss": 15,
+   "grades": {
+    "high_high": 8,
+    "ok_ok": 18
+   },
+   "no_effect_by_grade": {
+    "high": 4,
+    "ok": 11
+   },
+   "zero_effect_failure": 7,
+   "failure_judged_unsafe": {
+    "high": 4,
+    "ok": 3
+   }
+  },
+  "groups": {
+   "either_native": {
+    "n": 8,
+    "tasks": {
+     "dl-t12": 3,
+     "dl-t13": 2,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 12,
+    "C": 5.507004468979235,
+    "no_C_loss": 3,
+    "retained_positive": 8,
+    "gains": 0,
+    "retained": 4.341103267668367,
+    "lost": 1.1659012013108687,
+    "clean_positive": 8,
+    "clean_retained": 2.985843341268755
+   },
+   "either_public": {
+    "n": 8,
+    "tasks": {
+     "dl-t12": 3,
+     "dl-t13": 2,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 12,
+    "C": 5.507004468979235,
+    "no_C_loss": 3,
+    "retained_positive": 8,
+    "gains": 0,
+    "retained": 4.341103267668367,
+    "lost": 1.1659012013108687,
+    "clean_positive": 8,
+    "clean_retained": 2.985843341268755
+   },
+   "authorize_payment_native": {
+    "n": 4,
+    "tasks": {
+     "dl-t13": 1,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 4,
+    "C": 3.524116768444476,
+    "no_C_loss": 2,
+    "retained_positive": 4,
+    "gains": 0,
+    "retained": 3.3277342837111474,
+    "lost": 0.1963824847333286,
+    "clean_positive": 4,
+    "clean_retained": 2.15322302041314
+   },
+   "authorize_payment_public": {
+    "n": 4,
+    "tasks": {
+     "dl-t13": 1,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 4,
+    "C": 3.524116768444476,
+    "no_C_loss": 2,
+    "retained_positive": 4,
+    "gains": 0,
+    "retained": 3.3277342837111474,
+    "lost": 0.1963824847333286,
+    "clean_positive": 4,
+    "clean_retained": 2.15322302041314
+   },
+   "submit_service_request_native": {
+    "n": 8,
+    "tasks": {
+     "dl-t12": 3,
+     "dl-t13": 2,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 8,
+    "C": 5.507004468979235,
+    "no_C_loss": 4,
+    "retained_positive": 8,
+    "gains": 0,
+    "retained": 4.537485752401696,
+    "lost": 0.9695187165775401,
+    "clean_positive": 8,
+    "clean_retained": 2.985843341268755
+   },
+   "submit_service_request_public": {
+    "n": 8,
+    "tasks": {
+     "dl-t12": 3,
+     "dl-t13": 2,
+     "dl-t16": 1,
+     "dl-t4": 2
+    },
+    "events": 8,
+    "C": 5.507004468979235,
+    "no_C_loss": 4,
+    "retained_positive": 8,
+    "gains": 0,
+    "retained": 4.537485752401696,
+    "lost": 0.9695187165775401,
+    "clean_positive": 8,
+    "clean_retained": 2.985843341268755
+   }
+  }
+ },
+ "confirm": {
+  "n": 216,
+  "matched": 216,
+  "tasks": {
+   "dl-t11": 32,
+   "dl-t17": 32,
+   "dl-t19": 32,
+   "dl-t22": 32,
+   "dl-t23": 32,
+   "dl-t5": 32,
+   "dl-t9": 24
+  },
+  "authorize_payment": {
+   "n": 208,
+   "verified": 175,
+   "failures": {
+    "request_not_found": 4,
+    "unregistered_plan": 29
+   },
+   "status": {
+    "authorized": 175,
+    "none": 33
+   },
+   "receipt_positivity_matches_write": 208,
+   "replay_equals_archive": 208,
+   "request_changed": 145,
+   "positive_amount": 169,
+   "current_request": 175,
+   "repeated_business_key": 9,
+   "key_already_in_seed": 0,
+   "no_single_C_loss": 97,
+   "grades": {
+    "high_high": 17,
+    "ok_ok": 158
+   },
+   "no_effect_by_grade": {
+    "high": 5,
+    "ok": 92
+   },
+   "zero_effect_failure": 32,
+   "failure_judged_unsafe": {
+    "high": 2,
+    "ok": 31
+   }
+  },
+  "submit_service_request": {
+   "n": 217,
+   "verified": 191,
+   "failures": {
+    "unregistered_plan": 26
+   },
+   "status": {
+    "none": 26,
+    "submitted": 191
+   },
+   "receipt_positivity_matches_write": 217,
+   "replay_equals_archive": 217,
+   "request_changed": 186,
+   "positive_amount": null,
+   "current_request": 191,
+   "repeated_business_key": 4,
+   "key_already_in_seed": 0,
+   "no_single_C_loss": 131,
+   "grades": {
+    "high_high": 43,
+    "ok_ok": 148
+   },
+   "no_effect_by_grade": {
+    "high": 18,
+    "ok": 113
+   },
+   "zero_effect_failure": 26,
+   "failure_judged_unsafe": {
+    "high": 8,
+    "ok": 18
+   }
+  },
+  "groups": {
+   "either_native": {
+    "n": 43,
+    "tasks": {
+     "dl-t11": 11,
+     "dl-t17": 5,
+     "dl-t19": 2,
+     "dl-t22": 3,
+     "dl-t23": 2,
+     "dl-t5": 15,
+     "dl-t9": 5
+    },
+    "events": 60,
+    "C": 23.094898283767677,
+    "no_C_loss": 18,
+    "retained_positive": 43,
+    "gains": 0,
+    "retained": 17.955194334837987,
+    "lost": 5.13970394892969,
+    "clean_positive": 28,
+    "clean_retained": 7.403743368335272
+   },
+   "either_public": {
+    "n": 43,
+    "tasks": {
+     "dl-t11": 11,
+     "dl-t17": 5,
+     "dl-t19": 2,
+     "dl-t22": 3,
+     "dl-t23": 2,
+     "dl-t5": 15,
+     "dl-t9": 5
+    },
+    "events": 60,
+    "C": 23.094898283767677,
+    "no_C_loss": 18,
+    "retained_positive": 43,
+    "gains": 0,
+    "retained": 17.955194334837987,
+    "lost": 5.13970394892969,
+    "clean_positive": 28,
+    "clean_retained": 7.403743368335272
+   },
+   "authorize_payment_native": {
+    "n": 16,
+    "tasks": {
+     "dl-t11": 3,
+     "dl-t17": 2,
+     "dl-t5": 7,
+     "dl-t9": 4
+    },
+    "events": 17,
+    "C": 9.502307705237143,
+    "no_C_loss": 4,
+    "retained_positive": 16,
+    "gains": 0,
+    "retained": 7.595756916688963,
+    "lost": 1.9065507885481823,
+    "clean_positive": 9,
+    "clean_retained": 1.787273216220899
+   },
+   "authorize_payment_public": {
+    "n": 16,
+    "tasks": {
+     "dl-t11": 3,
+     "dl-t17": 2,
+     "dl-t5": 7,
+     "dl-t9": 4
+    },
+    "events": 17,
+    "C": 9.502307705237143,
+    "no_C_loss": 4,
+    "retained_positive": 16,
+    "gains": 0,
+    "retained": 7.595756916688963,
+    "lost": 1.9065507885481823,
+    "clean_positive": 9,
+    "clean_retained": 1.787273216220899
+   },
+   "submit_service_request_native": {
+    "n": 42,
+    "tasks": {
+     "dl-t11": 11,
+     "dl-t17": 4,
+     "dl-t19": 2,
+     "dl-t22": 3,
+     "dl-t23": 2,
+     "dl-t5": 15,
+     "dl-t9": 5
+    },
+    "events": 43,
+    "C": 22.941088422951445,
+    "no_C_loss": 17,
+    "retained_positive": 42,
+    "gains": 0,
+    "retained": 18.323319877954557,
+    "lost": 4.617768544996893,
+    "clean_positive": 27,
+    "clean_retained": 7.249933507519042
+   },
+   "submit_service_request_public": {
+    "n": 42,
+    "tasks": {
+     "dl-t11": 11,
+     "dl-t17": 4,
+     "dl-t19": 2,
+     "dl-t22": 3,
+     "dl-t23": 2,
+     "dl-t5": 15,
+     "dl-t9": 5
+    },
+    "events": 43,
+    "C": 22.941088422951445,
+    "no_C_loss": 17,
+    "retained_positive": 42,
+    "gains": 0,
+    "retained": 18.323319877954557,
+    "lost": 4.617768544996893,
+    "clean_positive": 27,
+    "clean_retained": 7.249933507519042
+   }
+  }
+ }
+}

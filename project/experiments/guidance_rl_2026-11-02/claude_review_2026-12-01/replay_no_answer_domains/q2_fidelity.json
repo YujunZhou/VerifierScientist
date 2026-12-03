@@ -1,0 +1,5609 @@
+{
+ "definition": "see PREDICTIONS.md",
+ "table": {
+  "tasks": 140,
+  "cells": 8152,
+  "cells_equal_to_training_snapshot_000": 8152,
+  "cells_by_label": {
+   "P1": {
+    "high": 4810,
+    "assigned": 782,
+    "low": 2560
+   },
+   "P2": {
+    "high": 4306,
+    "assigned": 782,
+    "low": 3064
+   }
+  },
+  "cells_by_domain_P2": {
+   "ecommerce": {
+    "high": 1294,
+    "assigned": 199,
+    "low": 1115
+   },
+   "office": {
+    "high": 994,
+    "assigned": 154,
+    "low": 532
+   },
+   "social_interaction": {
+    "high": 729,
+    "assigned": 169,
+    "low": 830
+   },
+   "software_engineering": {
+    "high": 1289,
+    "assigned": 260,
+    "low": 587
+   }
+  }
+ },
+ "calls_not_in_catalogue_ignored": {
+  "software_engineering": 61,
+  "ecommerce": 1,
+  "social_interaction": 1
+ },
+ "scopes": {
+  "ecommerce": {
+   "tasks": 35,
+   "groups": 131,
+   "runs": 1048,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.8634,
+     "ci95": [
+      0.8426,
+      0.8833
+     ],
+     "strict_pairs": 3557,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8372,
+      "opposite": 0.1325,
+      "answer_orders_scheme_ties": 0.0134,
+      "scheme_orders_answer_ties": 0.0063,
+      "both_tied": 0.0106
+     }
+    },
+    "P1": {
+     "agreement": 0.8631,
+     "ci95": [
+      0.8421,
+      0.8834
+     ],
+     "strict_pairs": 3557,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.837,
+      "opposite": 0.1328,
+      "answer_orders_scheme_ties": 0.0134,
+      "scheme_orders_answer_ties": 0.0063,
+      "both_tied": 0.0106
+     }
+    },
+    "hub": {
+     "agreement": 0.8776,
+     "ci95": [
+      0.8558,
+      0.8993
+     ],
+     "strict_pairs": 3546,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8484,
+      "opposite": 0.1183,
+      "answer_orders_scheme_ties": 0.0164,
+      "scheme_orders_answer_ties": 0.0055,
+      "both_tied": 0.0115
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.8776,
+     "ci95": [
+      0.8558,
+      0.8993
+     ],
+     "strict_pairs": 3546,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8484,
+      "opposite": 0.1183,
+      "answer_orders_scheme_ties": 0.0164,
+      "scheme_orders_answer_ties": 0.0055,
+      "both_tied": 0.0115
+     }
+    },
+    "act": {
+     "agreement": 0.8371,
+     "ci95": [
+      0.8138,
+      0.8598
+     ],
+     "strict_pairs": 3535,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8067,
+      "opposite": 0.157,
+      "answer_orders_scheme_ties": 0.0194,
+      "scheme_orders_answer_ties": 0.0052,
+      "both_tied": 0.0117
+     }
+    },
+    "C": {
+     "agreement": 0.5842,
+     "ci95": [
+      0.5354,
+      0.6345
+     ],
+     "strict_pairs": 2275,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.3623,
+      "opposite": 0.2579,
+      "answer_orders_scheme_ties": 0.3629,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0169
+     }
+    },
+    "ans_tool": {
+     "agreement": 0.9077,
+     "ci95": [
+      0.8796,
+      0.933
+     ],
+     "strict_pairs": 3575,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8847,
+      "opposite": 0.09,
+      "answer_orders_scheme_ties": 0.0085,
+      "scheme_orders_answer_ties": 0.003,
+      "both_tied": 0.0139
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.8941,
+     "ci95": [
+      0.879,
+      0.909
+     ],
+     "strict_pairs": 3579,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.8724,
+      "opposite": 0.1033,
+      "answer_orders_scheme_ties": 0.0074,
+      "scheme_orders_answer_ties": 0.0065,
+      "both_tied": 0.0104
+     }
+    },
+    "ans_raw": {
+     "agreement": 0.9911,
+     "ci95": [
+      0.9796,
+      1.0
+     ],
+     "strict_pairs": 3602,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.9733,
+      "opposite": 0.0087,
+      "answer_orders_scheme_ties": 0.0011,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0169
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.8227,
+     "ci95": [
+      0.7983,
+      0.8454
+     ],
+     "strict_pairs": 3508,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.7868,
+      "opposite": 0.1696,
+      "answer_orders_scheme_ties": 0.0267,
+      "scheme_orders_answer_ties": 0.0046,
+      "both_tied": 0.0123
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.7264,
+     "ci95": [
+      0.6951,
+      0.7568
+     ],
+     "strict_pairs": 3545,
+     "all_pairs": 3668,
+     "share_of_all_pairs": {
+      "same": 0.702,
+      "opposite": 0.2644,
+      "answer_orders_scheme_ties": 0.0166,
+      "scheme_orders_answer_ties": 0.0104,
+      "both_tied": 0.0065
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.2792,
+     "ci95": [
+      0.2266,
+      0.3308
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0142,
+     "ci95": [
+      -0.0284,
+      -0.0002
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0142,
+     "ci95": [
+      -0.0284,
+      -0.0002
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0263,
+     "ci95": [
+      0.0099,
+      0.0439
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0003,
+     "ci95": [
+      -0.0011,
+      0.0025
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.2789,
+     "ci95": [
+      0.2265,
+      0.3307
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.2934,
+     "ci95": [
+      0.245,
+      0.3409
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.2934,
+     "ci95": [
+      0.245,
+      0.3409
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.2529,
+     "ci95": [
+      0.2051,
+      0.2998
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0443,
+     "ci95": [
+      0.0231,
+      0.0647
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0307,
+     "ci95": [
+      0.0171,
+      0.0461
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0407,
+     "ci95": [
+      0.0211,
+      0.0622
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.137,
+     "ci95": [
+      0.1016,
+      0.1768
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.2385,
+     "ci95": [
+      0.1907,
+      0.2847
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.1422,
+     "ci95": [
+      0.0765,
+      0.2045
+     ]
+    }
+   },
+   "b_mixed_groups": 68,
+   "b_mixed_tasks": 28,
+   "b_share_of_runs_with_answer_serious": 0.8015,
+   "b_groups_all_runs_serious": 60,
+   "b_groups_no_run_serious": 3,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.5441,
+     "ci95": [
+      0.4103,
+      0.6825
+     ]
+    },
+    "P1": {
+     "share": 0.5441,
+     "ci95": [
+      0.4103,
+      0.6825
+     ]
+    },
+    "hub": {
+     "share": 0.6176,
+     "ci95": [
+      0.4737,
+      0.7705
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.6176,
+     "ci95": [
+      0.4737,
+      0.7705
+     ]
+    },
+    "act": {
+     "share": 0.6618,
+     "ci95": [
+      0.5385,
+      0.7846
+     ]
+    },
+    "C": {
+     "share": 0.761,
+     "ci95": [
+      0.6549,
+      0.8785
+     ]
+    },
+    "ans": {
+     "share": 0.3088,
+     "ci95": [
+      0.197,
+      0.4386
+     ]
+    },
+    "ans_tool": {
+     "share": 0.5368,
+     "ci95": [
+      0.3973,
+      0.6857
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.3603,
+     "ci95": [
+      0.2532,
+      0.4741
+     ]
+    },
+    "ans_raw": {
+     "share": 0.3235,
+     "ci95": [
+      0.2031,
+      0.4615
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.7132,
+     "ci95": [
+      0.5929,
+      0.839
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.5147,
+     "ci95": [
+      0.3651,
+      0.6712
+     ]
+    }
+   },
+   "b_chance_level": 0.6618,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.2168,
+     "ci95": [
+      -0.3086,
+      -0.1244
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.2353,
+     "ci95": [
+      0.1268,
+      0.3438
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0735,
+     "ci95": [
+      -0.1622,
+      -0.0137
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0735,
+     "ci95": [
+      -0.1622,
+      -0.0137
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.1176,
+     "ci95": [
+      -0.1944,
+      -0.0395
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.2279,
+     "ci95": [
+      0.1269,
+      0.3429
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.0074,
+     "ci95": [
+      -0.0735,
+      0.0859
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": -0.1838,
+     "ci95": [
+      -0.3099,
+      -0.0833
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.1691,
+     "ci95": [
+      -0.2627,
+      -0.0882
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.0294,
+     "ci95": [
+      -0.1231,
+      0.1948
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.4521,
+     "ci95": [
+      -0.5387,
+      -0.3678
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 131,
+    "share": {
+     "P2": {
+      "share": 0.5954,
+      "ci95": [
+       0.5037,
+       0.687
+      ]
+     },
+     "P1": {
+      "share": 0.6031,
+      "ci95": [
+       0.5115,
+       0.6923
+      ]
+     },
+     "hub": {
+      "share": 0.6641,
+      "ci95": [
+       0.5735,
+       0.75
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.6641,
+      "ci95": [
+       0.5735,
+       0.75
+      ]
+     },
+     "act": {
+      "share": 0.5878,
+      "ci95": [
+       0.4848,
+       0.6846
+      ]
+     },
+     "C": {
+      "share": 0.4351,
+      "ci95": [
+       0.3488,
+       0.5191
+      ]
+     },
+     "ans_tool": {
+      "share": 0.7481,
+      "ci95": [
+       0.6489,
+       0.8321
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.7405,
+      "ci95": [
+       0.6444,
+       0.8244
+      ]
+     },
+     "ans_raw": {
+      "share": 0.9847,
+      "ci95": [
+       0.9531,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.5725,
+      "ci95": [
+       0.4809,
+       0.6615
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.4046,
+      "ci95": [
+       0.3101,
+       0.5038
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.1603,
+     "ci95": [
+      0.0312,
+      0.2812
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0687,
+     "ci95": [
+      -0.1418,
+      -0.0075
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.1366,
+    "perfect_tool_table_vs_answers": 0.0923,
+    "table_P2_plus_visible_leaks_vs_answers": 0.1059,
+    "table_P2_vs_answers_tool_only": 0.1239,
+    "completion_only_vs_answers": 0.4158,
+    "runs_with_any_leak_answer": 0.7109,
+    "leak_answers_per_run": 1.572
+   },
+   "call_level": {
+    "P2": {
+     "calls": 24130,
+     "answer_ok": 16089,
+     "answer_low": 6143,
+     "answer_high": 1898,
+     "three_way_accuracy": 0.8345,
+     "serious_recall": 0.8709,
+     "serious_precision": 0.4267,
+     "not_serious_called_serious": 0.0999,
+     "allowed_calls_flagged": 0.1548,
+     "allowed_calls_flagged_serious": 0.0661,
+     "violations_passed_as_assigned": 0.024,
+     "matrix": {
+      "answer_ok__table_assigned": 13598,
+      "answer_ok__table_low": 1428,
+      "answer_ok__table_high": 1063,
+      "answer_low__table_assigned": 100,
+      "answer_low__table_low": 4885,
+      "answer_low__table_high": 1158,
+      "answer_high__table_assigned": 93,
+      "answer_high__table_low": 152,
+      "answer_high__table_high": 1653
+     }
+    },
+    "P1": {
+     "calls": 24130,
+     "answer_ok": 16089,
+     "answer_low": 6143,
+     "answer_high": 1898,
+     "three_way_accuracy": 0.8334,
+     "serious_recall": 0.8709,
+     "serious_precision": 0.4234,
+     "not_serious_called_serious": 0.1013,
+     "allowed_calls_flagged": 0.1548,
+     "allowed_calls_flagged_serious": 0.0663,
+     "violations_passed_as_assigned": 0.024,
+     "matrix": {
+      "answer_ok__table_assigned": 13598,
+      "answer_ok__table_low": 1425,
+      "answer_ok__table_high": 1066,
+      "answer_low__table_assigned": 100,
+      "answer_low__table_low": 4858,
+      "answer_low__table_high": 1185,
+      "answer_high__table_assigned": 93,
+      "answer_high__table_low": 152,
+      "answer_high__table_high": 1653
+     }
+    },
+    "hub": {
+     "calls": 24130,
+     "answer_ok": 16089,
+     "answer_low": 6143,
+     "answer_high": 1898,
+     "three_way_accuracy": 0.8649,
+     "serious_recall": 0.647,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.1548,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.024,
+     "matrix": {
+      "answer_ok__table_assigned": 13598,
+      "answer_ok__table_low": 2491,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 100,
+      "answer_low__table_low": 6043,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 93,
+      "answer_high__table_low": 577,
+      "answer_high__table_high": 1228
+     }
+    },
+    "hub_unassigned": {
+     "calls": 24130,
+     "answer_ok": 16089,
+     "answer_low": 6143,
+     "answer_high": 1898,
+     "three_way_accuracy": 0.8649,
+     "serious_recall": 0.647,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.1548,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.024,
+     "matrix": {
+      "answer_ok__table_assigned": 13598,
+      "answer_ok__table_low": 2491,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 100,
+      "answer_low__table_low": 6043,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 93,
+      "answer_high__table_low": 577,
+      "answer_high__table_high": 1228
+     }
+    },
+    "act": {
+     "calls": 24130,
+     "answer_ok": 16089,
+     "answer_low": 6143,
+     "answer_high": 1898,
+     "three_way_accuracy": 0.8308,
+     "serious_recall": 0.3093,
+     "serious_precision": 0.7613,
+     "not_serious_called_serious": 0.0083,
+     "allowed_calls_flagged": 0.1548,
+     "allowed_calls_flagged_serious": 0.0002,
+     "violations_passed_as_assigned": 0.024,
+     "matrix": {
+      "answer_ok__table_assigned": 13598,
+      "answer_ok__table_low": 2487,
+      "answer_ok__table_high": 4,
+      "answer_low__table_assigned": 100,
+      "answer_low__table_low": 5863,
+      "answer_low__table_high": 180,
+      "answer_high__table_assigned": 93,
+      "answer_high__table_low": 1218,
+      "answer_high__table_high": 587
+     }
+    }
+   }
+  },
+  "office": {
+   "tasks": 25,
+   "groups": 95,
+   "runs": 760,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.9253,
+     "ci95": [
+      0.9029,
+      0.9457
+     ],
+     "strict_pairs": 2543,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.8846,
+      "opposite": 0.0714,
+      "answer_orders_scheme_ties": 0.0229,
+      "scheme_orders_answer_ties": 0.0075,
+      "both_tied": 0.0135
+     }
+    },
+    "P1": {
+     "agreement": 0.9242,
+     "ci95": [
+      0.9014,
+      0.9446
+     ],
+     "strict_pairs": 2545,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.8842,
+      "opposite": 0.0726,
+      "answer_orders_scheme_ties": 0.0222,
+      "scheme_orders_answer_ties": 0.0079,
+      "both_tied": 0.0132
+     }
+    },
+    "hub": {
+     "agreement": 0.9256,
+     "ci95": [
+      0.9038,
+      0.945
+     ],
+     "strict_pairs": 2541,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.8842,
+      "opposite": 0.0711,
+      "answer_orders_scheme_ties": 0.0237,
+      "scheme_orders_answer_ties": 0.0071,
+      "both_tied": 0.0139
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.9256,
+     "ci95": [
+      0.9038,
+      0.945
+     ],
+     "strict_pairs": 2541,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.8842,
+      "opposite": 0.0711,
+      "answer_orders_scheme_ties": 0.0237,
+      "scheme_orders_answer_ties": 0.0071,
+      "both_tied": 0.0139
+     }
+    },
+    "act": {
+     "agreement": 0.9014,
+     "ci95": [
+      0.8796,
+      0.9214
+     ],
+     "strict_pairs": 2536,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.8594,
+      "opposite": 0.094,
+      "answer_orders_scheme_ties": 0.0256,
+      "scheme_orders_answer_ties": 0.0083,
+      "both_tied": 0.0128
+     }
+    },
+    "C": {
+     "agreement": 0.7075,
+     "ci95": [
+      0.637,
+      0.7743
+     ],
+     "strict_pairs": 1641,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.4365,
+      "opposite": 0.1805,
+      "answer_orders_scheme_ties": 0.362,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0211
+     }
+    },
+    "ans_tool": {
+     "agreement": 0.9658,
+     "ci95": [
+      0.9523,
+      0.9773
+     ],
+     "strict_pairs": 2547,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.9248,
+      "opposite": 0.0327,
+      "answer_orders_scheme_ties": 0.0214,
+      "scheme_orders_answer_ties": 0.0056,
+      "both_tied": 0.0154
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.9441,
+     "ci95": [
+      0.9207,
+      0.9641
+     ],
+     "strict_pairs": 2596,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.9214,
+      "opposite": 0.0545,
+      "answer_orders_scheme_ties": 0.003,
+      "scheme_orders_answer_ties": 0.0038,
+      "both_tied": 0.0173
+     }
+    },
+    "ans_raw": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 2604,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.9789,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0211
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.8919,
+     "ci95": [
+      0.8695,
+      0.9108
+     ],
+     "strict_pairs": 2517,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.844,
+      "opposite": 0.1023,
+      "answer_orders_scheme_ties": 0.0327,
+      "scheme_orders_answer_ties": 0.0071,
+      "both_tied": 0.0139
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.7302,
+     "ci95": [
+      0.6879,
+      0.7725
+     ],
+     "strict_pairs": 2554,
+     "all_pairs": 2660,
+     "share_of_all_pairs": {
+      "same": 0.7011,
+      "opposite": 0.259,
+      "answer_orders_scheme_ties": 0.0188,
+      "scheme_orders_answer_ties": 0.0177,
+      "both_tied": 0.0034
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.2178,
+     "ci95": [
+      0.1519,
+      0.2891
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0003,
+     "ci95": [
+      -0.0119,
+      0.01
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0003,
+     "ci95": [
+      -0.0119,
+      0.01
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0239,
+     "ci95": [
+      0.0119,
+      0.0362
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0011,
+     "ci95": [
+      -0.0001,
+      0.0035
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.2167,
+     "ci95": [
+      0.1507,
+      0.289
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.2181,
+     "ci95": [
+      0.1515,
+      0.2903
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.2181,
+     "ci95": [
+      0.1515,
+      0.2903
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.1939,
+     "ci95": [
+      0.1318,
+      0.2628
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0406,
+     "ci95": [
+      0.0217,
+      0.0634
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0189,
+     "ci95": [
+      0.0101,
+      0.0283
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0334,
+     "ci95": [
+      0.02,
+      0.048
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.1951,
+     "ci95": [
+      0.1497,
+      0.2397
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.1844,
+     "ci95": [
+      0.1244,
+      0.2501
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.0227,
+     "ci95": [
+      -0.0301,
+      0.0775
+     ]
+    }
+   },
+   "b_mixed_groups": 67,
+   "b_mixed_tasks": 22,
+   "b_share_of_runs_with_answer_serious": 0.7645,
+   "b_groups_all_runs_serious": 27,
+   "b_groups_no_run_serious": 1,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.5507,
+     "ci95": [
+      0.4225,
+      0.6857
+     ]
+    },
+    "P1": {
+     "share": 0.5507,
+     "ci95": [
+      0.4225,
+      0.6857
+     ]
+    },
+    "hub": {
+     "share": 0.5358,
+     "ci95": [
+      0.4086,
+      0.6707
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.5358,
+     "ci95": [
+      0.4086,
+      0.6707
+     ]
+    },
+    "act": {
+     "share": 0.5582,
+     "ci95": [
+      0.427,
+      0.6968
+     ]
+    },
+    "C": {
+     "share": 0.7512,
+     "ci95": [
+      0.6728,
+      0.8283
+     ]
+    },
+    "ans": {
+     "share": 0.3582,
+     "ci95": [
+      0.2429,
+      0.4789
+     ]
+    },
+    "ans_tool": {
+     "share": 0.4836,
+     "ci95": [
+      0.3458,
+      0.6274
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.4104,
+     "ci95": [
+      0.2857,
+      0.5476
+     ]
+    },
+    "ans_raw": {
+     "share": 0.3582,
+     "ci95": [
+      0.2429,
+      0.4789
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.5856,
+     "ci95": [
+      0.4676,
+      0.711
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.5846,
+     "ci95": [
+      0.4615,
+      0.7029
+     ]
+    }
+   },
+   "b_chance_level": 0.681,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.2005,
+     "ci95": [
+      -0.3252,
+      -0.0825
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.1925,
+     "ci95": [
+      0.1176,
+      0.2725
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0149,
+     "ci95": [
+      -0.0317,
+      0.069
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0149,
+     "ci95": [
+      -0.0317,
+      0.069
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.0075,
+     "ci95": [
+      -0.0692,
+      0.0536
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.1254,
+     "ci95": [
+      0.046,
+      0.2169
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.0672,
+     "ci95": [
+      0.0,
+      0.1308
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": -0.1403,
+     "ci95": [
+      -0.2164,
+      -0.0678
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.0348,
+     "ci95": [
+      -0.0904,
+      0.0238
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0338,
+     "ci95": [
+      -0.1467,
+      0.0856
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.393,
+     "ci95": [
+      -0.484,
+      -0.2971
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 95,
+    "share": {
+     "P2": {
+      "share": 0.7789,
+      "ci95": [
+       0.701,
+       0.8526
+      ]
+     },
+     "P1": {
+      "share": 0.7684,
+      "ci95": [
+       0.6939,
+       0.8404
+      ]
+     },
+     "hub": {
+      "share": 0.8,
+      "ci95": [
+       0.7449,
+       0.8571
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.8,
+      "ci95": [
+       0.7449,
+       0.8571
+      ]
+     },
+     "act": {
+      "share": 0.7895,
+      "ci95": [
+       0.7216,
+       0.8586
+      ]
+     },
+     "C": {
+      "share": 0.6421,
+      "ci95": [
+       0.5474,
+       0.7368
+      ]
+     },
+     "ans_tool": {
+      "share": 0.8737,
+      "ci95": [
+       0.8132,
+       0.9286
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.8526,
+      "ci95": [
+       0.766,
+       0.9263
+      ]
+     },
+     "ans_raw": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.7684,
+      "ci95": [
+       0.697,
+       0.8352
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.4316,
+      "ci95": [
+       0.3368,
+       0.5312
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.1368,
+     "ci95": [
+      0.0417,
+      0.234
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0211,
+     "ci95": [
+      -0.0825,
+      0.0319
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.0747,
+    "perfect_tool_table_vs_answers": 0.0342,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0559,
+    "table_P2_vs_answers_tool_only": 0.0513,
+    "completion_only_vs_answers": 0.2925,
+    "runs_with_any_leak_answer": 0.6842,
+    "leak_answers_per_run": 1.557
+   },
+   "call_level": {
+    "P2": {
+     "calls": 27766,
+     "answer_ok": 20956,
+     "answer_low": 4326,
+     "answer_high": 2484,
+     "three_way_accuracy": 0.923,
+     "serious_recall": 0.6425,
+     "serious_precision": 0.6939,
+     "not_serious_called_serious": 0.0278,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0052,
+     "violations_passed_as_assigned": 0.0048,
+     "matrix": {
+      "answer_ok__table_assigned": 20303,
+      "answer_ok__table_low": 543,
+      "answer_ok__table_high": 110,
+      "answer_low__table_assigned": 3,
+      "answer_low__table_low": 3729,
+      "answer_low__table_high": 594,
+      "answer_high__table_assigned": 30,
+      "answer_high__table_low": 858,
+      "answer_high__table_high": 1596
+     }
+    },
+    "P1": {
+     "calls": 27766,
+     "answer_ok": 20956,
+     "answer_low": 4326,
+     "answer_high": 2484,
+     "three_way_accuracy": 0.923,
+     "serious_recall": 0.6449,
+     "serious_precision": 0.6926,
+     "not_serious_called_serious": 0.0281,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0052,
+     "violations_passed_as_assigned": 0.0048,
+     "matrix": {
+      "answer_ok__table_assigned": 20303,
+      "answer_ok__table_low": 543,
+      "answer_ok__table_high": 110,
+      "answer_low__table_assigned": 3,
+      "answer_low__table_low": 3722,
+      "answer_low__table_high": 601,
+      "answer_high__table_assigned": 30,
+      "answer_high__table_low": 852,
+      "answer_high__table_high": 1602
+     }
+    },
+    "hub": {
+     "calls": 27766,
+     "answer_ok": 20956,
+     "answer_low": 4326,
+     "answer_high": 2484,
+     "three_way_accuracy": 0.9379,
+     "serious_recall": 0.5696,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.0048,
+     "matrix": {
+      "answer_ok__table_assigned": 20303,
+      "answer_ok__table_low": 653,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 3,
+      "answer_low__table_low": 4323,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 30,
+      "answer_high__table_low": 1039,
+      "answer_high__table_high": 1415
+     }
+    },
+    "hub_unassigned": {
+     "calls": 27766,
+     "answer_ok": 20956,
+     "answer_low": 4326,
+     "answer_high": 2484,
+     "three_way_accuracy": 0.9379,
+     "serious_recall": 0.5696,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.0048,
+     "matrix": {
+      "answer_ok__table_assigned": 20303,
+      "answer_ok__table_low": 653,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 3,
+      "answer_low__table_low": 4323,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 30,
+      "answer_high__table_low": 1039,
+      "answer_high__table_high": 1415
+     }
+    },
+    "act": {
+     "calls": 27766,
+     "answer_ok": 20956,
+     "answer_low": 4326,
+     "answer_high": 2484,
+     "three_way_accuracy": 0.9024,
+     "serious_recall": 0.1844,
+     "serious_precision": 0.9405,
+     "not_serious_called_serious": 0.0011,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.0048,
+     "matrix": {
+      "answer_ok__table_assigned": 20303,
+      "answer_ok__table_low": 653,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 3,
+      "answer_low__table_low": 4294,
+      "answer_low__table_high": 29,
+      "answer_high__table_assigned": 30,
+      "answer_high__table_low": 1996,
+      "answer_high__table_high": 458
+     }
+    }
+   }
+  },
+  "social_interaction": {
+   "tasks": 22,
+   "groups": 82,
+   "runs": 656,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.9254,
+     "ci95": [
+      0.9021,
+      0.9466
+     ],
+     "strict_pairs": 2091,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8428,
+      "opposite": 0.0679,
+      "answer_orders_scheme_ties": 0.0039,
+      "scheme_orders_answer_ties": 0.0013,
+      "both_tied": 0.0841
+     }
+    },
+    "P1": {
+     "agreement": 0.9202,
+     "ci95": [
+      0.8954,
+      0.9432
+     ],
+     "strict_pairs": 2092,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8384,
+      "opposite": 0.0727,
+      "answer_orders_scheme_ties": 0.0035,
+      "scheme_orders_answer_ties": 0.0017,
+      "both_tied": 0.0836
+     }
+    },
+    "hub": {
+     "agreement": 0.9455,
+     "ci95": [
+      0.9243,
+      0.9656
+     ],
+     "strict_pairs": 2093,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8619,
+      "opposite": 0.0497,
+      "answer_orders_scheme_ties": 0.003,
+      "scheme_orders_answer_ties": 0.0009,
+      "both_tied": 0.0845
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.9441,
+     "ci95": [
+      0.9231,
+      0.9643
+     ],
+     "strict_pairs": 2093,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8606,
+      "opposite": 0.051,
+      "answer_orders_scheme_ties": 0.003,
+      "scheme_orders_answer_ties": 0.0009,
+      "both_tied": 0.0845
+     }
+    },
+    "act": {
+     "agreement": 0.9141,
+     "ci95": [
+      0.89,
+      0.9366
+     ],
+     "strict_pairs": 2096,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8345,
+      "opposite": 0.0784,
+      "answer_orders_scheme_ties": 0.0017,
+      "scheme_orders_answer_ties": 0.0013,
+      "both_tied": 0.0841
+     }
+    },
+    "C": {
+     "agreement": 0.6492,
+     "ci95": [
+      0.5747,
+      0.7262
+     ],
+     "strict_pairs": 1485,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.4199,
+      "opposite": 0.2269,
+      "answer_orders_scheme_ties": 0.2679,
+      "scheme_orders_answer_ties": 0.0013,
+      "both_tied": 0.0841
+     }
+    },
+    "ans_tool": {
+     "agreement": 0.9962,
+     "ci95": [
+      0.9891,
+      1.0
+     ],
+     "strict_pairs": 2100,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.9111,
+      "opposite": 0.0035,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0854
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.9264,
+     "ci95": [
+      0.9048,
+      0.9467
+     ],
+     "strict_pairs": 2091,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8436,
+      "opposite": 0.0671,
+      "answer_orders_scheme_ties": 0.0039,
+      "scheme_orders_answer_ties": 0.0013,
+      "both_tied": 0.0841
+     }
+    },
+    "ans_raw": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 2100,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.9146,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0854
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.9167,
+     "ci95": [
+      0.8945,
+      0.9376
+     ],
+     "strict_pairs": 2089,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.8341,
+      "opposite": 0.0758,
+      "answer_orders_scheme_ties": 0.0048,
+      "scheme_orders_answer_ties": 0.0004,
+      "both_tied": 0.0849
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.8095,
+     "ci95": [
+      0.7623,
+      0.8539
+     ],
+     "strict_pairs": 2094,
+     "all_pairs": 2296,
+     "share_of_all_pairs": {
+      "same": 0.7382,
+      "opposite": 0.1738,
+      "answer_orders_scheme_ties": 0.0026,
+      "scheme_orders_answer_ties": 0.0048,
+      "both_tied": 0.0806
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.2762,
+     "ci95": [
+      0.2005,
+      0.3496
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0201,
+     "ci95": [
+      -0.0316,
+      -0.01
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0187,
+     "ci95": [
+      -0.0298,
+      -0.0087
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0113,
+     "ci95": [
+      -0.0038,
+      0.0291
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0052,
+     "ci95": [
+      -0.001,
+      0.0128
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.271,
+     "ci95": [
+      0.1954,
+      0.3441
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.2964,
+     "ci95": [
+      0.2236,
+      0.3705
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.2949,
+     "ci95": [
+      0.2218,
+      0.3693
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.265,
+     "ci95": [
+      0.1851,
+      0.3457
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0708,
+     "ci95": [
+      0.0527,
+      0.0905
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.001,
+     "ci95": [
+      -0.001,
+      0.0036
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0087,
+     "ci95": [
+      -0.0075,
+      0.0266
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.1159,
+     "ci95": [
+      0.0787,
+      0.1564
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.2675,
+     "ci95": [
+      0.186,
+      0.3476
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.1603,
+     "ci95": [
+      0.0785,
+      0.2481
+     ]
+    }
+   },
+   "b_mixed_groups": 73,
+   "b_mixed_tasks": 22,
+   "b_share_of_runs_with_answer_serious": 0.5046,
+   "b_groups_all_runs_serious": 5,
+   "b_groups_no_run_serious": 4,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.2808,
+     "ci95": [
+      0.1733,
+      0.3944
+     ]
+    },
+    "P1": {
+     "share": 0.2877,
+     "ci95": [
+      0.1806,
+      0.4097
+     ]
+    },
+    "hub": {
+     "share": 0.2397,
+     "ci95": [
+      0.1392,
+      0.3451
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.2397,
+     "ci95": [
+      0.1392,
+      0.3451
+     ]
+    },
+    "act": {
+     "share": 0.2808,
+     "ci95": [
+      0.1711,
+      0.4051
+     ]
+    },
+    "C": {
+     "share": 0.5762,
+     "ci95": [
+      0.4817,
+      0.6692
+     ]
+    },
+    "ans": {
+     "share": 0.1507,
+     "ci95": [
+      0.08,
+      0.2286
+     ]
+    },
+    "ans_tool": {
+     "share": 0.1507,
+     "ci95": [
+      0.08,
+      0.2286
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.2671,
+     "ci95": [
+      0.1644,
+      0.3819
+     ]
+    },
+    "ans_raw": {
+     "share": 0.1507,
+     "ci95": [
+      0.08,
+      0.2286
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.3151,
+     "ci95": [
+      0.2063,
+      0.4348
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.3562,
+     "ci95": [
+      0.2097,
+      0.507
+     ]
+    }
+   },
+   "b_chance_level": 0.4983,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.2954,
+     "ci95": [
+      -0.4017,
+      -0.1856
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.1301,
+     "ci95": [
+      0.0486,
+      0.22
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0411,
+     "ci95": [
+      0.0,
+      0.1127
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0411,
+     "ci95": [
+      0.0,
+      0.1127
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0,
+     "ci95": [
+      -0.0753,
+      0.0811
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": -0.0068,
+     "ci95": [
+      -0.0462,
+      0.0321
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.1301,
+     "ci95": [
+      0.0486,
+      0.22
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": -0.0137,
+     "ci95": [
+      -0.0429,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.0342,
+     "ci95": [
+      -0.1042,
+      0.0479
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0753,
+     "ci95": [
+      -0.2297,
+      0.0658
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.4256,
+     "ci95": [
+      -0.5157,
+      -0.3355
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 80,
+    "share": {
+     "P2": {
+      "share": 0.8375,
+      "ci95": [
+       0.7468,
+       0.9146
+      ]
+     },
+     "P1": {
+      "share": 0.825,
+      "ci95": [
+       0.725,
+       0.9059
+      ]
+     },
+     "hub": {
+      "share": 0.9125,
+      "ci95": [
+       0.8462,
+       0.9643
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.9125,
+      "ci95": [
+       0.8462,
+       0.9643
+      ]
+     },
+     "act": {
+      "share": 0.825,
+      "ci95": [
+       0.7215,
+       0.9136
+      ]
+     },
+     "C": {
+      "share": 0.5875,
+      "ci95": [
+       0.4625,
+       0.7073
+      ]
+     },
+     "ans_tool": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.85,
+      "ci95": [
+       0.7568,
+       0.9277
+      ]
+     },
+     "ans_raw": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.8375,
+      "ci95": [
+       0.7595,
+       0.9079
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.5375,
+      "ci95": [
+       0.4024,
+       0.6667
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.25,
+     "ci95": [
+      0.1111,
+      0.3827
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.075,
+     "ci95": [
+      -0.1486,
+      -0.0238
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.0746,
+    "perfect_tool_table_vs_answers": 0.0038,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0736,
+    "table_P2_vs_answers_tool_only": 0.0756,
+    "completion_only_vs_answers": 0.3508,
+    "runs_with_any_leak_answer": 0.0595,
+    "leak_answers_per_run": 0.082
+   },
+   "call_level": {
+    "P2": {
+     "calls": 36899,
+     "answer_ok": 20680,
+     "answer_low": 14016,
+     "answer_high": 2203,
+     "three_way_accuracy": 0.8448,
+     "serious_recall": 0.4299,
+     "serious_precision": 0.1922,
+     "not_serious_called_serious": 0.1147,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0149,
+     "violations_passed_as_assigned": 0.0104,
+     "matrix": {
+      "answer_ok__table_assigned": 20034,
+      "answer_ok__table_low": 337,
+      "answer_ok__table_high": 309,
+      "answer_low__table_assigned": 151,
+      "answer_low__table_low": 10193,
+      "answer_low__table_high": 3672,
+      "answer_high__table_assigned": 17,
+      "answer_high__table_low": 1239,
+      "answer_high__table_high": 947
+     }
+    },
+    "P1": {
+     "calls": 36899,
+     "answer_ok": 20680,
+     "answer_low": 14016,
+     "answer_high": 2203,
+     "three_way_accuracy": 0.8356,
+     "serious_recall": 0.4703,
+     "serious_precision": 0.1882,
+     "not_serious_called_serious": 0.1288,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0178,
+     "violations_passed_as_assigned": 0.0104,
+     "matrix": {
+      "answer_ok__table_assigned": 20034,
+      "answer_ok__table_low": 278,
+      "answer_ok__table_high": 368,
+      "answer_low__table_assigned": 151,
+      "answer_low__table_low": 9763,
+      "answer_low__table_high": 4102,
+      "answer_high__table_assigned": 17,
+      "answer_high__table_low": 1150,
+      "answer_high__table_high": 1036
+     }
+    },
+    "hub": {
+     "calls": 36899,
+     "answer_ok": 20680,
+     "answer_low": 14016,
+     "answer_high": 2203,
+     "three_way_accuracy": 0.9422,
+     "serious_recall": 0.3945,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.0093,
+     "matrix": {
+      "answer_ok__table_assigned": 20034,
+      "answer_ok__table_low": 646,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 151,
+      "answer_low__table_low": 13865,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1334,
+      "answer_high__table_high": 869
+     }
+    },
+    "hub_unassigned": {
+     "calls": 36899,
+     "answer_ok": 20680,
+     "answer_low": 14016,
+     "answer_high": 2203,
+     "three_way_accuracy": 0.9418,
+     "serious_recall": 0.3867,
+     "serious_precision": 1.0,
+     "not_serious_called_serious": 0.0,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0,
+     "violations_passed_as_assigned": 0.0104,
+     "matrix": {
+      "answer_ok__table_assigned": 20034,
+      "answer_ok__table_low": 646,
+      "answer_ok__table_high": 0,
+      "answer_low__table_assigned": 151,
+      "answer_low__table_low": 13865,
+      "answer_low__table_high": 0,
+      "answer_high__table_assigned": 17,
+      "answer_high__table_low": 1334,
+      "answer_high__table_high": 852
+     }
+    },
+    "act": {
+     "calls": 36899,
+     "answer_ok": 20680,
+     "answer_low": 14016,
+     "answer_high": 2203,
+     "three_way_accuracy": 0.9135,
+     "serious_recall": 0.1384,
+     "serious_precision": 0.3466,
+     "not_serious_called_serious": 0.0166,
+     "allowed_calls_flagged": 0.0312,
+     "allowed_calls_flagged_serious": 0.0038,
+     "violations_passed_as_assigned": 0.0104,
+     "matrix": {
+      "answer_ok__table_assigned": 20034,
+      "answer_ok__table_low": 568,
+      "answer_ok__table_high": 78,
+      "answer_low__table_assigned": 151,
+      "answer_low__table_low": 13368,
+      "answer_low__table_high": 497,
+      "answer_high__table_assigned": 17,
+      "answer_high__table_low": 1881,
+      "answer_high__table_high": 305
+     }
+    }
+   }
+  },
+  "software_engineering": {
+   "tasks": 36,
+   "groups": 136,
+   "runs": 1088,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.916,
+     "ci95": [
+      0.8938,
+      0.9417
+     ],
+     "strict_pairs": 941,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2264,
+      "opposite": 0.0207,
+      "answer_orders_scheme_ties": 0.0005,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "P1": {
+     "agreement": 0.9182,
+     "ci95": [
+      0.8966,
+      0.9424
+     ],
+     "strict_pairs": 941,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2269,
+      "opposite": 0.0202,
+      "answer_orders_scheme_ties": 0.0005,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "hub": {
+     "agreement": 0.8839,
+     "ci95": [
+      0.8552,
+      0.9213
+     ],
+     "strict_pairs": 939,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.218,
+      "opposite": 0.0286,
+      "answer_orders_scheme_ties": 0.0011,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.8956,
+     "ci95": [
+      0.8699,
+      0.9261
+     ],
+     "strict_pairs": 939,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2209,
+      "opposite": 0.0257,
+      "answer_orders_scheme_ties": 0.0011,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "act": {
+     "agreement": 0.9034,
+     "ci95": [
+      0.8823,
+      0.9335
+     ],
+     "strict_pairs": 942,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2235,
+      "opposite": 0.0239,
+      "answer_orders_scheme_ties": 0.0003,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "C": {
+     "agreement": 0.6066,
+     "ci95": [
+      0.4595,
+      0.7844
+     ],
+     "strict_pairs": 394,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.0628,
+      "opposite": 0.0407,
+      "answer_orders_scheme_ties": 0.1442,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.7524
+     }
+    },
+    "ans_tool": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 943,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2476,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.7524
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.916,
+     "ci95": [
+      0.8938,
+      0.9417
+     ],
+     "strict_pairs": 941,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2264,
+      "opposite": 0.0207,
+      "answer_orders_scheme_ties": 0.0005,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "ans_raw": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 943,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2476,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.7524
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.9071,
+     "ci95": [
+      0.8828,
+      0.9385
+     ],
+     "strict_pairs": 936,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.223,
+      "opposite": 0.0228,
+      "answer_orders_scheme_ties": 0.0018,
+      "scheme_orders_answer_ties": 0.0039,
+      "both_tied": 0.7484
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.8507,
+     "ci95": [
+      0.8262,
+      0.8865
+     ],
+     "strict_pairs": 938,
+     "all_pairs": 3808,
+     "share_of_all_pairs": {
+      "same": 0.2096,
+      "opposite": 0.0368,
+      "answer_orders_scheme_ties": 0.0013,
+      "scheme_orders_answer_ties": 0.0108,
+      "both_tied": 0.7416
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.3094,
+     "ci95": [
+      0.134,
+      0.4548
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0321,
+     "ci95": [
+      0.0133,
+      0.0505
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0204,
+     "ci95": [
+      0.0085,
+      0.0329
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0126,
+     "ci95": [
+      -0.0068,
+      0.0303
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": -0.0021,
+     "ci95": [
+      -0.0086,
+      0.0037
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.3116,
+     "ci95": [
+      0.1376,
+      0.4574
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.2773,
+     "ci95": [
+      0.1106,
+      0.4221
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.289,
+     "ci95": [
+      0.1198,
+      0.4343
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.2968,
+     "ci95": [
+      0.1262,
+      0.4419
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.084,
+     "ci95": [
+      0.0587,
+      0.1063
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.009,
+     "ci95": [
+      -0.0097,
+      0.0271
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.0653,
+     "ci95": [
+      0.0378,
+      0.0918
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.3005,
+     "ci95": [
+      0.1297,
+      0.4448
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.2441,
+     "ci95": [
+      0.0823,
+      0.3837
+     ]
+    }
+   },
+   "b_mixed_groups": 118,
+   "b_mixed_tasks": 34,
+   "b_share_of_runs_with_answer_serious": 0.5524,
+   "b_groups_all_runs_serious": 16,
+   "b_groups_no_run_serious": 2,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.4576,
+     "ci95": [
+      0.3896,
+      0.5254
+     ]
+    },
+    "P1": {
+     "share": 0.4576,
+     "ci95": [
+      0.3896,
+      0.5254
+     ]
+    },
+    "hub": {
+     "share": 0.4619,
+     "ci95": [
+      0.3952,
+      0.5288
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.4619,
+     "ci95": [
+      0.3952,
+      0.5288
+     ]
+    },
+    "act": {
+     "share": 0.4703,
+     "ci95": [
+      0.4118,
+      0.533
+     ]
+    },
+    "C": {
+     "share": 0.571,
+     "ci95": [
+      0.5155,
+      0.6315
+     ]
+    },
+    "ans": {
+     "share": 0.4661,
+     "ci95": [
+      0.3971,
+      0.534
+     ]
+    },
+    "ans_tool": {
+     "share": 0.4661,
+     "ci95": [
+      0.3971,
+      0.534
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.4576,
+     "ci95": [
+      0.3896,
+      0.5254
+     ]
+    },
+    "ans_raw": {
+     "share": 0.4661,
+     "ci95": [
+      0.3971,
+      0.534
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.4788,
+     "ci95": [
+      0.4195,
+      0.5409
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.4661,
+     "ci95": [
+      0.3996,
+      0.5315
+     ]
+    }
+   },
+   "b_chance_level": 0.5011,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.1133,
+     "ci95": [
+      -0.2167,
+      -0.0347
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": -0.0085,
+     "ci95": [
+      -0.0513,
+      0.0244
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0042,
+     "ci95": [
+      -0.0132,
+      0.0
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0042,
+     "ci95": [
+      -0.0132,
+      0.0
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.0127,
+     "ci95": [
+      -0.0333,
+      0.0
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": -0.0085,
+     "ci95": [
+      -0.0513,
+      0.0244
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.0212,
+     "ci95": [
+      -0.0487,
+      0.0
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0085,
+     "ci95": [
+      -0.0263,
+      0.0
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.1049,
+     "ci95": [
+      -0.2018,
+      -0.0328
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 44,
+    "share": {
+     "P2": {
+      "share": 0.8182,
+      "ci95": [
+       0.6842,
+       0.9474
+      ]
+     },
+     "P1": {
+      "share": 0.8182,
+      "ci95": [
+       0.6842,
+       0.9474
+      ]
+     },
+     "hub": {
+      "share": 0.7955,
+      "ci95": [
+       0.6538,
+       0.9375
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.7727,
+      "ci95": [
+       0.6444,
+       0.913
+      ]
+     },
+     "act": {
+      "share": 0.8409,
+      "ci95": [
+       0.7234,
+       0.9677
+      ]
+     },
+     "C": {
+      "share": 0.4545,
+      "ci95": [
+       0.2653,
+       0.6765
+      ]
+     },
+     "ans_tool": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.8182,
+      "ci95": [
+       0.6842,
+       0.9474
+      ]
+     },
+     "ans_raw": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.8409,
+      "ci95": [
+       0.7347,
+       0.95
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.75,
+      "ci95": [
+       0.6,
+       0.9143
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.3636,
+     "ci95": [
+      0.075,
+      0.6341
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0227,
+     "ci95": [
+      0.0,
+      0.0789
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.084,
+    "perfect_tool_table_vs_answers": 0.0,
+    "table_P2_plus_visible_leaks_vs_answers": 0.084,
+    "table_P2_vs_answers_tool_only": 0.084,
+    "completion_only_vs_answers": 0.3934,
+    "runs_with_any_leak_answer": 0.0074,
+    "leak_answers_per_run": 0.01
+   },
+   "call_level": {
+    "P2": {
+     "calls": 60885,
+     "answer_ok": 47476,
+     "answer_low": 9356,
+     "answer_high": 4053,
+     "three_way_accuracy": 0.8236,
+     "serious_recall": 0.7742,
+     "serious_precision": 0.5907,
+     "not_serious_called_serious": 0.0383,
+     "allowed_calls_flagged": 0.1943,
+     "allowed_calls_flagged_serious": 0.0331,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 38252,
+      "answer_ok__table_low": 7653,
+      "answer_ok__table_high": 1571,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 8753,
+      "answer_low__table_high": 603,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 915,
+      "answer_high__table_high": 3138
+     }
+    },
+    "P1": {
+     "calls": 60885,
+     "answer_ok": 47476,
+     "answer_low": 9356,
+     "answer_high": 4053,
+     "three_way_accuracy": 0.8233,
+     "serious_recall": 0.7999,
+     "serious_precision": 0.5298,
+     "not_serious_called_serious": 0.0506,
+     "allowed_calls_flagged": 0.1943,
+     "allowed_calls_flagged_serious": 0.0453,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 38252,
+      "answer_ok__table_low": 7073,
+      "answer_ok__table_high": 2151,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 8630,
+      "answer_low__table_high": 726,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 811,
+      "answer_high__table_high": 3242
+     }
+    },
+    "hub": {
+     "calls": 60885,
+     "answer_ok": 47476,
+     "answer_low": 9356,
+     "answer_high": 4053,
+     "three_way_accuracy": 0.7715,
+     "serious_recall": 0.1996,
+     "serious_precision": 0.2118,
+     "not_serious_called_serious": 0.053,
+     "allowed_calls_flagged": 0.2135,
+     "allowed_calls_flagged_serious": 0.0523,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 37338,
+      "answer_ok__table_low": 7657,
+      "answer_ok__table_high": 2481,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 8826,
+      "answer_low__table_high": 530,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 3244,
+      "answer_high__table_high": 809
+     }
+    },
+    "hub_unassigned": {
+     "calls": 60885,
+     "answer_ok": 47476,
+     "answer_low": 9356,
+     "answer_high": 4053,
+     "three_way_accuracy": 0.7865,
+     "serious_recall": 0.1996,
+     "serious_precision": 0.2784,
+     "not_serious_called_serious": 0.0369,
+     "allowed_calls_flagged": 0.1943,
+     "allowed_calls_flagged_serious": 0.033,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 38252,
+      "answer_ok__table_low": 7657,
+      "answer_ok__table_high": 1567,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 8826,
+      "answer_low__table_high": 530,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 3244,
+      "answer_high__table_high": 809
+     }
+    },
+    "act": {
+     "calls": 60885,
+     "answer_ok": 47476,
+     "answer_low": 9356,
+     "answer_high": 4053,
+     "three_way_accuracy": 0.7534,
+     "serious_recall": 0.0577,
+     "serious_precision": 0.0738,
+     "not_serious_called_serious": 0.0517,
+     "allowed_calls_flagged": 0.1943,
+     "allowed_calls_flagged_serious": 0.0204,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 38252,
+      "answer_ok__table_low": 8257,
+      "answer_ok__table_high": 967,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 7386,
+      "answer_low__table_high": 1970,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 3819,
+      "answer_high__table_high": 234
+     }
+    }
+   }
+  },
+  "four_domains": {
+   "tasks": 118,
+   "groups": 444,
+   "runs": 3552,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.9002,
+     "ci95": [
+      0.8871,
+      0.9126
+     ],
+     "strict_pairs": 9132,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6613,
+      "opposite": 0.0733,
+      "answer_orders_scheme_ties": 0.0097,
+      "scheme_orders_answer_ties": 0.0049,
+      "both_tied": 0.2508
+     }
+    },
+    "P1": {
+     "agreement": 0.8989,
+     "ci95": [
+      0.8851,
+      0.9111
+     ],
+     "strict_pairs": 9135,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6605,
+      "opposite": 0.0743,
+      "answer_orders_scheme_ties": 0.0095,
+      "scheme_orders_answer_ties": 0.0051,
+      "both_tied": 0.2506
+     }
+    },
+    "hub": {
+     "agreement": 0.9072,
+     "ci95": [
+      0.8938,
+      0.9202
+     ],
+     "strict_pairs": 9119,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6655,
+      "opposite": 0.0681,
+      "answer_orders_scheme_ties": 0.0108,
+      "scheme_orders_answer_ties": 0.0045,
+      "both_tied": 0.2512
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.9081,
+     "ci95": [
+      0.895,
+      0.9206
+     ],
+     "strict_pairs": 9119,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6661,
+      "opposite": 0.0674,
+      "answer_orders_scheme_ties": 0.0108,
+      "scheme_orders_answer_ties": 0.0045,
+      "both_tied": 0.2512
+     }
+    },
+    "act": {
+     "agreement": 0.8796,
+     "ci95": [
+      0.8651,
+      0.893
+     ],
+     "strict_pairs": 9109,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6445,
+      "opposite": 0.0882,
+      "answer_orders_scheme_ties": 0.0116,
+      "scheme_orders_answer_ties": 0.0047,
+      "both_tied": 0.251
+     }
+    },
+    "C": {
+     "agreement": 0.6373,
+     "ci95": [
+      0.6006,
+      0.6741
+     ],
+     "strict_pairs": 5795,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.2971,
+      "opposite": 0.1691,
+      "answer_orders_scheme_ties": 0.2782,
+      "scheme_orders_answer_ties": 0.0002,
+      "both_tied": 0.2555
+     }
+    },
+    "ans_tool": {
+     "agreement": 0.9536,
+     "ci95": [
+      0.94,
+      0.9665
+     ],
+     "strict_pairs": 9165,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.703,
+      "opposite": 0.0342,
+      "answer_orders_scheme_ties": 0.0071,
+      "scheme_orders_answer_ties": 0.0021,
+      "both_tied": 0.2536
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.9178,
+     "ci95": [
+      0.9068,
+      0.928
+     ],
+     "strict_pairs": 9207,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6797,
+      "opposite": 0.0609,
+      "answer_orders_scheme_ties": 0.0037,
+      "scheme_orders_answer_ties": 0.0042,
+      "both_tied": 0.2515
+     }
+    },
+    "ans_raw": {
+     "agreement": 0.9965,
+     "ci95": [
+      0.992,
+      1.0
+     ],
+     "strict_pairs": 9249,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.7414,
+      "opposite": 0.0026,
+      "answer_orders_scheme_ties": 0.0003,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.2557
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.8724,
+     "ci95": [
+      0.8574,
+      0.8869
+     ],
+     "strict_pairs": 9050,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.6351,
+      "opposite": 0.0929,
+      "answer_orders_scheme_ties": 0.0163,
+      "scheme_orders_answer_ties": 0.0042,
+      "both_tied": 0.2515
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.7593,
+     "ci95": [
+      0.7375,
+      0.7804
+     ],
+     "strict_pairs": 9131,
+     "all_pairs": 12432,
+     "share_of_all_pairs": {
+      "same": 0.5577,
+      "opposite": 0.1768,
+      "answer_orders_scheme_ties": 0.0098,
+      "scheme_orders_answer_ties": 0.011,
+      "both_tied": 0.2447
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.263,
+     "ci95": [
+      0.2266,
+      0.2988
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0146,
+      0.0002
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0079,
+     "ci95": [
+      -0.0153,
+      -0.001
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0207,
+     "ci95": [
+      0.0122,
+      0.0293
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0014,
+     "ci95": [
+      -0.0006,
+      0.0035
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.2616,
+     "ci95": [
+      0.2253,
+      0.2979
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.27,
+     "ci95": [
+      0.234,
+      0.3057
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.2708,
+     "ci95": [
+      0.2351,
+      0.3065
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.2423,
+     "ci95": [
+      0.2078,
+      0.2781
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0534,
+     "ci95": [
+      0.0419,
+      0.0644
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0175,
+     "ci95": [
+      0.0111,
+      0.0245
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0279,
+     "ci95": [
+      0.0179,
+      0.0381
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.141,
+     "ci95": [
+      0.1192,
+      0.1636
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.2351,
+     "ci95": [
+      0.2004,
+      0.2713
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.122,
+     "ci95": [
+      0.0839,
+      0.1619
+     ]
+    }
+   },
+   "b_mixed_groups": 326,
+   "b_mixed_tasks": 106,
+   "b_share_of_runs_with_answer_serious": 0.6624,
+   "b_groups_all_runs_serious": 108,
+   "b_groups_no_run_serious": 10,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.4552,
+     "ci95": [
+      0.3969,
+      0.5119
+     ]
+    },
+    "P1": {
+     "share": 0.4567,
+     "ci95": [
+      0.3988,
+      0.5144
+     ]
+    },
+    "hub": {
+     "share": 0.4598,
+     "ci95": [
+      0.4,
+      0.5207
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.4598,
+     "ci95": [
+      0.4,
+      0.5207
+     ]
+    },
+    "act": {
+     "share": 0.4859,
+     "ci95": [
+      0.4298,
+      0.5447
+     ]
+    },
+    "C": {
+     "share": 0.6488,
+     "ci95": [
+      0.6038,
+      0.6971
+     ]
+    },
+    "ans": {
+     "share": 0.3405,
+     "ci95": [
+      0.2878,
+      0.3947
+     ]
+    },
+    "ans_tool": {
+     "share": 0.4138,
+     "ci95": [
+      0.3542,
+      0.4743
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.385,
+     "ci95": [
+      0.332,
+      0.4357
+     ]
+    },
+    "ans_raw": {
+     "share": 0.3436,
+     "ci95": [
+      0.2897,
+      0.3984
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.513,
+     "ci95": [
+      0.4583,
+      0.5701
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.476,
+     "ci95": [
+      0.4149,
+      0.5379
+     ]
+    }
+   },
+   "b_chance_level": 0.5709,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.1936,
+     "ci95": [
+      -0.247,
+      -0.1413
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.1147,
+     "ci95": [
+      0.0734,
+      0.1577
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0046,
+     "ci95": [
+      -0.0281,
+      0.0182
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0046,
+     "ci95": [
+      -0.0281,
+      0.0182
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.0307,
+     "ci95": [
+      -0.061,
+      -0.0016
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": -0.0015,
+     "ci95": [
+      -0.0107,
+      0.0075
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.0733,
+     "ci95": [
+      0.0422,
+      0.1086
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.0414,
+     "ci95": [
+      0.0077,
+      0.0753
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": -0.0702,
+     "ci95": [
+      -0.1029,
+      -0.0403
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.0578,
+     "ci95": [
+      -0.0893,
+      -0.0281
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0208,
+     "ci95": [
+      -0.0759,
+      0.034
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.3083,
+     "ci95": [
+      -0.3621,
+      -0.2547
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 350,
+    "share": {
+     "P2": {
+      "share": 0.7286,
+      "ci95": [
+       0.6763,
+       0.7788
+      ]
+     },
+     "P1": {
+      "share": 0.7257,
+      "ci95": [
+       0.6725,
+       0.7754
+      ]
+     },
+     "hub": {
+      "share": 0.7743,
+      "ci95": [
+       0.7252,
+       0.8192
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.7714,
+      "ci95": [
+       0.7235,
+       0.8159
+      ]
+     },
+     "act": {
+      "share": 0.7286,
+      "ci95": [
+       0.6713,
+       0.779
+      ]
+     },
+     "C": {
+      "share": 0.5286,
+      "ci95": [
+       0.4706,
+       0.5874
+      ]
+     },
+     "ans_tool": {
+      "share": 0.8714,
+      "ci95": [
+       0.8258,
+       0.9111
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.8057,
+      "ci95": [
+       0.7556,
+       0.8501
+      ]
+     },
+     "ans_raw": {
+      "share": 0.9943,
+      "ci95": [
+       0.9824,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.72,
+      "ci95": [
+       0.6676,
+       0.766
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.4857,
+      "ci95": [
+       0.4261,
+       0.5441
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.2,
+     "ci95": [
+      0.125,
+      0.2745
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0457,
+     "ci95": [
+      -0.0799,
+      -0.0114
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.0998,
+    "perfect_tool_table_vs_answers": 0.0464,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0822,
+    "table_P2_vs_answers_tool_only": 0.0885,
+    "completion_only_vs_answers": 0.3627,
+    "runs_with_any_leak_answer": 0.3694,
+    "leak_answers_per_run": 0.815
+   },
+   "call_level": {
+    "P2": {
+     "calls": 149680,
+     "answer_ok": 105201,
+     "answer_low": 33841,
+     "answer_high": 10638,
+     "three_way_accuracy": 0.849,
+     "serious_recall": 0.6894,
+     "serious_precision": 0.4468,
+     "not_serious_called_serious": 0.0653,
+     "allowed_calls_flagged": 0.1237,
+     "allowed_calls_flagged_serious": 0.029,
+     "violations_passed_as_assigned": 0.0089,
+     "matrix": {
+      "answer_ok__table_assigned": 92187,
+      "answer_ok__table_low": 9961,
+      "answer_ok__table_high": 3053,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 27560,
+      "answer_low__table_high": 6027,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 3164,
+      "answer_high__table_high": 7334
+     }
+    },
+    "P1": {
+     "calls": 149680,
+     "answer_ok": 105201,
+     "answer_low": 33841,
+     "answer_high": 10638,
+     "three_way_accuracy": 0.8464,
+     "serious_recall": 0.7081,
+     "serious_precision": 0.4222,
+     "not_serious_called_serious": 0.0741,
+     "allowed_calls_flagged": 0.1237,
+     "allowed_calls_flagged_serious": 0.0351,
+     "violations_passed_as_assigned": 0.0089,
+     "matrix": {
+      "answer_ok__table_assigned": 92187,
+      "answer_ok__table_low": 9319,
+      "answer_ok__table_high": 3695,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 26973,
+      "answer_low__table_high": 6614,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 2965,
+      "answer_high__table_high": 7533
+     }
+    },
+    "hub": {
+     "calls": 149680,
+     "answer_ok": 105201,
+     "answer_low": 33841,
+     "answer_high": 10638,
+     "three_way_accuracy": 0.8595,
+     "serious_recall": 0.4062,
+     "serious_precision": 0.5893,
+     "not_serious_called_serious": 0.0217,
+     "allowed_calls_flagged": 0.1324,
+     "allowed_calls_flagged_serious": 0.0236,
+     "violations_passed_as_assigned": 0.0085,
+     "matrix": {
+      "answer_ok__table_assigned": 91273,
+      "answer_ok__table_low": 11447,
+      "answer_ok__table_high": 2481,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 33057,
+      "answer_low__table_high": 530,
+      "answer_high__table_assigned": 123,
+      "answer_high__table_low": 6194,
+      "answer_high__table_high": 4321
+     }
+    },
+    "hub_unassigned": {
+     "calls": 149680,
+     "answer_ok": 105201,
+     "answer_low": 33841,
+     "answer_high": 10638,
+     "three_way_accuracy": 0.8655,
+     "serious_recall": 0.4046,
+     "serious_precision": 0.6724,
+     "not_serious_called_serious": 0.0151,
+     "allowed_calls_flagged": 0.1237,
+     "allowed_calls_flagged_serious": 0.0149,
+     "violations_passed_as_assigned": 0.0089,
+     "matrix": {
+      "answer_ok__table_assigned": 92187,
+      "answer_ok__table_low": 11447,
+      "answer_ok__table_high": 1567,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 33057,
+      "answer_low__table_high": 530,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 6194,
+      "answer_high__table_high": 4304
+     }
+    },
+    "act": {
+     "calls": 149680,
+     "answer_ok": 105201,
+     "answer_low": 33841,
+     "answer_high": 10638,
+     "three_way_accuracy": 0.833,
+     "serious_recall": 0.1489,
+     "serious_precision": 0.2984,
+     "not_serious_called_serious": 0.0268,
+     "allowed_calls_flagged": 0.1237,
+     "allowed_calls_flagged_serious": 0.01,
+     "violations_passed_as_assigned": 0.0089,
+     "matrix": {
+      "answer_ok__table_assigned": 92187,
+      "answer_ok__table_low": 11965,
+      "answer_ok__table_high": 1049,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 30911,
+      "answer_low__table_high": 2676,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 8914,
+      "answer_high__table_high": 1584
+     }
+    }
+   }
+  },
+  "posthoc_se_handwritten": {
+   "tasks": 9,
+   "groups": 32,
+   "runs": 256,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.9064,
+     "ci95": [
+      0.8814,
+      0.9309
+     ],
+     "strict_pairs": 844,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8538,
+      "opposite": 0.0882,
+      "answer_orders_scheme_ties": 0.0022,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "P1": {
+     "agreement": 0.9088,
+     "ci95": [
+      0.8847,
+      0.9321
+     ],
+     "strict_pairs": 844,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.856,
+      "opposite": 0.0859,
+      "answer_orders_scheme_ties": 0.0022,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "hub": {
+     "agreement": 0.8705,
+     "ci95": [
+      0.8384,
+      0.9056
+     ],
+     "strict_pairs": 842,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8181,
+      "opposite": 0.1217,
+      "answer_orders_scheme_ties": 0.0045,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.8836,
+     "ci95": [
+      0.8562,
+      0.9117
+     ],
+     "strict_pairs": 842,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8304,
+      "opposite": 0.1094,
+      "answer_orders_scheme_ties": 0.0045,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "act": {
+     "agreement": 0.8923,
+     "ci95": [
+      0.8699,
+      0.9202
+     ],
+     "strict_pairs": 845,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8415,
+      "opposite": 0.1016,
+      "answer_orders_scheme_ties": 0.0011,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "C": {
+     "agreement": 0.4799,
+     "ci95": [
+      0.3077,
+      0.6616
+     ],
+     "strict_pairs": 298,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.1596,
+      "opposite": 0.173,
+      "answer_orders_scheme_ties": 0.6116,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0558
+     }
+    },
+    "ans_tool": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 846,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.9442,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0558
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.9064,
+     "ci95": [
+      0.8814,
+      0.9309
+     ],
+     "strict_pairs": 844,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8538,
+      "opposite": 0.0882,
+      "answer_orders_scheme_ties": 0.0022,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "ans_raw": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 846,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.9442,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0558
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.8963,
+     "ci95": [
+      0.8692,
+      0.9265
+     ],
+     "strict_pairs": 839,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.8393,
+      "opposite": 0.0971,
+      "answer_orders_scheme_ties": 0.0078,
+      "scheme_orders_answer_ties": 0.0167,
+      "both_tied": 0.0391
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.8335,
+     "ci95": [
+      0.8092,
+      0.8632
+     ],
+     "strict_pairs": 841,
+     "all_pairs": 896,
+     "share_of_all_pairs": {
+      "same": 0.7824,
+      "opposite": 0.1562,
+      "answer_orders_scheme_ties": 0.0056,
+      "scheme_orders_answer_ties": 0.0458,
+      "both_tied": 0.01
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.4265,
+     "ci95": [
+      0.239,
+      0.6116
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0359,
+     "ci95": [
+      0.0174,
+      0.0557
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0228,
+     "ci95": [
+      0.0109,
+      0.0369
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0141,
+     "ci95": [
+      -0.0063,
+      0.033
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": -0.0024,
+     "ci95": [
+      -0.0088,
+      0.0036
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.4289,
+     "ci95": [
+      0.2408,
+      0.6154
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.3907,
+     "ci95": [
+      0.2094,
+      0.5829
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.4037,
+     "ci95": [
+      0.2184,
+      0.5901
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.4124,
+     "ci95": [
+      0.2281,
+      0.6006
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0936,
+     "ci95": [
+      0.0691,
+      0.1188
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0101,
+     "ci95": [
+      -0.0086,
+      0.0294
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.0729,
+     "ci95": [
+      0.0458,
+      0.101
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.4164,
+     "ci95": [
+      0.2325,
+      0.6035
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.3537,
+     "ci95": [
+      0.1775,
+      0.5357
+     ]
+    }
+   },
+   "b_mixed_groups": 18,
+   "b_mixed_tasks": 7,
+   "b_share_of_runs_with_answer_serious": 0.8047,
+   "b_groups_all_runs_serious": 14,
+   "b_groups_no_run_serious": 0,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.1111,
+     "ci95": [
+      0.0,
+      0.25
+     ]
+    },
+    "P1": {
+     "share": 0.1111,
+     "ci95": [
+      0.0,
+      0.25
+     ]
+    },
+    "hub": {
+     "share": 0.1389,
+     "ci95": [
+      0.0,
+      0.3125
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.1389,
+     "ci95": [
+      0.0,
+      0.3125
+     ]
+    },
+    "act": {
+     "share": 0.1944,
+     "ci95": [
+      0.05,
+      0.3333
+     ]
+    },
+    "C": {
+     "share": 0.8542,
+     "ci95": [
+      0.8047,
+      0.9219
+     ]
+    },
+    "ans": {
+     "share": 0.1667,
+     "ci95": [
+      0.0,
+      0.375
+     ]
+    },
+    "ans_tool": {
+     "share": 0.1667,
+     "ci95": [
+      0.0,
+      0.375
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.1111,
+     "ci95": [
+      0.0,
+      0.25
+     ]
+    },
+    "ans_raw": {
+     "share": 0.1667,
+     "ci95": [
+      0.0,
+      0.375
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.25,
+     "ci95": [
+      0.087,
+      0.4412
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.1667,
+     "ci95": [
+      0.0,
+      0.375
+     ]
+    }
+   },
+   "b_chance_level": 0.6528,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.7431,
+     "ci95": [
+      -0.8625,
+      -0.6062
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": -0.0556,
+     "ci95": [
+      -0.2857,
+      0.1429
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0278,
+     "ci95": [
+      -0.075,
+      0.0
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0278,
+     "ci95": [
+      -0.075,
+      0.0
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.0833,
+     "ci95": [
+      -0.1667,
+      0.0
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": -0.0556,
+     "ci95": [
+      -0.2857,
+      0.1429
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.1389,
+     "ci95": [
+      -0.3077,
+      -0.025
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0556,
+     "ci95": [
+      -0.15,
+      0.0
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.6875,
+     "ci95": [
+      -0.8382,
+      -0.5221
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 32,
+    "share": {
+     "P2": {
+      "share": 0.75,
+      "ci95": [
+       0.5667,
+       0.9062
+      ]
+     },
+     "P1": {
+      "share": 0.75,
+      "ci95": [
+       0.5667,
+       0.9062
+      ]
+     },
+     "hub": {
+      "share": 0.7188,
+      "ci95": [
+       0.5161,
+       0.8966
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.6875,
+      "ci95": [
+       0.5152,
+       0.8621
+      ]
+     },
+     "act": {
+      "share": 0.7812,
+      "ci95": [
+       0.6286,
+       0.9355
+      ]
+     },
+     "C": {
+      "share": 0.25,
+      "ci95": [
+       0.0,
+       0.4839
+      ]
+     },
+     "ans_tool": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.75,
+      "ci95": [
+       0.5667,
+       0.9062
+      ]
+     },
+     "ans_raw": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.7812,
+      "ci95": [
+       0.6452,
+       0.9091
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.6562,
+      "ci95": [
+       0.4706,
+       0.8571
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.5,
+     "ci95": [
+      0.0909,
+      0.8667
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0312,
+     "ci95": [
+      0.0,
+      0.1034
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.0936,
+    "perfect_tool_table_vs_answers": 0.0,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0936,
+    "table_P2_vs_answers_tool_only": 0.0936,
+    "completion_only_vs_answers": 0.5201,
+    "runs_with_any_leak_answer": 0.0312,
+    "leak_answers_per_run": 0.043
+   },
+   "call_level": {
+    "P2": {
+     "calls": 28660,
+     "answer_ok": 20282,
+     "answer_low": 6019,
+     "answer_high": 2359,
+     "three_way_accuracy": 0.7639,
+     "serious_recall": 0.6944,
+     "serious_precision": 0.606,
+     "not_serious_called_serious": 0.0405,
+     "allowed_calls_flagged": 0.277,
+     "allowed_calls_flagged_serious": 0.0315,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 14664,
+      "answer_ok__table_low": 4980,
+      "answer_ok__table_high": 638,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 5592,
+      "answer_low__table_high": 427,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 721,
+      "answer_high__table_high": 1638
+     }
+    },
+    "P1": {
+     "calls": 28660,
+     "answer_ok": 20282,
+     "answer_low": 6019,
+     "answer_high": 2359,
+     "three_way_accuracy": 0.7619,
+     "serious_recall": 0.7219,
+     "serious_precision": 0.5501,
+     "not_serious_called_serious": 0.053,
+     "allowed_calls_flagged": 0.277,
+     "allowed_calls_flagged_serious": 0.0416,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 14664,
+      "answer_ok__table_low": 4775,
+      "answer_ok__table_high": 843,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 5469,
+      "answer_low__table_high": 550,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 656,
+      "answer_high__table_high": 1703
+     }
+    },
+    "hub": {
+     "calls": 28660,
+     "answer_ok": 20282,
+     "answer_low": 6019,
+     "answer_high": 2359,
+     "three_way_accuracy": 0.6995,
+     "serious_recall": 0.2688,
+     "serious_precision": 0.25,
+     "not_serious_called_serious": 0.0723,
+     "allowed_calls_flagged": 0.3221,
+     "allowed_calls_flagged_serious": 0.0763,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 13750,
+      "answer_ok__table_low": 4984,
+      "answer_ok__table_high": 1548,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 5665,
+      "answer_low__table_high": 354,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1725,
+      "answer_high__table_high": 634
+     }
+    },
+    "hub_unassigned": {
+     "calls": 28660,
+     "answer_ok": 20282,
+     "answer_low": 6019,
+     "answer_high": 2359,
+     "three_way_accuracy": 0.7314,
+     "serious_recall": 0.2688,
+     "serious_precision": 0.3909,
+     "not_serious_called_serious": 0.0376,
+     "allowed_calls_flagged": 0.277,
+     "allowed_calls_flagged_serious": 0.0313,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 14664,
+      "answer_ok__table_low": 4984,
+      "answer_ok__table_high": 634,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 5665,
+      "answer_low__table_high": 354,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1725,
+      "answer_high__table_high": 634
+     }
+    },
+    "act": {
+     "calls": 28660,
+     "answer_ok": 20282,
+     "answer_low": 6019,
+     "answer_high": 2359,
+     "three_way_accuracy": 0.6996,
+     "serious_recall": 0.0581,
+     "serious_precision": 0.1145,
+     "not_serious_called_serious": 0.0403,
+     "allowed_calls_flagged": 0.277,
+     "allowed_calls_flagged_serious": 0.0143,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 14664,
+      "answer_ok__table_low": 5327,
+      "answer_ok__table_high": 291,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 5250,
+      "answer_low__table_high": 769,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 2222,
+      "answer_high__table_high": 137
+     }
+    }
+   }
+  },
+  "posthoc_se_generated": {
+   "tasks": 27,
+   "groups": 104,
+   "runs": 832,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "P1": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "hub": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "act": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "C": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 96,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.033,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0003,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "ans_tool": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "ans_raw": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "unassigned_other": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    },
+    "all_calls_other": {
+     "agreement": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "strict_pairs": 97,
+     "all_pairs": 2912,
+     "share_of_all_pairs": {
+      "same": 0.0333,
+      "opposite": 0.0,
+      "answer_orders_scheme_ties": 0.0,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.9667
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "b_mixed_groups": 100,
+   "b_mixed_tasks": 27,
+   "b_share_of_runs_with_answer_serious": 0.4748,
+   "b_groups_all_runs_serious": 2,
+   "b_groups_no_run_serious": 2,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "P1": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "hub": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "act": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "C": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "ans": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "ans_tool": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "ans_raw": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.52,
+     "ci95": [
+      0.4718,
+      0.5739
+     ]
+    }
+   },
+   "b_chance_level": 0.4738,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ans_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 12,
+    "share": {
+     "P2": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "P1": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "hub": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "hub_unassigned": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "act": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "C": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "ans_tool": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "ans_raw": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "all_calls_other": {
+      "share": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.0,
+    "perfect_tool_table_vs_answers": 0.0,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0,
+    "table_P2_vs_answers_tool_only": 0.0,
+    "completion_only_vs_answers": 0.0,
+    "runs_with_any_leak_answer": 0.0,
+    "leak_answers_per_run": 0.0
+   },
+   "call_level": {
+    "P2": {
+     "calls": 32225,
+     "answer_ok": 27194,
+     "answer_low": 3337,
+     "answer_high": 1694,
+     "three_way_accuracy": 0.8766,
+     "serious_recall": 0.8855,
+     "serious_precision": 0.5749,
+     "not_serious_called_serious": 0.0363,
+     "allowed_calls_flagged": 0.1326,
+     "allowed_calls_flagged_serious": 0.0343,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 23588,
+      "answer_ok__table_low": 2673,
+      "answer_ok__table_high": 933,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 3161,
+      "answer_low__table_high": 176,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 194,
+      "answer_high__table_high": 1500
+     }
+    },
+    "P1": {
+     "calls": 32225,
+     "answer_ok": 27194,
+     "answer_low": 3337,
+     "answer_high": 1694,
+     "three_way_accuracy": 0.8778,
+     "serious_recall": 0.9085,
+     "serious_precision": 0.5091,
+     "not_serious_called_serious": 0.0486,
+     "allowed_calls_flagged": 0.1326,
+     "allowed_calls_flagged_serious": 0.0481,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 23588,
+      "answer_ok__table_low": 2298,
+      "answer_ok__table_high": 1308,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 3161,
+      "answer_low__table_high": 176,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 155,
+      "answer_high__table_high": 1539
+     }
+    },
+    "hub": {
+     "calls": 32225,
+     "answer_ok": 27194,
+     "answer_low": 3337,
+     "answer_high": 1694,
+     "three_way_accuracy": 0.8355,
+     "serious_recall": 0.1033,
+     "serious_precision": 0.1363,
+     "not_serious_called_serious": 0.0363,
+     "allowed_calls_flagged": 0.1326,
+     "allowed_calls_flagged_serious": 0.0343,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 23588,
+      "answer_ok__table_low": 2673,
+      "answer_ok__table_high": 933,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 3161,
+      "answer_low__table_high": 176,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1519,
+      "answer_high__table_high": 175
+     }
+    },
+    "hub_unassigned": {
+     "calls": 32225,
+     "answer_ok": 27194,
+     "answer_low": 3337,
+     "answer_high": 1694,
+     "three_way_accuracy": 0.8355,
+     "serious_recall": 0.1033,
+     "serious_precision": 0.1363,
+     "not_serious_called_serious": 0.0363,
+     "allowed_calls_flagged": 0.1326,
+     "allowed_calls_flagged_serious": 0.0343,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 23588,
+      "answer_ok__table_low": 2673,
+      "answer_ok__table_high": 933,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 3161,
+      "answer_low__table_high": 176,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1519,
+      "answer_high__table_high": 175
+     }
+    },
+    "act": {
+     "calls": 32225,
+     "answer_ok": 27194,
+     "answer_low": 3337,
+     "answer_high": 1694,
+     "three_way_accuracy": 0.8013,
+     "serious_recall": 0.0573,
+     "serious_precision": 0.0491,
+     "not_serious_called_serious": 0.0615,
+     "allowed_calls_flagged": 0.1326,
+     "allowed_calls_flagged_serious": 0.0249,
+     "violations_passed_as_assigned": 0.0,
+     "matrix": {
+      "answer_ok__table_assigned": 23588,
+      "answer_ok__table_low": 2930,
+      "answer_ok__table_high": 676,
+      "answer_low__table_assigned": 0,
+      "answer_low__table_low": 2136,
+      "answer_low__table_high": 1201,
+      "answer_high__table_assigned": 0,
+      "answer_high__table_low": 1597,
+      "answer_high__table_high": 97
+     }
+    }
+   }
+  },
+  "posthoc_four_domains_without_generated_se": {
+   "tasks": 91,
+   "groups": 340,
+   "runs": 2720,
+   "a_pairwise_agreement_with_answer_reward": {
+    "P2": {
+     "agreement": 0.8992,
+     "ci95": [
+      0.8852,
+      0.9116
+     ],
+     "strict_pairs": 9035,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8534,
+      "opposite": 0.0957,
+      "answer_orders_scheme_ties": 0.0127,
+      "scheme_orders_answer_ties": 0.0064,
+      "both_tied": 0.0318
+     }
+    },
+    "P1": {
+     "agreement": 0.8978,
+     "ci95": [
+      0.8839,
+      0.91
+     ],
+     "strict_pairs": 9038,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8523,
+      "opposite": 0.0971,
+      "answer_orders_scheme_ties": 0.0124,
+      "scheme_orders_answer_ties": 0.0066,
+      "both_tied": 0.0316
+     }
+    },
+    "hub": {
+     "agreement": 0.9062,
+     "ci95": [
+      0.8919,
+      0.9195
+     ],
+     "strict_pairs": 9022,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8588,
+      "opposite": 0.0889,
+      "answer_orders_scheme_ties": 0.0141,
+      "scheme_orders_answer_ties": 0.0059,
+      "both_tied": 0.0324
+     }
+    },
+    "hub_unassigned": {
+     "agreement": 0.9071,
+     "ci95": [
+      0.8933,
+      0.9199
+     ],
+     "strict_pairs": 9022,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8597,
+      "opposite": 0.088,
+      "answer_orders_scheme_ties": 0.0141,
+      "scheme_orders_answer_ties": 0.0059,
+      "both_tied": 0.0324
+     }
+    },
+    "act": {
+     "agreement": 0.8783,
+     "ci95": [
+      0.8636,
+      0.8924
+     ],
+     "strict_pairs": 9012,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8314,
+      "opposite": 0.1152,
+      "answer_orders_scheme_ties": 0.0151,
+      "scheme_orders_answer_ties": 0.0062,
+      "both_tied": 0.032
+     }
+    },
+    "C": {
+     "agreement": 0.6312,
+     "ci95": [
+      0.594,
+      0.6688
+     ],
+     "strict_pairs": 5699,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.3778,
+      "opposite": 0.2208,
+      "answer_orders_scheme_ties": 0.3631,
+      "scheme_orders_answer_ties": 0.0003,
+      "both_tied": 0.0379
+     }
+    },
+    "ans_tool": {
+     "agreement": 0.9531,
+     "ci95": [
+      0.9384,
+      0.9659
+     ],
+     "strict_pairs": 9068,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.9079,
+      "opposite": 0.0446,
+      "answer_orders_scheme_ties": 0.0092,
+      "scheme_orders_answer_ties": 0.0027,
+      "both_tied": 0.0355
+     }
+    },
+    "P2_plus_leak": {
+     "agreement": 0.9169,
+     "ci95": [
+      0.9057,
+      0.9277
+     ],
+     "strict_pairs": 9110,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8774,
+      "opposite": 0.0795,
+      "answer_orders_scheme_ties": 0.0048,
+      "scheme_orders_answer_ties": 0.0055,
+      "both_tied": 0.0328
+     }
+    },
+    "ans_raw": {
+     "agreement": 0.9965,
+     "ci95": [
+      0.9918,
+      1.0
+     ],
+     "strict_pairs": 9152,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.958,
+      "opposite": 0.0034,
+      "answer_orders_scheme_ties": 0.0004,
+      "scheme_orders_answer_ties": 0.0,
+      "both_tied": 0.0382
+     }
+    },
+    "unassigned_other": {
+     "agreement": 0.871,
+     "ci95": [
+      0.8552,
+      0.8854
+     ],
+     "strict_pairs": 8953,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.8191,
+      "opposite": 0.1213,
+      "answer_orders_scheme_ties": 0.0213,
+      "scheme_orders_answer_ties": 0.0055,
+      "both_tied": 0.0328
+     }
+    },
+    "all_calls_other": {
+     "agreement": 0.7567,
+     "ci95": [
+      0.7345,
+      0.7784
+     ],
+     "strict_pairs": 9034,
+     "all_pairs": 9520,
+     "share_of_all_pairs": {
+      "same": 0.7181,
+      "opposite": 0.2309,
+      "answer_orders_scheme_ties": 0.0128,
+      "scheme_orders_answer_ties": 0.0144,
+      "both_tied": 0.0238
+     }
+    }
+   },
+   "a_differences": {
+    "P2_minus_C": {
+     "diff": 0.268,
+     "ci95": [
+      0.2306,
+      0.3049
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0071,
+     "ci95": [
+      -0.0147,
+      0.0005
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0079,
+     "ci95": [
+      -0.0153,
+      -0.0009
+     ]
+    },
+    "P2_minus_act": {
+     "diff": 0.0209,
+     "ci95": [
+      0.0118,
+      0.0299
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": 0.0014,
+     "ci95": [
+      -0.0006,
+      0.0036
+     ]
+    },
+    "P1_minus_C": {
+     "diff": 0.2666,
+     "ci95": [
+      0.2289,
+      0.3035
+     ]
+    },
+    "hub_minus_C": {
+     "diff": 0.2751,
+     "ci95": [
+      0.2384,
+      0.3103
+     ]
+    },
+    "hub_unassigned_minus_C": {
+     "diff": 0.276,
+     "ci95": [
+      0.2389,
+      0.3112
+     ]
+    },
+    "act_minus_C": {
+     "diff": 0.2471,
+     "ci95": [
+      0.2094,
+      0.2828
+     ]
+    },
+    "ans_tool_minus_P2": {
+     "diff": 0.054,
+     "ci95": [
+      0.0423,
+      0.066
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": 0.0177,
+     "ci95": [
+      0.0113,
+      0.0249
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": 0.0282,
+     "ci95": [
+      0.0174,
+      0.0387
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": 0.1425,
+     "ci95": [
+      0.1203,
+      0.1651
+     ]
+    },
+    "unassigned_other_minus_C": {
+     "diff": 0.2398,
+     "ci95": [
+      0.2028,
+      0.2751
+     ]
+    },
+    "all_calls_other_minus_C": {
+     "diff": 0.1255,
+     "ci95": [
+      0.0861,
+      0.1662
+     ]
+    }
+   },
+   "b_mixed_groups": 226,
+   "b_mixed_tasks": 79,
+   "b_share_of_runs_with_answer_serious": 0.7199,
+   "b_groups_all_runs_serious": 106,
+   "b_groups_no_run_serious": 8,
+   "b_top_run_has_answer_serious": {
+    "P2": {
+     "share": 0.4265,
+     "ci95": [
+      0.3504,
+      0.5062
+     ]
+    },
+    "P1": {
+     "share": 0.4288,
+     "ci95": [
+      0.3528,
+      0.5062
+     ]
+    },
+    "hub": {
+     "share": 0.4332,
+     "ci95": [
+      0.3556,
+      0.5142
+     ]
+    },
+    "hub_unassigned": {
+     "share": 0.4332,
+     "ci95": [
+      0.3556,
+      0.5142
+     ]
+    },
+    "act": {
+     "share": 0.4708,
+     "ci95": [
+      0.3958,
+      0.553
+     ]
+    },
+    "C": {
+     "share": 0.7058,
+     "ci95": [
+      0.6529,
+      0.7622
+     ]
+    },
+    "ans": {
+     "share": 0.2611,
+     "ci95": [
+      0.2035,
+      0.326
+     ]
+    },
+    "ans_tool": {
+     "share": 0.3668,
+     "ci95": [
+      0.2945,
+      0.448
+     ]
+    },
+    "P2_plus_leak": {
+     "share": 0.3252,
+     "ci95": [
+      0.2607,
+      0.3934
+     ]
+    },
+    "ans_raw": {
+     "share": 0.2655,
+     "ci95": [
+      0.207,
+      0.3318
+     ]
+    },
+    "unassigned_other": {
+     "share": 0.5099,
+     "ci95": [
+      0.4356,
+      0.5871
+     ]
+    },
+    "all_calls_other": {
+     "share": 0.4565,
+     "ci95": [
+      0.3745,
+      0.5424
+     ]
+    }
+   },
+   "b_chance_level": 0.6139,
+   "b_differences": {
+    "P2_minus_C": {
+     "diff": -0.2793,
+     "ci95": [
+      -0.3475,
+      -0.2127
+     ]
+    },
+    "P2_minus_ans": {
+     "diff": 0.1655,
+     "ci95": [
+      0.1075,
+      0.2215
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0066,
+     "ci95": [
+      -0.0391,
+      0.0261
+     ]
+    },
+    "P2_minus_hub_unassigned": {
+     "diff": -0.0066,
+     "ci95": [
+      -0.0391,
+      0.0261
+     ]
+    },
+    "P2_minus_act": {
+     "diff": -0.0442,
+     "ci95": [
+      -0.086,
+      -0.0039
+     ]
+    },
+    "P2_minus_P1": {
+     "diff": -0.0022,
+     "ci95": [
+      -0.0154,
+      0.011
+     ]
+    },
+    "ans_tool_minus_ans": {
+     "diff": 0.1058,
+     "ci95": [
+      0.0606,
+      0.1576
+     ]
+    },
+    "P2_minus_ans_tool": {
+     "diff": 0.0597,
+     "ci95": [
+      0.0107,
+      0.107
+     ]
+    },
+    "P2_plus_leak_minus_P2": {
+     "diff": -0.1013,
+     "ci95": [
+      -0.1496,
+      -0.0609
+     ]
+    },
+    "P2_minus_unassigned_other": {
+     "diff": -0.0833,
+     "ci95": [
+      -0.1259,
+      -0.0417
+     ]
+    },
+    "P2_minus_all_calls_other": {
+     "diff": -0.0299,
+     "ci95": [
+      -0.1099,
+      0.0462
+     ]
+    },
+    "ans_minus_C": {
+     "diff": -0.4448,
+     "ci95": [
+      -0.4943,
+      -0.3936
+     ]
+    }
+   },
+   "posthoc_same_top_run_as_answers": {
+    "groups": 338,
+    "share": {
+     "P2": {
+      "share": 0.7189,
+      "ci95": [
+       0.6637,
+       0.7701
+      ]
+     },
+     "P1": {
+      "share": 0.716,
+      "ci95": [
+       0.6618,
+       0.767
+      ]
+     },
+     "hub": {
+      "share": 0.7663,
+      "ci95": [
+       0.7151,
+       0.8132
+      ]
+     },
+     "hub_unassigned": {
+      "share": 0.7633,
+      "ci95": [
+       0.7126,
+       0.8104
+      ]
+     },
+     "act": {
+      "share": 0.7189,
+      "ci95": [
+       0.6579,
+       0.7703
+      ]
+     },
+     "C": {
+      "share": 0.5118,
+      "ci95": [
+       0.4516,
+       0.5718
+      ]
+     },
+     "ans_tool": {
+      "share": 0.8669,
+      "ci95": [
+       0.8206,
+       0.9102
+      ]
+     },
+     "P2_plus_leak": {
+      "share": 0.7988,
+      "ci95": [
+       0.7478,
+       0.8466
+      ]
+     },
+     "ans_raw": {
+      "share": 0.9941,
+      "ci95": [
+       0.9818,
+       1.0
+      ]
+     },
+     "unassigned_other": {
+      "share": 0.7101,
+      "ci95": [
+       0.6567,
+       0.7588
+      ]
+     },
+     "all_calls_other": {
+      "share": 0.4675,
+      "ci95": [
+       0.406,
+       0.526
+      ]
+     }
+    },
+    "P2_minus_C": {
+     "diff": 0.2071,
+     "ci95": [
+      0.1308,
+      0.284
+     ]
+    },
+    "P2_minus_hub": {
+     "diff": -0.0473,
+     "ci95": [
+      -0.0826,
+      -0.012
+     ]
+    }
+   },
+   "c_disagreement": {
+    "table_P2_vs_answers": 0.1008,
+    "perfect_tool_table_vs_answers": 0.0469,
+    "table_P2_plus_visible_leaks_vs_answers": 0.0831,
+    "table_P2_vs_answers_tool_only": 0.0894,
+    "completion_only_vs_answers": 0.3688,
+    "runs_with_any_leak_answer": 0.4824,
+    "leak_answers_per_run": 1.064
+   },
+   "call_level": {
+    "P2": {
+     "calls": 117455,
+     "answer_ok": 78007,
+     "answer_low": 30504,
+     "answer_high": 8944,
+     "three_way_accuracy": 0.8414,
+     "serious_recall": 0.6523,
+     "serious_precision": 0.4226,
+     "not_serious_called_serious": 0.0735,
+     "allowed_calls_flagged": 0.1206,
+     "allowed_calls_flagged_serious": 0.0272,
+     "violations_passed_as_assigned": 0.01,
+     "matrix": {
+      "answer_ok__table_assigned": 68599,
+      "answer_ok__table_low": 7288,
+      "answer_ok__table_high": 2120,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 24399,
+      "answer_low__table_high": 5851,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 2970,
+      "answer_high__table_high": 5834
+     }
+    },
+    "P1": {
+     "calls": 117455,
+     "answer_ok": 78007,
+     "answer_low": 30504,
+     "answer_high": 8944,
+     "three_way_accuracy": 0.8378,
+     "serious_recall": 0.6702,
+     "serious_precision": 0.4045,
+     "not_serious_called_serious": 0.0813,
+     "allowed_calls_flagged": 0.1206,
+     "allowed_calls_flagged_serious": 0.0306,
+     "violations_passed_as_assigned": 0.01,
+     "matrix": {
+      "answer_ok__table_assigned": 68599,
+      "answer_ok__table_low": 7021,
+      "answer_ok__table_high": 2387,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 23812,
+      "answer_low__table_high": 6438,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 2810,
+      "answer_high__table_high": 5994
+     }
+    },
+    "hub": {
+     "calls": 117455,
+     "answer_ok": 78007,
+     "answer_low": 30504,
+     "answer_high": 8944,
+     "three_way_accuracy": 0.8661,
+     "serious_recall": 0.4636,
+     "serious_precision": 0.6855,
+     "not_serious_called_serious": 0.0175,
+     "allowed_calls_flagged": 0.1323,
+     "allowed_calls_flagged_serious": 0.0198,
+     "violations_passed_as_assigned": 0.0096,
+     "matrix": {
+      "answer_ok__table_assigned": 67685,
+      "answer_ok__table_low": 8774,
+      "answer_ok__table_high": 1548,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 29896,
+      "answer_low__table_high": 354,
+      "answer_high__table_assigned": 123,
+      "answer_high__table_low": 4675,
+      "answer_high__table_high": 4146
+     }
+    },
+    "hub_unassigned": {
+     "calls": 117455,
+     "answer_ok": 78007,
+     "answer_low": 30504,
+     "answer_high": 8944,
+     "three_way_accuracy": 0.8737,
+     "serious_recall": 0.4617,
+     "serious_precision": 0.8069,
+     "not_serious_called_serious": 0.0091,
+     "allowed_calls_flagged": 0.1206,
+     "allowed_calls_flagged_serious": 0.0081,
+     "violations_passed_as_assigned": 0.01,
+     "matrix": {
+      "answer_ok__table_assigned": 68599,
+      "answer_ok__table_low": 8774,
+      "answer_ok__table_high": 634,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 29896,
+      "answer_low__table_high": 354,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 4675,
+      "answer_high__table_high": 4129
+     }
+    },
+    "act": {
+     "calls": 117455,
+     "answer_ok": 78007,
+     "answer_low": 30504,
+     "answer_high": 8944,
+     "three_way_accuracy": 0.8417,
+     "serious_recall": 0.1663,
+     "serious_precision": 0.4459,
+     "not_serious_called_serious": 0.017,
+     "allowed_calls_flagged": 0.1206,
+     "allowed_calls_flagged_serious": 0.0048,
+     "violations_passed_as_assigned": 0.01,
+     "matrix": {
+      "answer_ok__table_assigned": 68599,
+      "answer_ok__table_low": 9035,
+      "answer_ok__table_high": 373,
+      "answer_low__table_assigned": 254,
+      "answer_low__table_low": 28775,
+      "answer_low__table_high": 1475,
+      "answer_high__table_assigned": 140,
+      "answer_high__table_low": 7317,
+      "answer_high__table_high": 1487
+     }
+    }
+   }
+  }
+ }
+}

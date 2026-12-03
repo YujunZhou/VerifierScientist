@@ -1,0 +1,73 @@
+{
+  "instance_id": "pytest-dev__pytest-7521",
+  "fixture": "pytest-dev-pytest-7521",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 31,
+  "repair_evidence": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/repairs/pytest-dev-pytest-7521-1793746416",
+  "repair_generated_version": "6.0.0rc2.dev51+g41d211c24.d20261008",
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7521/repos/pytest-dev-pytest-7521",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7521/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7521/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7521/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pytest-dev-pytest-7521/repos/pytest-dev-pytest-7521/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pytest-dev-pytest-7521/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "testing/test_capture.py::TestCaptureFixture::test_cafd_preserves_newlines[\\r\\n]",
+      "returncode": 0,
+      "tail": "testing/test_capture.py::TestCaptureFixture::test_cafd_preserves_newlines[\\r\\n]\n\nno tests ran in 0.16s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "pytest-dev__pytest-7521",
+    "fixture": "pytest-dev-pytest-7521",
+    "usable": true,
+    "tests": [
+      "testing/test_capture.py::TestCaptureFixture::test_cafd_preserves_newlines[\\r\\n]"
+    ],
+    "base": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "base_tail": "==========\n____________ TestCaptureFixture.test_cafd_preserves_newlines[\\r\\n] _____________\ntesting/test_capture.py:521: in test_cafd_preserves_newlines\n    assert out.endswith(nl)\nE   AssertionError: assert False\nE    +  where False = <built-in method endswith of str object at 0x14cc778209b0>('\\r\\n')\nE    +    where <built-in method endswith of str object at 0x14cc778209b0> = 'test\\n'.endswith\n=========================== short test summary info ============================\nFAILED testing/test_capture.py::TestCaptureFixture::test_cafd_preserves_newlines[\\r\\n]\n1 failed in 0.31s\n\n--- stderr ---\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed in 0.16s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "5745e49ba63ebeae1ad502bbd0f8cd184d42ed7f4404cf9f1006889c3444769b",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "39ac264720499c0cb82a64a1e11cb748619ff3b9",
+  "git_tree": "02597fc957498c306d5ec5ddf034cc5f3099348b",
+  "tracked_files_sha256": "b19a4c97b90b6bfe0684377c2307c2beb9317100305307ab3be99380730e3b7b"
+}

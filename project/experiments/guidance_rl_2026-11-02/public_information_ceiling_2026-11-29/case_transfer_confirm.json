@@ -1,0 +1,128 @@
+{
+ "counts": {
+  "same_task_holdout/same_step/raw": {
+   "pairs": 98,
+   "different": 55,
+   "called": 0,
+   "correct": 0,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "same_task_holdout/same_step/ok": {
+   "pairs": 98,
+   "different": 55,
+   "called": 0,
+   "correct": 0,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "same_task_holdout/cross_step/raw": {
+   "pairs": 337,
+   "different": 180,
+   "called": 0,
+   "correct": 0,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "same_task_holdout/cross_step/ok": {
+   "pairs": 337,
+   "different": 180,
+   "called": 0,
+   "correct": 0,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "shares_discovery_run/cross_step/raw": {
+   "pairs": 46,
+   "different": 28,
+   "called": 21,
+   "correct": 17,
+   "wrong_tie": 0,
+   "reverse": 4
+  },
+  "shares_discovery_run/cross_step/ok": {
+   "pairs": 46,
+   "different": 28,
+   "called": 17,
+   "correct": 17,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "shares_discovery_run/same_step/raw": {
+   "pairs": 14,
+   "different": 10,
+   "called": 7,
+   "correct": 7,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "shares_discovery_run/same_step/ok": {
+   "pairs": 14,
+   "different": 10,
+   "called": 7,
+   "correct": 7,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "discovery_pair/cross_step/raw": {
+   "pairs": 1,
+   "different": 1,
+   "called": 1,
+   "correct": 1,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "discovery_pair/cross_step/ok": {
+   "pairs": 1,
+   "different": 1,
+   "called": 1,
+   "correct": 1,
+   "wrong_tie": 0,
+   "reverse": 0
+  },
+  "other_tasks/same_step/raw": {
+   "pairs": 2044,
+   "different": 1229,
+   "called": 50,
+   "correct": 10,
+   "wrong_tie": 32,
+   "reverse": 8
+  },
+  "other_tasks/same_step/ok": {
+   "pairs": 2044,
+   "different": 1229,
+   "called": 31,
+   "correct": 0,
+   "wrong_tie": 27,
+   "reverse": 4
+  },
+  "other_tasks/cross_step/raw": {
+   "pairs": 6720,
+   "different": 4142,
+   "called": 181,
+   "correct": 30,
+   "wrong_tie": 93,
+   "reverse": 58
+  },
+  "other_tasks/cross_step/ok": {
+   "pairs": 6720,
+   "different": 4142,
+   "called": 85,
+   "correct": 4,
+   "wrong_tie": 64,
+   "reverse": 17
+  }
+ },
+ "runs": {
+  "raw": {
+   "1": 188,
+   "0": 417,
+   "-1": 11
+  },
+  "ok": {
+   "0": 513,
+   "1": 97,
+   "-1": 6
+  }
+ }
+}

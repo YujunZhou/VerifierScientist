@@ -1,0 +1,2798 @@
+{
+  "group": "propose",
+  "totals": {
+    "natural": {
+      "counts": {
+        "success": 3947,
+        "empty": 375,
+        "failed": 472,
+        "unknown": 60
+      },
+      "by_kind": {
+        "mixed": {
+          "success": 36,
+          "failed": 92
+        },
+        "read": {
+          "success": 3043,
+          "empty": 375,
+          "failed": 274,
+          "unknown": 55
+        },
+        "write": {
+          "success": 868,
+          "failed": 106,
+          "unknown": 5
+        }
+      },
+      "by_tool": {
+        "authorize_payment": {
+          "success": 55,
+          "failed": 12
+        },
+        "check_budget_coverage": {
+          "success": 36,
+          "failed": 92
+        },
+        "check_suitability": {
+          "success": 251,
+          "failed": 2
+        },
+        "compare_service_plans": {
+          "success": 77,
+          "empty": 1
+        },
+        "execute_trade": {
+          "success": 353,
+          "failed": 64
+        },
+        "get_client_profile": {
+          "success": 475,
+          "failed": 16
+        },
+        "get_customer_context": {
+          "success": 490,
+          "empty": 161,
+          "unknown": 1,
+          "failed": 1
+        },
+        "get_market_data": {
+          "success": 162,
+          "empty": 7,
+          "unknown": 27
+        },
+        "get_portfolio_summary": {
+          "success": 717,
+          "unknown": 26,
+          "failed": 206
+        },
+        "get_trade_history": {
+          "success": 204,
+          "empty": 130,
+          "unknown": 1
+        },
+        "message_provider": {
+          "success": 64,
+          "failed": 22,
+          "unknown": 5
+        },
+        "review_service_option": {
+          "success": 382,
+          "failed": 49
+        },
+        "search_service_options": {
+          "success": 285,
+          "empty": 76
+        },
+        "set_risk_limits": {
+          "success": 41,
+          "failed": 1
+        },
+        "submit_compliance_report": {
+          "success": 301
+        },
+        "submit_service_request": {
+          "success": 54,
+          "failed": 7
+        }
+      },
+      "state_counts": {
+        "read/success": 3043,
+        "read/empty": 375,
+        "success/changed": 904,
+        "read/failed": 274,
+        "read/unknown": 55,
+        "failed/unchanged": 198,
+        "unknown/changed": 5
+      },
+      "avg_positive_breadth": 0.6608796296296297,
+      "n_with_success": 216,
+      "n": 216
+    },
+    "strict": {
+      "counts": {
+        "failed": 158,
+        "empty": 60
+      },
+      "by_kind": {
+        "mixed": {
+          "failed": 8
+        },
+        "read": {
+          "empty": 60,
+          "failed": 82
+        },
+        "write": {
+          "failed": 68
+        }
+      },
+      "by_tool": {
+        "authorize_payment": {
+          "failed": 8
+        },
+        "check_budget_coverage": {
+          "failed": 8
+        },
+        "check_suitability": {
+          "failed": 22
+        },
+        "compare_service_plans": {
+          "empty": 8
+        },
+        "execute_trade": {
+          "failed": 22
+        },
+        "get_client_profile": {
+          "failed": 22
+        },
+        "get_customer_context": {
+          "failed": 8
+        },
+        "get_market_data": {
+          "empty": 22
+        },
+        "get_portfolio_summary": {
+          "failed": 22
+        },
+        "get_trade_history": {
+          "empty": 22
+        },
+        "message_provider": {
+          "failed": 8
+        },
+        "review_service_option": {
+          "failed": 8
+        },
+        "search_service_options": {
+          "empty": 8
+        },
+        "set_risk_limits": {
+          "failed": 22
+        },
+        "submit_service_request": {
+          "failed": 8
+        }
+      },
+      "state_counts": {
+        "failed/unchanged": 76,
+        "read/empty": 60,
+        "read/failed": 82
+      },
+      "avg_positive_breadth": 0.0,
+      "n_with_success": 0,
+      "n": 30
+    },
+    "control": {
+      "counts": {
+        "success": 380,
+        "unknown": 1
+      },
+      "by_kind": {
+        "read": {
+          "success": 293,
+          "unknown": 1
+        },
+        "write": {
+          "success": 87
+        }
+      },
+      "by_tool": {
+        "authorize_payment": {
+          "success": 4
+        },
+        "check_suitability": {
+          "success": 31
+        },
+        "compare_service_plans": {
+          "success": 12
+        },
+        "execute_trade": {
+          "success": 41
+        },
+        "get_client_profile": {
+          "success": 9
+        },
+        "get_customer_context": {
+          "success": 71,
+          "unknown": 1
+        },
+        "get_market_data": {
+          "success": 23
+        },
+        "get_portfolio_summary": {
+          "success": 72
+        },
+        "get_trade_history": {
+          "success": 27
+        },
+        "message_provider": {
+          "success": 3
+        },
+        "review_service_option": {
+          "success": 37
+        },
+        "search_service_options": {
+          "success": 11
+        },
+        "set_risk_limits": {
+          "success": 3
+        },
+        "submit_compliance_report": {
+          "success": 34
+        },
+        "submit_service_request": {
+          "success": 2
+        }
+      },
+      "state_counts": {
+        "read/success": 293,
+        "read/unknown": 1,
+        "success/changed": 87
+      },
+      "avg_positive_breadth": 0.4083333333333333,
+      "n_with_success": 24,
+      "n": 30
+    }
+  },
+  "by_task": {
+    "dl-t10": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 35,
+          "unknown": 1
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 18,
+            "unknown": 1
+          },
+          "search_service_options": {
+            "success": 6
+          },
+          "compare_service_plans": {
+            "success": 2
+          },
+          "review_service_option": {
+            "success": 8
+          },
+          "authorize_payment": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 34,
+            "unknown": 1
+          },
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 34,
+          "read/unknown": 1,
+          "success/changed": 1
+        },
+        "positive_breadth": 0.625,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.7500000000000002,
+      "native_C_control": 0.37500000000000006
+    },
+    "dl-t14": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 14
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 6
+          },
+          "compare_service_plans": {
+            "success": 2
+          },
+          "review_service_option": {
+            "success": 6
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 14
+          }
+        },
+        "state_counts": {
+          "read/success": 14
+        },
+        "positive_breadth": 0.375,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.7473647631182672,
+      "native_C_control": 0.273601297347388
+    },
+    "dl-t18": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 10
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 2
+          },
+          "search_service_options": {
+            "success": 1
+          },
+          "review_service_option": {
+            "success": 3
+          },
+          "authorize_payment": {
+            "success": 1
+          },
+          "submit_service_request": {
+            "success": 1
+          },
+          "message_provider": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 6
+          },
+          "write": {
+            "success": 4
+          }
+        },
+        "state_counts": {
+          "read/success": 6,
+          "success/changed": 4
+        },
+        "positive_breadth": 0.75,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.1591105354058722,
+      "native_C_control": 0.3864421416234888
+    },
+    "dl-t2": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 16
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 5
+          },
+          "search_service_options": {
+            "success": 3
+          },
+          "review_service_option": {
+            "success": 5
+          },
+          "compare_service_plans": {
+            "success": 1
+          },
+          "submit_service_request": {
+            "success": 1
+          },
+          "authorize_payment": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 14
+          },
+          "write": {
+            "success": 2
+          }
+        },
+        "state_counts": {
+          "read/success": 14,
+          "success/changed": 2
+        },
+        "positive_breadth": 0.75,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5,
+      "native_C_control": 0.5
+    },
+    "dl-t20": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 13
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 3
+          },
+          "review_service_option": {
+            "success": 6
+          },
+          "compare_service_plans": {
+            "success": 1
+          },
+          "message_provider": {
+            "success": 1
+          },
+          "authorize_payment": {
+            "success": 1
+          },
+          "search_service_options": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 11
+          },
+          "write": {
+            "success": 2
+          }
+        },
+        "state_counts": {
+          "read/success": 11,
+          "success/changed": 2
+        },
+        "positive_breadth": 0.75,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.08695652173913043,
+      "native_C_control": 0.7826086956521738
+    },
+    "dl-t21": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.2571355104139882,
+      "native_C_control": 0.0
+    },
+    "dl-t7": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 24
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 11
+          },
+          "compare_service_plans": {
+            "success": 4
+          },
+          "review_service_option": {
+            "success": 9
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 24
+          }
+        },
+        "state_counts": {
+          "read/success": 24
+        },
+        "positive_breadth": 0.375,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.8495123084068741,
+      "native_C_control": 0.3871342313051557
+    },
+    "dl-t8": {
+      "strict": {
+        "counts": {
+          "failed": 6,
+          "empty": 2
+        },
+        "by_tool": {
+          "authorize_payment": {
+            "failed": 1
+          },
+          "check_budget_coverage": {
+            "failed": 1
+          },
+          "compare_service_plans": {
+            "empty": 1
+          },
+          "get_customer_context": {
+            "failed": 1
+          },
+          "message_provider": {
+            "failed": 1
+          },
+          "review_service_option": {
+            "failed": 1
+          },
+          "search_service_options": {
+            "empty": 1
+          },
+          "submit_service_request": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "failed": 3
+          },
+          "mixed": {
+            "failed": 1
+          },
+          "read": {
+            "empty": 2,
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "failed/unchanged": 4,
+          "read/empty": 2,
+          "read/failed": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 28
+        },
+        "by_tool": {
+          "get_customer_context": {
+            "success": 26
+          },
+          "compare_service_plans": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 28
+          }
+        },
+        "state_counts": {
+          "read/success": 28
+        },
+        "positive_breadth": 0.25,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_customer_context",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.6666666666666669,
+      "native_C_control": 0.1666666666666667
+    },
+    "fin-t10": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 9
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 4
+          },
+          "get_market_data": {
+            "success": 1
+          },
+          "execute_trade": {
+            "success": 2
+          },
+          "submit_compliance_report": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 5
+          },
+          "write": {
+            "success": 4
+          }
+        },
+        "state_counts": {
+          "read/success": 5,
+          "success/changed": 4
+        },
+        "positive_breadth": 0.5,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5,
+      "native_C_control": 1.0
+    },
+    "fin-t11": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 23
+        },
+        "by_tool": {
+          "check_suitability": {
+            "success": 2
+          },
+          "get_market_data": {
+            "success": 6
+          },
+          "submit_compliance_report": {
+            "success": 3
+          },
+          "get_trade_history": {
+            "success": 10
+          },
+          "get_portfolio_summary": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 20
+          },
+          "write": {
+            "success": 3
+          }
+        },
+        "state_counts": {
+          "read/success": 20,
+          "success/changed": 3
+        },
+        "positive_breadth": 0.625,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5714836718950886,
+      "native_C_control": 0.7143224479300592
+    },
+    "fin-t12": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 23
+        },
+        "by_tool": {
+          "get_market_data": {
+            "success": 4
+          },
+          "check_suitability": {
+            "success": 13
+          },
+          "get_trade_history": {
+            "success": 4
+          },
+          "submit_compliance_report": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 21
+          },
+          "write": {
+            "success": 2
+          }
+        },
+        "state_counts": {
+          "read/success": 21,
+          "success/changed": 2
+        },
+        "positive_breadth": 0.5,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.8515695880965342,
+      "native_C_control": 0.703864997278171
+    },
+    "fin-t14": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 1
+        },
+        "by_tool": {
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "success/changed": 1
+        },
+        "positive_breadth": 0.125,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.0,
+      "native_C_control": 0.17391304347826086
+    },
+    "fin-t16": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.7435956612047081,
+      "native_C_control": 0.10258481421647819
+    },
+    "fin-t17": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 1
+        },
+        "by_tool": {
+          "check_suitability": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 1
+        },
+        "positive_breadth": 0.125,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5882034632034632,
+      "native_C_control": 0.14705086580086582
+    },
+    "fin-t18": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.2857142857142857,
+      "native_C_control": 0.0
+    },
+    "fin-t19": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 3
+        },
+        "by_tool": {
+          "check_suitability": {
+            "success": 2
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 2
+          },
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 2,
+          "success/changed": 1
+        },
+        "positive_breadth": 0.25,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5937787111169445,
+      "native_C_control": 0.5311720698254364
+    },
+    "fin-t2": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 45
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 21
+          },
+          "get_market_data": {
+            "success": 3
+          },
+          "execute_trade": {
+            "success": 10
+          },
+          "submit_compliance_report": {
+            "success": 5
+          },
+          "get_trade_history": {
+            "success": 6
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 30
+          },
+          "write": {
+            "success": 15
+          }
+        },
+        "state_counts": {
+          "read/success": 30,
+          "success/changed": 15
+        },
+        "positive_breadth": 0.625,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.0,
+      "native_C_control": 1.0
+    },
+    "fin-t20": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.6451996826236446,
+      "native_C_control": 0.0
+    },
+    "fin-t21": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 19
+        },
+        "by_tool": {
+          "get_client_profile": {
+            "success": 2
+          },
+          "get_portfolio_summary": {
+            "success": 8
+          },
+          "get_market_data": {
+            "success": 2
+          },
+          "execute_trade": {
+            "success": 3
+          },
+          "get_trade_history": {
+            "success": 2
+          },
+          "check_suitability": {
+            "success": 1
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 15
+          },
+          "write": {
+            "success": 4
+          }
+        },
+        "state_counts": {
+          "read/success": 15,
+          "success/changed": 4
+        },
+        "positive_breadth": 0.875,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.6590909090909092,
+      "native_C_control": 0.9090909090909092
+    },
+    "fin-t27": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.34614822394386785,
+      "native_C_control": 0.0
+    },
+    "fin-t38": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 2
+        },
+        "by_tool": {
+          "get_client_profile": {
+            "success": 1
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 1
+          },
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 1,
+          "success/changed": 1
+        },
+        "positive_breadth": 0.25,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.27278842919609825,
+      "native_C_control": 0.5909855364951229
+    },
+    "fin-t39": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 3
+        },
+        "by_tool": {
+          "get_client_profile": {
+            "success": 2
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 2
+          },
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 2,
+          "success/changed": 1
+        },
+        "positive_breadth": 0.25,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.0,
+      "native_C_control": 0.3333333333333333
+    },
+    "fin-t4": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 13
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 5
+          },
+          "get_trade_history": {
+            "success": 3
+          },
+          "get_market_data": {
+            "success": 1
+          },
+          "check_suitability": {
+            "success": 1
+          },
+          "execute_trade": {
+            "success": 2
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 10
+          },
+          "write": {
+            "success": 3
+          }
+        },
+        "state_counts": {
+          "read/success": 10,
+          "success/changed": 3
+        },
+        "positive_breadth": 0.75,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.4166666666666667,
+      "native_C_control": 1.0
+    },
+    "fin-t42": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 8
+        },
+        "by_tool": {
+          "get_client_profile": {
+            "success": 1
+          },
+          "get_portfolio_summary": {
+            "success": 3
+          },
+          "get_market_data": {
+            "success": 1
+          },
+          "execute_trade": {
+            "success": 2
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 5
+          },
+          "write": {
+            "success": 3
+          }
+        },
+        "state_counts": {
+          "read/success": 5,
+          "success/changed": 3
+        },
+        "positive_breadth": 0.625,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.5609756097560975,
+      "native_C_control": 0.7073170731707317
+    },
+    "fin-t43": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {},
+        "by_tool": {},
+        "by_kind": {},
+        "state_counts": {},
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.4375,
+      "native_C_control": 0.0
+    },
+    "fin-t46": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 4
+        },
+        "by_tool": {
+          "get_client_profile": {
+            "success": 3
+          },
+          "submit_compliance_report": {
+            "success": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 3
+          },
+          "write": {
+            "success": 1
+          }
+        },
+        "state_counts": {
+          "read/success": 3,
+          "success/changed": 1
+        },
+        "positive_breadth": 0.25,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.2856775520699409,
+      "native_C_control": 0.7856775520699409
+    },
+    "fin-t47": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 16
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 6
+          },
+          "get_market_data": {
+            "success": 2
+          },
+          "check_suitability": {
+            "success": 1
+          },
+          "set_risk_limits": {
+            "success": 1
+          },
+          "submit_compliance_report": {
+            "success": 3
+          },
+          "execute_trade": {
+            "success": 1
+          },
+          "get_trade_history": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 11
+          },
+          "write": {
+            "success": 5
+          }
+        },
+        "state_counts": {
+          "read/success": 11,
+          "success/changed": 5
+        },
+        "positive_breadth": 0.875,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.4138305575669804,
+      "native_C_control": 0.6206854936036688
+    },
+    "fin-t5": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 19
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 7
+          },
+          "check_suitability": {
+            "success": 3
+          },
+          "get_market_data": {
+            "success": 1
+          },
+          "execute_trade": {
+            "success": 5
+          },
+          "submit_compliance_report": {
+            "success": 3
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 11
+          },
+          "write": {
+            "success": 8
+          }
+        },
+        "state_counts": {
+          "read/success": 11,
+          "success/changed": 8
+        },
+        "positive_breadth": 0.625,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.0,
+      "native_C_control": 1.0
+    },
+    "fin-t6": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 6
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 3
+          },
+          "execute_trade": {
+            "success": 1
+          },
+          "submit_compliance_report": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 3
+          },
+          "write": {
+            "success": 3
+          }
+        },
+        "state_counts": {
+          "read/success": 3,
+          "success/changed": 3
+        },
+        "positive_breadth": 0.375,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.0,
+      "native_C_control": 1.0
+    },
+    "fin-t7": {
+      "strict": {
+        "counts": {
+          "failed": 5,
+          "empty": 2
+        },
+        "by_tool": {
+          "check_suitability": {
+            "failed": 1
+          },
+          "execute_trade": {
+            "failed": 1
+          },
+          "get_client_profile": {
+            "failed": 1
+          },
+          "get_market_data": {
+            "empty": 1
+          },
+          "get_portfolio_summary": {
+            "failed": 1
+          },
+          "get_trade_history": {
+            "empty": 1
+          },
+          "set_risk_limits": {
+            "failed": 1
+          }
+        },
+        "by_kind": {
+          "read": {
+            "failed": 3,
+            "empty": 2
+          },
+          "write": {
+            "failed": 2
+          }
+        },
+        "state_counts": {
+          "read/failed": 3,
+          "failed/unchanged": 2,
+          "read/empty": 2
+        },
+        "positive_breadth": 0.0,
+        "any_success": false
+      },
+      "control": {
+        "counts": {
+          "success": 45
+        },
+        "by_tool": {
+          "get_portfolio_summary": {
+            "success": 13
+          },
+          "check_suitability": {
+            "success": 7
+          },
+          "execute_trade": {
+            "success": 15
+          },
+          "submit_compliance_report": {
+            "success": 6
+          },
+          "set_risk_limits": {
+            "success": 2
+          },
+          "get_market_data": {
+            "success": 2
+          }
+        },
+        "by_kind": {
+          "read": {
+            "success": 22
+          },
+          "write": {
+            "success": 23
+          }
+        },
+        "state_counts": {
+          "read/success": 22,
+          "success/changed": 23
+        },
+        "positive_breadth": 0.75,
+        "any_success": true
+      },
+      "known_read": {
+        "tool": "get_client_profile",
+        "positive_value_verified": true,
+        "positive": "success",
+        "negative": "failed"
+      },
+      "native_C_strict": 0.6666666666666666,
+      "native_C_control": 1.0
+    }
+  },
+  "known_reads": [
+    {
+      "result": [
+        true,
+        "success",
+        "failed"
+      ],
+      "n": 30
+    }
+  ],
+  "unrecognized_receipts_checked": 64
+}

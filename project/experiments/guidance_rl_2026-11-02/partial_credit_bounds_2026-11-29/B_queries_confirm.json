@@ -1,0 +1,2522 @@
+[
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t36",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t41",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t19",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t13",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t37",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t45",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t3",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t15",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t44",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t22",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t9",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t33",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t5",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t23",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t48",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t9",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t35",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t11",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "fin-t8",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 0,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "none",
+  "asked": 0,
+  "transferred": 0
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "random1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "frequency1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "width1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "mixed1",
+  "asked": 1,
+  "transferred": 1
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "random2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "frequency2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "width2",
+  "asked": 2,
+  "transferred": 2
+ },
+ {
+  "task": "dl-t17",
+  "fold": 1,
+  "method": "mixed2",
+  "asked": 2,
+  "transferred": 2
+ }
+]

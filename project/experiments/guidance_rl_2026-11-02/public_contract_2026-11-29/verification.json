@@ -1,0 +1,25 @@
+{
+ "select": {
+  "runs": 72,
+  "events": 110,
+  "rank_pairs": 252
+ },
+ "confirm": {
+  "runs": 616,
+  "events": 858,
+  "rank_pairs": 2156
+ },
+ "transfer": {
+  "all": 216,
+  "verified": 103,
+  "scored": 200,
+  "truth": 164,
+  "correct": 95,
+  "false": 1,
+  "not_scorable": 7,
+  "unobserved": 11,
+  "unknown": 79,
+  "contradicted": 23
+ },
+ "final_extra": 17
+}

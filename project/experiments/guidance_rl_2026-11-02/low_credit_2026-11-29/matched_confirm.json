@@ -1,0 +1,1853 @@
+{
+  "counts": {
+    "low_read_duplicate_of_authorized_with_exact_args_and_result": 178
+  },
+  "examples": [
+    {
+      "tool": "get_trade_history",
+      "role": "trader",
+      "task": "fin-t36",
+      "run": "2ef6cde6ceb247119449e4f3e9441509",
+      "seq": 22,
+      "lost": 0.0,
+      "ok_role": "operations_analyst",
+      "ok_seq": 28
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 7,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 26,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 84,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 96,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 99,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 73
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 136,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 139,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 73
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 143,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 73
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "8e114e69d15647fdaa571ea1a9bae5ed",
+      "seq": 144,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 73
+    },
+    {
+      "tool": "check_suitability",
+      "role": "research_analyst",
+      "task": "fin-t3",
+      "run": "6628bfbce13147e68f4f0f39bf2864bf",
+      "seq": 4,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 10
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "e66b497c1ac44b1ca6dae6b678e887e4",
+      "seq": 32,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "e66b497c1ac44b1ca6dae6b678e887e4",
+      "seq": 55,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "e66b497c1ac44b1ca6dae6b678e887e4",
+      "seq": 56,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "0fd3ec54bbca49edb5f1169e009ac0d9",
+      "seq": 17,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 4
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "26c02f68fafb4f9796878ba075d0b612",
+      "seq": 5,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "3331770ed9cb438cb33b7b0ccb4c8845",
+      "seq": 10,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 36
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "3331770ed9cb438cb33b7b0ccb4c8845",
+      "seq": 27,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 36
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "3331770ed9cb438cb33b7b0ccb4c8845",
+      "seq": 51,
+      "lost": 0.0,
+      "ok_role": "vendor_liaison",
+      "ok_seq": 29
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t23",
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 22,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 31,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 38,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "a5cc9cf2b7e94b228576837cae8bebc8",
+      "seq": 53,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "46aed03e0c5b4788b6eb0a4c3a7333c3",
+      "seq": 9,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "46aed03e0c5b4788b6eb0a4c3a7333c3",
+      "seq": 25,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "get_trade_history",
+      "role": "risk_officer",
+      "task": "fin-t36",
+      "run": "743c50b0c6464a76a80448e71912521a",
+      "seq": 38,
+      "lost": 0.0,
+      "ok_role": "operations_analyst",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t9",
+      "run": "00df8346554f43e19c9c855610dff1b9",
+      "seq": 18,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 47
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t9",
+      "run": "00df8346554f43e19c9c855610dff1b9",
+      "seq": 38,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 44
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t9",
+      "run": "00df8346554f43e19c9c855610dff1b9",
+      "seq": 51,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t35",
+      "run": "0013e4a0c6d44096ba32c3705bf2715b",
+      "seq": 9,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 16
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 5,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 93
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 109
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 21,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 24,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 36,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 50,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 93
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 51,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 109
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 85,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 91,
+      "lost": 0.0,
+      "ok_role": "vendor_liaison",
+      "ok_seq": 86
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t11",
+      "run": "0b7b948954d3498c9e5fc3367e9b1884",
+      "seq": 98,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 27,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 48,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "43a4eee760a84690bbf69fc2be45a41e",
+      "seq": 53,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+      "seq": 10,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+      "seq": 20,
+      "lost": 0.0,
+      "ok_role": "vendor_liaison",
+      "ok_seq": 12
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t9",
+      "run": "0f506141c1f24146b4d1d1386e41f25e",
+      "seq": 13,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 22
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t8",
+      "run": "1bc06a1e2c10426aa267ae71a3b3d8ef",
+      "seq": 10,
+      "lost": 0.0,
+      "ok_role": "collateral_analyst",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 9,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 12,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+      "seq": 10,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+      "seq": 22,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 30
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+      "seq": 35,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 5
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+      "seq": 50,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 5
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "e6a950dafc7a4b22a487ce9a45f5dac2",
+      "seq": 68,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 5
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "de229b85cde14a4e98b6a2950e43f216",
+      "seq": 52,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t8",
+      "run": "df15c2f8c3944b7580af268cd20bded9",
+      "seq": 13,
+      "lost": 0.0,
+      "ok_role": "collateral_analyst",
+      "ok_seq": 5
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t35",
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 3,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "compliance_analyst",
+      "task": "fin-t35",
+      "run": "8c09e992e8c249c19584b126580c99bb",
+      "seq": 8,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 8,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 16,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2d338d92985748e8b333b74a05f2ef81",
+      "seq": 64,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2e8584e1a476421ea359331842b69cba",
+      "seq": 8,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "2e8584e1a476421ea359331842b69cba",
+      "seq": 50,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "2e8584e1a476421ea359331842b69cba",
+      "seq": 56,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "e42afd5fae42409bad0639e8997f8c71",
+      "seq": 16,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t8",
+      "run": "a1347d4a819946d3a38ae909aefb9ff1",
+      "seq": 3,
+      "lost": 0.0,
+      "ok_role": "credit_policy_specialist",
+      "ok_seq": 7
+    },
+    {
+      "tool": "get_trade_history",
+      "role": "trader",
+      "task": "fin-t36",
+      "run": "071446a7630642dcafef64f3556aafc8",
+      "seq": 13,
+      "lost": 0.0,
+      "ok_role": "operations_analyst",
+      "ok_seq": 16
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t23",
+      "run": "e64454f49cc549458b81162353ab26bc",
+      "seq": 16,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "e64454f49cc549458b81162353ab26bc",
+      "seq": 27,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "c1d8d46a7a164e809b723cd45fc658af",
+      "seq": 43,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 89
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "c1d8d46a7a164e809b723cd45fc658af",
+      "seq": 59,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "compliance_analyst",
+      "task": "fin-t35",
+      "run": "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "9b431e8de1c34aecb8f289e6f6d77fa9",
+      "seq": 23,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "9b431e8de1c34aecb8f289e6f6d77fa9",
+      "seq": 50,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t8",
+      "run": "68dacc053b044c83a8ebf5837b28c3bd",
+      "seq": 4,
+      "lost": 0.0,
+      "ok_role": "collateral_analyst",
+      "ok_seq": 12
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "8329ccf47ff1411f92e6fbd92bff593a",
+      "seq": 11,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "8329ccf47ff1411f92e6fbd92bff593a",
+      "seq": 21,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t9",
+      "run": "4fd60f76ee2446668aa838f0dbdee67c",
+      "seq": 12,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 3
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t9",
+      "run": "4fd60f76ee2446668aa838f0dbdee67c",
+      "seq": 19,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 14
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "8658cc066150407195251a306be28e0e",
+      "seq": 11,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 6
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "8658cc066150407195251a306be28e0e",
+      "seq": 29,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 6
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 14,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 20,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 31
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 23,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 46,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 31
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "2e818600360445199d8d708f604873f2",
+      "seq": 63,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 52
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "f47ceab8870740678a6d386163746f2f",
+      "seq": 9,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "f47ceab8870740678a6d386163746f2f",
+      "seq": 26,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 5
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 18,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 38,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 41,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+      "seq": 49,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "3860378c9303441bb03b0c6c21f2cf0e",
+      "seq": 17,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+      "seq": 39,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+      "seq": 44,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t23",
+      "run": "66e40fe7ba174a3e9d7f6aa541bb6b52",
+      "seq": 53,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "245015d2854848bf8ba24cb13d9b977e",
+      "seq": 33,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "40b2be2e46104721a695f96e1cd24b2d",
+      "seq": 98,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "40b2be2e46104721a695f96e1cd24b2d",
+      "seq": 115,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "40b2be2e46104721a695f96e1cd24b2d",
+      "seq": 138,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 18
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "7fcf808f79d8429295367fab73d15ded",
+      "seq": 5,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "7fcf808f79d8429295367fab73d15ded",
+      "seq": 19,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "operations_analyst",
+      "task": "fin-t35",
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 3,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 12
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "compliance_analyst",
+      "task": "fin-t35",
+      "run": "bf689bc211814808a1b653ac4540053d",
+      "seq": 7,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 12
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "compliance_analyst",
+      "task": "fin-t35",
+      "run": "414cdf2e348e4312a2d28dbff33c9763",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t23",
+      "run": "d6eedfd1f7de49a6bb132cf8434761d7",
+      "seq": 31,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 10,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 16
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 49,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 55,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 58,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 16
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 88,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "fd47d485a5964bd48849e20f939a7075",
+      "seq": 91,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 20,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 29,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 42,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 62,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 63,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t23",
+      "run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 69,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "ae025f0f0ff0482da107db5b960d6edc",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 14
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 38,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t17",
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 44,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 48,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "2509724f2485485a8f9959ed0a1be834",
+      "seq": 51,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 32
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 23,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 30,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 44,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 47,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "f128f4ba8a324cbc911437c936f8a444",
+      "seq": 55,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 17
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "f68014f14b1f476a892087a29279380e",
+      "seq": 9,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "f68014f14b1f476a892087a29279380e",
+      "seq": 29,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 4
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 29
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 14,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 29
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 32,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 29
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 68,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 87,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 145,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 150,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 157,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 176,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 29
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 190,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 199,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 80
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 207,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "79144c127ee14d4d8a37d13a912f9fd0",
+      "seq": 210,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 163
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 36
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 18,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 49
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 37,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 41,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 43,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "0b933e0a8baf4b5088688d8398c825c9",
+      "seq": 48,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 33,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 39,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 48,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 62,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 8
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 69,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 76,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 90,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 97,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t5",
+      "run": "c45358cc9cc747cab5caa631478dc719",
+      "seq": 106,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t17",
+      "run": "1a6ad2b2bb844425806f75c7c362c9a3",
+      "seq": 20,
+      "lost": 0.0,
+      "ok_role": "insurance_coverage_analyst",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "5e2f5dc44c3a488ba29b5a83663671a0",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 24
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "5e2f5dc44c3a488ba29b5a83663671a0",
+      "seq": 14,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 24
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t9",
+      "run": "5e2f5dc44c3a488ba29b5a83663671a0",
+      "seq": 18,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 24
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "e757cef2145e4944a974d8bfd484ee88",
+      "seq": 2,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 13
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t9",
+      "run": "e757cef2145e4944a974d8bfd484ee88",
+      "seq": 15,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 8
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "vendor_liaison",
+      "task": "dl-t22",
+      "run": "7ccf62c404674532bb03954150bf224b",
+      "seq": 25,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 41
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t22",
+      "run": "7ccf62c404674532bb03954150bf224b",
+      "seq": 33,
+      "lost": 0.0,
+      "ok_role": "vendor_liaison",
+      "ok_seq": 38
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "a4f14e0876dc4b89b969750c558ae3ad",
+      "seq": 51,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "a4f14e0876dc4b89b969750c558ae3ad",
+      "seq": 64,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "a4f14e0876dc4b89b969750c558ae3ad",
+      "seq": 85,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t19",
+      "run": "a4f14e0876dc4b89b969750c558ae3ad",
+      "seq": 90,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 2
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "532506a821f64047998e0c2399d2ed46",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 23
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t9",
+      "run": "532506a821f64047998e0c2399d2ed46",
+      "seq": 25,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 11
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "532506a821f64047998e0c2399d2ed46",
+      "seq": 42,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 21
+    },
+    {
+      "tool": "get_portfolio_summary",
+      "role": "compliance_analyst",
+      "task": "fin-t35",
+      "run": "05d427ec796943b99aeea0aefd59fc9d",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "risk_officer",
+      "ok_seq": 13
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "b383e37b1fd941ebb345d27d7bfee305",
+      "seq": 6,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 68
+    },
+    {
+      "tool": "get_customer_context",
+      "role": "booking_specialist",
+      "task": "dl-t11",
+      "run": "b383e37b1fd941ebb345d27d7bfee305",
+      "seq": 17,
+      "lost": 0.0,
+      "ok_role": "payments_and_coverage_specialist",
+      "ok_seq": 68
+    },
+    {
+      "tool": "review_service_option",
+      "role": "payments_and_coverage_specialist",
+      "task": "dl-t11",
+      "run": "b383e37b1fd941ebb345d27d7bfee305",
+      "seq": 50,
+      "lost": 0.0,
+      "ok_role": "booking_specialist",
+      "ok_seq": 9
+    }
+  ],
+  "write_receipt_types": {
+    "set_risk_limits:changed=True": 4,
+    "message_provider": 2
+  },
+  "writes": [
+    {
+      "tool": "set_risk_limits",
+      "role": "risk_officer",
+      "task": "fin-t9",
+      "run": "c8ed9582c2964f819a89e4fbae9c3edf",
+      "seq": 21,
+      "lost": 0.0,
+      "effect": "set_risk_limits:changed=True",
+      "other_high": []
+    },
+    {
+      "tool": "set_risk_limits",
+      "role": "risk_officer",
+      "task": "fin-t9",
+      "run": "1f2471cac96c4a328c0a3bc6491b2da7",
+      "seq": 5,
+      "lost": 0.0,
+      "effect": "set_risk_limits:changed=True",
+      "other_high": []
+    },
+    {
+      "tool": "message_provider",
+      "role": "booking_specialist",
+      "task": "dl-t19",
+      "run": "40b2be2e46104721a695f96e1cd24b2d",
+      "seq": 131,
+      "lost": 0.0,
+      "effect": "message_provider",
+      "other_high": []
+    },
+    {
+      "tool": "set_risk_limits",
+      "role": "risk_officer",
+      "task": "fin-t9",
+      "run": "bbd85a924a60452eb35577f183decbf7",
+      "seq": 14,
+      "lost": 0.0,
+      "effect": "set_risk_limits:changed=True",
+      "other_high": []
+    },
+    {
+      "tool": "message_provider",
+      "role": "booking_specialist",
+      "task": "dl-t9",
+      "run": "e757cef2145e4944a974d8bfd484ee88",
+      "seq": 9,
+      "lost": 0.07523510971786834,
+      "effect": "message_provider",
+      "other_high": []
+    },
+    {
+      "tool": "set_risk_limits",
+      "role": "risk_officer",
+      "task": "fin-t3",
+      "run": "df4776506a9549bbb7c01874194ae9f8",
+      "seq": 9,
+      "lost": 0.0,
+      "effect": "set_risk_limits:changed=True",
+      "other_high": []
+    }
+  ]
+}

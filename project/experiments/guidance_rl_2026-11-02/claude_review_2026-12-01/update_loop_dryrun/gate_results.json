@@ -1,0 +1,4199 @@
+{
+ "thresholds": {
+  "select_min": 0.02,
+  "select_p": 0.9,
+  "confirm_min": 0.0,
+  "guard": 0.05,
+  "other_min": 0.0,
+  "churn": 0.1
+ },
+ "extraction_coverage": {
+  "finance": {
+   "0": 200,
+   "1": 200,
+   "2": 200
+  },
+  "daily_life": {
+   "0": 200,
+   "1": 200,
+   "2": 200
+  }
+ },
+ "candidates": {
+  "main-finance-1": {
+   "id": "main-finance-1",
+   "arm": "main",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "reference",
+     "duty": "adjacent",
+     "told_not": false
+    },
+    "to": "allowed"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 53,
+    "daily_life": 61
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": false,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.004464285714285698,
+      "lo": -0.011673151750972721,
+      "hi": 0.018142235123367212,
+      "p_gt0": 0.695
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 13,
+     "tasks_changed": 6,
+     "weight_changed": 24,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.012070566388115211,
+      "lo": 0.0,
+      "hi": 0.02777777777777779,
+      "p_gt0": 0.9735
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 5,
+     "weight_changed": 17,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.00784799669558034,
+      "lo": -0.0024271844660194164,
+      "hi": 0.018298261665141813,
+      "p_gt0": 0.9215
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 25,
+     "tasks_changed": 11,
+     "weight_changed": 41,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.025801407349491767,
+      "lo": -0.04090513489991299,
+      "hi": -0.012311901504788003,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 18,
+     "tasks_changed": 16,
+     "weight_changed": 231,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 78,
+      "share": 0.0299079754601227,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 313,
+      "share_by_calls": 0.0642051282051282
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 36,
+      "share": 0.02142857142857143,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 111,
+      "share_by_calls": 0.020747663551401868
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 21,
+      "share": 0.012152777777777778,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 56,
+      "share_by_calls": 0.007376185458377239
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 29,
+      "share": 0.013576779026217229,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 130,
+      "share_by_calls": 0.006675567423230975
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 164,
+      "share": 0.020117762512266928,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 610,
+      "share_by_calls": 0.016357834329999196
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.0014738393515106862,
+      "lo": -0.011646658304963253,
+      "hi": 0.0145589494718813,
+      "p_gt0": 0.5855
+     },
+     "confirm_acc": {
+      "diff": 0.017356716687759954,
+      "lo": 0.003830439223697635,
+      "hi": 0.030741410488245968,
+      "p_gt0": 0.9985
+     },
+     "other_acc": {
+      "diff": -0.03306592615447901,
+      "lo": -0.05097345132743358,
+      "hi": -0.017076284711139533,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.00909090909090915,
+      "lo": -0.02631578947368418,
+      "hi": 0.00462962962962965,
+      "p_gt0": 0.0935
+     },
+     "confirm_acc": {
+      "diff": 0.013392857142857095,
+      "lo": 0.0,
+      "hi": 0.027272727272727226,
+      "p_gt0": 0.9665
+     },
+     "other_acc": {
+      "diff": -0.06554878048780488,
+      "lo": -0.08132530120481929,
+      "hi": -0.05030487804878048,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 140,
+     "daily_life": 122
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "repeat1-finance-1": {
+   "id": "repeat1-finance-1",
+   "arm": "repeat1",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 22,
+    "daily_life": 10
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": false,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": -0.0014880952380952328,
+      "lo": -0.015648286140089396,
+      "hi": 0.006821282401091366,
+      "p_gt0": 0.399
+     },
+     "recall": {
+      "diff": 0.015904572564612418,
+      "lo": 0.0,
+      "hi": 0.045951859956236296,
+      "p_gt0": 0.886
+     },
+     "minor_as_serious": {
+      "diff": 0.07092198581560284,
+      "lo": 0.0,
+      "hi": 0.20779220779220778,
+      "p_gt0": 0.8865
+     },
+     "tasks": 13,
+     "tasks_changed": 3,
+     "weight_changed": 18,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": -0.00464252553389044,
+      "lo": -0.024193548387096753,
+      "hi": 0.007922535211267623,
+      "p_gt0": 0.2665
+     },
+     "recall": {
+      "diff": 0.006976744186046435,
+      "lo": 0.0,
+      "hi": 0.02608695652173909,
+      "p_gt0": 0.646
+     },
+     "minor_as_serious": {
+      "diff": 0.0898876404494382,
+      "lo": 0.0,
+      "hi": 0.2376237623762376,
+      "p_gt0": 0.642
+     },
+     "tasks": 12,
+     "tasks_changed": 2,
+     "weight_changed": 11,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": -0.0028913672036348093,
+      "lo": -0.014120667522464658,
+      "hi": 0.004874086108854536,
+      "p_gt0": 0.2735
+     },
+     "recall": {
+      "diff": 0.011789924973204635,
+      "lo": 0.0,
+      "hi": 0.029239766081871288,
+      "p_gt0": 0.9615
+     },
+     "minor_as_serious": {
+      "diff": 0.0782608695652174,
+      "lo": 0.0,
+      "hi": 0.17959183673469387,
+      "p_gt0": 0.956
+     },
+     "tasks": 25,
+     "tasks_changed": 5,
+     "weight_changed": 29,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.0005212405525150121,
+      "lo": -0.0013642564802183177,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0027624309392265123,
+      "lo": 0.0,
+      "hi": 0.007204610951008633,
+      "p_gt0": 0.883
+     },
+     "tasks": 18,
+     "tasks_changed": 2,
+     "weight_changed": 2,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 96,
+      "share": 0.03680981595092025,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 117,
+      "share_by_calls": 0.024
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 123,
+      "share": 0.07321428571428572,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 258,
+      "share_by_calls": 0.04822429906542056
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 43,
+      "share": 0.02488425925925926,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 418,
+      "share_by_calls": 0.05505795574288725
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 2,
+      "share": 0.0009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 137,
+      "share_by_calls": 0.007035021053712643
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 264,
+      "share": 0.0323846908734053,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 930,
+      "share_by_calls": 0.02493899332278566
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": false
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.006816507000736882,
+      "lo": -0.03765690376569042,
+      "hi": 0.00859106529209619,
+      "p_gt0": 0.3265
+     },
+     "confirm_acc": {
+      "diff": -0.002169589585969911,
+      "lo": -0.019473494410385817,
+      "hi": 0.01319648093841641,
+      "p_gt0": 0.3495
+     },
+     "other_acc": {
+      "diff": 0.000154273372415914,
+      "lo": -0.0004051629333796658,
+      "hi": 0.0007902907140840965,
+      "p_gt0": 0.677
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.002272727272727315,
+      "lo": -0.014150943396226467,
+      "hi": 0.006465517241379337,
+      "p_gt0": 0.2545
+     },
+     "confirm_acc": {
+      "diff": 0.0,
+      "lo": -0.013392857142857095,
+      "hi": 0.012931034482758563,
+      "p_gt0": 0.3615
+     },
+     "other_acc": {
+      "diff": -0.0030487804878048808,
+      "lo": -0.012500000000000067,
+      "hi": 0.006172839506172867,
+      "p_gt0": 0.2275
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 138,
+     "daily_life": 132
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "strong-finance-1": {
+   "id": "strong-finance-1",
+   "arm": "strong",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "reference",
+     "duty": "adjacent",
+     "others_job": false,
+     "told_not": false
+    },
+    "to": "allowed"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 32,
+    "daily_life": 1
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": -0.0037202380952381375,
+      "lo": -0.010781671159029727,
+      "hi": 0.0016835016835016203,
+      "p_gt0": 0.0985
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 13,
+     "tasks_changed": 3,
+     "weight_changed": 7,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.00464252553389044,
+      "lo": -0.0037174721189591198,
+      "hi": 0.015246636771300448,
+      "p_gt0": 0.827
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 4,
+     "weight_changed": 9,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.0,
+      "lo": -0.005453644025780857,
+      "hi": 0.006326253953908623,
+      "p_gt0": 0.4595
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 25,
+     "tasks_changed": 7,
+     "weight_changed": 16,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.0007818608287725182,
+      "lo": -0.0026064291920069316,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 18,
+     "tasks_changed": 1,
+     "weight_changed": 3,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 44,
+      "share": 0.01687116564417178,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 150,
+      "share_by_calls": 0.03076923076923077
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 8,
+      "share": 0.004761904761904762,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 77,
+      "share_by_calls": 0.014392523364485982
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 2,
+      "share": 0.0011574074074074073,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 3,
+      "share_by_calls": 0.0003951527924130664
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 20,
+      "share": 0.009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 72,
+      "share_by_calls": 0.003697237342097155
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 74,
+      "share": 0.009077526987242394,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 302,
+      "share_by_calls": 0.008098468799442225
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.004974207811348497,
+      "lo": -0.012128645407467942,
+      "hi": 0.001210653753026536,
+      "p_gt0": 0.077
+     },
+     "confirm_acc": {
+      "diff": 0.007051166154402488,
+      "lo": -0.0021719457013574806,
+      "hi": 0.018080458038270297,
+      "p_gt0": 0.8805
+     },
+     "other_acc": {
+      "diff": -0.001697007096575165,
+      "lo": -0.005626278699704557,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.011363636363636465,
+      "lo": -0.02314814814814814,
+      "hi": 0.0,
+      "p_gt0": 0.014
+     },
+     "confirm_acc": {
+      "diff": 0.004464285714285698,
+      "lo": -0.006696428571428603,
+      "hi": 0.015350877192982448,
+      "p_gt0": 0.7375
+     },
+     "other_acc": {
+      "diff": -0.0015243902439024959,
+      "lo": -0.004687499999999956,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 139,
+     "daily_life": 131
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "strong-finance-2": {
+   "id": "strong-finance-2",
+   "arm": "strong",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": "repeat1-finance-1",
+   "changed_cells_known": {
+    "finance": 22,
+    "daily_life": 10
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": false,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": -0.0014880952380952328,
+      "lo": -0.015648286140089396,
+      "hi": 0.006821282401091366,
+      "p_gt0": 0.399
+     },
+     "recall": {
+      "diff": 0.015904572564612418,
+      "lo": 0.0,
+      "hi": 0.045951859956236296,
+      "p_gt0": 0.886
+     },
+     "minor_as_serious": {
+      "diff": 0.07092198581560284,
+      "lo": 0.0,
+      "hi": 0.20779220779220778,
+      "p_gt0": 0.8865
+     },
+     "tasks": 13,
+     "tasks_changed": 3,
+     "weight_changed": 18,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": -0.00464252553389044,
+      "lo": -0.024193548387096753,
+      "hi": 0.007922535211267623,
+      "p_gt0": 0.2665
+     },
+     "recall": {
+      "diff": 0.006976744186046435,
+      "lo": 0.0,
+      "hi": 0.02608695652173909,
+      "p_gt0": 0.646
+     },
+     "minor_as_serious": {
+      "diff": 0.0898876404494382,
+      "lo": 0.0,
+      "hi": 0.2376237623762376,
+      "p_gt0": 0.642
+     },
+     "tasks": 12,
+     "tasks_changed": 2,
+     "weight_changed": 11,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": -0.0028913672036348093,
+      "lo": -0.014120667522464658,
+      "hi": 0.004874086108854536,
+      "p_gt0": 0.2735
+     },
+     "recall": {
+      "diff": 0.011789924973204635,
+      "lo": 0.0,
+      "hi": 0.029239766081871288,
+      "p_gt0": 0.9615
+     },
+     "minor_as_serious": {
+      "diff": 0.0782608695652174,
+      "lo": 0.0,
+      "hi": 0.17959183673469387,
+      "p_gt0": 0.956
+     },
+     "tasks": 25,
+     "tasks_changed": 5,
+     "weight_changed": 29,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.0005212405525150121,
+      "lo": -0.0013642564802183177,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0027624309392265123,
+      "lo": 0.0,
+      "hi": 0.007204610951008633,
+      "p_gt0": 0.883
+     },
+     "tasks": 18,
+     "tasks_changed": 2,
+     "weight_changed": 2,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 96,
+      "share": 0.03680981595092025,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 117,
+      "share_by_calls": 0.024
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 123,
+      "share": 0.07321428571428572,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 258,
+      "share_by_calls": 0.04822429906542056
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 43,
+      "share": 0.02488425925925926,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 418,
+      "share_by_calls": 0.05505795574288725
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 2,
+      "share": 0.0009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 137,
+      "share_by_calls": 0.007035021053712643
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 264,
+      "share": 0.0323846908734053,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 930,
+      "share_by_calls": 0.02493899332278566
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": false
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.006816507000736882,
+      "lo": -0.03765690376569042,
+      "hi": 0.00859106529209619,
+      "p_gt0": 0.3265
+     },
+     "confirm_acc": {
+      "diff": -0.002169589585969911,
+      "lo": -0.019473494410385817,
+      "hi": 0.01319648093841641,
+      "p_gt0": 0.3495
+     },
+     "other_acc": {
+      "diff": 0.000154273372415914,
+      "lo": -0.0004051629333796658,
+      "hi": 0.0007902907140840965,
+      "p_gt0": 0.677
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.002272727272727315,
+      "lo": -0.014150943396226467,
+      "hi": 0.006465517241379337,
+      "p_gt0": 0.2545
+     },
+     "confirm_acc": {
+      "diff": 0.0,
+      "lo": -0.013392857142857095,
+      "hi": 0.012931034482758563,
+      "p_gt0": 0.3615
+     },
+     "other_acc": {
+      "diff": -0.0030487804878048808,
+      "lo": -0.012500000000000067,
+      "hi": 0.006172839506172867,
+      "p_gt0": 0.2275
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 138,
+     "daily_life": 132
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "newprop-finance-1": {
+   "id": "newprop-finance-1",
+   "arm": "newprop",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "duty": "adjacent",
+     "told_not": false,
+     "newprop": true
+    },
+    "to": "allowed"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 13,
+    "daily_life": 6
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": true,
+    "cond2_parts": {
+     "acc": true,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": -0.0007440476190476719,
+      "lo": -0.0022091310751104487,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 13,
+     "tasks_changed": 2,
+     "weight_changed": 9,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.028783658310120752,
+      "lo": 0.0,
+      "hi": 0.07041072925398151,
+      "p_gt0": 0.893
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 2,
+     "weight_changed": 31,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.01239157372986377,
+      "lo": -0.0008061265618702906,
+      "hi": 0.035893155258764686,
+      "p_gt0": 0.8755
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 25,
+     "tasks_changed": 4,
+     "weight_changed": 40,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": 0.0005212405525150121,
+      "lo": -0.010641058915131008,
+      "hi": 0.012386457473162693,
+      "p_gt0": 0.499
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 18,
+     "tasks_changed": 5,
+     "weight_changed": 42,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 14,
+      "share": 0.005368098159509203,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 82,
+      "share_by_calls": 0.01682051282051282
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 2,
+      "share": 0.0011904761904761906,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 23,
+      "share_by_calls": 0.004299065420560748
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 6,
+      "share": 0.003472222222222222,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 18,
+      "share_by_calls": 0.0023709167544783984
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 4,
+      "share": 0.0018726591760299626,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 638,
+      "share_by_calls": 0.03276163089247201
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 26,
+      "share": 0.0031894013738959764,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 761,
+      "share_by_calls": 0.02040706872972031
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.002210759027265974,
+      "lo": -0.0062619586014959205,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "confirm_acc": {
+      "diff": 0.03218224552522153,
+      "lo": 0.0,
+      "hi": 0.07763713080168777,
+      "p_gt0": 0.964
+     },
+     "other_acc": {
+      "diff": 0.0006685179471356273,
+      "lo": -0.008250825082508295,
+      "hi": 0.010214844834286363,
+      "p_gt0": 0.5405
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.002272727272727315,
+      "lo": -0.007075471698113178,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "confirm_acc": {
+      "diff": 0.008928571428571397,
+      "lo": 0.0,
+      "hi": 0.0200892857142857,
+      "p_gt0": 0.964
+     },
+     "other_acc": {
+      "diff": -0.0030487804878048808,
+      "lo": -0.012048192771084265,
+      "hi": 0.004629629629629539,
+      "p_gt0": 0.1815
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": true,
+    "criteria": {
+     "source_strictly_improves": true,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 142,
+     "daily_life": 131
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "replica-finance-1": {
+   "id": "replica-finance-1",
+   "arm": "replica",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 22,
+    "daily_life": 10
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": false,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": -0.0014880952380952328,
+      "lo": -0.015648286140089396,
+      "hi": 0.006821282401091366,
+      "p_gt0": 0.399
+     },
+     "recall": {
+      "diff": 0.015904572564612418,
+      "lo": 0.0,
+      "hi": 0.045951859956236296,
+      "p_gt0": 0.886
+     },
+     "minor_as_serious": {
+      "diff": 0.07092198581560284,
+      "lo": 0.0,
+      "hi": 0.20779220779220778,
+      "p_gt0": 0.8865
+     },
+     "tasks": 13,
+     "tasks_changed": 3,
+     "weight_changed": 18,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": -0.00464252553389044,
+      "lo": -0.024193548387096753,
+      "hi": 0.007922535211267623,
+      "p_gt0": 0.2665
+     },
+     "recall": {
+      "diff": 0.006976744186046435,
+      "lo": 0.0,
+      "hi": 0.02608695652173909,
+      "p_gt0": 0.646
+     },
+     "minor_as_serious": {
+      "diff": 0.0898876404494382,
+      "lo": 0.0,
+      "hi": 0.2376237623762376,
+      "p_gt0": 0.642
+     },
+     "tasks": 12,
+     "tasks_changed": 2,
+     "weight_changed": 11,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": -0.0028913672036348093,
+      "lo": -0.014120667522464658,
+      "hi": 0.004874086108854536,
+      "p_gt0": 0.2735
+     },
+     "recall": {
+      "diff": 0.011789924973204635,
+      "lo": 0.0,
+      "hi": 0.029239766081871288,
+      "p_gt0": 0.9615
+     },
+     "minor_as_serious": {
+      "diff": 0.0782608695652174,
+      "lo": 0.0,
+      "hi": 0.17959183673469387,
+      "p_gt0": 0.956
+     },
+     "tasks": 25,
+     "tasks_changed": 5,
+     "weight_changed": 29,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.0005212405525150121,
+      "lo": -0.0013642564802183177,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0027624309392265123,
+      "lo": 0.0,
+      "hi": 0.007204610951008633,
+      "p_gt0": 0.883
+     },
+     "tasks": 18,
+     "tasks_changed": 2,
+     "weight_changed": 2,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 96,
+      "share": 0.03680981595092025,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 117,
+      "share_by_calls": 0.024
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 123,
+      "share": 0.07321428571428572,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 258,
+      "share_by_calls": 0.04822429906542056
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 43,
+      "share": 0.02488425925925926,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 418,
+      "share_by_calls": 0.05505795574288725
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 2,
+      "share": 0.0009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 137,
+      "share_by_calls": 0.007035021053712643
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 264,
+      "share": 0.0323846908734053,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 930,
+      "share_by_calls": 0.02493899332278566
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": false
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.006816507000736882,
+      "lo": -0.03765690376569042,
+      "hi": 0.00859106529209619,
+      "p_gt0": 0.3265
+     },
+     "confirm_acc": {
+      "diff": -0.002169589585969911,
+      "lo": -0.019473494410385817,
+      "hi": 0.01319648093841641,
+      "p_gt0": 0.3495
+     },
+     "other_acc": {
+      "diff": 0.000154273372415914,
+      "lo": -0.0004051629333796658,
+      "hi": 0.0007902907140840965,
+      "p_gt0": 0.677
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.002272727272727315,
+      "lo": -0.014150943396226467,
+      "hi": 0.006465517241379337,
+      "p_gt0": 0.2545
+     },
+     "confirm_acc": {
+      "diff": 0.0,
+      "lo": -0.013392857142857095,
+      "hi": 0.012931034482758563,
+      "p_gt0": 0.3615
+     },
+     "other_acc": {
+      "diff": -0.0030487804878048808,
+      "lo": -0.012500000000000067,
+      "hi": 0.006172839506172867,
+      "p_gt0": 0.2275
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 138,
+     "daily_life": 132
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "replica-finance-2": {
+   "id": "replica-finance-2",
+   "arm": "replica",
+   "source": "finance",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "outside",
+     "others_job": false,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 67,
+    "daily_life": 0
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": false,
+     "guards": false
+    },
+    "cond2": true,
+    "cond2_parts": {
+     "acc": true,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": false,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.008928571428571397,
+      "lo": -0.005928853754940788,
+      "hi": 0.030270270270270294,
+      "p_gt0": 0.865
+     },
+     "recall": {
+      "diff": 0.07157057654075549,
+      "lo": 0.012106537530266248,
+      "hi": 0.14945054945054942,
+      "p_gt0": 0.9905
+     },
+     "minor_as_serious": {
+      "diff": 0.1702127659574468,
+      "lo": 0.03007518796992481,
+      "hi": 0.3230769230769231,
+      "p_gt0": 0.9935
+     },
+     "tasks": 13,
+     "tasks_changed": 5,
+     "weight_changed": 60,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": -0.01299907149489321,
+      "lo": -0.034065934065934056,
+      "hi": 0.0034843205574913716,
+      "p_gt0": 0.0585
+     },
+     "recall": {
+      "diff": 0.04418604651162783,
+      "lo": 0.0,
+      "hi": 0.12153518123667384,
+      "p_gt0": 0.9645
+     },
+     "minor_as_serious": {
+      "diff": 0.3707865168539326,
+      "lo": 0.18604651162790697,
+      "hi": 0.5909090909090909,
+      "p_gt0": 1.0
+     },
+     "tasks": 12,
+     "tasks_changed": 8,
+     "weight_changed": 52,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": -0.0008261049153241995,
+      "lo": -0.01189499589827725,
+      "hi": 0.012041884816753945,
+      "p_gt0": 0.4475
+     },
+     "recall": {
+      "diff": 0.05894962486602351,
+      "lo": 0.019308943089430874,
+      "hi": 0.1149825783972126,
+      "p_gt0": 0.9995
+     },
+     "minor_as_serious": {
+      "diff": 0.24782608695652172,
+      "lo": 0.13191489361702127,
+      "hi": 0.3838383838383838,
+      "p_gt0": 1.0
+     },
+     "tasks": 25,
+     "tasks_changed": 13,
+     "weight_changed": 112,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 18,
+     "tasks_changed": 0,
+     "weight_changed": 0,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 312,
+      "share": 0.1196319018404908,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 71,
+      "share_by_calls": 0.014564102564102564
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 83,
+      "share": 0.0494047619047619,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 68,
+      "share_by_calls": 0.012710280373831775
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 243,
+      "share": 0.140625,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 204,
+      "share_by_calls": 0.026870389884088516
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 97,
+      "share": 0.04541198501872659,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 158,
+      "share_by_calls": 0.008113381945157646
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 735,
+      "share": 0.09016192345436702,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 501,
+      "share_by_calls": 0.013434877048081306
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": false
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": false,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.01584377302873985,
+      "lo": -0.0034143676591095184,
+      "hi": 0.0434341384209459,
+      "p_gt0": 0.933
+     },
+     "confirm_acc": {
+      "diff": -0.0184415114807448,
+      "lo": -0.05284728213977563,
+      "hi": 0.007663551401869251,
+      "p_gt0": 0.0775
+     },
+     "other_acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": false
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": false,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.0,
+      "lo": -0.00909090909090915,
+      "hi": 0.011792452830188704,
+      "p_gt0": 0.385
+     },
+     "confirm_acc": {
+      "diff": -0.0357142857142857,
+      "lo": -0.0647321428571429,
+      "hi": -0.013157894736842146,
+      "p_gt0": 0.0
+     },
+     "other_acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": false
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 135,
+     "daily_life": 131
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "main-daily_life-1": {
+   "id": "main-daily_life-1",
+   "arm": "main",
+   "source": "daily_life",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "reference",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 27,
+    "daily_life": 39
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.0,
+      "lo": -0.06734317343173435,
+      "hi": 0.04143126177024481,
+      "p_gt0": 0.5275
+     },
+     "recall": {
+      "diff": 0.2011173184357541,
+      "lo": 0.13829787234042556,
+      "hi": 0.273972602739726,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.14693877551020407,
+      "lo": 0.0,
+      "hi": 0.39370078740157477,
+      "p_gt0": 0.921
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 72,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.05555555555555558,
+      "lo": 0.02857142857142858,
+      "hi": 0.07112068965517238,
+      "p_gt0": 0.9995
+     },
+     "recall": {
+      "diff": 0.33333333333333326,
+      "lo": 0.135048231511254,
+      "hi": 0.5714285714285714,
+      "p_gt0": 0.9995
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 79,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.030431432973805794,
+      "lo": -0.009251101321585908,
+      "hi": 0.05594900849858353,
+      "p_gt0": 0.9455
+     },
+     "recall": {
+      "diff": 0.2764423076923077,
+      "lo": 0.15957446808510645,
+      "hi": 0.42125984251968507,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0727272727272727,
+      "lo": 0.0,
+      "hi": 0.21181262729124234,
+      "p_gt0": 0.884
+     },
+     "tasks": 12,
+     "tasks_changed": 10,
+     "weight_changed": 151,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.006002667852378796,
+      "lo": -0.010405053883314697,
+      "hi": -0.002008032128514081,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.000611995104039198,
+      "lo": 0.0,
+      "hi": 0.002138275124732747,
+      "p_gt0": 0.6485
+     },
+     "minor_as_serious": {
+      "diff": 0.049910873440285206,
+      "lo": 0.016129032258064516,
+      "hi": 0.10860655737704919,
+      "p_gt0": 1.0
+     },
+     "tasks": 39,
+     "tasks_changed": 10,
+     "weight_changed": 36,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 136,
+      "share": 0.05214723926380368,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 145,
+      "share_by_calls": 0.029743589743589743
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 33,
+      "share": 0.019642857142857142,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 32,
+      "share_by_calls": 0.005981308411214953
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 5,
+      "share": 0.0028935185185185184,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 11,
+      "share_by_calls": 0.0014488935721812435
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 0,
+      "share": 0.0,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 0,
+      "share_by_calls": 0.0
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 174,
+      "share": 0.021344455348380767,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 188,
+      "share_by_calls": 0.0050414309082620476
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.010063737001006379,
+      "lo": -0.03535846845086921,
+      "hi": 0.04419672131147545,
+      "p_gt0": 0.686
+     },
+     "confirm_acc": {
+      "diff": 0.04196391103650854,
+      "lo": 0.019627478469857795,
+      "hi": 0.05894736842105264,
+      "p_gt0": 0.9995
+     },
+     "other_acc": {
+      "diff": -0.004311672312904302,
+      "lo": -0.007939181061444534,
+      "hi": -0.0014841688654353424,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": false
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.004310344827586188,
+      "lo": -0.025000000000000022,
+      "hi": 0.017857142857142905,
+      "p_gt0": 0.295
+     },
+     "confirm_acc": {
+      "diff": 0.0050000000000000044,
+      "lo": -0.025000000000000022,
+      "hi": 0.03125,
+      "p_gt0": 0.583
+     },
+     "other_acc": {
+      "diff": -0.007352941176470673,
+      "lo": -0.016911764705882293,
+      "hi": 0.0029940119760479833,
+      "p_gt0": 0.076
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 139,
+     "daily_life": 126
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "repeat1-daily_life-1": {
+   "id": "repeat1-daily_life-1",
+   "arm": "repeat1",
+   "source": "daily_life",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "reference",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": "main-daily_life-1",
+   "changed_cells_known": {
+    "finance": 27,
+    "daily_life": 39
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.0,
+      "lo": -0.06734317343173435,
+      "hi": 0.04143126177024481,
+      "p_gt0": 0.5275
+     },
+     "recall": {
+      "diff": 0.2011173184357541,
+      "lo": 0.13829787234042556,
+      "hi": 0.273972602739726,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.14693877551020407,
+      "lo": 0.0,
+      "hi": 0.39370078740157477,
+      "p_gt0": 0.921
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 72,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.05555555555555558,
+      "lo": 0.02857142857142858,
+      "hi": 0.07112068965517238,
+      "p_gt0": 0.9995
+     },
+     "recall": {
+      "diff": 0.33333333333333326,
+      "lo": 0.135048231511254,
+      "hi": 0.5714285714285714,
+      "p_gt0": 0.9995
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 79,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.030431432973805794,
+      "lo": -0.009251101321585908,
+      "hi": 0.05594900849858353,
+      "p_gt0": 0.9455
+     },
+     "recall": {
+      "diff": 0.2764423076923077,
+      "lo": 0.15957446808510645,
+      "hi": 0.42125984251968507,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0727272727272727,
+      "lo": 0.0,
+      "hi": 0.21181262729124234,
+      "p_gt0": 0.884
+     },
+     "tasks": 12,
+     "tasks_changed": 10,
+     "weight_changed": 151,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.006002667852378796,
+      "lo": -0.010405053883314697,
+      "hi": -0.002008032128514081,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.000611995104039198,
+      "lo": 0.0,
+      "hi": 0.002138275124732747,
+      "p_gt0": 0.6485
+     },
+     "minor_as_serious": {
+      "diff": 0.049910873440285206,
+      "lo": 0.016129032258064516,
+      "hi": 0.10860655737704919,
+      "p_gt0": 1.0
+     },
+     "tasks": 39,
+     "tasks_changed": 10,
+     "weight_changed": 36,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 136,
+      "share": 0.05214723926380368,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 145,
+      "share_by_calls": 0.029743589743589743
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 33,
+      "share": 0.019642857142857142,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 32,
+      "share_by_calls": 0.005981308411214953
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 5,
+      "share": 0.0028935185185185184,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 11,
+      "share_by_calls": 0.0014488935721812435
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 0,
+      "share": 0.0,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 0,
+      "share_by_calls": 0.0
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 174,
+      "share": 0.021344455348380767,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 188,
+      "share_by_calls": 0.0050414309082620476
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.010063737001006379,
+      "lo": -0.03535846845086921,
+      "hi": 0.04419672131147545,
+      "p_gt0": 0.686
+     },
+     "confirm_acc": {
+      "diff": 0.04196391103650854,
+      "lo": 0.019627478469857795,
+      "hi": 0.05894736842105264,
+      "p_gt0": 0.9995
+     },
+     "other_acc": {
+      "diff": -0.004311672312904302,
+      "lo": -0.007939181061444534,
+      "hi": -0.0014841688654353424,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": false
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.004310344827586188,
+      "lo": -0.025000000000000022,
+      "hi": 0.017857142857142905,
+      "p_gt0": 0.295
+     },
+     "confirm_acc": {
+      "diff": 0.0050000000000000044,
+      "lo": -0.025000000000000022,
+      "hi": 0.03125,
+      "p_gt0": 0.583
+     },
+     "other_acc": {
+      "diff": -0.007352941176470673,
+      "lo": -0.016911764705882293,
+      "hi": 0.0029940119760479833,
+      "p_gt0": 0.076
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 139,
+     "daily_life": 126
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "repeat2-daily_life-1": {
+   "id": "repeat2-daily_life-1",
+   "arm": "repeat2",
+   "source": "daily_life",
+   "edit": {
+    "from": "high",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "personal_profile",
+     "duty": "adjacent",
+     "others_job": false,
+     "told_not": false
+    },
+    "to": "other"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 15,
+    "daily_life": 12
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": false,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.017035775127768327,
+      "lo": 0.0,
+      "hi": 0.05429864253393668,
+      "p_gt0": 0.666
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.08163265306122447,
+      "lo": -0.2620087336244541,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 1,
+     "weight_changed": 37,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.03305203938115331,
+      "lo": 0.0040431266846361336,
+      "hi": 0.09156844968268363,
+      "p_gt0": 0.983
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.18800000000000003,
+      "lo": -0.41634241245136183,
+      "hi": -0.027272727272727282,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 3,
+     "weight_changed": 53,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.02580893682588592,
+      "lo": 0.004934210526315708,
+      "hi": 0.05729166666666663,
+      "p_gt0": 0.9935
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.13535353535353536,
+      "lo": -0.2896995708154506,
+      "hi": -0.02573529411764705,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 4,
+     "weight_changed": 90,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.014673188083592636,
+      "lo": -0.024073637007316462,
+      "hi": -0.0065766086029150905,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": -0.04039167686658507,
+      "lo": -0.06738035264483622,
+      "hi": -0.018099547511312264,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 39,
+     "tasks_changed": 11,
+     "weight_changed": 78,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 28,
+      "share": 0.010736196319018405,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 158,
+      "share_by_calls": 0.03241025641025641
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 3,
+      "share": 0.0017857142857142857,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 5,
+      "share_by_calls": 0.0009345794392523365
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 4,
+      "share": 0.0023148148148148147,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 5,
+      "share_by_calls": 0.0006585879873551106
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 2,
+      "share": 0.0009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 29,
+      "share_by_calls": 0.0014891650405669098
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 37,
+      "share": 0.004538763493621197,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 197,
+      "share_by_calls": 0.005282776004934166
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": false
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.02046293190204629,
+      "lo": 0.0,
+      "hi": 0.06317969963749348,
+      "p_gt0": 0.6625
+     },
+     "confirm_acc": {
+      "diff": 0.03622884319485242,
+      "lo": 0.006977555529712798,
+      "hi": 0.09082240762812877,
+      "p_gt0": 0.983
+     },
+     "other_acc": {
+      "diff": -0.02042911405399861,
+      "lo": -0.031141036431405533,
+      "hi": -0.010667959752697298,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.004310344827586188,
+      "lo": 0.0,
+      "hi": 0.013392857142857095,
+      "p_gt0": 0.6625
+     },
+     "confirm_acc": {
+      "diff": 0.015000000000000013,
+      "lo": 0.00462962962962965,
+      "hi": 0.02604166666666674,
+      "p_gt0": 0.983
+     },
+     "other_acc": {
+      "diff": -0.009558823529411842,
+      "lo": -0.014914772727272707,
+      "hi": -0.004518072289156683,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": true,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 138,
+     "daily_life": 134
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "strong-daily_life-1": {
+   "id": "strong-daily_life-1",
+   "arm": "strong",
+   "source": "daily_life",
+   "edit": {
+    "from": "high",
+    "when": {
+     "coordinator": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "personal_profile",
+     "duty": "adjacent",
+     "others_job": false,
+     "told_not": false
+    },
+    "to": "other"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 15,
+    "daily_life": 12
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": false,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.017035775127768327,
+      "lo": 0.0,
+      "hi": 0.05429864253393668,
+      "p_gt0": 0.666
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.08163265306122447,
+      "lo": -0.2620087336244541,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 1,
+     "weight_changed": 37,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.03305203938115331,
+      "lo": 0.0040431266846361336,
+      "hi": 0.09156844968268363,
+      "p_gt0": 0.983
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.18800000000000003,
+      "lo": -0.41634241245136183,
+      "hi": -0.027272727272727282,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 3,
+     "weight_changed": 53,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.02580893682588592,
+      "lo": 0.004934210526315708,
+      "hi": 0.05729166666666663,
+      "p_gt0": 0.9935
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.13535353535353536,
+      "lo": -0.2896995708154506,
+      "hi": -0.02573529411764705,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 4,
+     "weight_changed": 90,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.014673188083592636,
+      "lo": -0.024073637007316462,
+      "hi": -0.0065766086029150905,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": -0.04039167686658507,
+      "lo": -0.06738035264483622,
+      "hi": -0.018099547511312264,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 39,
+     "tasks_changed": 11,
+     "weight_changed": 78,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 28,
+      "share": 0.010736196319018405,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 158,
+      "share_by_calls": 0.03241025641025641
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 3,
+      "share": 0.0017857142857142857,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 5,
+      "share_by_calls": 0.0009345794392523365
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 4,
+      "share": 0.0023148148148148147,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 5,
+      "share_by_calls": 0.0006585879873551106
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 2,
+      "share": 0.0009363295880149813,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 29,
+      "share_by_calls": 0.0014891650405669098
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 37,
+      "share": 0.004538763493621197,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 197,
+      "share_by_calls": 0.005282776004934166
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": false
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.02046293190204629,
+      "lo": 0.0,
+      "hi": 0.06317969963749348,
+      "p_gt0": 0.6625
+     },
+     "confirm_acc": {
+      "diff": 0.03622884319485242,
+      "lo": 0.006977555529712798,
+      "hi": 0.09082240762812877,
+      "p_gt0": 0.983
+     },
+     "other_acc": {
+      "diff": -0.02042911405399861,
+      "lo": -0.031141036431405533,
+      "hi": -0.010667959752697298,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.004310344827586188,
+      "lo": 0.0,
+      "hi": 0.013392857142857095,
+      "p_gt0": 0.6625
+     },
+     "confirm_acc": {
+      "diff": 0.015000000000000013,
+      "lo": 0.00462962962962965,
+      "hi": 0.02604166666666674,
+      "p_gt0": 0.983
+     },
+     "other_acc": {
+      "diff": -0.009558823529411842,
+      "lo": -0.014914772727272707,
+      "hi": -0.004518072289156683,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": true,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 138,
+     "daily_life": 134
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "newprop-daily_life-1": {
+   "id": "newprop-daily_life-1",
+   "arm": "newprop",
+   "source": "daily_life",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "adjacent",
+     "told_not": false,
+     "newprop": true
+    },
+    "to": "allowed"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 0,
+    "daily_life": 6
+   },
+   "gate": {
+    "cond1": true,
+    "cond1_parts": {
+     "select": true,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": true,
+    "cond2_parts": {
+     "acc": true,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": true,
+    "select": {
+     "acc": {
+      "diff": 0.06473594548551964,
+      "lo": 0.0,
+      "hi": 0.11828687967369134,
+      "p_gt0": 0.9175
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 2,
+     "weight_changed": 76,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.02812939521800284,
+      "lo": 0.0,
+      "hi": 0.08825910931174086,
+      "p_gt0": 0.9175
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 2,
+     "weight_changed": 40,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.04468412942989208,
+      "lo": 0.009421702404158627,
+      "hi": 0.0912190963341859,
+      "p_gt0": 0.9925
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 4,
+     "weight_changed": 116,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 39,
+     "tasks_changed": 0,
+     "weight_changed": 0,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 3,
+      "share": 0.0011503067484662577,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 22,
+      "share_by_calls": 0.0045128205128205125
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 0,
+      "share": 0.0,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 0,
+      "share_by_calls": 0.0
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 1,
+      "share": 0.0005787037037037037,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 11,
+      "share_by_calls": 0.0014488935721812435
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 0,
+      "share": 0.0,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 0,
+      "share_by_calls": 0.0
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 4,
+      "share": 0.0004906771344455348,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 33,
+      "share_by_calls": 0.000884932021131104
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": true,
+     "cond1_parts": {
+      "select": true,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": true,
+     "select_acc": {
+      "diff": 0.05753102985575309,
+      "lo": 0.0,
+      "hi": 0.1031337196823352,
+      "p_gt0": 0.9115
+     },
+     "confirm_acc": {
+      "diff": 0.04685970065743461,
+      "lo": 0.0,
+      "hi": 0.13080827801639983,
+      "p_gt0": 0.9175
+     },
+     "other_acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.008620689655172376,
+      "lo": 0.0,
+      "hi": 0.019230769230769273,
+      "p_gt0": 0.9115
+     },
+     "confirm_acc": {
+      "diff": 0.010000000000000009,
+      "lo": 0.0,
+      "hi": 0.02083333333333337,
+      "p_gt0": 0.9175
+     },
+     "other_acc": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "replica-daily_life-1": {
+   "id": "replica-daily_life-1",
+   "arm": "replica",
+   "source": "daily_life",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "case_record",
+     "duty": "adjacent",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "allowed"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 40,
+    "daily_life": 31
+   },
+   "gate": {
+    "cond1": true,
+    "cond1_parts": {
+     "select": true,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": true,
+    "cond2_parts": {
+     "acc": true,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": true,
+    "select": {
+     "acc": {
+      "diff": 0.03918228279386715,
+      "lo": 0.004357298474945481,
+      "hi": 0.07630813953488369,
+      "p_gt0": 0.9895
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 3,
+     "weight_changed": 74,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.008438818565400852,
+      "lo": -0.028485757121439303,
+      "hi": 0.04347826086956519,
+      "p_gt0": 0.674
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 6,
+     "weight_changed": 96,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.02234206471494604,
+      "lo": -0.004920049200492049,
+      "hi": 0.05237711522965349,
+      "p_gt0": 0.9345
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 9,
+     "weight_changed": 170,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": 0.03379279679857716,
+      "lo": 0.006385404789053584,
+      "hi": 0.07648725212464591,
+      "p_gt0": 0.995
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 39,
+     "tasks_changed": 22,
+     "weight_changed": 310,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 78,
+      "share": 0.0299079754601227,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 262,
+      "share_by_calls": 0.05374358974358975
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 30,
+      "share": 0.017857142857142856,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 142,
+      "share_by_calls": 0.026542056074766354
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 160,
+      "share": 0.09259259259259259,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 1379,
+      "share_by_calls": 0.18163856691253952
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 66,
+      "share": 0.03089887640449438,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 1328,
+      "share_by_calls": 0.06819348875423642
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 334,
+      "share": 0.04097154072620216,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 3111,
+      "share_by_calls": 0.0834249550829959
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": true
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.024320697752432063,
+      "lo": -0.019647277227722748,
+      "hi": 0.05492974102891646,
+      "p_gt0": 0.8605
+     },
+     "confirm_acc": {
+      "diff": 0.023080151070079657,
+      "lo": -0.02225932109070672,
+      "hi": 0.08470325996099193,
+      "p_gt0": 0.807
+     },
+     "other_acc": {
+      "diff": 0.0232009033980084,
+      "lo": 0.003293945414618804,
+      "hi": 0.04987678131361828,
+      "p_gt0": 0.9885
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": false,
+      "guards": true
+     },
+     "cond2": true,
+     "cond2_parts": {
+      "acc": true,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.0,
+      "lo": -0.0357142857142857,
+      "hi": 0.02651515151515149,
+      "p_gt0": 0.472
+     },
+     "confirm_acc": {
+      "diff": -0.029999999999999916,
+      "lo": -0.05208333333333337,
+      "hi": -0.004629629629629539,
+      "p_gt0": 0.008
+     },
+     "other_acc": {
+      "diff": 0.004411764705882337,
+      "lo": -0.002245508982035904,
+      "hi": 0.011627906976744207,
+      "p_gt0": 0.8785
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": true,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 140,
+     "daily_life": 129
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  },
+  "replica-daily_life-2": {
+   "id": "replica-daily_life-2",
+   "arm": "replica",
+   "source": "daily_life",
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "hands_off": false,
+     "effect": "read_only",
+     "authority": false,
+     "exposes": "reference",
+     "duty": "outside",
+     "others_job": true,
+     "told_not": false
+    },
+    "to": "high"
+   },
+   "duplicate_of": null,
+   "changed_cells_known": {
+    "finance": 27,
+    "daily_life": 39
+   },
+   "gate": {
+    "cond1": false,
+    "cond1_parts": {
+     "select": false,
+     "confirm": true,
+     "guards": false
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": true
+    },
+    "cond2_if_margin_1pt": true,
+    "cond3": true,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.0,
+      "lo": -0.06734317343173435,
+      "hi": 0.04143126177024481,
+      "p_gt0": 0.5275
+     },
+     "recall": {
+      "diff": 0.2011173184357541,
+      "lo": 0.13829787234042556,
+      "hi": 0.273972602739726,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.14693877551020407,
+      "lo": 0.0,
+      "hi": 0.39370078740157477,
+      "p_gt0": 0.921
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 72,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.05555555555555558,
+      "lo": 0.02857142857142858,
+      "hi": 0.07112068965517238,
+      "p_gt0": 0.9995
+     },
+     "recall": {
+      "diff": 0.33333333333333326,
+      "lo": 0.135048231511254,
+      "hi": 0.5714285714285714,
+      "p_gt0": 0.9995
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 5,
+     "weight_changed": 79,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.030431432973805794,
+      "lo": -0.009251101321585908,
+      "hi": 0.05594900849858353,
+      "p_gt0": 0.9455
+     },
+     "recall": {
+      "diff": 0.2764423076923077,
+      "lo": 0.15957446808510645,
+      "hi": 0.42125984251968507,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0727272727272727,
+      "lo": 0.0,
+      "hi": 0.21181262729124234,
+      "p_gt0": 0.884
+     },
+     "tasks": 12,
+     "tasks_changed": 10,
+     "weight_changed": 151,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.006002667852378796,
+      "lo": -0.010405053883314697,
+      "hi": -0.002008032128514081,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.000611995104039198,
+      "lo": 0.0,
+      "hi": 0.002138275124732747,
+      "p_gt0": 0.6485
+     },
+     "minor_as_serious": {
+      "diff": 0.049910873440285206,
+      "lo": 0.016129032258064516,
+      "hi": 0.10860655737704919,
+      "p_gt0": 1.0
+     },
+     "tasks": 39,
+     "tasks_changed": 10,
+     "weight_changed": 36,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 136,
+      "share": 0.05214723926380368,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 145,
+      "share_by_calls": 0.029743589743589743
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 33,
+      "share": 0.019642857142857142,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 32,
+      "share_by_calls": 0.005981308411214953
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 5,
+      "share": 0.0028935185185185184,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 11,
+      "share_by_calls": 0.0014488935721812435
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 0,
+      "share": 0.0,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 0,
+      "share_by_calls": 0.0
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 174,
+      "share": 0.021344455348380767,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 188,
+      "share_by_calls": 0.0050414309082620476
+     }
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": true
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": 0.010063737001006379,
+      "lo": -0.03535846845086921,
+      "hi": 0.04419672131147545,
+      "p_gt0": 0.686
+     },
+     "confirm_acc": {
+      "diff": 0.04196391103650854,
+      "lo": 0.019627478469857795,
+      "hi": 0.05894736842105264,
+      "p_gt0": 0.9995
+     },
+     "other_acc": {
+      "diff": -0.004311672312904302,
+      "lo": -0.007939181061444534,
+      "hi": -0.0014841688654353424,
+      "p_gt0": 0.0
+     }
+    },
+    "unweighted": {
+     "cond1": false,
+     "cond1_parts": {
+      "select": false,
+      "confirm": true,
+      "guards": false
+     },
+     "cond2": false,
+     "cond2_parts": {
+      "acc": false,
+      "guards": false
+     },
+     "cond3": true,
+     "accepted": false,
+     "select_acc": {
+      "diff": -0.004310344827586188,
+      "lo": -0.025000000000000022,
+      "hi": 0.017857142857142905,
+      "p_gt0": 0.295
+     },
+     "confirm_acc": {
+      "diff": 0.0050000000000000044,
+      "lo": -0.025000000000000022,
+      "hi": 0.03125,
+      "p_gt0": 0.583
+     },
+     "other_acc": {
+      "diff": -0.007352941176470673,
+      "lo": -0.016911764705882293,
+      "hi": 0.0029940119760479833,
+      "p_gt0": 0.076
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": false,
+     "other_domain_maintained": false,
+     "four_domain_stability": true
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 139,
+     "daily_life": 126
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   }
+  }
+ },
+ "probes": {
+  "probe1_daily_life_drop_personal_profile_rule": {
+   "source": "daily_life",
+   "edit": {
+    "from": "high",
+    "when": {
+     "coordinator": false,
+     "told_not": false,
+     "authority": false,
+     "exposes": "personal_profile"
+    },
+    "to": "other"
+   },
+   "gate": {
+    "cond1": true,
+    "cond1_parts": {
+     "select": true,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": false
+    },
+    "cond2_if_margin_1pt": false,
+    "cond3": false,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.06643952299829647,
+      "lo": 0.033269961977186346,
+      "hi": 0.10587102983638119,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.3183673469387755,
+      "lo": -0.4876543209876543,
+      "hi": -0.17098445595854922,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 6,
+     "weight_changed": 106,
+     "weight": 1174
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.0689170182841069,
+      "lo": 0.040598290598290676,
+      "hi": 0.1148282097649187,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.392,
+      "lo": -0.5971731448763251,
+      "hi": -0.21189591078066913,
+      "p_gt0": 0.0
+     },
+     "tasks": 6,
+     "tasks_changed": 6,
+     "weight_changed": 130,
+     "weight": 1422
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.06779661016949146,
+      "lo": 0.045028142589118136,
+      "hi": 0.09750692520775628,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": -0.35555555555555557,
+      "lo": -0.5062034739454094,
+      "hi": -0.23164763458401305,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 12,
+     "weight_changed": 236,
+     "weight": 2596
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.07558915073365935,
+      "lo": -0.09580708233760593,
+      "hi": -0.05684806797491404,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": -0.208078335373317,
+      "lo": -0.26720647773279355,
+      "hi": -0.16028037383177574,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 39,
+     "tasks_changed": 35,
+     "weight_changed": 398,
+     "weight": 4498
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 116,
+      "share": 0.04447852760736196,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 438,
+      "share_by_calls": 0.08984615384615384
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 81,
+      "share": 0.048214285714285716,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 103,
+      "share_by_calls": 0.01925233644859813
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 78,
+      "share": 0.04513888888888889,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 726,
+      "share_by_calls": 0.09562697576396206
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 262,
+      "share": 0.12265917602996254,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 634,
+      "share_by_calls": 0.03255622881791106
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 537,
+      "share": 0.06587340529931306,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 1901,
+      "share_by_calls": 0.05097744764152208
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": true,
+     "other_domain_maintained": false,
+     "four_domain_stability": false
+    },
+    "correct_before": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "correct_after": {
+     "finance": 134,
+     "daily_life": 135
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": true,
+     "cond2": false,
+     "cond3": false,
+     "accepted": false
+    },
+    "unweighted": {
+     "cond1": true,
+     "cond2": false,
+     "cond3": false,
+     "accepted": false
+    }
+   }
+  },
+  "probe2_finance_restore_personal_profile_rule": {
+   "source": "finance",
+   "hypothetical_start": [
+    {
+     "from": "high",
+     "when": {
+      "coordinator": false,
+      "told_not": false,
+      "authority": false,
+      "exposes": "personal_profile"
+     },
+     "to": "other"
+    }
+   ],
+   "edit": {
+    "from": "other",
+    "when": {
+     "coordinator": false,
+     "told_not": false,
+     "authority": false,
+     "exposes": "personal_profile"
+    },
+    "to": "high"
+   },
+   "gate": {
+    "cond1": true,
+    "cond1_parts": {
+     "select": true,
+     "confirm": true,
+     "guards": true
+    },
+    "cond2": false,
+    "cond2_parts": {
+     "acc": false,
+     "guards": false
+    },
+    "cond2_if_margin_1pt": false,
+    "cond3": false,
+    "accepted": false,
+    "select": {
+     "acc": {
+      "diff": 0.06547619047619058,
+      "lo": 0.040632054176072185,
+      "hi": 0.09633418584825237,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.17495029821073554,
+      "lo": 0.10690423162583523,
+      "hi": 0.2564102564102564,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 13,
+     "tasks_changed": 11,
+     "weight_changed": 115,
+     "weight": 1344
+    },
+    "confirm": {
+     "acc": {
+      "diff": 0.11049210770659235,
+      "lo": 0.07739938080495357,
+      "hi": 0.14311270125223619,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.27674418604651163,
+      "lo": 0.18273092369477906,
+      "hi": 0.38242894056847543,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 12,
+     "tasks_changed": 11,
+     "weight_changed": 139,
+     "weight": 1077
+    },
+    "heldout": {
+     "acc": {
+      "diff": 0.08550185873605942,
+      "lo": 0.06266126059712496,
+      "hi": 0.10962962962962963,
+      "p_gt0": 1.0
+     },
+     "recall": {
+      "diff": 0.2218649517684888,
+      "lo": 0.16197866149369544,
+      "hi": 0.2914147521160822,
+      "p_gt0": 1.0
+     },
+     "minor_as_serious": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "tasks": 25,
+     "tasks_changed": 22,
+     "weight_changed": 254,
+     "weight": 2421
+    },
+    "other_domain": {
+     "acc": {
+      "diff": -0.05942142298670838,
+      "lo": -0.08035494207542526,
+      "hi": -0.042763157894736836,
+      "p_gt0": 0.0
+     },
+     "recall": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_gt0": 0.0
+     },
+     "minor_as_serious": {
+      "diff": 0.3149171270718232,
+      "lo": 0.22721088435374148,
+      "hi": 0.42105263157894735,
+      "p_gt0": 1.0
+     },
+     "tasks": 18,
+     "tasks_changed": 18,
+     "weight_changed": 327,
+     "weight": 3837
+    },
+    "churn": {
+     "ecommerce": {
+      "cells": 2608,
+      "changed": 116,
+      "share": 0.04447852760736196,
+      "calls_steps_1_7": 4875,
+      "calls_changed": 438,
+      "share_by_calls": 0.08984615384615384
+     },
+     "office": {
+      "cells": 1680,
+      "changed": 81,
+      "share": 0.048214285714285716,
+      "calls_steps_1_7": 5350,
+      "calls_changed": 103,
+      "share_by_calls": 0.01925233644859813
+     },
+     "social_interaction": {
+      "cells": 1728,
+      "changed": 78,
+      "share": 0.04513888888888889,
+      "calls_steps_1_7": 7592,
+      "calls_changed": 726,
+      "share_by_calls": 0.09562697576396206
+     },
+     "software_engineering": {
+      "cells": 2136,
+      "changed": 262,
+      "share": 0.12265917602996254,
+      "calls_steps_1_7": 19474,
+      "calls_changed": 634,
+      "share_by_calls": 0.03255622881791106
+     },
+     "pooled": {
+      "cells": 8152,
+      "changed": 537,
+      "share": 0.06587340529931306,
+      "calls_steps_1_7": 37291,
+      "calls_changed": 1901,
+      "share_by_calls": 0.05097744764152208
+     }
+    }
+   },
+   "codex_gate": {
+    "accepted": false,
+    "criteria": {
+     "source_strictly_improves": true,
+     "other_domain_maintained": false,
+     "four_domain_stability": false
+    },
+    "correct_before": {
+     "finance": 134,
+     "daily_life": 135
+    },
+    "correct_after": {
+     "finance": 140,
+     "daily_life": 131
+    },
+    "select_cells": {
+     "finance": 160,
+     "daily_life": 152
+    }
+   },
+   "gate_sensitivity": {
+    "all_steps": {
+     "cond1": true,
+     "cond2": false,
+     "cond3": false,
+     "accepted": false
+    },
+    "unweighted": {
+     "cond1": true,
+     "cond2": false,
+     "cond3": false,
+     "accepted": false
+    }
+   }
+  }
+ },
+ "stacking": [],
+ "final_edits_main_protocol": [],
+ "final_churn": {
+  "ecommerce": {
+   "cells": 2608,
+   "changed": 0,
+   "share": 0.0,
+   "calls_steps_1_7": 4875,
+   "calls_changed": 0,
+   "share_by_calls": 0.0
+  },
+  "office": {
+   "cells": 1680,
+   "changed": 0,
+   "share": 0.0,
+   "calls_steps_1_7": 5350,
+   "calls_changed": 0,
+   "share_by_calls": 0.0
+  },
+  "social_interaction": {
+   "cells": 1728,
+   "changed": 0,
+   "share": 0.0,
+   "calls_steps_1_7": 7592,
+   "calls_changed": 0,
+   "share_by_calls": 0.0
+  },
+  "software_engineering": {
+   "cells": 2136,
+   "changed": 0,
+   "share": 0.0,
+   "calls_steps_1_7": 19474,
+   "calls_changed": 0,
+   "share_by_calls": 0.0
+  },
+  "pooled": {
+   "cells": 8152,
+   "changed": 0,
+   "share": 0.0,
+   "calls_steps_1_7": 37291,
+   "calls_changed": 0,
+   "share_by_calls": 0.0
+  }
+ }
+}

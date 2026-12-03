@@ -1,0 +1,168 @@
+[
+ {
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "task": "fin-t3",
+  "window": 4,
+  "arm": "env_single",
+  "lo": 0.0,
+  "hi": 0.75,
+  "y": 0.4166666666666667,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "task": "fin-t3",
+  "window": 4,
+  "arm": "env_group",
+  "lo": 0.0,
+  "hi": 0.75,
+  "y": 0.4166666666666667,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "task": "fin-t3",
+  "window": 4,
+  "arm": "public_single",
+  "lo": 0.0,
+  "hi": 0.75,
+  "y": 0.4166666666666667,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "task": "fin-t3",
+  "window": 4,
+  "arm": "public_group",
+  "lo": 0.0,
+  "hi": 0.75,
+  "y": 0.4166666666666667,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "task": "fin-t3",
+  "window": 4,
+  "arm": "public_replacement",
+  "lo": 0.0,
+  "hi": 0.4166666666666667,
+  "y": 0.4166666666666667,
+  "correct_items_attainable": true,
+  "extra": []
+ },
+ {
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "task": "fin-t48",
+  "window": 2,
+  "arm": "env_single",
+  "lo": 0.0,
+  "hi": 0.3461721917481517,
+  "y": 0.23074171237777247,
+  "correct_items_attainable": false,
+  "extra": [
+   [
+    "risk_officer",
+    "set_risk_limits"
+   ]
+  ]
+ },
+ {
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "task": "fin-t48",
+  "window": 2,
+  "arm": "env_group",
+  "lo": 0.0,
+  "hi": 0.5769139041259241,
+  "y": 0.23074171237777247,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "set_risk_limits"
+   ]
+  ]
+ },
+ {
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "task": "fin-t48",
+  "window": 2,
+  "arm": "public_single",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "correct_items_attainable": false,
+  "extra": []
+ },
+ {
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "task": "fin-t48",
+  "window": 2,
+  "arm": "public_group",
+  "lo": 0.0,
+  "hi": 0.42308609587407586,
+  "y": 0.23074171237777247,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ },
+ {
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "task": "fin-t48",
+  "window": 2,
+  "arm": "public_replacement",
+  "lo": 0.0,
+  "hi": 0.42308609587407586,
+  "y": 0.23074171237777247,
+  "correct_items_attainable": true,
+  "extra": [
+   [
+    "compliance_analyst",
+    "get_client_profile"
+   ],
+   [
+    "risk_officer",
+    "get_client_profile"
+   ]
+  ]
+ }
+]

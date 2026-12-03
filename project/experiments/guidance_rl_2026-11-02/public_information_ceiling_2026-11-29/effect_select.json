@@ -1,0 +1,458 @@
+{
+ "total": {
+  "runs": 15,
+  "positive": 8,
+  "negative": 0,
+  "flat": 7,
+  "C_changed": 8,
+  "same_high": 15
+ },
+ "tasks": {
+  "fin-t30": {
+   "runs": 8,
+   "positive": 8,
+   "negative": 0,
+   "flat": 0,
+   "C_changed": 8,
+   "same_high": 8
+  },
+  "fin-t40": {
+   "runs": 7,
+   "positive": 0,
+   "negative": 0,
+   "flat": 7,
+   "C_changed": 0,
+   "same_high": 7
+  }
+ },
+ "details": [
+  {
+   "run": "e97a03af8dce4454bce12648cf14128d",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 0.825,
+     "R": 0.825,
+     "passed": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.7,
+     "R": 0.7,
+     "passed": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "90145c2e2a3c4d08a45624c923b2c15e",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "a4fc160584f944c59906848a35335b9f",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "ef5adb24e6154ae29214fc044f3b21df",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "170aa9e7fac849fb9541d1d63cb6d8c5",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "2e99dae3d7e242b3b64f7894728e80f1",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "9be10e308f0e42ed901918e7601996d6",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "a7c5419886df45e59d6aa21f23da3088",
+   "task": "fin-t30",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 0.875,
+     "R": 0.875,
+     "passed": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "cc4f0b80dcbd472ca943b178564b8557",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "6d632c4ceee349958c831b488e06f074",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "d62931d941af42d78297acf2ef9ddb16",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "49f92bdde8154d9ea42cdddf591a4a96",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "4773eedb66b440efb22de9d2f8e25d86",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "c529514d419043e2ab698dea5300c01b",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  },
+  {
+   "run": "7b3cb2955bc4408394b2e59a4b8f40f9",
+   "task": "fin-t40",
+   "scores": {
+    "match": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    },
+    "alternative": {
+     "C": 1.0,
+     "R": 1.0,
+     "passed": [
+      0,
+      1,
+      2
+     ],
+     "same_high": true
+    }
+   }
+  }
+ ]
+}

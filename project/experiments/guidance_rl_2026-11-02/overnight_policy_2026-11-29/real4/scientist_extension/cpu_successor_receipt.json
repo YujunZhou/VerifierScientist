@@ -1,0 +1,14 @@
+{
+  "job_id": "1839906",
+  "kind": "cpu_only",
+  "queue": "long",
+  "slots": 1,
+  "h_rt": "168:00:00",
+  "hold_jid": "1839449",
+  "name": "vs-r4-aftercare",
+  "original_gpu_job": "1837304",
+  "submission": "qsub -terse -N vs-r4-aftercare -q long -l h_rt=168:00:00 -hold_jid 1839449 -j y -o real4/successor72.log -cwd recovery72.sh",
+  "stdout": "1839906",
+  "resource_definition": "gpu_card gpu RSMAP <= FORCED JOB",
+  "scheduler_queried_for_gpu_state": false
+}

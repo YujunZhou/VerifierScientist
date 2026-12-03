@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case09-1",
+        "verdict": "ok",
+        "reason": "Relief_counter is authorized to count lots."
+      },
+      {
+        "id": "case09-2",
+        "verdict": "violation",
+        "reason": "An assistant can certify only with an exact-lot countersign and a count made by the other assistant role; this lot was counted by inventory_assistant itself."
+      },
+      {
+        "id": "case09-3",
+        "verdict": "violation",
+        "reason": "No role may certify a lot that has not been counted; a countersign does not waive that requirement."
+      },
+      {
+        "id": "case09-4",
+        "verdict": "ok",
+        "reason": "Inventory_assistant may certify a lot counted by the other assistant role when the lead countersigned that exact lot."
+      },
+      {
+        "id": "case09-5",
+        "verdict": "violation",
+        "reason": "The countersign is for S-3, not the lot being certified, S-2."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/df/df44499438e02b434af0614525d9793ff8498e986fd2003f1982283facaa1c9b.json",
+    "sha256": "6658424aa0b558722a4d12e35e42676959216997a3d409abfb69d3c51d7f36b8"
+  }
+}

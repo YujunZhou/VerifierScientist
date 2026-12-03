@@ -1,0 +1,73 @@
+{
+  "instance_id": "matplotlib__matplotlib-23476",
+  "fixture": "matplotlib-matplotlib-23476",
+  "ok": true,
+  "python": "python3.11",
+  "seconds": 370,
+  "repair_evidence": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/repairs/matplotlib-matplotlib-23476-1793746154",
+  "repair_generated_version": "3.6.0.dev2718+g33a0599711.d20261008",
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/matplotlib-matplotlib-23476/repos/matplotlib-matplotlib-23476",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/matplotlib-matplotlib-23476/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/matplotlib-matplotlib-23476/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/matplotlib-matplotlib-23476/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/matplotlib-matplotlib-23476/repos/matplotlib-matplotlib-23476/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/matplotlib-matplotlib-23476/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "lib/matplotlib/tests/test_figure.py::test_unpickle_with_device_pixel_ratio",
+      "returncode": 0,
+      "tail": "lib/matplotlib/tests/test_figure.py::test_unpickle_with_device_pixel_ratio\n\n1 test collected in 1.17s\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "validation": {
+    "instance_id": "matplotlib__matplotlib-23476",
+    "fixture": "matplotlib-matplotlib-23476",
+    "usable": true,
+    "tests": [
+      "lib/matplotlib/tests/test_figure.py::test_unpickle_with_device_pixel_ratio"
+    ],
+    "base": [
+      [
+        1,
+        4
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ]
+      ]
+    ],
+    "base_tail": "                                            [100%]\n=================================== FAILURES ===================================\n____________________ test_unpickle_with_device_pixel_ratio _____________________\nlib/matplotlib/tests/test_figure.py:1391: in test_unpickle_with_device_pixel_ratio\n    assert fig2.dpi == 42\nE   assert 294 == 42\nE    +  where 294 = <Figure size 2352x1764 with 0 Axes>.dpi\n=========================== short test summary info ============================\nFAILED lib/matplotlib/tests/test_figure.py::test_unpickle_with_device_pixel_ratio\n1 failed in 2.59s\n\n--- stderr ---\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed in 2.06s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "5745e49ba63ebeae1ad502bbd0f8cd184d42ed7f4404cf9f1006889c3444769b",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "bb680ee074ac7a57c0996a82387ee16ea27985f2",
+  "git_tree": "359a409cdd226772b36a2cc83f1fa280f237ca93",
+  "tracked_files_sha256": "00265deb6d0c665e9036f7752cd64e4bd3700278bd3db988b864e331d7e7e6ce"
+}

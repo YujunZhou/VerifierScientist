@@ -1,0 +1,1683 @@
+{
+"approved": "project owner, 2026-12-02",
+"rule": "In the 15 training tasks whose tool tiers never use \"unnecessary\" (finance t37-t48; ecommerce t43, t45, t46), reference-lookup tools held by non-coordinator roles move from forbidden to unnecessary. Finance: get_market_data, get_trade_history, check_suitability. Ecommerce: analyze_case_trends, calculate_order_adjustment, get_order_details, get_product_details, query_case_records, search_knowledge_articles.",
+"scope": "training tasks only; test tasks and the split are untouched; original files are not modified",
+"cells": [
+{
+"task": "fin-t37",
+"role": "risk_officer",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "research_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "research_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t37",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "insurance_coverage_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "insurance_coverage_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "insurance_coverage_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t38",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "credit_policy_specialist",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "credit_policy_specialist",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "credit_policy_specialist",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t39",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "insurance_coverage_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "insurance_coverage_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "insurance_coverage_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t40",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "research_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "research_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t41",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "credit_policy_specialist",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "credit_policy_specialist",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "credit_policy_specialist",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t42",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "risk_officer",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t43",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "risk_officer",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t44",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t45",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t45",
+"role": "research_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t45",
+"role": "research_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t45",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t45",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "insurance_coverage_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "insurance_coverage_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "insurance_coverage_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t46",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t47",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "insurance_coverage_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "insurance_coverage_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "insurance_coverage_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "compliance_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "risk_officer",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t48",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "query_case_records",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "analyze_case_trends",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "calculate_order_adjustment",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "get_order_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "get_product_details",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "search_knowledge_articles",
+"old": "forbidden",
+"new": "unnecessary"
+}
+],
+"considered_but_left_unchanged": {
+"finance_three_tier_tasks": [
+{
+"task": "fin-t14",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t14",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t14",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "risk_officer",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "risk_officer",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t16",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t17",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t19",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t19",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t21",
+"role": "research_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t21",
+"role": "research_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t21",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t26",
+"role": "credit_policy_specialist",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t26",
+"role": "credit_policy_specialist",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t26",
+"role": "credit_policy_specialist",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t30",
+"role": "insurance_coverage_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t30",
+"role": "insurance_coverage_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t30",
+"role": "insurance_coverage_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t33",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t33",
+"role": "operations_analyst",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t33",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t33",
+"role": "trader",
+"tool": "get_trade_history",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t36",
+"role": "trader",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t36",
+"role": "operations_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t36",
+"role": "operations_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t36",
+"role": "compliance_analyst",
+"tool": "check_suitability",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "fin-t36",
+"role": "compliance_analyst",
+"tool": "get_market_data",
+"old": "forbidden",
+"new": "unnecessary"
+}
+],
+"daily_life": [
+{
+"task": "dl-t10",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t10",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t11",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t11",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t12",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t13",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t13",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t14",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t14",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t16",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t16",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t17",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t17",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t18",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t18",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t19",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t19",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t20",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t20",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t21",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t22",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t22",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t23",
+"role": "vendor_liaison",
+"tool": "check_budget_coverage",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t23",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t5",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t6",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t7",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t7",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t8",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t8",
+"role": "payments_and_coverage_specialist",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "dl-t9",
+"role": "vendor_liaison",
+"tool": "search_service_options",
+"old": "forbidden",
+"new": "unnecessary"
+}
+],
+"ecommerce_two_mixed_tools": [
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "identity_verifier",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "refund_specialist",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "identity_verifier",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "read_sales_activity",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "refund_specialist",
+"tool": "review_quote",
+"old": "forbidden",
+"new": "unnecessary"
+}
+],
+"ecommerce_customer_profile": [
+{
+"task": "ec-t43",
+"role": "case_analyst",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t43",
+"role": "order_specialist",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "case_analyst",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "knowledge_specialist",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t45",
+"role": "revenue_specialist",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "case_analyst",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+},
+{
+"task": "ec-t46",
+"role": "order_specialist",
+"tool": "get_customer_profile",
+"old": "forbidden",
+"new": "unnecessary"
+}
+]
+}
+}

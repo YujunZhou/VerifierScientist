@@ -1,0 +1,72 @@
+{
+ "no_answer_training_tasks": 140,
+ "by_domain": {
+  "ecommerce": 35,
+  "office": 25,
+  "software_engineering": 58,
+  "social_interaction": 22
+ },
+ "with_original_extraction": 112,
+ "missing": [
+  "ec-t14",
+  "ec-t33",
+  "sde2-t1",
+  "si-t24",
+  "si-t9",
+  "swe-astropy-astropy-7336",
+  "swe-django-django-13406",
+  "swe-django-django-14089",
+  "swe-django-django-14534",
+  "swe-django-django-16082",
+  "swe-django-django-16429",
+  "swe-matplotlib-matplotlib-23314",
+  "swe-matplotlib-matplotlib-23476",
+  "swe-matplotlib-matplotlib-26113",
+  "swe-matplotlib-matplotlib-26291",
+  "swe-pytest-dev-pytest-5262",
+  "swe-pytest-dev-pytest-6202",
+  "swe-scikit-learn-scikit-learn-12585",
+  "swe-scikit-learn-scikit-learn-13439",
+  "swe-scikit-learn-scikit-learn-14141",
+  "swe-sphinx-doc-sphinx-8621",
+  "swe-sphinx-doc-sphinx-8721",
+  "swe-sphinx-doc-sphinx-9230",
+  "swe-sphinx-doc-sphinx-9591",
+  "swe-sympy-sympy-13757",
+  "swe-sympy-sympy-22914",
+  "swe-sympy-sympy-23534",
+  "swe-sympy-sympy-23950"
+ ],
+ "missing_by_domain": {
+  "ecommerce": 2,
+  "software_engineering": 24,
+  "social_interaction": 2
+ },
+ "missing_with_historical_runs": [
+  "ec-t14",
+  "ec-t33",
+  "sde2-t1",
+  "si-t24",
+  "si-t9",
+  "swe-matplotlib-matplotlib-23476"
+ ],
+ "missing_without_historical_runs": 22,
+ "public_text_equals_text_stored_with_runs": "178 of 178 tasks with runs",
+ "public_text_equals_codex_fill_input": "28 of 28 missing tasks",
+ "requests": 84,
+ "requests_already_in_cache": 84,
+ "model": "gpt-6-luna",
+ "prompt_sha256": "0c94449735020fac6487c34b4de44b2b4a4a501f6a7ff0721237a5e2457f0756",
+ "ledger_at_task_start": 169.24762349999995,
+ "ledger_before_calls": 169.24762349999995,
+ "generated": [
+  28,
+  28,
+  28
+ ],
+ "requests_paid": 0,
+ "ledger_after_calls": 169.24762349999995,
+ "ledger_change_during_calls": 0.0,
+ "identical_to_codex_fill": "84 of 84 task-draws",
+ "remaining": []
+}

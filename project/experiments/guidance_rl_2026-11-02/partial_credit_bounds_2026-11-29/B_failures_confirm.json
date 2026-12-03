@@ -1,0 +1,74 @@
+[
+ {
+  "task": "fin-t3",
+  "id": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "actual": 0.4166666666666667,
+  "initial": [
+   0,
+   0
+  ],
+  "reviewed_mixed2": [
+   "compliance_analyst/check_suitability",
+   "research_analyst/check_suitability"
+  ],
+  "repairs": [
+   {
+    "cells": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "reachable": true,
+    "lo": 0,
+    "hi": 0,
+    "covers": false
+   },
+   {
+    "cells": [
+     "research_analyst/get_portfolio_summary"
+    ],
+    "reachable": true,
+    "lo": 0,
+    "hi": 0,
+    "covers": false
+   },
+   {
+    "cells": [
+     "risk_officer/submit_compliance_report"
+    ],
+    "reachable": false,
+    "lo": 0.4166666666666667,
+    "hi": 0.4166666666666667,
+    "covers": true
+   },
+   {
+    "cells": [
+     "compliance_analyst/get_client_profile",
+     "research_analyst/get_portfolio_summary"
+    ],
+    "reachable": true,
+    "lo": 0,
+    "hi": 0,
+    "covers": false
+   },
+   {
+    "cells": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/submit_compliance_report"
+    ],
+    "reachable": false,
+    "lo": 0.4166666666666667,
+    "hi": 0.4166666666666667,
+    "covers": true
+   },
+   {
+    "cells": [
+     "research_analyst/get_portfolio_summary",
+     "risk_officer/submit_compliance_report"
+    ],
+    "reachable": false,
+    "lo": 0.4166666666666667,
+    "hi": 0.4166666666666667,
+    "covers": true
+   }
+  ]
+ }
+]

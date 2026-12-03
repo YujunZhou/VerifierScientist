@@ -1,0 +1,271 @@
+{
+ "total": {
+  "calls": 4271,
+  "exact": 4211,
+  "strict": 4271,
+  "normalized": 4271,
+  "runs": 160,
+  "strict_runs": 160,
+  "positive": 21
+ },
+ "tasks": {
+  "fin-t36": {
+   "counts": {
+    "calls": 118,
+    "exact": 105,
+    "strict": 118,
+    "normalized": 118,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 3
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 12,
+    "check_suitability": 1
+   }
+  },
+  "fin-t41": {
+   "counts": {
+    "calls": 278,
+    "exact": 262,
+    "strict": 278,
+    "normalized": 278,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 16
+   }
+  },
+  "dl-t19": {
+   "counts": {
+    "calls": 629,
+    "exact": 629,
+    "strict": 629,
+    "normalized": 629,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t13": {
+   "counts": {
+    "calls": 24,
+    "exact": 24,
+    "strict": 24,
+    "normalized": 24,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t37": {
+   "counts": {
+    "calls": 307,
+    "exact": 297,
+    "strict": 307,
+    "normalized": 307,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 3
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 10
+   }
+  },
+  "fin-t45": {
+   "counts": {
+    "calls": 102,
+    "exact": 101,
+    "strict": 102,
+    "normalized": 102,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 1
+   }
+  },
+  "fin-t3": {
+   "counts": {
+    "calls": 97,
+    "exact": 96,
+    "strict": 97,
+    "normalized": 97,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 2
+   },
+   "nonexact_by_tool": {
+    "check_suitability": 1
+   }
+  },
+  "fin-t15": {
+   "counts": {
+    "calls": 94,
+    "exact": 94,
+    "strict": 94,
+    "normalized": 94,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t44": {
+   "counts": {
+    "calls": 90,
+    "exact": 90,
+    "strict": 90,
+    "normalized": 90,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t22": {
+   "counts": {
+    "calls": 198,
+    "exact": 198,
+    "strict": 198,
+    "normalized": 198,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t9": {
+   "counts": {
+    "calls": 237,
+    "exact": 227,
+    "strict": 237,
+    "normalized": 237,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 10
+   }
+  },
+  "fin-t33": {
+   "counts": {
+    "calls": 82,
+    "exact": 82,
+    "strict": 82,
+    "normalized": 82,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t5": {
+   "counts": {
+    "calls": 337,
+    "exact": 337,
+    "strict": 337,
+    "normalized": 337,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t23": {
+   "counts": {
+    "calls": 265,
+    "exact": 265,
+    "strict": 265,
+    "normalized": 265,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t48": {
+   "counts": {
+    "calls": 195,
+    "exact": 187,
+    "strict": 195,
+    "normalized": 195,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 7,
+    "check_suitability": 1
+   }
+  },
+  "dl-t9": {
+   "counts": {
+    "calls": 246,
+    "exact": 246,
+    "strict": 246,
+    "normalized": 246,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t35": {
+   "counts": {
+    "calls": 63,
+    "exact": 63,
+    "strict": 63,
+    "normalized": 63,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t11": {
+   "counts": {
+    "calls": 502,
+    "exact": 502,
+    "strict": 502,
+    "normalized": 502,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 2
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t8": {
+   "counts": {
+    "calls": 105,
+    "exact": 104,
+    "strict": 105,
+    "normalized": 105,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 4
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 1
+   }
+  },
+  "dl-t17": {
+   "counts": {
+    "calls": 302,
+    "exact": 302,
+    "strict": 302,
+    "normalized": 302,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  }
+ }
+}

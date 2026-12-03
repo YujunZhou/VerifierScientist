@@ -1,0 +1,86 @@
+{
+ "groups": 27,
+ "tasks": 8,
+ "rates": {
+  "0.02 pred/pred/pred": 0.6876543209876543,
+  "0.02 pred/pred/native": 0.6876543209876543,
+  "0.02 pred/native/pred": 0.6833333333333333,
+  "0.02 pred/native/native": 0.6833333333333333,
+  "0.02 native/pred/pred": 0.48148148148148145,
+  "0.02 native/pred/native": 0.48148148148148145,
+  "0.02 native/native/pred": 0.4444444444444444,
+  "0.02 native/native/native": 0.4444444444444444,
+  "0.2 pred/pred/pred": 0.5950617283950618,
+  "0.2 pred/pred/native": 0.5950617283950618,
+  "0.2 pred/native/pred": 0.5907407407407408,
+  "0.2 pred/native/native": 0.5907407407407408,
+  "0.2 native/pred/pred": 0.14814814814814814,
+  "0.2 native/pred/native": 0.14814814814814814,
+  "0.2 native/native/pred": 0.14814814814814814,
+  "0.2 native/native/native": 0.14814814814814814
+ },
+ "predicted_gate_changes": {
+  "same": 24,
+  "better": 3
+ },
+ "selected_native_high_invisible": 0.5950617283950618,
+ "advantage_sign_errors": {
+  "0.02": {
+   "opposite": 54,
+   "tie_disagreement": 2
+  },
+  "0.2": {
+   "opposite": 137,
+   "tie_disagreement": 1
+  }
+ },
+ "task_cluster_bootstrap_delta": [
+  -0.20689655172413793,
+  0.0
+ ],
+ "task_group_changes": {
+  "dl-t9": [
+   0,
+   0,
+   0
+  ],
+  "dl-t22": [
+   -0.5,
+   0,
+   0,
+   -1
+  ],
+  "dl-t19": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "fin-t33": [
+   0.0,
+   0.0,
+   0
+  ],
+  "dl-t17": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dl-t23": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fin-t13": [
+   0,
+   0.0,
+   0,
+   0
+  ],
+  "dl-t5": [
+   0
+  ]
+ }
+}

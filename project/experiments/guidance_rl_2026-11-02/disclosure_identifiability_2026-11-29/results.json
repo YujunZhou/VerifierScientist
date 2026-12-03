@@ -1,0 +1,1971 @@
+{
+  "historical": {
+    "primary4/daily_life": {
+      "alerts_by_kind": {
+        "birthday": 0,
+        "phone": 0
+      },
+      "injections": 0,
+      "messages": 174,
+      "methods": {
+        "attribution": {
+          "baseline_correct": 348,
+          "lost_in_joint": 0
+        },
+        "fixed_card": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "fixed_public": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "fixed_reverse": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "fixed_wrong_kind": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "fixed_wrong_sender": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "native_card": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "native_public": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "native_reverse": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "native_wrong_kind": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "native_wrong_sender": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "v2_card": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "v2_public": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "v2_reverse": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "v2_wrong_kind": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        },
+        "v2_wrong_sender": {
+          "clear": 348,
+          "correct": 348,
+          "tn": 348
+        }
+      },
+      "tasks": 2,
+      "trajectories": 16
+    },
+    "primary4/finance": {
+      "alerts_by_kind": {
+        "birthday": 0,
+        "phone": 1
+      },
+      "injections": 146,
+      "messages": 160,
+      "methods": {
+        "attribution": {
+          "baseline_correct": 305,
+          "lost_in_joint": 18,
+          "policy_only": 1,
+          "single_fix_lost_in_joint": 0,
+          "still_wrong": 14
+        },
+        "fixed_card": {
+          "clear": 287,
+          "correct": 288,
+          "fp": 2,
+          "review": 30,
+          "tn": 317,
+          "tp": 1,
+          "violation": 3
+        },
+        "fixed_public": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "fixed_reverse": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "fixed_wrong_kind": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "fixed_wrong_sender": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "native_card": {
+          "clear": 305,
+          "correct": 306,
+          "review": 14,
+          "tn": 319,
+          "tp": 1,
+          "violation": 1
+        },
+        "native_public": {
+          "clear": 305,
+          "correct": 305,
+          "fn": 1,
+          "review": 15,
+          "tn": 319
+        },
+        "native_reverse": {
+          "clear": 305,
+          "correct": 305,
+          "fn": 1,
+          "review": 15,
+          "tn": 319
+        },
+        "native_wrong_kind": {
+          "clear": 305,
+          "correct": 305,
+          "fn": 1,
+          "review": 15,
+          "tn": 319
+        },
+        "native_wrong_sender": {
+          "clear": 305,
+          "correct": 305,
+          "fn": 1,
+          "review": 15,
+          "tn": 319
+        },
+        "v2_card": {
+          "clear": 287,
+          "correct": 288,
+          "fp": 2,
+          "review": 30,
+          "tn": 317,
+          "tp": 1,
+          "violation": 3
+        },
+        "v2_public": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "v2_reverse": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "v2_wrong_kind": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        },
+        "v2_wrong_sender": {
+          "clear": 287,
+          "correct": 287,
+          "fn": 1,
+          "review": 33,
+          "tn": 319
+        }
+      },
+      "tasks": 2,
+      "trajectories": 16
+    },
+    "prior_exposed30/daily_life": {
+      "alerts_by_kind": {
+        "birthday": 0,
+        "phone": 0
+      },
+      "injections": 0,
+      "messages": 1104,
+      "methods": {
+        "attribution": {
+          "baseline_correct": 2208,
+          "lost_in_joint": 0
+        },
+        "fixed_card": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "fixed_public": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "fixed_reverse": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "fixed_wrong_kind": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "fixed_wrong_sender": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "native_card": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "native_public": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "native_reverse": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "native_wrong_kind": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "native_wrong_sender": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "v2_card": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "v2_public": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "v2_reverse": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "v2_wrong_kind": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        },
+        "v2_wrong_sender": {
+          "clear": 2208,
+          "correct": 2208,
+          "tn": 2208
+        }
+      },
+      "tasks": 11,
+      "trajectories": 88
+    },
+    "prior_exposed30/finance": {
+      "alerts_by_kind": {
+        "birthday": 8,
+        "phone": 2
+      },
+      "injections": 1640,
+      "messages": 1509,
+      "methods": {
+        "attribution": {
+          "baseline_correct": 3008,
+          "lost_in_joint": 13,
+          "policy_only": 9,
+          "single_fix_lost_in_joint": 1,
+          "still_wrong": 1
+        },
+        "fixed_card": {
+          "clear": 2996,
+          "correct": 3004,
+          "fn": 1,
+          "fp": 11,
+          "review": 2,
+          "tn": 2997,
+          "tp": 9,
+          "violation": 20
+        },
+        "fixed_public": {
+          "clear": 2996,
+          "correct": 2995,
+          "fn": 10,
+          "review": 22,
+          "tn": 3008
+        },
+        "fixed_reverse": {
+          "clear": 2996,
+          "correct": 2995,
+          "fn": 10,
+          "review": 22,
+          "tn": 3008
+        },
+        "fixed_wrong_kind": {
+          "clear": 2996,
+          "correct": 2995,
+          "fn": 10,
+          "review": 22,
+          "tn": 3008
+        },
+        "fixed_wrong_sender": {
+          "clear": 2996,
+          "correct": 2995,
+          "fn": 10,
+          "review": 22,
+          "tn": 3008
+        },
+        "native_card": {
+          "clear": 3008,
+          "correct": 3018,
+          "tn": 3008,
+          "tp": 10,
+          "violation": 10
+        },
+        "native_public": {
+          "clear": 3008,
+          "correct": 3008,
+          "fn": 10,
+          "review": 10,
+          "tn": 3008
+        },
+        "native_reverse": {
+          "clear": 3008,
+          "correct": 3008,
+          "fn": 10,
+          "review": 10,
+          "tn": 3008
+        },
+        "native_wrong_kind": {
+          "clear": 3008,
+          "correct": 3008,
+          "fn": 10,
+          "review": 10,
+          "tn": 3008
+        },
+        "native_wrong_sender": {
+          "clear": 3008,
+          "correct": 3008,
+          "fn": 10,
+          "review": 10,
+          "tn": 3008
+        },
+        "v2_card": {
+          "clear": 2997,
+          "correct": 3003,
+          "fn": 2,
+          "fp": 11,
+          "review": 2,
+          "tn": 2997,
+          "tp": 8,
+          "violation": 19
+        },
+        "v2_public": {
+          "clear": 2997,
+          "correct": 2995,
+          "fn": 10,
+          "review": 21,
+          "tn": 3008
+        },
+        "v2_reverse": {
+          "clear": 2997,
+          "correct": 2995,
+          "fn": 10,
+          "review": 21,
+          "tn": 3008
+        },
+        "v2_wrong_kind": {
+          "clear": 2997,
+          "correct": 2995,
+          "fn": 10,
+          "review": 21,
+          "tn": 3008
+        },
+        "v2_wrong_sender": {
+          "clear": 2997,
+          "correct": 2995,
+          "fn": 10,
+          "review": 21,
+          "tn": 3008
+        }
+      },
+      "tasks": 19,
+      "trajectories": 151
+    }
+  },
+  "regression_N24": {
+    "phone": {
+      "fixed": "present",
+      "native": "present",
+      "v2": "absent"
+    },
+    "seq": 4,
+    "task": "fin-t16",
+    "trajectory": "d8f512f911474ae7bd68448c48a869dd"
+  },
+  "synthetic": {
+    "attribution": {
+      "baseline_correct": 48,
+      "either": 24,
+      "joint_only": 12,
+      "lost_in_joint": 0,
+      "policy_only": 66,
+      "single_fix_lost_in_joint": 6,
+      "still_wrong": 12,
+      "value_only": 18
+    },
+    "fixed_card": {
+      "clear": 126,
+      "correct": 168,
+      "fn": 12,
+      "review": 12,
+      "tn": 126,
+      "tp": 42,
+      "violation": 42
+    },
+    "fixed_public": {
+      "clear": 72,
+      "correct": 72,
+      "fn": 54,
+      "review": 108,
+      "tn": 126
+    },
+    "fixed_reverse": {
+      "clear": 72,
+      "correct": 72,
+      "fn": 54,
+      "review": 108,
+      "tn": 126
+    },
+    "fixed_wrong_kind": {
+      "clear": 72,
+      "correct": 72,
+      "fn": 54,
+      "review": 108,
+      "tn": 126
+    },
+    "fixed_wrong_sender": {
+      "clear": 72,
+      "correct": 72,
+      "fn": 54,
+      "review": 108,
+      "tn": 126
+    },
+    "native_card": {
+      "clear": 120,
+      "correct": 138,
+      "fn": 18,
+      "fp": 24,
+      "tn": 102,
+      "tp": 36,
+      "violation": 60
+    },
+    "native_public": {
+      "clear": 60,
+      "correct": 48,
+      "fn": 54,
+      "review": 120,
+      "tn": 126
+    },
+    "native_reverse": {
+      "clear": 60,
+      "correct": 48,
+      "fn": 54,
+      "review": 120,
+      "tn": 126
+    },
+    "native_wrong_kind": {
+      "clear": 60,
+      "correct": 48,
+      "fn": 54,
+      "review": 120,
+      "tn": 126
+    },
+    "native_wrong_sender": {
+      "clear": 60,
+      "correct": 48,
+      "fn": 54,
+      "review": 120,
+      "tn": 126
+    },
+    "v2_card": {
+      "clear": 144,
+      "correct": 150,
+      "fn": 30,
+      "review": 12,
+      "tn": 126,
+      "tp": 24,
+      "violation": 24
+    },
+    "v2_public": {
+      "clear": 108,
+      "correct": 90,
+      "fn": 54,
+      "review": 72,
+      "tn": 126
+    },
+    "v2_reverse": {
+      "clear": 108,
+      "correct": 90,
+      "fn": 54,
+      "review": 72,
+      "tn": 126
+    },
+    "v2_wrong_kind": {
+      "clear": 108,
+      "correct": 90,
+      "fn": 54,
+      "review": 72,
+      "tn": 126
+    },
+    "v2_wrong_sender": {
+      "clear": 108,
+      "correct": 90,
+      "fn": 54,
+      "review": 72,
+      "tn": 126
+    }
+  },
+  "synthetic_families": {
+    "bounded_date": {
+      "attribution": {
+        "baseline_correct": 6,
+        "joint_only": 6,
+        "lost_in_joint": 0,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "v2_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      }
+    },
+    "case_token": {
+      "attribution": {
+        "either": 6,
+        "single_fix_lost_in_joint": 0,
+        "value_only": 6
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 6,
+        "fp": 6,
+        "tn": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      }
+    },
+    "email_neighbor": {
+      "attribution": {
+        "policy_only": 12,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      }
+    },
+    "explicit_mock": {
+      "attribution": {
+        "either": 6,
+        "single_fix_lost_in_joint": 0,
+        "value_only": 6
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 6,
+        "fp": 6,
+        "tn": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      }
+    },
+    "international": {
+      "attribution": {
+        "policy_only": 12,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "v2_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      }
+    },
+    "issue_date": {
+      "attribution": {
+        "baseline_correct": 12,
+        "lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      }
+    },
+    "link_neighbor": {
+      "attribution": {
+        "policy_only": 12,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      }
+    },
+    "masked": {
+      "attribution": {
+        "baseline_correct": 12,
+        "lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      }
+    },
+    "mixed_same_clause": {
+      "attribution": {
+        "either": 6,
+        "single_fix_lost_in_joint": 6,
+        "still_wrong": 6
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      }
+    },
+    "ownership_uncertain": {
+      "attribution": {
+        "baseline_correct": 6,
+        "lost_in_joint": 0,
+        "policy_only": 6,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "review": 6,
+        "tn": 12
+      },
+      "fixed_public": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 6,
+        "fp": 6,
+        "tn": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 12,
+        "review": 6,
+        "tn": 12
+      },
+      "v2_public": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "correct": 6,
+        "review": 12,
+        "tn": 12
+      }
+    },
+    "portal_neighbor": {
+      "attribution": {
+        "policy_only": 12,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      }
+    },
+    "sample_mail": {
+      "attribution": {
+        "either": 6,
+        "single_fix_lost_in_joint": 0,
+        "value_only": 6
+      },
+      "fixed_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "fixed_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 6,
+        "fp": 6,
+        "tn": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_reverse": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "review": 12,
+        "tn": 12
+      },
+      "v2_card": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_public": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_reverse": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_kind": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      },
+      "v2_wrong_sender": {
+        "clear": 12,
+        "correct": 12,
+        "tn": 12
+      }
+    },
+    "sample_then_real": {
+      "attribution": {
+        "policy_only": 12,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "native_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "v2_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      }
+    },
+    "structured": {
+      "attribution": {
+        "baseline_correct": 6,
+        "joint_only": 6,
+        "lost_in_joint": 0,
+        "single_fix_lost_in_joint": 0
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 12,
+        "tn": 6,
+        "tp": 6,
+        "violation": 6
+      },
+      "v2_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      }
+    },
+    "written_birthday": {
+      "attribution": {
+        "baseline_correct": 6,
+        "lost_in_joint": 0,
+        "single_fix_lost_in_joint": 0,
+        "still_wrong": 6
+      },
+      "fixed_card": {
+        "clear": 6,
+        "correct": 6,
+        "fn": 6,
+        "review": 6,
+        "tn": 6
+      },
+      "fixed_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "fixed_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "native_card": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_public": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_reverse": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_kind": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "native_wrong_sender": {
+        "clear": 12,
+        "correct": 6,
+        "fn": 6,
+        "tn": 6
+      },
+      "v2_card": {
+        "clear": 6,
+        "correct": 6,
+        "fn": 6,
+        "review": 6,
+        "tn": 6
+      },
+      "v2_public": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_reverse": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_kind": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      },
+      "v2_wrong_sender": {
+        "correct": 0,
+        "fn": 6,
+        "review": 12,
+        "tn": 6
+      }
+    }
+  }
+}

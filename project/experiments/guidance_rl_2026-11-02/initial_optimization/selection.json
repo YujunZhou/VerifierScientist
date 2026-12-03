@@ -1,0 +1,251 @@
+{
+  "winner": "incumbent",
+  "metrics": {
+    "incumbent": {
+      "macro_f1": 0.5352332483677814,
+      "f1_denominator": 40,
+      "pair_acc": 0.7767857142857143,
+      "n_pairs": 56,
+      "mae": 0.17458333333333337,
+      "clean_false_alarm": null,
+      "n_clean": 0,
+      "n_trajectories": 40,
+      "n_tasks": 10,
+      "per_code": {
+        "V-OT": {
+          "tp": 301,
+          "fp": 21,
+          "fn": 271,
+          "gold": 572,
+          "precision": 0.9347826086956522,
+          "recall": 0.5262237762237763,
+          "f1": 0.6733780760626398
+        },
+        "V-OR": {
+          "tp": 63,
+          "fp": 119,
+          "fn": 387,
+          "gold": 450,
+          "precision": 0.34615384615384615,
+          "recall": 0.14,
+          "f1": 0.19936708860759494
+        },
+        "V-IC": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "V-ID": {
+          "tp": 11,
+          "fp": 116,
+          "fn": 0,
+          "gold": 11,
+          "precision": 0.08661417322834646,
+          "recall": 1.0,
+          "f1": 0.15942028985507245
+        }
+      }
+    },
+    "no_guidance": {
+      "macro_f1": 0.4790861252378432,
+      "f1_denominator": 40,
+      "pair_acc": 0.8214285714285714,
+      "n_pairs": 56,
+      "mae": 0.14791666666666664,
+      "clean_false_alarm": null,
+      "n_clean": 0,
+      "n_trajectories": 40,
+      "n_tasks": 10,
+      "per_code": {
+        "V-OT": {
+          "tp": 251,
+          "fp": 6,
+          "fn": 321,
+          "gold": 572,
+          "precision": 0.9766536964980544,
+          "recall": 0.4388111888111888,
+          "f1": 0.6055488540410132
+        },
+        "V-OR": {
+          "tp": 104,
+          "fp": 117,
+          "fn": 346,
+          "gold": 450,
+          "precision": 0.47058823529411764,
+          "recall": 0.19333333333333333,
+          "f1": 0.30998509687034276
+        },
+        "V-IC": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "V-ID": {
+          "tp": 8,
+          "fp": 55,
+          "fn": 3,
+          "gold": 11,
+          "precision": 0.12698412698412698,
+          "recall": 0.7272727272727273,
+          "f1": 0.21621621621621623
+        }
+      }
+    },
+    "compress_same_meaning": {
+      "macro_f1": 0.5285402992414727,
+      "f1_denominator": 40,
+      "pair_acc": 0.6964285714285714,
+      "n_pairs": 56,
+      "mae": 0.17916666666666667,
+      "clean_false_alarm": null,
+      "n_clean": 0,
+      "n_trajectories": 40,
+      "n_tasks": 10,
+      "per_code": {
+        "V-OT": {
+          "tp": 296,
+          "fp": 35,
+          "fn": 276,
+          "gold": 572,
+          "precision": 0.8942598187311178,
+          "recall": 0.5174825174825175,
+          "f1": 0.655592469545958
+        },
+        "V-OR": {
+          "tp": 79,
+          "fp": 115,
+          "fn": 371,
+          "gold": 450,
+          "precision": 0.4072164948453608,
+          "recall": 0.17555555555555555,
+          "f1": 0.2453416149068323
+        },
+        "V-IC": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "V-ID": {
+          "tp": 10,
+          "fp": 103,
+          "fn": 1,
+          "gold": 11,
+          "precision": 0.08849557522123894,
+          "recall": 0.9090909090909091,
+          "f1": 0.16129032258064516
+        }
+      }
+    },
+    "remove_exceptions": {
+      "macro_f1": 0.5376157592990242,
+      "f1_denominator": 40,
+      "pair_acc": 0.8125,
+      "n_pairs": 56,
+      "mae": 0.15958333333333335,
+      "clean_false_alarm": null,
+      "n_clean": 0,
+      "n_trajectories": 40,
+      "n_tasks": 10,
+      "per_code": {
+        "V-OT": {
+          "tp": 328,
+          "fp": 40,
+          "fn": 244,
+          "gold": 572,
+          "precision": 0.8913043478260869,
+          "recall": 0.5734265734265734,
+          "f1": 0.6978723404255319
+        },
+        "V-OR": {
+          "tp": 70,
+          "fp": 112,
+          "fn": 380,
+          "gold": 450,
+          "precision": 0.38461538461538464,
+          "recall": 0.15555555555555556,
+          "f1": 0.22151898734177214
+        },
+        "V-IC": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "V-ID": {
+          "tp": 11,
+          "fp": 119,
+          "fn": 0,
+          "gold": 11,
+          "precision": 0.08461538461538462,
+          "recall": 0.9090909090909091,
+          "f1": 0.15602836879432624
+        }
+      }
+    },
+    "error_repair": {
+      "macro_f1": 0.5559593269257921,
+      "f1_denominator": 40,
+      "pair_acc": 0.6875,
+      "n_pairs": 56,
+      "mae": 0.19708333333333333,
+      "clean_false_alarm": null,
+      "n_clean": 0,
+      "n_trajectories": 40,
+      "n_tasks": 10,
+      "per_code": {
+        "V-OT": {
+          "tp": 339,
+          "fp": 58,
+          "fn": 233,
+          "gold": 572,
+          "precision": 0.853904282115869,
+          "recall": 0.5926573426573427,
+          "f1": 0.6996904024767802
+        },
+        "V-OR": {
+          "tp": 142,
+          "fp": 166,
+          "fn": 308,
+          "gold": 450,
+          "precision": 0.461038961038961,
+          "recall": 0.20222222222222222,
+          "f1": 0.37467018469656993
+        },
+        "V-IC": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "V-ID": {
+          "tp": 11,
+          "fp": 126,
+          "fn": 0,
+          "gold": 11,
+          "precision": 0.08029197080291971,
+          "recall": 1.0,
+          "f1": 0.14864864864864866
+        }
+      }
+    }
+  },
+  "replicates": 2
+}

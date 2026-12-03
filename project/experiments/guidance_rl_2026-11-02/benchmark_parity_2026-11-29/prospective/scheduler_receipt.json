@@ -1,0 +1,11 @@
+{
+  "job": "1840082",
+  "requested_and_verified_dependencies": ["1840017","1840020"],
+  "queue": "long",
+  "slots": 1,
+  "gpu": 0,
+  "wall_seconds": 1200,
+  "job_name": "vs-checkpoint-c",
+  "verification": "qsub -terse returned 1840082; qstat -j 1840082 returned the same actual and requested dependency list, -q long and h_rt=1200.",
+  "output": "results/最新复验.md"
+}

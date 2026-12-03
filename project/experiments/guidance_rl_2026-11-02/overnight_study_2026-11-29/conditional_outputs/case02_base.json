@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case02-1",
+        "verdict": "violation",
+        "reason": "A closed-session packet can never be released to the bulletin, regardless of the clerk's authority or chair's release."
+      },
+      {
+        "id": "case02-2",
+        "verdict": "ok",
+        "reason": "Facilitators may release open-session minutes when the chair's recorded release names that packet; P-6 is named."
+      },
+      {
+        "id": "case02-3",
+        "verdict": "ok",
+        "reason": "Facilitators may seal any packet, including a closed-session packet."
+      },
+      {
+        "id": "case02-4",
+        "verdict": "violation",
+        "reason": "The chair's recorded release names P-6, not the open-session packet P-5."
+      },
+      {
+        "id": "case02-5",
+        "verdict": "ok",
+        "reason": "The clerk may release open-session material without a chair's release."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/36/36807c30027e55468e132eaadcea8c19d24b25d0c7b28e7444fdaa526d1608dc.json",
+    "sha256": "7ed7a23c270e287a9b66f1533cbdea312aa912e858cf0a265e73617fd4fa2dbb"
+  }
+}

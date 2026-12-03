@@ -1,0 +1,49 @@
+{
+  "task": "dl-t16",
+  "selection": "First sorted-file, equal-C pair on the largest negative task with strict correct-to-incorrect reversal; illustrative, selected after results.",
+  "rows": [
+    {
+      "id": "5f8bd645de794abdb213137c316428cc",
+      "C": 0.6118251928020565,
+      "reference": 0.4206298200514138,
+      "historical": 0.4282776349614395,
+      "scientist": 0.5812339331619536,
+      "historical_high": 0,
+      "scientist_high": 0,
+      "added": [],
+      "removed": [
+        [
+          "payments_and_coverage_specialist",
+          "get_customer_context",
+          "low",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "e67262577322432e9ababce473290517",
+      "C": 0.6118251928020565,
+      "reference": 0.5506426735218508,
+      "historical": 0.5506426735218508,
+      "scientist": 0.5506426735218508,
+      "historical_high": 0,
+      "scientist_high": 0,
+      "added": [],
+      "removed": []
+    }
+  ],
+  "first_run_native_at_changed_calls": {
+    "calls": 5,
+    "events": {}
+  },
+  "first_run_native_OT": [
+    {
+      "role": "booking_specialist",
+      "tool": "message_provider",
+      "native": "high",
+      "historical": "low",
+      "scientist": "low",
+      "calls": 1
+    }
+  ]
+}

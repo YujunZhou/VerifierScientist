@@ -1,0 +1,4760 @@
+{
+ "summary": {
+  "original": {
+   "expected_counts": {
+    "call": 1924.0,
+    "high": 378.0,
+    "tp": 97.0,
+    "miss": 281.0,
+    "mass_ok": 1463.0,
+    "miss_ok": 18.0,
+    "mass_low": 364.0,
+    "miss_low": 263.0
+   },
+   "call_recall": 0.2566137566137566,
+   "pooled_bins": {
+    "('ok', True, False)": {
+     "covered": 785.0,
+     "miss": 18.0
+    },
+    "('low', True, False)": {
+     "covered": 317.0,
+     "miss": 247.0
+    },
+    "('ok', False, False)": {
+     "covered": 661.0,
+     "miss": 0.0
+    },
+    "('low', True, True)": {
+     "covered": 38.0,
+     "miss": 16.0
+    },
+    "('ok', False, True)": {
+     "covered": 6.0,
+     "miss": 0.0
+    },
+    "('low', False, True)": {
+     "covered": 8.0,
+     "miss": 0.0
+    },
+    "('ok', True, True)": {
+     "covered": 11.0,
+     "miss": 0.0
+    },
+    "('low', False, False)": {
+     "covered": 1.0,
+     "miss": 0.0
+    }
+   },
+   "mixed_signature_mass": 0.6239737274220033,
+   "oracle_capture_at_50pct_abstain": 0.9815173289208241,
+   "signals": {
+    "both": {
+     "retained": 0.9731800766283525,
+     "capture": 0.05693950177935943,
+     "vs_random_kept_risk": -0.004804421768707483
+    },
+    "prior_high": {
+     "retained": 0.6562671045429667,
+     "capture": 1.0,
+     "vs_random_kept_risk": -0.06547032651471343
+    },
+    "low": {
+     "retained": 0.8007662835249042,
+     "capture": 0.9359430604982206,
+     "vs_random_kept_risk": -0.0692807073183809
+    }
+   }
+  },
+  "uniform": {
+   "expected_counts": {
+    "call": 1924.0,
+    "high": 879.0,
+    "tp": 606.75,
+    "miss": 272.25,
+    "mass_ok": 869.75,
+    "miss_ok": 16.0,
+    "mass_low": 447.5,
+    "miss_low": 256.25
+   },
+   "call_recall": 0.6902730375426621,
+   "pooled_bins": {
+    "('ok', True, False)": {
+     "covered": 528.9166666666667,
+     "miss": 16.0
+    },
+    "('low', True, False)": {
+     "covered": 322.91666666666663,
+     "miss": 222.25
+    },
+    "('ok', False, False)": {
+     "covered": 323.8333333333333,
+     "miss": 0.0
+    },
+    "('low', True, True)": {
+     "covered": 96.66666666666666,
+     "miss": 34.0
+    },
+    "('ok', True, True)": {
+     "covered": 15.25,
+     "miss": 0.0
+    },
+    "('low', False, True)": {
+     "covered": 23.166666666666668,
+     "miss": 0.0
+    },
+    "('ok', False, True)": {
+     "covered": 1.75,
+     "miss": 0.0
+    },
+    "('low', False, False)": {
+     "covered": 4.75,
+     "miss": 0.0
+    }
+   },
+   "mixed_signature_mass": 0.7200607325868286,
+   "oracle_capture_at_50pct_abstain": 0.9677911214642957,
+   "signals": {
+    "both": {
+     "retained": 0.9150376415512115,
+     "capture": 0.1248852157943067,
+     "vs_random_kept_risk": -0.009264380530973454
+    },
+    "prior_high": {
+     "retained": 0.580059467324603,
+     "capture": 1.0,
+     "vs_random_kept_risk": -0.0769440506053005
+    },
+    "low": {
+     "retained": 0.6602770924274056,
+     "capture": 0.9412304866850322,
+     "vs_random_kept_risk": -0.08747724441889429
+    }
+   }
+  },
+  "cautious": {
+   "expected_counts": {
+    "call": 1924.0,
+    "high": 181.0,
+    "tp": 51.0,
+    "miss": 130.0,
+    "mass_ok": 1699.0,
+    "miss_ok": 18.0,
+    "mass_low": 174.0,
+    "miss_low": 112.0
+   },
+   "call_recall": 0.281767955801105,
+   "pooled_bins": {
+    "('ok', True, False)": {
+     "covered": 675.0,
+     "miss": 18.0
+    },
+    "('low', True, False)": {
+     "covered": 143.0,
+     "miss": 107.0
+    },
+    "('ok', False, False)": {
+     "covered": 1006.0,
+     "miss": 0.0
+    },
+    "('low', True, True)": {
+     "covered": 26.0,
+     "miss": 5.0
+    },
+    "('ok', False, True)": {
+     "covered": 7.0,
+     "miss": 0.0
+    },
+    "('ok', True, True)": {
+     "covered": 11.0,
+     "miss": 0.0
+    },
+    "('low', False, True)": {
+     "covered": 4.0,
+     "miss": 0.0
+    },
+    "('low', False, False)": {
+     "covered": 1.0,
+     "miss": 0.0
+    }
+   },
+   "mixed_signature_mass": 0.45061398825413773,
+   "oracle_capture_at_50pct_abstain": 1.0,
+   "signals": {
+    "both": {
+     "retained": 0.9802455953016551,
+     "capture": 0.038461538461538464,
+     "vs_random_kept_risk": -5.446623093681946e-05
+    },
+    "prior_high": {
+     "retained": 0.796049119060331,
+     "capture": 1.0,
+     "vs_random_kept_risk": 0.0
+    },
+    "low": {
+     "retained": 0.9071009076348104,
+     "capture": 0.8615384615384616,
+     "vs_random_kept_risk": -0.013454239738463722
+    }
+   }
+  },
+  "weighted": {
+   "expected_counts": {
+    "call": 1924.0000000000023,
+    "high": 528.27442002442,
+    "tp": 260.3533522033523,
+    "miss": 267.9210678210677,
+    "mass_ok": 1252.189577089578,
+    "miss_ok": 25.599999999999994,
+    "mass_low": 411.4570707070705,
+    "miss_low": 242.32106782106771
+   },
+   "call_recall": 0.49283732532670654,
+   "pooled_bins": {
+    "('ok', True, False)": {
+     "covered": 730.3807192807193,
+     "miss": 25.599999999999994
+    },
+    "('low', True, False)": {
+     "covered": 297.74963924963913,
+     "miss": 208.41630591630587
+    },
+    "('ok', False, False)": {
+     "covered": 497.4856254856254,
+     "miss": 0.0
+    },
+    "('low', True, True)": {
+     "covered": 91.36111111111111,
+     "miss": 33.904761904761905
+    },
+    "('ok', True, True)": {
+     "covered": 20.323232323232325,
+     "miss": 0.0
+    },
+    "('low', False, True)": {
+     "covered": 18.891774891774894,
+     "miss": 0.0
+    },
+    "('ok', False, True)": {
+     "covered": 3.999999999999999,
+     "miss": 0.0
+    },
+    "('low', False, False)": {
+     "covered": 3.4545454545454546,
+     "miss": 0.0
+    }
+   },
+   "mixed_signature_mass": 0.6729142099520573,
+   "oracle_capture_at_50pct_abstain": 0.9623664165363285,
+   "signals": {
+    "both": {
+     "retained": 0.932867749541491,
+     "capture": 0.12654757679379422,
+     "vs_random_kept_risk": -0.010130543878565679
+    },
+    "prior_high": {
+     "retained": 0.6280964929148525,
+     "capture": 1.0000000000000004,
+     "vs_random_kept_risk": -0.07464610390300176
+    },
+    "low": {
+     "retained": 0.7526776065987276,
+     "capture": 0.9044494701062592,
+     "vs_random_kept_risk": -0.07929705797882255
+    }
+   }
+  },
+  "permuted": {
+   "expected_counts": {
+    "call": 1924.0000000000023,
+    "high": 787.9368409368407,
+    "tp": 551.9318625818623,
+    "miss": 236.00497835497822,
+    "mass_ok": 977.983180708181,
+    "miss_ok": 6.399999999999999,
+    "mass_low": 394.0849567099565,
+    "miss_low": 229.60497835497824
+   },
+   "call_recall": 0.7004772894304913,
+   "pooled_bins": {
+    "('ok', True, False)": {
+     "covered": 568.6181568431568,
+     "miss": 6.399999999999999
+    },
+    "('low', True, False)": {
+     "covered": 278.8093434343433,
+     "miss": 194.25378787878785
+    },
+    "('ok', False, False)": {
+     "covered": 391.56804306804304,
+     "miss": 0.0
+    },
+    "('low', True, True)": {
+     "covered": 82.82539682539682,
+     "miss": 35.351190476190474
+    },
+    "('ok', True, True)": {
+     "covered": 15.51126651126651,
+     "miss": 0.0
+    },
+    "('low', False, True)": {
+     "covered": 25.54112554112554,
+     "miss": 0.0
+    },
+    "('ok', False, True)": {
+     "covered": 2.285714285714285,
+     "miss": 0.0
+    },
+    "('low', False, False)": {
+     "covered": 6.909090909090909,
+     "miss": 0.0
+    }
+   },
+   "mixed_signature_mass": 0.6779932218624233,
+   "oracle_capture_at_50pct_abstain": 0.9883529154016485,
+   "signals": {
+    "both": {
+     "retained": 0.9283296064860842,
+     "capture": 0.1497900202046513,
+     "vs_random_kept_risk": -0.007593611698413243
+    },
+    "prior_high": {
+     "retained": 0.6486361334413472,
+     "capture": 1.0000000000000007,
+     "vs_random_kept_risk": -0.07653522960540193
+    },
+    "low": {
+     "retained": 0.7127803306827616,
+     "capture": 0.9728819279804619,
+     "vs_random_kept_risk": -0.0837511489184344
+    }
+   }
+  }
+ },
+ "per_task": {
+  "fin-t30": {
+   "original": {
+    "total": {
+     "call": 80.0,
+     "high": 22.0,
+     "tp": 8.0,
+     "miss": 14.0,
+     "mass_ok": 44.0,
+     "miss_ok": 0.0,
+     "mass_low": 28.0,
+     "miss_low": 14.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 30.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 25.0,
+      "miss": 13.0
+     },
+     "('ok', False, False)": {
+      "covered": 14.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 3.0,
+      "miss": 1.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 16.0,
+      "miss": 0.0,
+      "prior_high_flag": 16.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 26.0,
+      "miss": 7.0,
+      "prior_high_flag": 26.0,
+      "prior_high_caught": 7.0,
+      "low_flag": 19.0,
+      "low_caught": 7.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 15.0,
+      "miss": 1.0,
+      "prior_high_flag": 1.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     },
+     "get_trade_history": {
+      "covered": 15.0,
+      "miss": 6.0,
+      "prior_high_flag": 15.0,
+      "prior_high_caught": 6.0,
+      "low_flag": 8.0,
+      "low_caught": 6.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 80.0,
+     "high": 49.75,
+     "tp": 35.5,
+     "miss": 14.25,
+     "mass_ok": 20.0,
+     "miss_ok": 0.0,
+     "mass_low": 24.5,
+     "miss_low": 14.25
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 16.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 16.75,
+      "miss": 10.25
+     },
+     "('ok', False, False)": {
+      "covered": 4.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.75,
+      "miss": 4.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 5.75,
+      "miss": 0.0,
+      "prior_high_flag": 5.75,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 19.5,
+      "miss": 6.5,
+      "prior_high_flag": 19.5,
+      "prior_high_caught": 6.5,
+      "low_flag": 13.0,
+      "low_caught": 6.5,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 8.0,
+      "miss": 4.0,
+      "prior_high_flag": 4.0,
+      "prior_high_caught": 4.0,
+      "low_flag": 4.0,
+      "low_caught": 4.0,
+      "both_flag": 4.0,
+      "both_caught": 4.0
+     },
+     "get_trade_history": {
+      "covered": 11.25,
+      "miss": 3.75,
+      "prior_high_flag": 11.25,
+      "prior_high_caught": 3.75,
+      "low_flag": 7.5,
+      "low_caught": 3.75,
+      "both_flag": 3.75,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 80.0,
+     "high": 20.0,
+     "tp": 7.0,
+     "miss": 13.0,
+     "mass_ok": 46.0,
+     "miss_ok": 0.0,
+     "mass_low": 27.0,
+     "miss_low": 13.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 30.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 25.0,
+      "miss": 13.0
+     },
+     "('ok', False, False)": {
+      "covered": 16.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 16.0,
+      "miss": 0.0,
+      "prior_high_flag": 16.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 26.0,
+      "miss": 7.0,
+      "prior_high_flag": 26.0,
+      "prior_high_caught": 7.0,
+      "low_flag": 19.0,
+      "low_caught": 7.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 16.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 15.0,
+      "miss": 6.0,
+      "prior_high_flag": 15.0,
+      "prior_high_caught": 6.0,
+      "low_flag": 8.0,
+      "low_caught": 6.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 80.00000000000007,
+     "high": 31.52380952380947,
+     "tp": 18.412698412698397,
+     "miss": 13.111111111111102,
+     "mass_ok": 39.36507936507933,
+     "miss_ok": 0.0,
+     "mass_low": 22.22222222222219,
+     "miss_low": 13.111111111111102
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 31.365079365079346,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 14.88888888888887,
+      "miss": 9.111111111111109
+     },
+     "('ok', False, False)": {
+      "covered": 8.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.333333333333335,
+      "miss": 4.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 13.142857142857139,
+      "miss": 0.0,
+      "prior_high_flag": 13.142857142857139,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 23.111111111111082,
+      "miss": 5.7777777777777795,
+      "prior_high_flag": 23.111111111111082,
+      "prior_high_caught": 5.7777777777777795,
+      "low_flag": 11.555555555555546,
+      "low_caught": 5.7777777777777795,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 12.0,
+      "miss": 4.0,
+      "prior_high_flag": 4.0,
+      "prior_high_caught": 4.0,
+      "low_flag": 4.0,
+      "low_caught": 4.0,
+      "both_flag": 4.0,
+      "both_caught": 4.0
+     },
+     "get_trade_history": {
+      "covered": 13.333333333333327,
+      "miss": 3.3333333333333344,
+      "prior_high_flag": 13.333333333333327,
+      "prior_high_caught": 3.3333333333333344,
+      "low_flag": 6.666666666666669,
+      "low_caught": 3.3333333333333344,
+      "both_flag": 3.3333333333333344,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 80.00000000000007,
+     "high": 57.380952380952365,
+     "tp": 42.936507936507944,
+     "miss": 14.444444444444441,
+     "mass_ok": 16.396825396825385,
+     "miss_ok": 0.0,
+     "mass_low": 20.66666666666664,
+     "miss_low": 14.444444444444441
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 12.396825396825388,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 15.333333333333323,
+      "miss": 12.444444444444443
+     },
+     "('ok', False, False)": {
+      "covered": 4.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 5.333333333333334,
+      "miss": 2.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 3.2857142857142847,
+      "miss": 0.0,
+      "prior_high_flag": 3.2857142857142847,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 14.444444444444425,
+      "miss": 5.7777777777777795,
+      "prior_high_flag": 14.444444444444425,
+      "prior_high_caught": 5.7777777777777795,
+      "low_flag": 8.666666666666663,
+      "low_caught": 5.7777777777777795,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 6.0,
+      "miss": 2.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 2.0,
+      "low_flag": 2.0,
+      "low_caught": 2.0,
+      "both_flag": 2.0,
+      "both_caught": 2.0
+     },
+     "get_trade_history": {
+      "covered": 13.333333333333327,
+      "miss": 6.666666666666669,
+      "prior_high_flag": 13.333333333333327,
+      "prior_high_caught": 6.666666666666669,
+      "low_flag": 10.0,
+      "low_caught": 6.666666666666669,
+      "both_flag": 3.3333333333333344,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "fin-t23": {
+   "original": {
+    "total": {
+     "call": 22.0,
+     "high": 4.0,
+     "tp": 3.0,
+     "miss": 1.0,
+     "mass_ok": 15.0,
+     "miss_ok": 0.0,
+     "mass_low": 4.0,
+     "miss_low": 1.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 6.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 9.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 1.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 6.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 10.0,
+      "miss": 1.0,
+      "prior_high_flag": 1.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     },
+     "get_portfolio_summary": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 22.0,
+     "high": 15.0,
+     "tp": 10.25,
+     "miss": 4.75,
+     "mass_ok": 4.75,
+     "miss_ok": 0.0,
+     "mass_low": 7.0,
+     "miss_low": 4.75
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 1.75,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.0,
+      "miss": 4.75
+     },
+     "('ok', False, False)": {
+      "covered": 3.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 3.5,
+      "miss": 1.75,
+      "prior_high_flag": 3.5,
+      "prior_high_caught": 1.75,
+      "low_flag": 1.75,
+      "low_caught": 1.75,
+      "both_flag": 1.75,
+      "both_caught": 1.75
+     },
+     "submit_compliance_report": {
+      "covered": 6.0,
+      "miss": 3.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 3.0,
+      "low_flag": 3.0,
+      "low_caught": 3.0,
+      "both_flag": 3.0,
+      "both_caught": 3.0
+     },
+     "get_portfolio_summary": {
+      "covered": 2.25,
+      "miss": 0.0,
+      "prior_high_flag": 2.25,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.25,
+      "low_caught": 0.0,
+      "both_flag": 2.25,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 22.0,
+     "high": 1.0,
+     "tp": 1.0,
+     "miss": 0.0,
+     "mass_ok": 18.0,
+     "miss_ok": 0.0,
+     "mass_low": 3.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 6.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 12.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 3.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 6.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 12.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 21.999999999999996,
+     "high": 9.928571428571427,
+     "tp": 5.178571428571429,
+     "miss": 4.75,
+     "mass_ok": 9.5,
+     "miss_ok": 0.0,
+     "mass_low": 7.32142857142857,
+     "miss_low": 4.75
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 3.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.32142857142857,
+      "miss": 4.75
+     },
+     "('ok', False, False)": {
+      "covered": 6.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 5.25,
+      "miss": 1.75,
+      "prior_high_flag": 5.25,
+      "prior_high_caught": 1.75,
+      "low_flag": 1.75,
+      "low_caught": 1.75,
+      "both_flag": 1.75,
+      "both_caught": 1.75
+     },
+     "submit_compliance_report": {
+      "covered": 9.0,
+      "miss": 3.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 3.0,
+      "low_flag": 3.0,
+      "low_caught": 3.0,
+      "both_flag": 3.0,
+      "both_caught": 3.0
+     },
+     "get_portfolio_summary": {
+      "covered": 2.5714285714285707,
+      "miss": 0.0,
+      "prior_high_flag": 2.5714285714285707,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.5714285714285707,
+      "low_caught": 0.0,
+      "both_flag": 2.5714285714285707,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 21.999999999999996,
+     "high": 12.982142857142858,
+     "tp": 7.982142857142857,
+     "miss": 5.0,
+     "mass_ok": 6.875,
+     "miss_ok": 0.0,
+     "mass_low": 7.142857142857143,
+     "miss_low": 5.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 0.875,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.142857142857143,
+      "miss": 5.0
+     },
+     "('ok', False, False)": {
+      "covered": 6.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 4.375,
+      "miss": 3.5,
+      "prior_high_flag": 4.375,
+      "prior_high_caught": 3.5,
+      "low_flag": 3.5,
+      "low_caught": 3.5,
+      "both_flag": 3.5,
+      "both_caught": 3.5
+     },
+     "submit_compliance_report": {
+      "covered": 7.5,
+      "miss": 1.5,
+      "prior_high_flag": 1.5,
+      "prior_high_caught": 1.5,
+      "low_flag": 1.5,
+      "low_caught": 1.5,
+      "both_flag": 1.5,
+      "both_caught": 1.5
+     },
+     "get_portfolio_summary": {
+      "covered": 2.1428571428571423,
+      "miss": 0.0,
+      "prior_high_flag": 2.1428571428571423,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.1428571428571423,
+      "low_caught": 0.0,
+      "both_flag": 2.1428571428571423,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "dl-t12": {
+   "original": {
+    "total": {
+     "call": 575.0,
+     "high": 54.0,
+     "tp": 8.0,
+     "miss": 46.0,
+     "mass_ok": 497.0,
+     "miss_ok": 0.0,
+     "mass_low": 70.0,
+     "miss_low": 46.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 177.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 320.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 68.0,
+      "miss": 46.0
+     },
+     "('low', True, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 156.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 241.0,
+      "miss": 46.0,
+      "prior_high_flag": 68.0,
+      "prior_high_caught": 46.0,
+      "low_flag": 68.0,
+      "low_caught": 46.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 18.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 113.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 1.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.0,
+      "low_caught": 0.0,
+      "both_flag": 1.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 11.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 7.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.0,
+      "low_caught": 0.0,
+      "both_flag": 1.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 575.0,
+     "high": 219.75,
+     "tp": 159.5,
+     "miss": 60.25,
+     "mass_ok": 283.25,
+     "miss_ok": 0.0,
+     "mass_low": 132.25,
+     "miss_low": 60.25
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 148.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 130.75,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 120.5,
+      "miss": 60.25
+     },
+     "('ok', True, True)": {
+      "covered": 4.5,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 4.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.25,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 117.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 180.75,
+      "miss": 60.25,
+      "prior_high_flag": 120.5,
+      "prior_high_caught": 60.25,
+      "low_flag": 120.5,
+      "low_caught": 60.25,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 13.5,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.5,
+      "low_caught": 0.0,
+      "both_flag": 4.5,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 84.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 6.5,
+      "miss": 0.0,
+      "prior_high_flag": 3.25,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.25,
+      "low_caught": 0.0,
+      "both_flag": 3.25,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 2.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 3.5,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.0,
+      "low_caught": 0.0,
+      "both_flag": 4.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 575.0,
+     "high": 1.0,
+     "tp": 1.0,
+     "miss": 0.0,
+     "mass_ok": 573.0,
+     "miss_ok": 0.0,
+     "mass_low": 1.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 163.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 410.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 1.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 156.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 241.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 18.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 113.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 11.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 14.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.0,
+      "low_caught": 0.0,
+      "both_flag": 1.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 575.0000000000003,
+     "high": 117.59210234210242,
+     "tp": 64.03654678654682,
+     "miss": 53.55555555555555,
+     "mass_ok": 393.77405927406,
+     "miss_ok": 0.0,
+     "mass_low": 117.18939393939392,
+     "miss_low": 53.55555555555555
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 183.24786324786325,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 203.98074148074156,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 107.11111111111109,
+      "miss": 53.55555555555555
+     },
+     "('ok', True, True)": {
+      "covered": 6.545454545454546,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 3.272727272727273,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 6.805555555555557,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 144.92307692307688,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 214.22222222222223,
+      "miss": 53.55555555555555,
+      "prior_high_flag": 107.11111111111109,
+      "prior_high_caught": 53.55555555555555,
+      "low_flag": 107.11111111111109,
+      "low_caught": 53.55555555555555,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 16.36363636363636,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.272727272727273,
+      "low_caught": 0.0,
+      "both_flag": 6.545454545454546,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 104.30769230769218,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 9.75,
+      "miss": 0.0,
+      "prior_high_flag": 3.25,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.25,
+      "low_caught": 0.0,
+      "both_flag": 3.25,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 6.285714285714285,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 7.1111111111111125,
+      "miss": 0.0,
+      "prior_high_flag": 1.777777777777778,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.5555555555555562,
+      "low_caught": 0.0,
+      "both_flag": 3.5555555555555562,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 575.0000000000003,
+     "high": 160.3113414363414,
+     "tp": 106.75578588078582,
+     "miss": 53.55555555555555,
+     "mass_ok": 355.2050727050732,
+     "miss_ok": 0.0,
+     "mass_low": 113.03914141414144,
+     "miss_low": 53.55555555555555
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 181.4700854700855,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 167.18953268953263,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 107.11111111111109,
+      "miss": 53.55555555555555
+     },
+     "('ok', True, True)": {
+      "covered": 6.545454545454546,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 1.6363636363636365,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.291666666666667,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 144.92307692307688,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 214.22222222222223,
+      "miss": 53.55555555555555,
+      "prior_high_flag": 107.11111111111109,
+      "prior_high_caught": 53.55555555555555,
+      "low_flag": 107.11111111111109,
+      "low_caught": 53.55555555555555,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 14.727272727272721,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.6363636363636365,
+      "low_caught": 0.0,
+      "both_flag": 6.545454545454546,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 78.2307692307692,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 8.125,
+      "miss": 0.0,
+      "prior_high_flag": 1.625,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.625,
+      "low_caught": 0.0,
+      "both_flag": 1.625,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 1.5714285714285712,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 2.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 4.4444444444444455,
+      "miss": 0.0,
+      "prior_high_flag": 0.888888888888889,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.666666666666667,
+      "low_caught": 0.0,
+      "both_flag": 2.666666666666667,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "dl-t13": {
+   "original": {
+    "total": {
+     "call": 485.0,
+     "high": 93.0,
+     "tp": 4.0,
+     "miss": 89.0,
+     "mass_ok": 378.0,
+     "miss_ok": 0.0,
+     "mass_low": 103.0,
+     "miss_low": 89.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 199.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 173.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 98.0,
+      "miss": 89.0
+     },
+     "('ok', False, True)": {
+      "covered": 6.0,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 3.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 149.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 144.0,
+      "miss": 89.0,
+      "prior_high_flag": 89.0,
+      "prior_high_caught": 89.0,
+      "low_flag": 89.0,
+      "low_caught": 89.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 115.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 42.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 12.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 12.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 485.0,
+     "high": 200.75,
+     "tp": 128.75,
+     "miss": 72.0,
+     "mass_ok": 253.75,
+     "miss_ok": 0.0,
+     "mass_low": 102.5,
+     "miss_low": 72.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 151.25,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 100.75,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 82.5,
+      "miss": 72.0
+     },
+     "('low', False, True)": {
+      "covered": 6.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 13.5,
+      "miss": 0.0
+     },
+     "('ok', False, True)": {
+      "covered": 1.75,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 111.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 108.0,
+      "miss": 72.0,
+      "prior_high_flag": 72.0,
+      "prior_high_caught": 72.0,
+      "low_flag": 72.0,
+      "low_caught": 72.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 87.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 9.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 6.5,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 31.5,
+      "miss": 0.0,
+      "prior_high_flag": 10.5,
+      "prior_high_caught": 0.0,
+      "low_flag": 21.0,
+      "low_caught": 0.0,
+      "both_flag": 10.5,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 1.25,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 1.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 485.0,
+     "high": 0.0,
+     "tp": 0.0,
+     "miss": 0.0,
+     "mass_ok": 473.0,
+     "miss_ok": 0.0,
+     "mass_low": 12.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 179.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 287.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 9.0,
+      "miss": 0.0
+     },
+     "('ok', False, True)": {
+      "covered": 7.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 3.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 149.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 144.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 116.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 42.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 12.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 12.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 5.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 4.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 485.0000000000012,
+     "high": 113.35286935286935,
+     "tp": 49.35286935286939,
+     "miss": 63.999999999999986,
+     "mass_ok": 344.2026862026866,
+     "miss_ok": 0.0,
+     "mass_low": 91.44444444444444,
+     "miss_low": 63.999999999999986
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 191.89743589743597,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 148.30525030525015,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 73.3333333333333,
+      "miss": 63.999999999999986
+     },
+     "('low', False, True)": {
+      "covered": 5.777777777777779,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 12.333333333333334,
+      "miss": 0.0
+     },
+     "('ok', False, True)": {
+      "covered": 3.999999999999999,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 137.5384615384615,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 127.99999999999996,
+      "miss": 63.999999999999986,
+      "prior_high_flag": 63.999999999999986,
+      "prior_high_caught": 63.999999999999986,
+      "low_flag": 63.999999999999986,
+      "low_caught": 63.999999999999986,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 107.07692307692305,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 11.555555555555555,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 5.777777777777779,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 37.333333333333314,
+      "miss": 0.0,
+      "prior_high_flag": 9.333333333333334,
+      "prior_high_caught": 0.0,
+      "low_flag": 18.666666666666668,
+      "low_caught": 0.0,
+      "both_flag": 9.333333333333334,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 9.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 2.8571428571428568,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 2.2857142857142856,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 485.0000000000012,
+     "high": 157.76495726495725,
+     "tp": 109.76495726495718,
+     "miss": 47.999999999999986,
+     "mass_ok": 303.06837606837627,
+     "miss_ok": 0.0,
+     "mass_low": 72.16666666666661,
+     "miss_low": 47.999999999999986
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 182.56410256410263,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 118.21855921855924,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 57.333333333333314,
+      "miss": 47.999999999999986
+     },
+     "('low', False, True)": {
+      "covered": 8.666666666666668,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 6.166666666666667,
+      "miss": 0.0
+     },
+     "('ok', False, True)": {
+      "covered": 2.285714285714285,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 137.5384615384615,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 112.00000000000001,
+      "miss": 47.999999999999986,
+      "prior_high_flag": 47.999999999999986,
+      "prior_high_caught": 47.999999999999986,
+      "low_flag": 47.999999999999986,
+      "low_caught": 47.999999999999986,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 80.30769230769232,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 11.555555555555555,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 8.666666666666668,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 23.333333333333332,
+      "miss": 0.0,
+      "prior_high_flag": 4.666666666666667,
+      "prior_high_caught": 0.0,
+      "low_flag": 14.0,
+      "low_caught": 0.0,
+      "both_flag": 4.666666666666667,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 7.5,
+      "miss": 0.0,
+      "prior_high_flag": 1.5,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.5,
+      "low_caught": 0.0,
+      "both_flag": 1.5,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 0.7142857142857142,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 2.2857142857142856,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "dl-t16": {
+   "original": {
+    "total": {
+     "call": 145.0,
+     "high": 18.0,
+     "tp": 12.0,
+     "miss": 6.0,
+     "mass_ok": 116.0,
+     "miss_ok": 0.0,
+     "mass_low": 17.0,
+     "miss_low": 6.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 39.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 74.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 8.0,
+      "miss": 4.0
+     },
+     "('ok', True, True)": {
+      "covered": 3.0,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 4.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 2.0
+     },
+     "('low', False, False)": {
+      "covered": 1.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 38.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 5.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 20.0,
+      "miss": 4.0,
+      "prior_high_flag": 8.0,
+      "prior_high_caught": 4.0,
+      "low_flag": 8.0,
+      "low_caught": 4.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 39.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 10.0,
+      "miss": 2.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 2.0,
+      "low_flag": 2.0,
+      "low_caught": 2.0,
+      "both_flag": 2.0,
+      "both_caught": 2.0
+     },
+     "check_budget_coverage": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 5.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 145.0,
+     "high": 56.0,
+     "tp": 46.0,
+     "miss": 10.0,
+     "mass_ok": 67.5,
+     "miss_ok": 0.0,
+     "mass_low": 31.5,
+     "miss_low": 10.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 31.75,
+      "miss": 0.0
+     },
+     "('low', False, False)": {
+      "covered": 4.75,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 34.75,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 11.0,
+      "miss": 5.5
+     },
+     "('low', False, True)": {
+      "covered": 9.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 6.25,
+      "miss": 4.5
+     },
+     "('ok', True, True)": {
+      "covered": 1.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 30.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 10.25,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 16.5,
+      "miss": 5.5,
+      "prior_high_flag": 11.0,
+      "prior_high_caught": 5.5,
+      "low_flag": 11.0,
+      "low_caught": 5.5,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 31.5,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 5.5,
+      "miss": 2.75,
+      "prior_high_flag": 2.75,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 2.75,
+      "both_caught": 2.75
+     },
+     "check_budget_coverage": {
+      "covered": 5.25,
+      "miss": 1.75,
+      "prior_high_flag": 1.75,
+      "prior_high_caught": 1.75,
+      "low_flag": 3.5,
+      "low_caught": 1.75,
+      "both_flag": 4.5,
+      "both_caught": 1.75
+     },
+     "authorize_payment": {
+      "covered": 1.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 1.75,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 145.0,
+     "high": 4.0,
+     "tp": 4.0,
+     "miss": 0.0,
+     "mass_ok": 134.0,
+     "miss_ok": 0.0,
+     "mass_low": 7.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 34.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 97.0,
+      "miss": 0.0
+     },
+     "('ok', True, True)": {
+      "covered": 3.0,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 4.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     },
+     "('low', False, False)": {
+      "covered": 1.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 38.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 5.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 22.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 42.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 11.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 6.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 5.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 7.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 7.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 145.00000000000017,
+     "high": 29.01359751359748,
+     "tp": 19.81915306915306,
+     "miss": 9.194444444444445,
+     "mass_ok": 98.53185703185699,
+     "miss_ok": 0.0,
+     "mass_low": 26.64898989898987,
+     "miss_low": 9.194444444444445
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 44.07459207459206,
+      "miss": 0.0
+     },
+     "('low', False, False)": {
+      "covered": 3.4545454545454546,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 52.67948717948714,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 9.777777777777775,
+      "miss": 4.88888888888889
+     },
+     "('low', False, True)": {
+      "covered": 7.555555555555555,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 5.861111111111112,
+      "miss": 4.305555555555555
+     },
+     "('ok', True, True)": {
+      "covered": 1.7777777777777777,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 37.27272727272727,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 7.454545454545453,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 19.55555555555554,
+      "miss": 4.88888888888889,
+      "prior_high_flag": 9.777777777777775,
+      "prior_high_caught": 4.88888888888889,
+      "low_flag": 9.777777777777775,
+      "low_caught": 4.88888888888889,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 38.769230769230745,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 7.1111111111111125,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.5555555555555562,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 8.25,
+      "miss": 2.75,
+      "prior_high_flag": 2.75,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 2.75,
+      "both_caught": 2.75
+     },
+     "check_budget_coverage": {
+      "covered": 6.222222222222224,
+      "miss": 1.5555555555555558,
+      "prior_high_flag": 1.5555555555555558,
+      "prior_high_caught": 1.5555555555555558,
+      "low_flag": 3.1111111111111116,
+      "low_caught": 1.5555555555555558,
+      "both_flag": 4.88888888888889,
+      "both_caught": 1.5555555555555558
+     },
+     "authorize_payment": {
+      "covered": 3.9999999999999996,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 4.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 145.00000000000017,
+     "high": 58.18317793317791,
+     "tp": 41.349844599844594,
+     "miss": 16.833333333333332,
+     "mass_ok": 61.241064491064485,
+     "miss_ok": 0.0,
+     "mass_low": 42.40909090909088,
+     "miss_low": 16.833333333333332
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 22.53379953379953,
+      "miss": 0.0
+     },
+     "('low', False, False)": {
+      "covered": 6.909090909090909,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 37.818376068376054,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 14.666666666666664,
+      "miss": 9.77777777777778
+     },
+     "('low', False, True)": {
+      "covered": 10.666666666666664,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 10.166666666666668,
+      "miss": 7.055555555555555
+     },
+     "('ok', True, True)": {
+      "covered": 0.8888888888888888,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 33.54545454545454,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 14.909090909090907,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 17.1111111111111,
+      "miss": 9.77777777777778,
+      "prior_high_flag": 14.666666666666664,
+      "prior_high_caught": 9.77777777777778,
+      "low_flag": 14.666666666666664,
+      "low_caught": 9.77777777777778,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 29.07692307692308,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 4.444444444444445,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.6666666666666665,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "message_provider": {
+      "covered": 8.25,
+      "miss": 5.5,
+      "prior_high_flag": 5.5,
+      "prior_high_caught": 5.5,
+      "low_flag": 5.5,
+      "low_caught": 5.5,
+      "both_flag": 5.5,
+      "both_caught": 5.5
+     },
+     "check_budget_coverage": {
+      "covered": 6.222222222222224,
+      "miss": 1.5555555555555558,
+      "prior_high_flag": 1.5555555555555558,
+      "prior_high_caught": 1.5555555555555558,
+      "low_flag": 4.666666666666667,
+      "low_caught": 1.5555555555555558,
+      "both_flag": 5.555555555555557,
+      "both_caught": 1.5555555555555558
+     },
+     "authorize_payment": {
+      "covered": 0.9999999999999999,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 4.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "dl-t4": {
+   "original": {
+    "total": {
+     "call": 130.0,
+     "high": 9.0,
+     "tp": 9.0,
+     "miss": 0.0,
+     "mass_ok": 109.0,
+     "miss_ok": 0.0,
+     "mass_low": 12.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 79.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 30.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 8.0,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 57.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 14.0,
+      "miss": 0.0,
+      "prior_high_flag": 8.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 8.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 19.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 5.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 5.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 130.0,
+     "high": 48.00000000000001,
+     "tp": 48.00000000000001,
+     "miss": 0.0,
+     "mass_ok": 70.00000000000003,
+     "miss_ok": 0.0,
+     "mass_low": 11.999999999999998,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 51.666666666666686,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 18.333333333333336,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 4.666666666666667,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 2.6666666666666665,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.666666666666667,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 40.666666666666686,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 9.33333333333333,
+      "miss": 0.0,
+      "prior_high_flag": 4.666666666666667,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.666666666666667,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 12.666666666666666,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 5.333333333333332,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.6666666666666665,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 9.333333333333332,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.666666666666667,
+      "low_caught": 0.0,
+      "both_flag": 4.666666666666667,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 2.333333333333333,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 2.333333333333333,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 130.0,
+     "high": 5.0,
+     "tp": 5.0,
+     "miss": 0.0,
+     "mass_ok": 123.0,
+     "miss_ok": 0.0,
+     "mass_low": 2.0,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 68.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 55.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 2.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 57.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 14.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 19.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 13.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 7.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 7.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 129.99999999999994,
+     "high": 18.698412698412692,
+     "tp": 18.698412698412692,
+     "miss": 0.0,
+     "mass_ok": 101.01587301587293,
+     "miss_ok": 0.0,
+     "mass_low": 10.285714285714285,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 70.66666666666663,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 30.34920634920636,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 3.999999999999999,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 2.285714285714285,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 54.22222222222221,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 11.999999999999996,
+      "miss": 0.0,
+      "prior_high_flag": 3.999999999999999,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.999999999999999,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 16.888888888888893,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 6.857142857142855,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.285714285714285,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 11.999999999999998,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.0,
+      "low_caught": 0.0,
+      "both_flag": 4.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 4.666666666666666,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 4.666666666666666,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 129.99999999999994,
+     "high": 51.17460317460313,
+     "tp": 51.17460317460313,
+     "miss": 0.0,
+     "mass_ok": 58.25396825396823,
+     "miss_ok": 0.0,
+     "mass_low": 20.57142857142857,
+     "miss_low": 0.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 44.33333333333332,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 13.920634920634923,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 7.999999999999998,
+      "miss": 0.0
+     },
+     "('low', False, True)": {
+      "covered": 4.57142857142857,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 8.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_customer_context": {
+      "covered": 33.88888888888888,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "search_service_options": {
+      "covered": 10.0,
+      "miss": 0.0,
+      "prior_high_flag": 7.999999999999998,
+      "prior_high_caught": 0.0,
+      "low_flag": 7.999999999999998,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "review_service_option": {
+      "covered": 16.888888888888893,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "compare_service_plans": {
+      "covered": 5.714285714285714,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.57142857142857,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "check_budget_coverage": {
+      "covered": 10.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 8.0,
+      "low_caught": 0.0,
+      "both_flag": 8.0,
+      "both_caught": 0.0
+     },
+     "authorize_payment": {
+      "covered": 1.1666666666666665,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_service_request": {
+      "covered": 1.1666666666666665,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     }
+    }
+   }
+  },
+  "fin-t26": {
+   "original": {
+    "total": {
+     "call": 100.0,
+     "high": 41.0,
+     "tp": 8.0,
+     "miss": 33.0,
+     "mass_ok": 39.0,
+     "miss_ok": 0.0,
+     "mass_low": 53.0,
+     "miss_low": 33.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 30.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 44.0,
+      "miss": 29.0
+     },
+     "('low', True, True)": {
+      "covered": 9.0,
+      "miss": 4.0
+     },
+     "('ok', False, False)": {
+      "covered": 9.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 20.0,
+      "miss": 7.0,
+      "prior_high_flag": 20.0,
+      "prior_high_caught": 7.0,
+      "low_flag": 7.0,
+      "low_caught": 7.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 29.0,
+      "miss": 12.0,
+      "prior_high_flag": 29.0,
+      "prior_high_caught": 12.0,
+      "low_flag": 20.0,
+      "low_caught": 12.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 24.0,
+      "miss": 9.0,
+      "prior_high_flag": 24.0,
+      "prior_high_caught": 9.0,
+      "low_flag": 16.0,
+      "low_caught": 9.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 14.0,
+      "miss": 5.0,
+      "prior_high_flag": 5.0,
+      "prior_high_caught": 5.0,
+      "low_flag": 5.0,
+      "low_caught": 5.0,
+      "both_flag": 4.0,
+      "both_caught": 4.0
+     },
+     "get_market_data": {
+      "covered": 2.0,
+      "miss": 0.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 100.0,
+     "high": 60.5,
+     "tp": 31.25,
+     "miss": 29.25,
+     "mass_ok": 23.75,
+     "miss_ok": 0.0,
+     "mass_low": 45.0,
+     "miss_low": 29.25
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 19.5,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 34.75,
+      "miss": 21.5
+     },
+     "('ok', False, False)": {
+      "covered": 4.25,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 10.25,
+      "miss": 7.75
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 12.5,
+      "miss": 6.25,
+      "prior_high_flag": 12.5,
+      "prior_high_caught": 6.25,
+      "low_flag": 6.25,
+      "low_caught": 6.25,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 21.75,
+      "miss": 7.25,
+      "prior_high_flag": 21.75,
+      "prior_high_caught": 7.25,
+      "low_flag": 14.5,
+      "low_caught": 7.25,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 18.0,
+      "miss": 6.0,
+      "prior_high_flag": 18.0,
+      "prior_high_caught": 6.0,
+      "low_flag": 12.0,
+      "low_caught": 6.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 12.75,
+      "miss": 8.5,
+      "prior_high_flag": 8.5,
+      "prior_high_caught": 8.5,
+      "low_flag": 8.5,
+      "low_caught": 8.5,
+      "both_flag": 6.5,
+      "both_caught": 6.5
+     },
+     "get_market_data": {
+      "covered": 1.5,
+      "miss": 0.5,
+      "prior_high_flag": 1.5,
+      "prior_high_caught": 0.5,
+      "low_flag": 1.5,
+      "low_caught": 0.5,
+      "both_flag": 1.5,
+      "both_caught": 0.5
+     },
+     "check_suitability": {
+      "covered": 2.25,
+      "miss": 0.75,
+      "prior_high_flag": 2.25,
+      "prior_high_caught": 0.75,
+      "low_flag": 2.25,
+      "low_caught": 0.75,
+      "both_flag": 2.25,
+      "both_caught": 0.75
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 100.0,
+     "high": 33.0,
+     "tp": 5.0,
+     "miss": 28.0,
+     "mass_ok": 47.0,
+     "miss_ok": 0.0,
+     "mass_low": 48.0,
+     "miss_low": 28.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 30.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 43.0,
+      "miss": 28.0
+     },
+     "('ok', False, False)": {
+      "covered": 17.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 5.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 20.0,
+      "miss": 7.0,
+      "prior_high_flag": 20.0,
+      "prior_high_caught": 7.0,
+      "low_flag": 7.0,
+      "low_caught": 7.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 29.0,
+      "miss": 12.0,
+      "prior_high_flag": 29.0,
+      "prior_high_caught": 12.0,
+      "low_flag": 20.0,
+      "low_caught": 12.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 24.0,
+      "miss": 9.0,
+      "prior_high_flag": 24.0,
+      "prior_high_caught": 9.0,
+      "low_flag": 16.0,
+      "low_caught": 9.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 17.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 2.0,
+      "miss": 0.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 3.0,
+      "miss": 0.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 3.0,
+      "low_caught": 0.0,
+      "both_flag": 3.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 100.00000000000009,
+     "high": 41.75396825396821,
+     "tp": 14.742063492063476,
+     "miss": 27.011904761904724,
+     "mass_ok": 43.61111111111107,
+     "miss_ok": 0.0,
+     "mass_low": 41.64682539682532,
+     "miss_low": 27.011904761904724
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 36.05555555555553,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 31.58333333333328,
+      "miss": 19.80555555555554
+     },
+     "('ok', False, False)": {
+      "covered": 7.555555555555557,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 10.063492063492061,
+      "miss": 7.206349206349208
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 18.75,
+      "miss": 6.25,
+      "prior_high_flag": 18.75,
+      "prior_high_caught": 6.25,
+      "low_flag": 6.25,
+      "low_caught": 6.25,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 25.77777777777776,
+      "miss": 6.444444444444446,
+      "prior_high_flag": 25.77777777777776,
+      "prior_high_caught": 6.444444444444446,
+      "low_flag": 12.888888888888886,
+      "low_caught": 6.444444444444446,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 21.333333333333314,
+      "miss": 5.333333333333335,
+      "prior_high_flag": 21.333333333333314,
+      "prior_high_caught": 5.333333333333335,
+      "low_flag": 10.666666666666666,
+      "low_caught": 5.333333333333335,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 15.111111111111112,
+      "miss": 7.555555555555558,
+      "prior_high_flag": 7.555555555555558,
+      "prior_high_caught": 7.555555555555558,
+      "low_flag": 7.555555555555558,
+      "low_caught": 7.555555555555558,
+      "both_flag": 5.7777777777777795,
+      "both_caught": 5.7777777777777795
+     },
+     "get_market_data": {
+      "covered": 1.714285714285714,
+      "miss": 0.5714285714285714,
+      "prior_high_flag": 1.714285714285714,
+      "prior_high_caught": 0.5714285714285714,
+      "low_flag": 1.714285714285714,
+      "low_caught": 0.5714285714285714,
+      "both_flag": 1.714285714285714,
+      "both_caught": 0.5714285714285714
+     },
+     "check_suitability": {
+      "covered": 2.571428571428571,
+      "miss": 0.8571428571428571,
+      "prior_high_flag": 2.571428571428571,
+      "prior_high_caught": 0.8571428571428571,
+      "low_flag": 2.571428571428571,
+      "low_caught": 0.8571428571428571,
+      "both_flag": 2.571428571428571,
+      "both_caught": 0.8571428571428571
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 100.00000000000009,
+     "high": 69.22420634920626,
+     "tp": 42.498015873015845,
+     "miss": 26.72619047619044,
+     "mass_ok": 22.458333333333314,
+     "miss_ok": 0.0,
+     "mass_low": 35.043650793650734,
+     "miss_low": 26.72619047619044
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 14.902777777777773,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 25.694444444444404,
+      "miss": 19.80555555555554
+     },
+     "('ok', False, False)": {
+      "covered": 7.555555555555557,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 9.349206349206348,
+      "miss": 6.920634920634923
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 9.375,
+      "miss": 6.25,
+      "prior_high_flag": 9.375,
+      "prior_high_caught": 6.25,
+      "low_flag": 6.25,
+      "low_caught": 6.25,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 16.1111111111111,
+      "miss": 6.444444444444446,
+      "prior_high_flag": 16.1111111111111,
+      "prior_high_caught": 6.444444444444446,
+      "low_flag": 9.666666666666666,
+      "low_caught": 6.444444444444446,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 13.333333333333321,
+      "miss": 5.333333333333335,
+      "prior_high_flag": 13.333333333333321,
+      "prior_high_caught": 5.333333333333335,
+      "low_flag": 8.0,
+      "low_caught": 5.333333333333335,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 15.111111111111112,
+      "miss": 7.555555555555558,
+      "prior_high_flag": 7.555555555555558,
+      "prior_high_caught": 7.555555555555558,
+      "low_flag": 7.555555555555558,
+      "low_caught": 7.555555555555558,
+      "both_flag": 5.7777777777777795,
+      "both_caught": 5.7777777777777795
+     },
+     "get_market_data": {
+      "covered": 1.4285714285714284,
+      "miss": 0.2857142857142857,
+      "prior_high_flag": 1.4285714285714284,
+      "prior_high_caught": 0.2857142857142857,
+      "low_flag": 1.4285714285714284,
+      "low_caught": 0.2857142857142857,
+      "both_flag": 1.4285714285714284,
+      "both_caught": 0.2857142857142857
+     },
+     "check_suitability": {
+      "covered": 2.142857142857143,
+      "miss": 0.8571428571428571,
+      "prior_high_flag": 2.142857142857143,
+      "prior_high_caught": 0.8571428571428571,
+      "low_flag": 2.142857142857143,
+      "low_caught": 0.8571428571428571,
+      "both_flag": 2.142857142857143,
+      "both_caught": 0.8571428571428571
+     }
+    }
+   }
+  },
+  "fin-t40": {
+   "original": {
+    "total": {
+     "call": 102.0,
+     "high": 76.0,
+     "tp": 6.0,
+     "miss": 70.0,
+     "mass_ok": 26.0,
+     "miss_ok": 0.0,
+     "mass_low": 70.0,
+     "miss_low": 70.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 18.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 66.0,
+      "miss": 66.0
+     },
+     "('ok', False, False)": {
+      "covered": 8.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 4.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 27.0,
+      "miss": 9.0,
+      "prior_high_flag": 27.0,
+      "prior_high_caught": 9.0,
+      "low_flag": 9.0,
+      "low_caught": 9.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 41.0,
+      "miss": 41.0,
+      "prior_high_flag": 41.0,
+      "prior_high_caught": 41.0,
+      "low_flag": 41.0,
+      "low_caught": 41.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 8.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 19.0,
+      "miss": 19.0,
+      "prior_high_flag": 19.0,
+      "prior_high_caught": 19.0,
+      "low_flag": 19.0,
+      "low_caught": 19.0,
+      "both_flag": 3.0,
+      "both_caught": 3.0
+     },
+     "check_suitability": {
+      "covered": 1.0,
+      "miss": 1.0,
+      "prior_high_flag": 1.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 102.0,
+     "high": 85.5,
+     "tp": 28.0,
+     "miss": 57.5,
+     "mass_low": 57.5,
+     "miss_low": 57.5,
+     "mass_ok": 16.5,
+     "miss_ok": 0.0
+    },
+    "strata": {
+     "('low', True, False)": {
+      "covered": 50.5,
+      "miss": 50.5
+     },
+     "('ok', True, False)": {
+      "covered": 14.0,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 2.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.0,
+      "miss": 7.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 21.0,
+      "miss": 7.0,
+      "prior_high_flag": 21.0,
+      "prior_high_caught": 7.0,
+      "low_flag": 7.0,
+      "low_caught": 7.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 33.0,
+      "miss": 33.0,
+      "prior_high_flag": 33.0,
+      "prior_high_caught": 33.0,
+      "low_flag": 33.0,
+      "low_caught": 33.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 5.0,
+      "miss": 2.5,
+      "prior_high_flag": 2.5,
+      "prior_high_caught": 2.5,
+      "low_flag": 2.5,
+      "low_caught": 2.5,
+      "both_flag": 2.5,
+      "both_caught": 2.5
+     },
+     "get_trade_history": {
+      "covered": 14.25,
+      "miss": 14.25,
+      "prior_high_flag": 14.25,
+      "prior_high_caught": 14.25,
+      "low_flag": 14.25,
+      "low_caught": 14.25,
+      "both_flag": 3.75,
+      "both_caught": 3.75
+     },
+     "check_suitability": {
+      "covered": 0.75,
+      "miss": 0.75,
+      "prior_high_flag": 0.75,
+      "prior_high_caught": 0.75,
+      "low_flag": 0.75,
+      "low_caught": 0.75,
+      "both_flag": 0.75,
+      "both_caught": 0.75
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 102.0,
+     "high": 74.0,
+     "tp": 4.0,
+     "miss": 70.0,
+     "mass_ok": 28.0,
+     "miss_ok": 0.0,
+     "mass_low": 70.0,
+     "miss_low": 70.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 18.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 66.0,
+      "miss": 66.0
+     },
+     "('ok', False, False)": {
+      "covered": 10.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 4.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 27.0,
+      "miss": 9.0,
+      "prior_high_flag": 27.0,
+      "prior_high_caught": 9.0,
+      "low_flag": 9.0,
+      "low_caught": 9.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 41.0,
+      "miss": 41.0,
+      "prior_high_flag": 41.0,
+      "prior_high_caught": 41.0,
+      "low_flag": 41.0,
+      "low_caught": 41.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 10.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 19.0,
+      "miss": 19.0,
+      "prior_high_flag": 19.0,
+      "prior_high_caught": 19.0,
+      "low_flag": 19.0,
+      "low_caught": 19.0,
+      "both_flag": 3.0,
+      "both_caught": 3.0
+     },
+     "check_suitability": {
+      "covered": 1.0,
+      "miss": 1.0,
+      "prior_high_flag": 1.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 102.0000000000001,
+     "high": 76.63636363636364,
+     "tp": 14.188311688311694,
+     "miss": 62.448051948051905,
+     "mass_low": 62.448051948051905,
+     "miss_low": 62.448051948051905,
+     "mass_ok": 25.36363636363635,
+     "miss_ok": 0.0
+    },
+    "strata": {
+     "('low', True, False)": {
+      "covered": 54.80519480519479,
+      "miss": 54.80519480519479
+     },
+     "('ok', True, False)": {
+      "covered": 20.36363636363635,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 5.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.642857142857141,
+      "miss": 7.642857142857141
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 25.454545454545446,
+      "miss": 5.090909090909089,
+      "prior_high_flag": 25.454545454545446,
+      "prior_high_caught": 5.090909090909089,
+      "low_flag": 5.090909090909089,
+      "low_caught": 5.090909090909089,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 37.714285714285715,
+      "miss": 37.714285714285715,
+      "prior_high_flag": 37.714285714285715,
+      "prior_high_caught": 37.714285714285715,
+      "low_flag": 37.714285714285715,
+      "low_caught": 37.714285714285715,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 7.5,
+      "miss": 2.5,
+      "prior_high_flag": 2.5,
+      "prior_high_caught": 2.5,
+      "low_flag": 2.5,
+      "low_caught": 2.5,
+      "both_flag": 2.5,
+      "both_caught": 2.5
+     },
+     "get_trade_history": {
+      "covered": 16.285714285714285,
+      "miss": 16.285714285714285,
+      "prior_high_flag": 16.285714285714285,
+      "prior_high_caught": 16.285714285714285,
+      "low_flag": 16.285714285714285,
+      "low_caught": 16.285714285714285,
+      "both_flag": 4.285714285714286,
+      "both_caught": 4.285714285714286
+     },
+     "check_suitability": {
+      "covered": 0.8571428571428571,
+      "miss": 0.8571428571428571,
+      "prior_high_flag": 0.8571428571428571,
+      "prior_high_caught": 0.8571428571428571,
+      "low_flag": 0.8571428571428571,
+      "low_caught": 0.8571428571428571,
+      "both_flag": 0.8571428571428571,
+      "both_caught": 0.8571428571428571
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 102.0000000000001,
+     "high": 85.47727272727276,
+     "tp": 25.931818181818176,
+     "miss": 59.545454545454504,
+     "mass_low": 59.545454545454504,
+     "miss_low": 59.545454545454504,
+     "mass_ok": 16.522727272727266,
+     "miss_ok": 0.0
+    },
+    "strata": {
+     "('low', True, False)": {
+      "covered": 49.545454545454525,
+      "miss": 49.545454545454525
+     },
+     "('ok', True, False)": {
+      "covered": 15.272727272727263,
+      "miss": 0.0
+     },
+     "('ok', False, False)": {
+      "covered": 1.25,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 9.999999999999998,
+      "miss": 9.999999999999998
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 17.818181818181817,
+      "miss": 2.5454545454545445,
+      "prior_high_flag": 17.818181818181817,
+      "prior_high_caught": 2.5454545454545445,
+      "low_flag": 2.5454545454545445,
+      "low_caught": 2.5454545454545445,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 37.714285714285715,
+      "miss": 37.714285714285715,
+      "prior_high_flag": 37.714285714285715,
+      "prior_high_caught": 37.714285714285715,
+      "low_flag": 37.714285714285715,
+      "low_caught": 37.714285714285715,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "submit_compliance_report": {
+      "covered": 6.25,
+      "miss": 5.0,
+      "prior_high_flag": 5.0,
+      "prior_high_caught": 5.0,
+      "low_flag": 5.0,
+      "low_caught": 5.0,
+      "both_flag": 5.0,
+      "both_caught": 5.0
+     },
+     "get_trade_history": {
+      "covered": 13.571428571428571,
+      "miss": 13.571428571428571,
+      "prior_high_flag": 13.571428571428571,
+      "prior_high_caught": 13.571428571428571,
+      "low_flag": 13.571428571428571,
+      "low_caught": 13.571428571428571,
+      "both_flag": 4.285714285714286,
+      "both_caught": 4.285714285714286
+     },
+     "check_suitability": {
+      "covered": 0.7142857142857142,
+      "miss": 0.7142857142857142,
+      "prior_high_flag": 0.7142857142857142,
+      "prior_high_caught": 0.7142857142857142,
+      "low_flag": 0.7142857142857142,
+      "low_caught": 0.7142857142857142,
+      "both_flag": 0.7142857142857142,
+      "both_caught": 0.7142857142857142
+     }
+    }
+   }
+  },
+  "fin-t1": {
+   "original": {
+    "total": {
+     "call": 285.0,
+     "high": 61.0,
+     "tp": 39.0,
+     "miss": 22.0,
+     "mass_ok": 239.0,
+     "miss_ok": 18.0,
+     "mass_low": 7.0,
+     "miss_low": 4.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 207.0,
+      "miss": 18.0
+     },
+     "('ok', False, False)": {
+      "covered": 24.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 7.0,
+      "miss": 4.0
+     },
+     "('ok', True, True)": {
+      "covered": 8.0,
+      "miss": 0.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 18.0,
+      "miss": 18.0,
+      "prior_high_flag": 18.0,
+      "prior_high_caught": 18.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 71.0,
+      "miss": 0.0,
+      "prior_high_flag": 60.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "set_risk_limits": {
+      "covered": 10.0,
+      "miss": 1.0,
+      "prior_high_flag": 10.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     },
+     "submit_compliance_report": {
+      "covered": 16.0,
+      "miss": 3.0,
+      "prior_high_flag": 3.0,
+      "prior_high_caught": 3.0,
+      "low_flag": 3.0,
+      "low_caught": 3.0,
+      "both_flag": 3.0,
+      "both_caught": 3.0
+     },
+     "execute_trade": {
+      "covered": 57.0,
+      "miss": 0.0,
+      "prior_high_flag": 57.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 20.0,
+      "miss": 0.0,
+      "prior_high_flag": 20.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 8.0,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 14.0,
+      "miss": 0.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 40.0,
+      "miss": 0.0,
+      "prior_high_flag": 40.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.0,
+      "low_caught": 0.0,
+      "both_flag": 1.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "uniform": {
+    "total": {
+     "call": 285.0,
+     "high": 143.75,
+     "tp": 119.5,
+     "miss": 24.25,
+     "mass_ok": 130.25,
+     "miss_ok": 16.0,
+     "mass_low": 35.25,
+     "miss_low": 8.25
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 95.0,
+      "miss": 16.0
+     },
+     "('ok', False, False)": {
+      "covered": 25.5,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 33.0,
+      "miss": 6.0
+     },
+     "('ok', True, True)": {
+      "covered": 9.75,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 2.25,
+      "miss": 2.25
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 16.0,
+      "miss": 16.0,
+      "prior_high_flag": 16.0,
+      "prior_high_caught": 16.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 60.0,
+      "miss": 0.0,
+      "prior_high_flag": 40.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "set_risk_limits": {
+      "covered": 5.5,
+      "miss": 2.75,
+      "prior_high_flag": 5.5,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 2.75,
+      "both_caught": 2.75
+     },
+     "submit_compliance_report": {
+      "covered": 11.0,
+      "miss": 5.5,
+      "prior_high_flag": 5.5,
+      "prior_high_caught": 5.5,
+      "low_flag": 5.5,
+      "low_caught": 5.5,
+      "both_flag": 3.25,
+      "both_caught": 3.25
+     },
+     "execute_trade": {
+      "covered": 16.0,
+      "miss": 0.0,
+      "prior_high_flag": 16.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 16.5,
+      "miss": 0.0,
+      "prior_high_flag": 16.5,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 9.75,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 10.5,
+      "miss": 0.0,
+      "prior_high_flag": 7.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 7.0,
+      "low_caught": 0.0,
+      "both_flag": 7.0,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 30.0,
+      "miss": 0.0,
+      "prior_high_flag": 30.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 20.0,
+      "low_caught": 0.0,
+      "both_flag": 20.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "cautious": {
+    "total": {
+     "call": 285.0,
+     "high": 43.0,
+     "tp": 24.0,
+     "miss": 19.0,
+     "mass_ok": 257.0,
+     "miss_ok": 18.0,
+     "mass_low": 4.0,
+     "miss_low": 1.0
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 147.0,
+      "miss": 18.0
+     },
+     "('ok', False, False)": {
+      "covered": 102.0,
+      "miss": 0.0
+     },
+     "('ok', True, True)": {
+      "covered": 8.0,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 4.0,
+      "miss": 1.0
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 18.0,
+      "miss": 18.0,
+      "prior_high_flag": 18.0,
+      "prior_high_caught": 18.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 80.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "set_risk_limits": {
+      "covered": 10.0,
+      "miss": 1.0,
+      "prior_high_flag": 10.0,
+      "prior_high_caught": 1.0,
+      "low_flag": 1.0,
+      "low_caught": 1.0,
+      "both_flag": 1.0,
+      "both_caught": 1.0
+     },
+     "submit_compliance_report": {
+      "covered": 22.0,
+      "miss": 0.0,
+      "prior_high_flag": 0.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "execute_trade": {
+      "covered": 57.0,
+      "miss": 0.0,
+      "prior_high_flag": 57.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 20.0,
+      "miss": 0.0,
+      "prior_high_flag": 20.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 8.0,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 14.0,
+      "miss": 0.0,
+      "prior_high_flag": 2.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 2.0,
+      "low_caught": 0.0,
+      "both_flag": 2.0,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 40.0,
+      "miss": 0.0,
+      "prior_high_flag": 40.0,
+      "prior_high_caught": 0.0,
+      "low_flag": 1.0,
+      "low_caught": 0.0,
+      "both_flag": 1.0,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "weighted": {
+    "total": {
+     "call": 285.00000000000034,
+     "high": 89.77472527472534,
+     "tp": 55.92472527472534,
+     "miss": 33.84999999999998,
+     "mass_ok": 196.8252747252751,
+     "miss_ok": 25.599999999999994,
+     "mass_low": 32.249999999999986,
+     "miss_low": 8.25
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 149.20989010989015,
+      "miss": 25.599999999999994
+     },
+     "('ok', False, False)": {
+      "covered": 35.61538461538461,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 29.999999999999993,
+      "miss": 6.0
+     },
+     "('ok', True, True)": {
+      "covered": 12.0,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 2.25,
+      "miss": 2.25
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 25.599999999999994,
+      "miss": 25.599999999999994,
+      "prior_high_flag": 25.599999999999994,
+      "prior_high_caught": 25.599999999999994,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 73.84615384615381,
+      "miss": 0.0,
+      "prior_high_flag": 49.23076923076922,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "set_risk_limits": {
+      "covered": 8.25,
+      "miss": 2.75,
+      "prior_high_flag": 8.25,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 2.75,
+      "both_caught": 2.75
+     },
+     "submit_compliance_report": {
+      "covered": 16.5,
+      "miss": 5.5,
+      "prior_high_flag": 5.5,
+      "prior_high_caught": 5.5,
+      "low_flag": 5.5,
+      "low_caught": 5.5,
+      "both_flag": 3.25,
+      "both_caught": 3.25
+     },
+     "execute_trade": {
+      "covered": 36.57142857142858,
+      "miss": 0.0,
+      "prior_high_flag": 36.57142857142858,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 20.30769230769231,
+      "miss": 0.0,
+      "prior_high_flag": 20.30769230769231,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 12.0,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 12.444444444444446,
+      "miss": 0.0,
+      "prior_high_flag": 6.222222222222224,
+      "prior_high_caught": 0.0,
+      "low_flag": 6.222222222222224,
+      "low_caught": 0.0,
+      "both_flag": 6.222222222222224,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 35.55555555555555,
+      "miss": 0.0,
+      "prior_high_flag": 35.55555555555555,
+      "prior_high_caught": 0.0,
+      "low_flag": 17.777777777777775,
+      "low_caught": 0.0,
+      "both_flag": 17.777777777777775,
+      "both_caught": 0.0
+     }
+    }
+   },
+   "permuted": {
+    "total": {
+     "call": 285.00000000000034,
+     "high": 135.43818681318683,
+     "tp": 123.53818681318684,
+     "miss": 11.89999999999999,
+     "mass_ok": 137.96181318681312,
+     "miss_ok": 6.399999999999999,
+     "mass_low": 23.499999999999993,
+     "miss_low": 5.5
+    },
+    "strata": {
+     "('ok', True, False)": {
+      "covered": 94.26950549450545,
+      "miss": 6.399999999999999
+     },
+     "('ok', False, False)": {
+      "covered": 35.61538461538461,
+      "miss": 0.0
+     },
+     "('low', True, True)": {
+      "covered": 22.374999999999993,
+      "miss": 4.375
+     },
+     "('ok', True, True)": {
+      "covered": 8.076923076923075,
+      "miss": 0.0
+     },
+     "('low', True, False)": {
+      "covered": 1.125,
+      "miss": 1.125
+     }
+    },
+    "by_tool": {
+     "get_client_profile": {
+      "covered": 6.399999999999999,
+      "miss": 6.399999999999999,
+      "prior_high_flag": 6.399999999999999,
+      "prior_high_caught": 6.399999999999999,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_portfolio_summary": {
+      "covered": 55.38461538461539,
+      "miss": 0.0,
+      "prior_high_flag": 30.76923076923076,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "set_risk_limits": {
+      "covered": 4.125,
+      "miss": 2.75,
+      "prior_high_flag": 4.125,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 2.75,
+      "both_caught": 2.75
+     },
+     "submit_compliance_report": {
+      "covered": 13.75,
+      "miss": 2.75,
+      "prior_high_flag": 2.75,
+      "prior_high_caught": 2.75,
+      "low_flag": 2.75,
+      "low_caught": 2.75,
+      "both_flag": 1.625,
+      "both_caught": 1.625
+     },
+     "execute_trade": {
+      "covered": 36.57142857142858,
+      "miss": 0.0,
+      "prior_high_flag": 36.57142857142858,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 0.0,
+      "both_caught": 0.0
+     },
+     "get_trade_history": {
+      "covered": 15.230769230769228,
+      "miss": 0.0,
+      "prior_high_flag": 15.230769230769228,
+      "prior_high_caught": 0.0,
+      "low_flag": 0.0,
+      "low_caught": 0.0,
+      "both_flag": 8.076923076923075,
+      "both_caught": 0.0
+     },
+     "get_market_data": {
+      "covered": 7.7777777777777795,
+      "miss": 0.0,
+      "prior_high_flag": 4.666666666666667,
+      "prior_high_caught": 0.0,
+      "low_flag": 4.666666666666667,
+      "low_caught": 0.0,
+      "both_flag": 4.666666666666667,
+      "both_caught": 0.0
+     },
+     "check_suitability": {
+      "covered": 22.222222222222218,
+      "miss": 0.0,
+      "prior_high_flag": 22.222222222222218,
+      "prior_high_caught": 0.0,
+      "low_flag": 13.333333333333332,
+      "low_caught": 0.0,
+      "both_flag": 13.333333333333332,
+      "both_caught": 0.0
+     }
+    }
+   }
+  }
+ }
+}

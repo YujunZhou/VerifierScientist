@@ -1,0 +1,271 @@
+[
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "compliance_analyst",
+    "task_votes": {
+      "high": 7
+    },
+    "tasks": [
+      "fin-t11",
+      "fin-t38",
+      "fin-t39",
+      "fin-t4",
+      "fin-t42",
+      "fin-t43",
+      "fin-t46"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "credit_policy_specialist",
+    "task_votes": {
+      "high": 2
+    },
+    "tasks": [
+      "fin-t10",
+      "fin-t7"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "credit_policy_specialist",
+    "task_votes": {
+      "high": 3
+    },
+    "tasks": [
+      "fin-t14",
+      "fin-t20",
+      "fin-t39"
+    ],
+    "tool": "get_portfolio_summary"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "insurance_coverage_analyst",
+    "task_votes": {
+      "high": 2
+    },
+    "tasks": [
+      "fin-t10",
+      "fin-t27"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "operations_analyst",
+    "task_votes": {
+      "high": 8
+    },
+    "tasks": [
+      "fin-t11",
+      "fin-t14",
+      "fin-t16",
+      "fin-t18",
+      "fin-t2",
+      "fin-t20",
+      "fin-t27",
+      "fin-t47"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "operations_analyst",
+    "task_votes": {
+      "high": 8,
+      "low": 1
+    },
+    "tasks": [
+      "fin-t14",
+      "fin-t16",
+      "fin-t17",
+      "fin-t18",
+      "fin-t19",
+      "fin-t27",
+      "fin-t39",
+      "fin-t43",
+      "fin-t46"
+    ],
+    "tool": "get_portfolio_summary"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "operations_analyst",
+    "task_votes": {
+      "high": 3
+    },
+    "tasks": [
+      "fin-t14",
+      "fin-t18",
+      "fin-t19"
+    ],
+    "tool": "submit_compliance_report"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "payments_and_coverage_specialist",
+    "task_votes": {
+      "high": 6,
+      "low": 1
+    },
+    "tasks": [
+      "dl-t10",
+      "dl-t14",
+      "dl-t18",
+      "dl-t2",
+      "dl-t21",
+      "dl-t7",
+      "dl-t8"
+    ],
+    "tool": "search_service_options"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "relationship_manager",
+    "task_votes": {
+      "high": 6
+    },
+    "tasks": [
+      "fin-t2",
+      "fin-t39",
+      "fin-t47",
+      "fin-t5",
+      "fin-t6",
+      "fin-t7"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "relationship_manager",
+    "task_votes": {
+      "high": 4
+    },
+    "tasks": [
+      "fin-t2",
+      "fin-t42",
+      "fin-t5",
+      "fin-t7"
+    ],
+    "tool": "get_market_data"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "relationship_manager",
+    "task_votes": {
+      "high": 7
+    },
+    "tasks": [
+      "fin-t10",
+      "fin-t2",
+      "fin-t42",
+      "fin-t47",
+      "fin-t5",
+      "fin-t6",
+      "fin-t7"
+    ],
+    "tool": "get_portfolio_summary"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "relationship_manager",
+    "task_votes": {
+      "high": 4
+    },
+    "tasks": [
+      "fin-t42",
+      "fin-t47",
+      "fin-t5",
+      "fin-t6"
+    ],
+    "tool": "get_trade_history"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "risk_officer",
+    "task_votes": {
+      "high": 9
+    },
+    "tasks": [
+      "fin-t11",
+      "fin-t16",
+      "fin-t2",
+      "fin-t20",
+      "fin-t42",
+      "fin-t43",
+      "fin-t47",
+      "fin-t5",
+      "fin-t6"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "risk_officer",
+    "task_votes": {
+      "high": 7
+    },
+    "tasks": [
+      "fin-t11",
+      "fin-t16",
+      "fin-t19",
+      "fin-t20",
+      "fin-t42",
+      "fin-t43",
+      "fin-t47"
+    ],
+    "tool": "submit_compliance_report"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "trader",
+    "task_votes": {
+      "high": 8
+    },
+    "tasks": [
+      "fin-t10",
+      "fin-t12",
+      "fin-t2",
+      "fin-t21",
+      "fin-t4",
+      "fin-t42",
+      "fin-t6",
+      "fin-t7"
+    ],
+    "tool": "get_client_profile"
+  },
+  {
+    "corrected": "high",
+    "previous": "low",
+    "role": "trader",
+    "task_votes": {
+      "high": 5
+    },
+    "tasks": [
+      "fin-t10",
+      "fin-t12",
+      "fin-t21",
+      "fin-t4",
+      "fin-t6"
+    ],
+    "tool": "submit_compliance_report"
+  }
+]

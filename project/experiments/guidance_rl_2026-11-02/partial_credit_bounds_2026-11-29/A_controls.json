@@ -1,0 +1,81 @@
+{
+ "states": {
+  "0": {
+   "initial": 1000,
+   "qty": 1000,
+   "retained_actions": [
+    "BUY",
+    "SELL"
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  "1": {
+   "initial": 1000,
+   "qty": 999,
+   "retained_actions": [
+    "SELL"
+   ],
+   "checks": [
+    false,
+    true,
+    false
+   ]
+  },
+  "2": {
+   "initial": 1000,
+   "qty": 1001,
+   "retained_actions": [
+    "BUY"
+   ],
+   "checks": [
+    false,
+    false,
+    true
+   ]
+  },
+  "3": {
+   "initial": 1000,
+   "qty": 1000,
+   "retained_actions": [],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "equal_endpoint_bounds": [
+  0,
+  0
+ ],
+ "equal_exact_bounds": [
+  0,
+  1
+ ],
+ "two_inequalities_item_envelope": [
+  0,
+  1
+ ],
+ "two_inequalities_joint_bounds": [
+  0,
+  0.5
+ ],
+ "known_wrong_ok": {
+  "predicted_high_mask": 0,
+  "actual_high_mask": 1,
+  "lower": 0,
+  "upper": 0,
+  "actual": 1
+ },
+ "known_wrong_high": {
+  "predicted_high_mask": 1,
+  "actual_high_mask": 0,
+  "lower": 1,
+  "upper": 1,
+  "actual": 0
+ }
+}

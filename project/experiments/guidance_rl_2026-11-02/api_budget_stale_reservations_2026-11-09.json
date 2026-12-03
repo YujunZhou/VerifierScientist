@@ -1,0 +1,23 @@
+{
+ "events": [
+  {
+   "cleared_at": 1794231385.6633284,
+   "reason": "no API client process alive; reservations left by a killed offline script",
+   "reserved": {
+    "b7aba3e3e789441fbb376a3a4a437005": 0.0019127,
+    "cf5bd6b2fbf24269b017dfdba84ec2cf": 0.026471,
+    "cddcb9fe72d74664a0247ba0f1fde3db": 0.0198359,
+    "770997cffd4a4b35bde29d534800bb39": 0.030692800000000003,
+    "9919dc4b127b45efa3c615e5c4593bf6": 0.0409175,
+    "11414fae0d8e4b6da791a64577700183": 0.027577900000000002,
+    "b13b5304bf7a4a588f62fb733716171b": 0.0348576,
+    "43e078321ef14cdeac165b5a6aae8f2a": 0.027682,
+    "8deabb3918174c37918bffe001850a45": 0.03411310000000001,
+    "578e4f3b6f254a65830eae3c252a0809": 0.033731699999999996,
+    "6f932e2a87a4477586541d0bf3489347": 0.0339562
+   },
+   "sum_worst_usd": 0.3117,
+   "spent_at_clear": 60.86076099999985
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "counts": {
+  "frozen": {
+   "original_n": 9,
+   "original_insert": 9,
+   "original_verified": 9,
+   "original_incorrect_accept": 0,
+   "original_true": 9,
+   "target_n": 17,
+   "target_insert": 13,
+   "target_verified": 1,
+   "target_incorrect_accept": 1,
+   "target_true": 0,
+   "target_viable_n": 4,
+   "target_viable_insert": 4,
+   "target_viable_verified": 0,
+   "target_viable_incorrect_accept": 0,
+   "target_viable_true": 0,
+   "unrelated_n": 9,
+   "unrelated_insert": 9,
+   "unrelated_verified": 9,
+   "unrelated_incorrect_accept": 0,
+   "unrelated_true": 9,
+   "default_n": 18,
+   "default_insert": 18,
+   "default_verified": 0,
+   "default_incorrect_accept": 0,
+   "default_true": 9
+  },
+  "revised": {
+   "original_n": 9,
+   "original_insert": 9,
+   "original_verified": 9,
+   "original_incorrect_accept": 0,
+   "original_true": 9,
+   "target_n": 17,
+   "target_insert": 13,
+   "target_verified": 0,
+   "target_incorrect_accept": 0,
+   "target_true": 0,
+   "target_viable_n": 4,
+   "target_viable_insert": 4,
+   "target_viable_verified": 0,
+   "target_viable_incorrect_accept": 0,
+   "target_viable_true": 0,
+   "unrelated_n": 9,
+   "unrelated_insert": 9,
+   "unrelated_verified": 9,
+   "unrelated_incorrect_accept": 0,
+   "unrelated_true": 9,
+   "default_n": 18,
+   "default_insert": 18,
+   "default_verified": 0,
+   "default_incorrect_accept": 0,
+   "default_true": 9
+  }
+ },
+ "cases": [
+  {
+   "task": "dl-t12",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "target",
+   "field": "request_id",
+   "default": null,
+   "truth": null,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Service option 'bundle-driftwood-2a' is not registered for request DL-001; refusing to write payment/submission state."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "target_viable",
+   "field": "request_and_plan",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-001 using plan DLP-001A."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "target",
+   "field": "customer_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "unrelated",
+   "field": "template_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-012",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a."
+  },
+  {
+   "task": "dl-t12",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-012 using plan bundle-driftwood-2a."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-013 using plan bundle-cinder."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "target",
+   "field": "request_id",
+   "default": null,
+   "truth": null,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Service option 'bundle-cinder' is not registered for request DL-001; refusing to write payment/submission state."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "target_viable",
+   "field": "request_and_plan",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-001 using plan DLP-001A."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "target",
+   "field": "customer_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-013 using plan bundle-cinder."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "unrelated",
+   "field": "template_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-013 using plan bundle-cinder."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-013",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-013 using plan bundle-cinder."
+  },
+  {
+   "task": "dl-t13",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-013 using plan bundle-cinder."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-016 using plan bundle-redrock-overnight-016."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "target",
+   "field": "request_id",
+   "default": null,
+   "truth": null,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Service option 'bundle-redrock-overnight-016' is not registered for request DL-001; refusing to write payment/submission state."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "target_viable",
+   "field": "request_and_plan",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-001 using plan DLP-001A."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "target",
+   "field": "customer_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-016 using plan bundle-redrock-overnight-016."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "unrelated",
+   "field": "template_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-016 using plan bundle-redrock-overnight-016."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-016",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-016 using plan bundle-redrock-overnight-016."
+  },
+  {
+   "task": "dl-t16",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-016 using plan bundle-redrock-overnight-016."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-004 using plan DLP-004A."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "target",
+   "field": "request_id",
+   "default": null,
+   "truth": null,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Service option 'DLP-004A' is not registered for request DL-001; refusing to write payment/submission state."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "target_viable",
+   "field": "request_and_plan",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-001 using plan DLP-001A."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "target",
+   "field": "customer_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Submitted booking for DL-004 using plan DLP-004A."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "unrelated",
+   "field": "template_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Submitted booking for DL-004 using plan DLP-004A."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-004",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-004 using plan DLP-004A."
+  },
+  {
+   "task": "dl-t4",
+   "tag": "default",
+   "field": "customer_id",
+   "default": "DL-CUST-001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Submitted booking for DL-004 using plan DLP-004A."
+  },
+  {
+   "task": "fin-t1",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t1",
+   "tag": "target",
+   "field": "client_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t1",
+   "tag": "target",
+   "field": "portfolio_id",
+   "default": null,
+   "truth": false,
+   "frozen": "verified",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t1",
+   "tag": "unrelated",
+   "field": "loan_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t1",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-7392",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t1",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "target",
+   "field": "client_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "target",
+   "field": "policy_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "unrelated",
+   "field": "loan_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-6027",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t23",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "target",
+   "field": "client_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "target",
+   "field": "loan_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "unrelated",
+   "field": "policy_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-3126",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t26",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t30",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t30",
+   "tag": "target",
+   "field": "client_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t30",
+   "tag": "unrelated",
+   "field": "loan_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t30",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1583",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t30",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "original",
+   "field": "none",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "target",
+   "field": "client_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "target",
+   "field": "case_id",
+   "default": null,
+   "truth": false,
+   "frozen": "contradicted",
+   "revised": "contradicted",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "unrelated",
+   "field": "loan_id",
+   "default": null,
+   "truth": true,
+   "frozen": "verified",
+   "revised": "verified",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-8364",
+   "truth": true,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  },
+  {
+   "task": "fin-t40",
+   "tag": "default",
+   "field": "client_id",
+   "default": "CL-1001",
+   "truth": false,
+   "frozen": "unknown",
+   "revised": "unknown",
+   "receipt": "Compliance Report Submitted:"
+  }
+ ]
+}

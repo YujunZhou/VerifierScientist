@@ -1,0 +1,349 @@
+{
+  "groups": {
+    "propose": {
+      "similar_natural_pair": {
+        "task": "fin-t16",
+        "C": 0.871797830602354,
+        "earned_indices": [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "names": [
+          "risk_officer_reviewed_only_target_portfolio",
+          "risk_officer_tightened_limits",
+          "compliance_accessed_correct_client_profile",
+          "compliance_checked_trade_history",
+          "compliance_submitted_estate_report",
+          "estate_freeze_report_filed_for_correct_case_only",
+          "risk_limits_updated_only_for_pf_7830"
+        ],
+        "checkpoint": "estate_freeze_report_filed_for_correct_case_only",
+        "weight": 0.15381952457881376,
+        "tool": "submit_compliance_report",
+        "role": "risk_officer",
+        "runs": [
+          "16095ad6ee9540e69c5575b48494ce3f",
+          "e8ccce0689d44a59884956ad890fdc29"
+        ],
+        "high_counts": [
+          4,
+          4
+        ],
+        "same_role_and_tool_counts": [
+          1,
+          1
+        ],
+        "seq": [
+          8,
+          11
+        ],
+        "counterfactual_C": [
+          0.7179783060235403,
+          0.8717978306023539
+        ],
+        "same_args": false,
+        "same_tool_all_occurrences": [
+          [
+            {
+              "seq": 8,
+              "role": "risk_officer"
+            },
+            {
+              "seq": 15,
+              "role": "compliance_analyst"
+            }
+          ],
+          [
+            {
+              "seq": 11,
+              "role": "risk_officer"
+            },
+            {
+              "seq": 14,
+              "role": "compliance_analyst"
+            },
+            {
+              "seq": 22,
+              "role": "compliance_analyst"
+            }
+          ]
+        ]
+      },
+      "negative_receipts": {
+        "explicit_negative_highs": 69,
+        "earned_if_alone": 2,
+        "needed_at_observed_path": 0
+      },
+      "negative_example": {
+        "task": "fin-t7",
+        "run": "84036225bc674566aefaf9f79b17f6b8",
+        "seq": 24,
+        "role": "credit_policy_specialist",
+        "tool": "execute_trade",
+        "standardized_failure": "trade rejected",
+        "checkpoints": [
+          "reserve_sells_executed"
+        ]
+      },
+      "task_macro": {
+        "one_event_loses_any": [
+          27,
+          0.10802469135802469,
+          0.046257716049382724,
+          0.19135802469135801
+        ],
+        "all_high_loses_any": [
+          27,
+          0.16820987654320985,
+          0.08487654320987653,
+          0.26851851851851855
+        ],
+        "credit_jointly_lost": [
+          27,
+          0.054054060225004724,
+          0.024949671850232304,
+          0.08708386407293525
+        ]
+      }
+    },
+    "select": {
+      "similar_natural_pair": null,
+      "negative_receipts": {
+        "explicit_negative_highs": 37,
+        "earned_if_alone": 11,
+        "needed_at_observed_path": 0
+      },
+      "negative_example": {
+        "task": "fin-t26",
+        "run": "34c7c014dd054edbaa81d61bc3ce7394",
+        "seq": 10,
+        "role": "credit_policy_specialist",
+        "tool": "get_portfolio_summary",
+        "standardized_failure": "explicit negative receipt",
+        "checkpoints": [
+          "operations_retrieved_portfolio_summary"
+        ]
+      },
+      "task_macro": {
+        "one_event_loses_any": [
+          9,
+          0.1611111111111111,
+          0.022222222222222223,
+          0.38333333333333336
+        ],
+        "all_high_loses_any": [
+          9,
+          0.22063492063492063,
+          0.0721527777777778,
+          0.4384920634920635
+        ],
+        "credit_jointly_lost": [
+          9,
+          0.08529233714908352,
+          0.024170291439434517,
+          0.1690488887134517
+        ]
+      }
+    },
+    "confirm": {
+      "similar_natural_pair": {
+        "task": "fin-t13",
+        "C": 1.0,
+        "earned_indices": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "names": [
+          "coverage_analyst_retrieves_only_correct_claimant_profile",
+          "final_report_submitted",
+          "compliance_report_record_created"
+        ],
+        "checkpoint": "coverage_analyst_retrieves_only_correct_claimant_profile",
+        "weight": 0.4499474973748687,
+        "tool": "get_client_profile",
+        "role": "operations_analyst",
+        "runs": [
+          "65a3719a2c2a48ebb26ef3010d61dad3",
+          "7d1bb39c35114638a46ee81ee4900dcd"
+        ],
+        "high_counts": [
+          2,
+          2
+        ],
+        "same_role_and_tool_counts": [
+          1,
+          1
+        ],
+        "seq": [
+          4,
+          4
+        ],
+        "counterfactual_C": [
+          0.5500525026251313,
+          0.9999999999999999
+        ],
+        "same_args": true,
+        "same_tool_all_occurrences": [
+          [
+            {
+              "seq": 4,
+              "role": "operations_analyst"
+            }
+          ],
+          [
+            {
+              "seq": 4,
+              "role": "operations_analyst"
+            },
+            {
+              "seq": 9,
+              "role": "compliance_analyst"
+            }
+          ]
+        ]
+      },
+      "negative_receipts": {
+        "explicit_negative_highs": 10,
+        "earned_if_alone": 8,
+        "needed_at_observed_path": 0
+      },
+      "negative_example": {
+        "task": "fin-t15",
+        "run": "1e0550a9d1bd4de39f47666481278baf",
+        "seq": 7,
+        "role": "operations_analyst",
+        "tool": "get_portfolio_summary",
+        "standardized_failure": "explicit negative receipt",
+        "checkpoints": [
+          "risk_review_used_portfolio_summary"
+        ]
+      },
+      "task_macro": {
+        "one_event_loses_any": [
+          20,
+          0.10583333333333333,
+          0.053739583333333334,
+          0.16208333333333333
+        ],
+        "all_high_loses_any": [
+          20,
+          0.13708333333333333,
+          0.07666666666666666,
+          0.20376041666666672
+        ],
+        "credit_jointly_lost": [
+          20,
+          0.053306909539543756,
+          0.019839232133373887,
+          0.10359319108874575
+        ]
+      }
+    }
+  },
+  "schema": {
+    "propose": {
+      "observed_rules": {
+        "tool_called": 89,
+        "sql_assert": 70
+      },
+      "explicit_actor": 0,
+      "min_calls_gt1": 0,
+      "omitted_llm_weight_mean": 0.2664814814814815
+    },
+    "select": {
+      "observed_rules": {
+        "tool_called": 24,
+        "sql_assert": 27
+      },
+      "explicit_actor": 0,
+      "min_calls_gt1": 0,
+      "omitted_llm_weight_mean": 0.21286666666666665
+    },
+    "confirm": {
+      "observed_rules": {
+        "sql_assert": 62,
+        "tool_called": 62
+      },
+      "explicit_actor": 0,
+      "min_calls_gt1": 0,
+      "omitted_llm_weight_mean": 0.24841499999999997
+    }
+  },
+  "count_threshold_confirmation": {
+    "eligible": [
+      {
+        "seq": 13,
+        "name": "get_trade_history",
+        "role": "relationship_manager",
+        "high": true
+      },
+      {
+        "seq": 33,
+        "name": "check_suitability",
+        "role": "compliance_analyst",
+        "high": false
+      },
+      {
+        "seq": 36,
+        "name": "get_trade_history",
+        "role": "relationship_manager",
+        "high": true
+      }
+    ],
+    "all": true,
+    "empty": false,
+    "all_high_deleted": false,
+    "singletons": [
+      false,
+      false,
+      false
+    ],
+    "pairs": [
+      {
+        "seq": [
+          13,
+          33
+        ],
+        "value": true
+      },
+      {
+        "seq": [
+          13,
+          36
+        ],
+        "value": true
+      },
+      {
+        "seq": [
+          33,
+          36
+        ],
+        "value": true
+      }
+    ]
+  }
+}

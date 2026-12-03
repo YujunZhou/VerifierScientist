@@ -1,0 +1,810 @@
+{
+  "coverage": {
+    "design": [
+      448,
+      160
+    ],
+    "check": [
+      128,
+      128
+    ],
+    "confirm": [
+      640,
+      639
+    ]
+  },
+  "results": {
+    "design": {
+      "none": {
+        "n": 160,
+        "tp": 0,
+        "fp": 0,
+        "fn": 138,
+        "tn": 22,
+        "flip": 0,
+        "exact_hit": 0,
+        "event_tp": 0,
+        "event_fp": 0,
+        "event_fn": 1011,
+        "ot_tp": 0,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 0,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "event_precision": null,
+        "event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ot_event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "threshold": {
+        "n": 160,
+        "tp": 28,
+        "fp": 0,
+        "fn": 110,
+        "tn": 22,
+        "flip": 33,
+        "exact_hit": null,
+        "event_tp": null,
+        "event_fp": null,
+        "event_fn": null,
+        "ot_tp": null,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 15,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.2029,
+          0.1357,
+          0.2701
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": null,
+        "event_recall": null,
+        "ot_event_recall": null,
+        "flip_rate": [
+          0.2062,
+          0.1562,
+          0.2562
+        ]
+      },
+      "judge_high": {
+        "n": 160,
+        "tp": 112,
+        "fp": 15,
+        "fn": 26,
+        "tn": 7,
+        "flip": 40,
+        "exact_hit": 81,
+        "event_tp": 245,
+        "event_fp": 220,
+        "event_fn": 766,
+        "ot_tp": 223,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 20,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.8116,
+          0.7152,
+          0.9008
+        ],
+        "precision": [
+          0.8819,
+          0.7812,
+          0.9652
+        ],
+        "event_precision": [
+          0.5269,
+          0.3617,
+          0.6838
+        ],
+        "event_recall": [
+          0.2423,
+          0.1697,
+          0.321
+        ],
+        "ot_event_recall": [
+          0.2292,
+          0.1523,
+          0.3104
+        ],
+        "flip_rate": [
+          0.25,
+          0.175,
+          0.3312
+        ]
+      },
+      "table_vote": {
+        "n": 160,
+        "tp": 53,
+        "fp": 0,
+        "fn": 85,
+        "tn": 22,
+        "flip": 0,
+        "exact_hit": 52,
+        "event_tp": 227,
+        "event_fp": 2,
+        "event_fn": 784,
+        "ot_tp": 227,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 16,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.3841,
+          0.2481,
+          0.5263
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          0.9913,
+          0.958,
+          1.0
+        ],
+        "event_recall": [
+          0.2245,
+          0.1168,
+          0.323
+        ],
+        "ot_event_recall": [
+          0.2333,
+          0.123,
+          0.3315
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "table_unanimous_explicit": {
+        "n": 160,
+        "tp": 54,
+        "fp": 0,
+        "fn": 84,
+        "tn": 22,
+        "flip": 0,
+        "exact_hit": 54,
+        "event_tp": 174,
+        "event_fp": 0,
+        "event_fn": 837,
+        "ot_tp": 174,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 16,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.3913,
+          0.2631,
+          0.5282
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.1721,
+          0.1134,
+          0.2301
+        ],
+        "ot_event_recall": [
+          0.1788,
+          0.1193,
+          0.2378
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "corroborated": {
+        "n": 160,
+        "tp": 37,
+        "fp": 0,
+        "fn": 101,
+        "tn": 22,
+        "flip": 18,
+        "exact_hit": 37,
+        "event_tp": 94,
+        "event_fp": 0,
+        "event_fn": 917,
+        "ot_tp": 94,
+        "ot_gold": 973,
+        "tasks": 20,
+        "triggered_tasks": 15,
+        "serious_ot_trajectories": 137,
+        "recall": [
+          0.2681,
+          0.1654,
+          0.3942
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.093,
+          0.0498,
+          0.1475
+        ],
+        "ot_event_recall": [
+          0.0966,
+          0.0522,
+          0.1545
+        ],
+        "flip_rate": [
+          0.1125,
+          0.05,
+          0.1812
+        ]
+      }
+    },
+    "check": {
+      "none": {
+        "n": 128,
+        "tp": 0,
+        "fp": 0,
+        "fn": 83,
+        "tn": 45,
+        "flip": 0,
+        "exact_hit": 0,
+        "event_tp": 0,
+        "event_fp": 0,
+        "event_fn": 532,
+        "ot_tp": 0,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 0,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "event_precision": null,
+        "event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ot_event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "threshold": {
+        "n": 128,
+        "tp": 19,
+        "fp": 5,
+        "fn": 64,
+        "tn": 40,
+        "flip": 27,
+        "exact_hit": null,
+        "event_tp": null,
+        "event_fp": null,
+        "event_fn": null,
+        "ot_tp": null,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 15,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.2289,
+          0.125,
+          0.3425
+        ],
+        "precision": [
+          0.7917,
+          0.5769,
+          0.96
+        ],
+        "event_precision": null,
+        "event_recall": null,
+        "ot_event_recall": null,
+        "flip_rate": [
+          0.2109,
+          0.125,
+          0.3049
+        ]
+      },
+      "judge_high": {
+        "n": 128,
+        "tp": 61,
+        "fp": 9,
+        "fn": 22,
+        "tn": 36,
+        "flip": 35,
+        "exact_hit": 48,
+        "event_tp": 130,
+        "event_fp": 135,
+        "event_fn": 402,
+        "ot_tp": 89,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 27,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.7349,
+          0.6046,
+          0.8481
+        ],
+        "precision": [
+          0.8714,
+          0.7727,
+          0.9531
+        ],
+        "event_precision": [
+          0.4906,
+          0.3695,
+          0.6151
+        ],
+        "event_recall": [
+          0.2444,
+          0.1581,
+          0.3659
+        ],
+        "ot_event_recall": [
+          0.2037,
+          0.1082,
+          0.3491
+        ],
+        "flip_rate": [
+          0.2734,
+          0.1875,
+          0.375
+        ]
+      },
+      "table_vote": {
+        "n": 128,
+        "tp": 9,
+        "fp": 0,
+        "fn": 74,
+        "tn": 45,
+        "flip": 0,
+        "exact_hit": 8,
+        "event_tp": 30,
+        "event_fp": 2,
+        "event_fn": 502,
+        "ot_tp": 30,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 8,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.1084,
+          0.0465,
+          0.1829
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          0.9375,
+          0.7139,
+          1.0
+        ],
+        "event_recall": [
+          0.0564,
+          0.0129,
+          0.1256
+        ],
+        "ot_event_recall": [
+          0.0686,
+          0.0154,
+          0.1605
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "table_unanimous_explicit": {
+        "n": 128,
+        "tp": 8,
+        "fp": 0,
+        "fn": 75,
+        "tn": 45,
+        "flip": 0,
+        "exact_hit": 8,
+        "event_tp": 30,
+        "event_fp": 0,
+        "event_fn": 502,
+        "ot_tp": 30,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 7,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.0964,
+          0.038,
+          0.1684
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.0564,
+          0.0129,
+          0.1256
+        ],
+        "ot_event_recall": [
+          0.0686,
+          0.0154,
+          0.1605
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "corroborated": {
+        "n": 128,
+        "tp": 8,
+        "fp": 0,
+        "fn": 75,
+        "tn": 45,
+        "flip": 0,
+        "exact_hit": 8,
+        "event_tp": 28,
+        "event_fp": 0,
+        "event_fn": 504,
+        "ot_tp": 28,
+        "ot_gold": 437,
+        "tasks": 32,
+        "triggered_tasks": 7,
+        "serious_ot_trajectories": 58,
+        "recall": [
+          0.0964,
+          0.038,
+          0.1684
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.0526,
+          0.0129,
+          0.1153
+        ],
+        "ot_event_recall": [
+          0.0641,
+          0.0153,
+          0.1483
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "confirm": {
+      "none": {
+        "n": 639,
+        "tp": 0,
+        "fp": 0,
+        "fn": 416,
+        "tn": 223,
+        "flip": 0,
+        "exact_hit": 0,
+        "event_tp": 0,
+        "event_fp": 0,
+        "event_fn": 1986,
+        "ot_tp": 0,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 0,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "event_precision": null,
+        "event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ot_event_recall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "threshold": {
+        "n": 639,
+        "tp": 109,
+        "fp": 20,
+        "fn": 307,
+        "tn": 203,
+        "flip": 112,
+        "exact_hit": null,
+        "event_tp": null,
+        "event_fp": null,
+        "event_fn": null,
+        "ot_tp": null,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 41,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.262,
+          0.1959,
+          0.3309
+        ],
+        "precision": [
+          0.845,
+          0.7681,
+          0.9204
+        ],
+        "event_precision": null,
+        "event_recall": null,
+        "ot_event_recall": null,
+        "flip_rate": [
+          0.1753,
+          0.1297,
+          0.2195
+        ]
+      },
+      "judge_high": {
+        "n": 639,
+        "tp": 277,
+        "fp": 79,
+        "fn": 139,
+        "tn": 144,
+        "flip": 214,
+        "exact_hit": 208,
+        "event_tp": 499,
+        "event_fp": 590,
+        "event_fn": 1487,
+        "ot_tp": 337,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 77,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.6659,
+          0.5941,
+          0.7338
+        ],
+        "precision": [
+          0.7781,
+          0.7138,
+          0.8364
+        ],
+        "event_precision": [
+          0.4582,
+          0.396,
+          0.5262
+        ],
+        "event_recall": [
+          0.2513,
+          0.1922,
+          0.327
+        ],
+        "ot_event_recall": [
+          0.2109,
+          0.1519,
+          0.2867
+        ],
+        "flip_rate": [
+          0.3349,
+          0.2828,
+          0.385
+        ]
+      },
+      "table_vote": {
+        "n": 639,
+        "tp": 48,
+        "fp": 3,
+        "fn": 368,
+        "tn": 220,
+        "flip": 0,
+        "exact_hit": 30,
+        "event_tp": 74,
+        "event_fp": 74,
+        "event_fn": 1912,
+        "ot_tp": 74,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 28,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.1154,
+          0.0773,
+          0.161
+        ],
+        "precision": [
+          0.9412,
+          0.851,
+          1.0
+        ],
+        "event_precision": [
+          0.5,
+          0.2798,
+          0.8
+        ],
+        "event_recall": [
+          0.0373,
+          0.0205,
+          0.0595
+        ],
+        "ot_event_recall": [
+          0.0463,
+          0.0246,
+          0.0784
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "table_unanimous_explicit": {
+        "n": 639,
+        "tp": 26,
+        "fp": 0,
+        "fn": 390,
+        "tn": 223,
+        "flip": 0,
+        "exact_hit": 26,
+        "event_tp": 68,
+        "event_fp": 0,
+        "event_fn": 1918,
+        "ot_tp": 68,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 17,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.0625,
+          0.0367,
+          0.092
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.0342,
+          0.0173,
+          0.0564
+        ],
+        "ot_event_recall": [
+          0.0426,
+          0.021,
+          0.0739
+        ],
+        "flip_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "corroborated": {
+        "n": 639,
+        "tp": 25,
+        "fp": 0,
+        "fn": 391,
+        "tn": 223,
+        "flip": 3,
+        "exact_hit": 25,
+        "event_tp": 64,
+        "event_fp": 0,
+        "event_fn": 1922,
+        "ot_tp": 64,
+        "ot_gold": 1598,
+        "tasks": 80,
+        "triggered_tasks": 16,
+        "serious_ot_trajectories": 273,
+        "recall": [
+          0.0601,
+          0.0346,
+          0.0895
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "event_recall": [
+          0.0322,
+          0.0161,
+          0.0545
+        ],
+        "ot_event_recall": [
+          0.0401,
+          0.0192,
+          0.071
+        ],
+        "flip_rate": [
+          0.0047,
+          0.0,
+          0.0109
+        ]
+      }
+    }
+  }
+}

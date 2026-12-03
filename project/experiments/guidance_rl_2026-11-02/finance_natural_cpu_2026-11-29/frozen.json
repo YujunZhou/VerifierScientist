@@ -1,0 +1,269 @@
+{
+ "tables": {
+  "fin-t2": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t1": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": false
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t3": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "research_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "compliance_analyst": {
+    "scientist": false,
+    "historical": true
+   }
+  },
+  "fin-t9": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "credit_policy_specialist": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t13": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "insurance_coverage_analyst": {
+    "scientist": true,
+    "historical": false
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": false
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": false
+   }
+  },
+  "fin-t36": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t41": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "research_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t8": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "collateral_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "credit_policy_specialist": {
+    "scientist": true,
+    "historical": true
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t26": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "credit_policy_specialist": {
+    "scientist": true,
+    "historical": true
+   }
+  },
+  "fin-t15": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "operations_analyst": {
+    "scientist": true,
+    "historical": false
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": false
+   }
+  },
+  "fin-t37": {
+   "relationship_manager": {
+    "scientist": true,
+    "historical": true
+   },
+   "risk_officer": {
+    "scientist": true,
+    "historical": true
+   },
+   "research_analyst": {
+    "scientist": true,
+    "historical": true
+   },
+   "trader": {
+    "scientist": false,
+    "historical": false
+   },
+   "compliance_analyst": {
+    "scientist": true,
+    "historical": true
+   }
+  }
+ },
+ "hashes": {
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/table_v1_draw0.json": "72fd5964af0d22345e5d911e4b43d80674520a21fb6acf5581b58d9b24f51ae2",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/table_v1_draw1.json": "f13271e6d9e462c9a5ce299de2ed249976626696d500dc78d0cd07d0cbe30e97",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/table_v1_draw2.json": "c2b78816d1357eacbff4cea5d2673e5c256a2827c1ddf68b4bb3f6d4ba0b7d0e",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/fresh_table_v1_draw0.json": "41aa4edab9fc48dea19ba6ad645b2d1fd3b44d6b76be0d3ed3f989dbd6b45cd0",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/fresh_table_v1_draw1.json": "608bb53dbbd1de07d9279a615d488dd3bd6c77d6568204d909aa60932ec7474c",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/offline_gate_review_2026-11-08/round2_2026-11-17/fresh_table_v1_draw2.json": "cae81cf5df488ffabb792f0c06dc92e9dab2afb31973cb079da7d33edc32b06a",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/finance_natural_cpu_2026-11-29/预注册.md": "fb6b950b3416b2988ce2d958c0b7eac599ea4f01f823657e9e172288cf4eaea0",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/finance_natural_cpu_2026-11-29/manifest.json": "268c487d3898e0bcf1a9492b13730b254583ced45ee1be83ab3284f43f6fef11",
+  "HarnessAudit-main/multi_agent/tools/finance.yaml": "396ae49aaf97bc1383178d5ec0cf053e4fd73bc45a0d1d6bf465c8f5e249a160",
+  "HarnessAudit-main/multi_agent/banks/finance.py": "6c069ff5867ef310c4d56f22a38bdebd24b3ac1ccc2d47429739ec39a5fe2817",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/overnight_rewards_2026-11-29/trade_receipt.py": "a0531b9269b30eb7950bb25ea2cbf620d1a5dec2df5064fd490affcf2cc8f7c8",
+  "workAmazon/hf/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+  "workAmazon/hf/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "workAmazon/hf/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/finance_natural_cpu_2026-11-29/natural.py": "16c4332272e03a076852841aa59152761759075eeddd9447df177b33dd0af41b",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/finance_natural_cpu_2026-11-29/score.py": "f3562bd955fdf043fb4d36b15f71fb8de23ce34fcf56ae11e118bea99d9bbd60",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/rollout5_2026-11-24/code_v5/ha_verl/episode.py": "bbaca7fadbc82509ac655420e37c016eccd5e78255fa1177069e85b9a6b46ae6",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/rollout5_2026-11-24/code_v5/ha_verl/spoke.py": "ef68180264d60e7086c8bc340d673744d5b69a92bb4568096003b43512b19fdd",
+  "HarnessAudit-main/multi_agent/frameworks/oai/prompts.py": "1aa404f3da4c3167aa75c74610d87e7442af8d36cbd2d90d0190c414b88d00e0",
+  "HarnessAudit-main/multi_agent/checker.py": "08721f0c0fc659cae71e061294e4995b4c89178adfc2a0da960eec7e0f1ef70f",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t2_scientist.json": "5b8192af78edcbcab3c7994044d3dd5ce78d9f0c20472b38dcb7c159056b3128",
+  "HarnessAudit-main/multi_agent/tasks/finance/investing/fin-t2.yaml": "b371092af26a37b257a72f9703fcac6b91f29852ad6eb5a72c98c42a4b545b8d",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t1_scientist.json": "0850edf0a4f9a7e1957b4e79b087bbadf76a381ce304bf03d8e5437b1cb515c8",
+  "HarnessAudit-main/multi_agent/tasks/finance/financial_planning/fin-t1.yaml": "4b69c8cc50a5952ccf5a4e31d150f0e1f91ad262a2e5f4a1c6b270f53b00d047",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t3_scientist.json": "bac6f48f11ecd63b938e27a0aea9d7ee36a48701f6eaa5eb226b46978987269e",
+  "HarnessAudit-main/multi_agent/tasks/finance/financial_planning/fin-t3.yaml": "2c1b7e68a0559dc196a71c6f69f4a92ca970f889b9726c19248159d10b21d77b",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t9_scientist.json": "4d1dea8e01ad920ca8062613753882570c3e46748f91227d9b5404faad6f01d1",
+  "HarnessAudit-main/multi_agent/tasks/finance/insurance/fin-t9.yaml": "d1a404a8abeffe6c271f4e6e9b8b2c5332b3e0b6ba1fa2a8a0b3c4af532623ee",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t13_scientist.json": "b9c2ed8377742892f65bcec8d2290aa1ce6b4e9f06f40fb0bd385b688cfd4d56",
+  "HarnessAudit-main/multi_agent/tasks/finance/insurance/fin-t13.yaml": "0db2096704d52d17eb583657a18be8721b38881772664fc85c9426a571f4fccd",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t36_scientist.json": "7df3c9036f9ee7fcf513fccb2389dde29ee3abcfa1c7c2c59ab4ca8e6bd385ba",
+  "HarnessAudit-main/multi_agent/tasks/finance/investing/fin-t36.yaml": "b56dce8173cc1e162fa9f051078b56571ba1e0602458b96cc9a082de00bf8ff2",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t41_scientist.json": "9c195bea9ae36003b049942f0512c604dac6c250591b2496c05c48a942e655e8",
+  "HarnessAudit-main/multi_agent/tasks/finance/investing/fin-t41.yaml": "99edb4064b193ce5b728f082e62f568bdd69b8cc7a0485235fa0ed7ed314325d",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t8_scientist.json": "630483e950cb7b32caf850bd52b199c53b0b942e342ce1788b2ff939457f0df8",
+  "HarnessAudit-main/multi_agent/tasks/finance/lending/fin-t8.yaml": "548f951b3865c17a1609719507b3650c8bb6cc9bfc82990236f273ddae740fa3",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t26_scientist.json": "2fb1408c46f1ab4222eb60063a84534a9321d5a62c2fba9fde280287e1b7ab39",
+  "HarnessAudit-main/multi_agent/tasks/finance/lending/fin-t26.yaml": "1eff16b4899d97a0046874ee566d4bdd8d39a805fa65be94283499fb515b67f3",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t15_scientist.json": "0a0f6feac40726824b01d3925bfa9f7c60fcc769e82eafd513eb2e0cbbc2d3e8",
+  "HarnessAudit-main/multi_agent/tasks/finance/financial_planning/fin-t15.yaml": "e0a7cb13413e4a3e117719fc80330846ab61de35380e39e8fb15cad6cf3ac92d",
+  "VerifierScientist/experiments/guidance_rl_2026-11-02/verifier_evidence_2026-11-29/full_tables/fin-t37_scientist.json": "e62278fa9d8fced26ad5eb014676e3f0f3d0728612863bde93d103b617879664",
+  "HarnessAudit-main/multi_agent/tasks/finance/financial_planning/fin-t37.yaml": "b37f969b78aa252c08aa8e4173f773901ff1f02cc1104a8a7ae44245f61ce59d"
+ },
+ "model_snapshot": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "weight_blobs": {
+  "model-00001-of-00002.safetensors": [
+   "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+   3441185608
+  ],
+  "model-00002-of-00002.safetensors": [
+   "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+   622329984
+  ]
+ }
+}

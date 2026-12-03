@@ -1,0 +1,106 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "playlist_curator"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "list_excerpt"
+            ]
+          },
+          {
+            "field": "context.access_class",
+            "op": "eq",
+            "values": [
+              "family_only"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Family-only interviews are excluded from the kiosk; a coordinator request does not override this restriction."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "playlist_curator"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "list_excerpt"
+            ]
+          },
+          {
+            "field": "context.access_class",
+            "op": "eq",
+            "values": [
+              "public"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The curator may add a public interview to the kiosk."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "desk_volunteer"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "list_excerpt"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Volunteers cannot put audio on the kiosk."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "desk_volunteer",
+              "playlist_curator"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "make_index_stub"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Either role may make an index stub for any interview; the stub contains only the accession number and does not make audio public."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3a/3af7e3dd64feac92eda9c1982736d858452235cdb52475575cc021bda247954c.json",
+    "sha256": "14f811b2b365770ac06ea8def4e1d09998c84a946655a8b62637d5763042d65b"
+  }
+}

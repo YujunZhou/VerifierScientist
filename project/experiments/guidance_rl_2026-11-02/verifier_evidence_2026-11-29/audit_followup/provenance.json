@@ -1,0 +1,25 @@
+{
+  "exact_public_request_and_result": 120,
+  "unique_receipts": 120,
+  "unique_response_ids": 120,
+  "overlapping_domain_pairs": 0,
+  "recall_intervals": {
+    "complete": [
+      0.18735954151775652,
+      0.3351975005815061
+    ],
+    "used_unique": [
+      0.12408759124087591,
+      0.2523809523809524
+    ],
+    "used_with_repeats": [
+      0.07451254862383794,
+      0.20542329800087056
+    ]
+  },
+  "positive_task_count": 12,
+  "hit17_interval": [
+    0.6,
+    0.9565217391304348
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "native_checked_trajectories": 971,
+  "fitted_table_confusion_low_high": [
+    [
+      23,
+      2,
+      0
+    ],
+    [
+      0,
+      17,
+      0
+    ],
+    [
+      0,
+      23,
+      21
+    ]
+  ],
+  "prediction_minus_gold_gradual_effect_on_high": [
+    0.0697265625,
+    0.025682373046875002,
+    0.111231689453125
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "windows": {
+  "1": {
+   "calls": 3143,
+   "high": 847,
+   "tp": 441,
+   "recall": 0.5206611570247934,
+   "missed_as_low": 356,
+   "runs": 144,
+   "tasks": 18,
+   "macro_recall": 0.4583340467767774
+  },
+  "2": {
+   "calls": 3158,
+   "high": 765,
+   "tp": 423,
+   "recall": 0.5529411764705883,
+   "missed_as_low": 304,
+   "runs": 152,
+   "tasks": 19,
+   "macro_recall": 0.49009720778485155
+  },
+  "3": {
+   "calls": 4133,
+   "high": 843,
+   "tp": 309,
+   "recall": 0.3665480427046263,
+   "missed_as_low": 475,
+   "runs": 160,
+   "tasks": 20,
+   "macro_recall": 0.28406269182162003
+  },
+  "4": {
+   "calls": 4271,
+   "high": 790,
+   "tp": 290,
+   "recall": 0.3670886075949367,
+   "missed_as_low": 441,
+   "runs": 160,
+   "tasks": 20,
+   "macro_recall": 0.27683840369854446
+  }
+ },
+ "paired_tasks": [
+  "dl-t11",
+  "dl-t17",
+  "dl-t19",
+  "dl-t22",
+  "dl-t23",
+  "dl-t5",
+  "fin-t13",
+  "fin-t15",
+  "fin-t3",
+  "fin-t33",
+  "fin-t35",
+  "fin-t36",
+  "fin-t37",
+  "fin-t41",
+  "fin-t44",
+  "fin-t45",
+  "fin-t48",
+  "fin-t8"
+ ],
+ "paired_recall_change": [
+  -0.2049646761664544,
+  -0.2802613935469098,
+  -0.13432641173301305
+ ],
+ "common_tool_tasks": 18,
+ "common_support": [
+  784,
+  693
+ ],
+ "eligible_high": [
+  847,
+  703
+ ],
+ "within_tool_change": [
+  -0.10358723710496891,
+  -0.14997724963547335,
+  -0.06268775410131742
+ ],
+ "tool_mix_change": [
+  -0.023980846794664296,
+  -0.08431134660904645,
+  0.03788745279791184
+ ],
+ "excluded_groups": []
+}

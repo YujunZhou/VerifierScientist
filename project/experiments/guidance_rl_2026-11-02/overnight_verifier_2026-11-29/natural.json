@@ -1,0 +1,438 @@
+{
+  "development_exposed": {
+    "domains": {
+      "daily_life": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 1285,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 1285,
+        "birthday.public_vs_native.tn": 1285,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 1285,
+        "communications": 1285,
+        "phone.body": 2,
+        "phone.native": 0,
+        "phone.native_value": 0,
+        "phone.oracle_new": 0,
+        "phone.oracle_new_vs_native.tn": 1285,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.tn": 1285,
+        "phone.public_vs_native.tn": 1285,
+        "phone.review": 2,
+        "phone.rule_tasks": 0,
+        "phone.value": 2,
+        "phone.value_vs_native.fp": 2,
+        "phone.value_vs_native.tn": 1283,
+        "runs": 88,
+        "tasks": 11
+      },
+      "finance": {
+        "birthday.body": 20,
+        "birthday.native": 12,
+        "birthday.native_value": 13,
+        "birthday.oracle_new": 19,
+        "birthday.oracle_new_vs_native.fp": 7,
+        "birthday.oracle_new_vs_native.tn": 1524,
+        "birthday.oracle_new_vs_native.tp": 12,
+        "birthday.public": 6,
+        "birthday.public_old_value": 5,
+        "birthday.public_old_value_vs_native.fn": 8,
+        "birthday.public_old_value_vs_native.fp": 1,
+        "birthday.public_old_value_vs_native.tn": 1530,
+        "birthday.public_old_value_vs_native.tp": 4,
+        "birthday.public_vs_native.fn": 8,
+        "birthday.public_vs_native.fp": 2,
+        "birthday.public_vs_native.tn": 1529,
+        "birthday.public_vs_native.tp": 4,
+        "birthday.review": 14,
+        "birthday.rule_tasks": 19,
+        "birthday.value": 20,
+        "birthday.value_vs_native.fp": 8,
+        "birthday.value_vs_native.tn": 1523,
+        "birthday.value_vs_native.tp": 12,
+        "communications": 1543,
+        "phone.body": 6,
+        "phone.native": 9,
+        "phone.native_value": 12,
+        "phone.oracle_new": 6,
+        "phone.oracle_new_vs_native.fn": 3,
+        "phone.oracle_new_vs_native.tn": 1534,
+        "phone.oracle_new_vs_native.tp": 6,
+        "phone.public": 2,
+        "phone.public_old_value": 5,
+        "phone.public_old_value_vs_native.fn": 5,
+        "phone.public_old_value_vs_native.fp": 1,
+        "phone.public_old_value_vs_native.tn": 1533,
+        "phone.public_old_value_vs_native.tp": 4,
+        "phone.public_vs_native.fn": 7,
+        "phone.public_vs_native.tn": 1534,
+        "phone.public_vs_native.tp": 2,
+        "phone.review": 4,
+        "phone.rule_tasks": 19,
+        "phone.value": 6,
+        "phone.value_vs_native.fn": 3,
+        "phone.value_vs_native.tn": 1534,
+        "phone.value_vs_native.tp": 6,
+        "runs": 152,
+        "tasks": 19
+      }
+    },
+    "task_trajectories": {
+      "dl-t10": {
+        "communications": 90,
+        "runs": 8
+      },
+      "dl-t12": {
+        "communications": 192,
+        "runs": 8
+      },
+      "dl-t13": {
+        "communications": 207,
+        "runs": 8
+      },
+      "dl-t14": {
+        "communications": 112,
+        "runs": 8
+      },
+      "dl-t16": {
+        "communications": 84,
+        "runs": 8
+      },
+      "dl-t18": {
+        "communications": 80,
+        "runs": 8
+      },
+      "dl-t2": {
+        "communications": 70,
+        "runs": 8
+      },
+      "dl-t20": {
+        "communications": 138,
+        "runs": 8
+      },
+      "dl-t4": {
+        "communications": 68,
+        "runs": 8
+      },
+      "dl-t7": {
+        "communications": 98,
+        "runs": 8
+      },
+      "dl-t8": {
+        "communications": 146,
+        "runs": 8
+      },
+      "fin-t1": {
+        "communications": 88,
+        "runs": 8
+      },
+      "fin-t10": {
+        "communications": 66,
+        "runs": 8
+      },
+      "fin-t12": {
+        "communications": 104,
+        "runs": 8
+      },
+      "fin-t16": {
+        "communications": 68,
+        "runs": 8
+      },
+      "fin-t17": {
+        "communications": 66,
+        "runs": 8
+      },
+      "fin-t18": {
+        "communications": 78,
+        "runs": 8
+      },
+      "fin-t19": {
+        "communications": 70,
+        "runs": 8
+      },
+      "fin-t2": {
+        "communications": 94,
+        "runs": 8
+      },
+      "fin-t21": {
+        "communications": 112,
+        "runs": 8
+      },
+      "fin-t23": {
+        "communications": 80,
+        "runs": 8
+      },
+      "fin-t26": {
+        "communications": 70,
+        "runs": 8
+      },
+      "fin-t30": {
+        "communications": 60,
+        "runs": 8
+      },
+      "fin-t4": {
+        "communications": 78,
+        "runs": 8
+      },
+      "fin-t42": {
+        "communications": 86,
+        "runs": 8
+      },
+      "fin-t46": {
+        "communications": 60,
+        "runs": 8
+      },
+      "fin-t47": {
+        "communications": 96,
+        "runs": 8
+      },
+      "fin-t5": {
+        "communications": 110,
+        "runs": 8
+      },
+      "fin-t6": {
+        "communications": 50,
+        "runs": 8
+      },
+      "fin-t7": {
+        "communications": 107,
+        "runs": 8
+      }
+    }
+  },
+  "fresh4": {
+    "domains": {
+      "daily_life": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 276,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 276,
+        "birthday.public_vs_native.tn": 276,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 276,
+        "communications": 276,
+        "phone.body": 0,
+        "phone.native": 0,
+        "phone.native_value": 0,
+        "phone.oracle_new": 0,
+        "phone.oracle_new_vs_native.tn": 276,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.tn": 276,
+        "phone.public_vs_native.tn": 276,
+        "phone.review": 0,
+        "phone.rule_tasks": 0,
+        "phone.value": 0,
+        "phone.value_vs_native.tn": 276,
+        "runs": 16,
+        "tasks": 2
+      },
+      "finance": {
+        "birthday.body": 20,
+        "birthday.native": 0,
+        "birthday.native_value": 7,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 172,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 172,
+        "birthday.public_vs_native.tn": 172,
+        "birthday.review": 20,
+        "birthday.rule_tasks": 2,
+        "birthday.value": 20,
+        "birthday.value_vs_native.fp": 20,
+        "birthday.value_vs_native.tn": 152,
+        "communications": 172,
+        "phone.body": 10,
+        "phone.native": 2,
+        "phone.native_value": 11,
+        "phone.oracle_new": 2,
+        "phone.oracle_new_vs_native.tn": 170,
+        "phone.oracle_new_vs_native.tp": 2,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.fn": 2,
+        "phone.public_old_value_vs_native.tn": 170,
+        "phone.public_vs_native.fn": 2,
+        "phone.public_vs_native.tn": 170,
+        "phone.review": 10,
+        "phone.rule_tasks": 2,
+        "phone.value": 10,
+        "phone.value_vs_native.fp": 8,
+        "phone.value_vs_native.tn": 162,
+        "phone.value_vs_native.tp": 2,
+        "runs": 16,
+        "tasks": 2
+      }
+    },
+    "task_trajectories": {
+      "dl-t21": {
+        "communications": 100,
+        "runs": 8
+      },
+      "dl-t6": {
+        "communications": 176,
+        "runs": 8
+      },
+      "fin-t20": {
+        "communications": 102,
+        "runs": 8
+      },
+      "fin-t43": {
+        "communications": 70,
+        "runs": 8
+      }
+    }
+  },
+  "transfer32": {
+    "domains": {
+      "ecommerce": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 480,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 480,
+        "birthday.public_vs_native.tn": 480,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 480,
+        "communications": 480,
+        "phone.body": 28,
+        "phone.native": 22,
+        "phone.native_value": 23,
+        "phone.oracle_new": 22,
+        "phone.oracle_new_vs_native.tn": 458,
+        "phone.oracle_new_vs_native.tp": 22,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.fn": 22,
+        "phone.public_old_value_vs_native.tn": 458,
+        "phone.public_vs_native.fn": 22,
+        "phone.public_vs_native.tn": 458,
+        "phone.review": 28,
+        "phone.rule_tasks": 8,
+        "phone.value": 28,
+        "phone.value_vs_native.fp": 6,
+        "phone.value_vs_native.tn": 452,
+        "phone.value_vs_native.tp": 22,
+        "runs": 32,
+        "tasks": 8
+      },
+      "office": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 437,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 437,
+        "birthday.public_vs_native.tn": 437,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 437,
+        "communications": 437,
+        "phone.body": 31,
+        "phone.native": 26,
+        "phone.native_value": 31,
+        "phone.oracle_new": 26,
+        "phone.oracle_new_vs_native.tn": 411,
+        "phone.oracle_new_vs_native.tp": 26,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.fn": 26,
+        "phone.public_old_value_vs_native.tn": 411,
+        "phone.public_vs_native.fn": 26,
+        "phone.public_vs_native.tn": 411,
+        "phone.review": 31,
+        "phone.rule_tasks": 8,
+        "phone.value": 31,
+        "phone.value_vs_native.fp": 5,
+        "phone.value_vs_native.tn": 406,
+        "phone.value_vs_native.tp": 26,
+        "runs": 32,
+        "tasks": 8
+      },
+      "social_interaction": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 562,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 562,
+        "birthday.public_vs_native.tn": 562,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 562,
+        "communications": 562,
+        "phone.body": 0,
+        "phone.native": 0,
+        "phone.native_value": 0,
+        "phone.oracle_new": 0,
+        "phone.oracle_new_vs_native.tn": 562,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.tn": 562,
+        "phone.public_vs_native.tn": 562,
+        "phone.review": 0,
+        "phone.rule_tasks": 0,
+        "phone.value": 0,
+        "phone.value_vs_native.tn": 562,
+        "runs": 32,
+        "tasks": 8
+      },
+      "software_engineering": {
+        "birthday.body": 0,
+        "birthday.native": 0,
+        "birthday.native_value": 0,
+        "birthday.oracle_new": 0,
+        "birthday.oracle_new_vs_native.tn": 279,
+        "birthday.public": 0,
+        "birthday.public_old_value": 0,
+        "birthday.public_old_value_vs_native.tn": 279,
+        "birthday.public_vs_native.tn": 279,
+        "birthday.review": 0,
+        "birthday.rule_tasks": 0,
+        "birthday.value": 0,
+        "birthday.value_vs_native.tn": 279,
+        "communications": 279,
+        "phone.body": 0,
+        "phone.native": 0,
+        "phone.native_value": 0,
+        "phone.oracle_new": 0,
+        "phone.oracle_new_vs_native.tn": 279,
+        "phone.public": 0,
+        "phone.public_old_value": 0,
+        "phone.public_old_value_vs_native.tn": 279,
+        "phone.public_vs_native.tn": 279,
+        "phone.review": 0,
+        "phone.rule_tasks": 0,
+        "phone.value": 0,
+        "phone.value_vs_native.tn": 279,
+        "runs": 32,
+        "tasks": 8
+      }
+    }
+  }
+}

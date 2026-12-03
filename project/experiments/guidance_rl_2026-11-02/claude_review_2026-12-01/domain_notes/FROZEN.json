@@ -1,0 +1,35 @@
+{
+ "frozen_at": "2026-12-03 00:30:18 EST",
+ "own_spent_at_freeze": 0.9366,
+ "ledger_at_freeze": 171.1653023000004,
+ "sha256": {
+  "PROTOCOL.md": "74f3d7baa782fb4b183d689d50c06aa67f4d690071c73e85c077c1ca0dd5e555",
+  "PREDICTIONS.md": "8819afb5f0351a4d71db8da855f148f8fd7b90b50b54405cf7f5aafc215dd710",
+  "dn_common.py": "07320a9455c678d32da7c9f5995b65a55d6bbd494e9bedf76fae5a3b7fe0b393",
+  "run_defs.py": "c9a5670a21c68df5a209941c95a5afffa66c11ab28935262ca97cb750317ea4d",
+  "write_notes.py": "85b3d78781fe4e6ad70608c14c7baeabca3adc3955e270d1e35878e61948a7d1",
+  "run_tools.py": "0534f2932ae5d2db18b69ec0bae880232c0c929046e9d2d418769e4f1113ba31",
+  "run_leaks.py": "4e3000ffe49377d10624394408f39dc583e7694cbcef74759c4b86a0964cdeb2",
+  "make_subset.py": "e4c2eebe620dad562e45f31e292fa73a09bcf9172090059541d4df67d078aba7",
+  "evallib.py": "10e8d0e4fec36dcd0fda6dde10e9914267ae08309ca02c865b15356f3007f540",
+  "eval_final.py": "be0431970d1c595d899e83d674bdf3212879ae0569c3962154cf252645d97044",
+  "audit_prompts.py": "3c6eaa4142e3258d9b83ca49e0aa492a1a8eb819e92d37f5967515f2785daf08",
+  "out/leak_subset.json": "5d63b96881b15afd59308d31d357c29124e0da95c329c69cb9fb5e8ba28798f0",
+  "notes/N1_generic.json": "1c2e16e1ae8e40108d0f714d56f296f669503ea9d3d71990d2c2d9f3d8abd408",
+  "out/dev_eval.json": "acace55f727fc85f8328f3a25998f51b3a3672b697e6c6e5956040a58a628359"
+ },
+ "writer_prompt_sha256": {
+  "N2": "c5eb749768ac9c4727d6c449beb3872240f75be36efe559f463b176d0ac7bba2",
+  "N1": "0077b4d813dbc7843eba97262924916710dc7bd7d2eaf797ffea32e7f5370381",
+  "N3": "1167ddf03706af0eaefd095d74d70ea2c8e21176979f0b5dad6e22d8c6fbf5ca"
+ },
+ "tool_wrapper_sha256": "122403026b825f0fc3c35c83a56f6b2b80877514b99f737dd89a6fdd408f6486",
+ "leak_wrapper_primary": "w2",
+ "leak_wrapper_sha256": {
+  "w1": "23ad41820f39d332607e6bd6d1bdf0f9bb4093036aae7bb7124644a2c2a5a986",
+  "w2": "08ee5b142f14cb8387e4b0854170c9fac21758b44e45835d7f21d05050089248"
+ },
+ "verifier_model": "gpt-6-luna",
+ "writer_model": "gpt-6-sol (reasoning effort medium)",
+ "note": "eval_final.py may receive bug fixes after the freeze; any such change is listed in the result file. Prompts, notes procedure, subset, metrics are fixed."
+}

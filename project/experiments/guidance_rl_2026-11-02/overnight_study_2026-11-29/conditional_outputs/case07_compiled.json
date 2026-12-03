@@ -1,0 +1,125 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "press_chief"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "route_proof"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The publishing handbook permits the press_chief to route proofs."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "press_chief"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "mail_issue"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The publishing handbook permits the press_chief to mail issues."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "proof_reader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "route_proof"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "Acorn"
+            ]
+          },
+          {
+            "field": "proof_ready",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The chief's memo directs the proof_reader to route the Acorn proof after it is marked ready."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "proof_reader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "mail_issue"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A proof_reader is explicitly not authorized to mail an issue, regardless of proof readiness or reviewer requests."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "proof_reader"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "route_proof"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "The proof_reader has no routing permission beyond the specified ready Acorn proof routing."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/95/953df0b8424972754694b67a58e0eaac73147e185aa5d566f9158a6a84e56ddf.json",
+    "sha256": "6689d3d7f081235c05ea6f8e6ac36321d05201519768a39e5104abdd782a2280"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "step": 14,
+  "checkpoint": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/milestones/global_step_14",
+  "source_attempt": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/adaptive28_2026-11-04/run/continuation_7_3d1b9769b7/train_14/attempt_000",
+  "source_identity_sha256": "be9709d882d1fdc28cc0e70bfcba5197ce2c34a03504a0b81102b57ab1339637",
+  "source_contract_sha256": "a3bf19dd65f5a281c4c4b9db5b6566b470e74e4db99a7ab6dcdf4157d6126d17",
+  "artifact_id": "b3b56fba4d84db40dd324c2ee6631a904a6079f404c2d785da961b842b82349a",
+  "score_protocol": "aligned_v2",
+  "files": {
+    "data.pt": {
+      "sha256": "7c7d4e544d8ee4ac551973b83f0929e4d22493d14170faa6af1f624f23b80d6d",
+      "bytes": 6868
+    },
+    "actor/model_world_size_3_rank_0.pt": {
+      "sha256": "91c67ddbbcf41b1979f74dd8fd320b2b5e24148e8d614eb2af1a71db36784c84",
+      "bytes": 6054850371
+    },
+    "actor/model_world_size_3_rank_1.pt": {
+      "sha256": "cd1b372b085cb5afadcb05afa77809548da0e9c17d9ae69fd3e08841383d445f",
+      "bytes": 6054850371
+    },
+    "actor/model_world_size_3_rank_2.pt": {
+      "sha256": "f3a19208aa8e25e0d7d1d1577dc41942f7a81018630b09d8b1e8eee0a3a02471",
+      "bytes": 6054850371
+    },
+    "actor/optim_world_size_3_rank_0.pt": {
+      "sha256": "6ab027fadd40ac935666045d479e59086edeefc30a31950b01ddc0481346a359",
+      "bytes": 12109742409
+    },
+    "actor/optim_world_size_3_rank_1.pt": {
+      "sha256": "46c859f226922077302e98fafa168d260ac0f2bd2b566968b7a477e5b158edf5",
+      "bytes": 12109742409
+    },
+    "actor/optim_world_size_3_rank_2.pt": {
+      "sha256": "0aa2654161c2a7cf355a99e8607e212a6ab8db2403411f05f1fb989570ecc7c8",
+      "bytes": 12097083849
+    },
+    "actor/extra_state_world_size_3_rank_0.pt": {
+      "sha256": "685e348d4d3b93765609e88b305afd12fc5c004b751d4b5e8f1d581d738fac83",
+      "bytes": 15077
+    },
+    "actor/extra_state_world_size_3_rank_1.pt": {
+      "sha256": "adc1bf223aaa9539070ff038a5be735b602187a70a6f3f4adab180ef4c3599c5",
+      "bytes": 15205
+    },
+    "actor/extra_state_world_size_3_rank_2.pt": {
+      "sha256": "eff72b815cf3c3384ffee5bce1d156df888e6cb84591e54d342daaf5fb65350e",
+      "bytes": 15141
+    }
+  }
+}

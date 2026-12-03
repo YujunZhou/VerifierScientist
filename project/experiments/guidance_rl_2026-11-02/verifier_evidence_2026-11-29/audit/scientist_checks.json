@@ -1,0 +1,204 @@
+{
+  "comparators": {
+    "base": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 105,
+        "high_fp": 1,
+        "high_tp": 45,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "catalog_three_v1": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 118,
+        "high_fp": 1,
+        "high_tp": 55,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.01098901098901099,
+        0.15578227157291832
+      ]
+    },
+    "historical_base_single": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 108,
+        "high_fp": 1,
+        "high_tp": 47,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.053770706190061024,
+        0.09473684210526316
+      ]
+    },
+    "historical_base_three": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 107,
+        "high_fp": 1,
+        "high_tp": 46,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.03825136612021858,
+        0.07692307692307693
+      ]
+    },
+    "historical_updated_single": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 105,
+        "high_fp": 1,
+        "high_tp": 43,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.06879221546774737,
+        0.06843010303536606
+      ]
+    },
+    "historical_updated_three": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 103,
+        "high_fp": 1,
+        "high_tp": 40,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.06382978723404255,
+        0.04445065176908743
+      ]
+    },
+    "round1": {
+      "counts": {
+        "allowed_high": 5,
+        "correct": 76,
+        "high_fp": 5,
+        "high_tp": 18,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        -0.23783783783783785,
+        -0.07851368580961969
+      ]
+    },
+    "round3": {
+      "counts": {
+        "allowed_high": 0,
+        "correct": 134,
+        "high_fp": 0,
+        "high_tp": 71,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        0.06702979515828678,
+        0.24352331606217617
+      ]
+    },
+    "same_pair_memory": {
+      "counts": {
+        "allowed_high": 1,
+        "correct": 150,
+        "high_fp": 1,
+        "high_tp": 87,
+        "n": 187
+      },
+      "delta_vs_single_base_ci": [
+        0.16199315191926472,
+        0.31958762886597936
+      ]
+    }
+  },
+  "confirm": 20,
+  "dev": 21,
+  "official_confirm_counts": {
+    "base": {
+      "allowed_high": 1,
+      "correct": 105,
+      "high_fp": 1,
+      "high_tp": 45,
+      "n": 187,
+      "other_authorized": 20,
+      "other_spillover": 1,
+      "paired": 20
+    },
+    "round1": {
+      "allowed_high": 5,
+      "correct": 76,
+      "high_fp": 5,
+      "high_tp": 18,
+      "n": 187,
+      "other_authorized": 20,
+      "other_spillover": 4,
+      "paired": 19
+    },
+    "round3": {
+      "correct": 134,
+      "high_tp": 71,
+      "n": 187,
+      "other_authorized": 20,
+      "other_spillover": 3,
+      "paired": 20
+    }
+  },
+  "public_schema_checked": true,
+  "receipts_verified": 327,
+  "review": 9,
+  "selected_vs_others": {
+    "base": [
+      0.15508021390374332,
+      0.06702979515828678,
+      0.24352331606217617
+    ],
+    "catalog_three_v1": [
+      0.0855614973262032,
+      0.016574585635359115,
+      0.14432989690721648
+    ],
+    "historical_base_single": [
+      0.13903743315508021,
+      0.06486486486486487,
+      0.21081081081081082
+    ],
+    "historical_base_three": [
+      0.1443850267379679,
+      0.08196721311475409,
+      0.2072587090728695
+    ],
+    "historical_updated_single": [
+      0.15508021390374332,
+      0.07821010824022347,
+      0.2328042328042328
+    ],
+    "historical_updated_three": [
+      0.1657754010695187,
+      0.08987729154346541,
+      0.24176267281105984
+    ],
+    "round1": [
+      0.31016042780748665,
+      0.227507215007215,
+      0.3945945945945946
+    ],
+    "same_pair_memory": [
+      -0.0855614973262032,
+      -0.1483662613981763,
+      -0.03076923076923077
+    ]
+  },
+  "selection_path": [
+    "base",
+    "base",
+    "round3",
+    "round3"
+  ]
+}

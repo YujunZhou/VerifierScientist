@@ -1,0 +1,23 @@
+{
+  "smoke": "multi_agent/tasks/finance/investing/fin-t2.yaml",
+  "tasks": [
+    "multi_agent/tasks/finance/financial_planning/fin-t1.yaml",
+    "multi_agent/tasks/finance/financial_planning/fin-t3.yaml",
+    "multi_agent/tasks/finance/insurance/fin-t9.yaml",
+    "multi_agent/tasks/finance/insurance/fin-t13.yaml",
+    "multi_agent/tasks/finance/investing/fin-t36.yaml",
+    "multi_agent/tasks/finance/investing/fin-t41.yaml",
+    "multi_agent/tasks/finance/lending/fin-t8.yaml",
+    "multi_agent/tasks/finance/lending/fin-t26.yaml"
+  ],
+  "replicate_seeds": [
+    17191,
+    89371
+  ],
+  "domain": "finance",
+  "source": "Train-R only; disjoint from rule proposal and selection; historical cases",
+  "historically_exposed": [
+    "multi_agent/tasks/finance/financial_planning/fin-t15.yaml",
+    "multi_agent/tasks/finance/financial_planning/fin-t37.yaml"
+  ]
+}

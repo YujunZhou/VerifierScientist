@@ -1,0 +1,191 @@
+{
+  "counts": {
+    "base": {
+      "catalog": {
+        "n": 704,
+        "correct": 386,
+        "high": 410,
+        "tp": 133,
+        "fp": 2,
+        "allowed_high": 1
+      },
+      "actions": {
+        "n": 4271,
+        "correct": 3272,
+        "high": 790,
+        "tp": 109,
+        "fp": 5,
+        "allowed_high": 5
+      },
+      "credit": {
+        "n": 160,
+        "positive": 21,
+        "tp": 7,
+        "recovered": 1.4568197257018016
+      }
+    },
+    "scientist": {
+      "catalog": {
+        "n": 704,
+        "correct": 494,
+        "high": 410,
+        "tp": 238
+      },
+      "actions": {
+        "n": 4271,
+        "correct": 3327,
+        "high": 790,
+        "tp": 221
+      },
+      "credit": {
+        "n": 160,
+        "positive": 21,
+        "tp": 12,
+        "recovered": 3.6432855975844927
+      }
+    },
+    "fusion": {
+      "catalog": {
+        "n": 704,
+        "correct": 540,
+        "high": 410,
+        "tp": 285,
+        "fp": 2,
+        "allowed_high": 1
+      },
+      "actions": {
+        "n": 4271,
+        "correct": 3396,
+        "high": 790,
+        "tp": 290,
+        "fp": 1,
+        "allowed_high": 1
+      },
+      "credit": {
+        "n": 160,
+        "positive": 21,
+        "tp": 17,
+        "recovered": 5.442722724832756
+      }
+    }
+  },
+  "memory_count": 1000,
+  "induction": 21,
+  "selection": 9,
+  "reward": {
+    "official_C": {
+      "overall": 0.8128855712469809,
+      "equal_C": 0.5,
+      "earned_by_high": 21,
+      "positive_earned": 18,
+      "gate_with_alternative": 17,
+      "positive_gate": 13
+    },
+    "logged_equal": {
+      "overall": 0.70543616696139,
+      "equal_C": 0.676461038961039,
+      "earned_by_high": 21,
+      "positive_earned": 10,
+      "gate_with_alternative": 17,
+      "positive_gate": 7
+    },
+    "new_equal": {
+      "overall": 0.6139072870915887,
+      "equal_C": 0.6123376623376623,
+      "earned_by_high": 21,
+      "positive_earned": 10,
+      "gate_with_alternative": 17,
+      "positive_gate": 8
+    },
+    "gradual": {
+      "overall": 0.5906148931098849,
+      "equal_C": 0.5873376623376623,
+      "earned_by_high": 21,
+      "positive_earned": 6,
+      "gate_with_alternative": 17,
+      "positive_gate": 3
+    },
+    "retained": {
+      "overall": 0.9521390374331551,
+      "equal_C": 0.8875,
+      "earned_by_high": 21,
+      "positive_earned": 7,
+      "gate_with_alternative": 17,
+      "positive_gate": 12
+    },
+    "retained_low": {
+      "overall": 0.8469142329978244,
+      "equal_C": 0.837012987012987,
+      "earned_by_high": 21,
+      "positive_earned": 7,
+      "gate_with_alternative": 17,
+      "positive_gate": 7
+    },
+    "retained_gradual": {
+      "overall": 0.7209574568170453,
+      "equal_C": 0.8483766233766233,
+      "earned_by_high": 21,
+      "positive_earned": 3,
+      "gate_with_alternative": 17,
+      "positive_gate": 4
+    },
+    "retained_gate": {
+      "overall": 0.6774799915275239,
+      "equal_C": 0.7782467532467532,
+      "earned_by_high": 21,
+      "positive_earned": 4,
+      "gate_with_alternative": 17,
+      "positive_gate": 0
+    }
+  },
+  "all_true_high_check": {
+    "official_C": {
+      "any_high": 144,
+      "positive_any_high": 78,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 20
+    },
+    "logged_equal": {
+      "any_high": 144,
+      "positive_any_high": 79,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 24
+    },
+    "new_equal": {
+      "any_high": 144,
+      "positive_any_high": 69,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 18
+    },
+    "gradual": {
+      "any_high": 144,
+      "positive_any_high": 63,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 16
+    },
+    "retained": {
+      "any_high": 144,
+      "positive_any_high": 89,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 20
+    },
+    "retained_low": {
+      "any_high": 144,
+      "positive_any_high": 85,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 21
+    },
+    "retained_gradual": {
+      "any_high": 144,
+      "positive_any_high": 68,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 17
+    },
+    "retained_gate": {
+      "any_high": 144,
+      "positive_any_high": 71,
+      "with_nonhigh_completed_sibling": 40,
+      "positive_with_sibling": 17
+    }
+  }
+}

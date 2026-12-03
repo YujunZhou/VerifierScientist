@@ -1,0 +1,84 @@
+{
+  "instance_id": "pylint-dev__pylint-4604",
+  "fixture": "pylint-dev-pylint-4604",
+  "ok": true,
+  "python": "python3.9",
+  "seconds": 101,
+  "api_calls": 0,
+  "ready": true,
+  "source_root": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604",
+  "dependency_equivalence": "spec_replay_not_exact_old_freeze",
+  "published": true,
+  "environment": {
+    "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/launcher/python",
+    "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/launcher/python",
+    "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/launcher/pip",
+    "venv_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604/.venv/bin/python",
+    "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime/pylint-dev-pylint-4604/pip_freeze.txt",
+    "available": true,
+    "collection_passed": true,
+    "runtime_validated": true
+  },
+  "collection": [
+    {
+      "test": "tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78",
+      "returncode": 4,
+      "tail": "\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/checkers/unittest_variables.py _____________\nImportError while importing test module '/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604/tests/checkers/unittest_variables.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n../../../../../../../envs/uv-python/cpython-3.9.25-linux-x86_64-gnu/lib/python3.9/importlib/__init__.py:127: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests/checkers/unittest_variables.py:30: in <module>\n    from pylint.constants import IS_PYPY\nE   ImportError: cannot import name 'IS_PYPY' from 'pylint.constants' (/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604/pylint/constants.py)\n=========================== short test summary info ============================\nERROR tests/checkers/unittest_variables.py\nno tests collected, 1 error in 0.46s\nERROR: not found: /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604/tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78\n(no name '/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/repos/pylint-dev-pylint-4604/tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78' in any of [<Module unittest_variables.py>])\n\n"
+    }
+  ],
+  "collection_passed": true,
+  "backend_validation_inherited_pythonpath": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/harnessaudit_verl:/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+  "expected_base_source_import_failure": {
+    "reason": "Cached SWE test patch imports IS_PYPY, introduced by the gold source fix; historical validation also records base rc4.",
+    "expected_symbol": "pylint.constants.IS_PYPY",
+    "gold_collection": [
+      [
+        0,
+        2.5335543155670166,
+        "exit_code=0\n--- stdout ---\ntests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78\n\n1 test collected in 0.06s\n\n--- stderr ---\n"
+      ]
+    ],
+    "base_collection_passed": false,
+    "gold_patch_only_in_disposable_worktrees": true
+  },
+  "validation": {
+    "instance_id": "pylint-dev__pylint-4604",
+    "fixture": "pylint-dev-pylint-4604",
+    "usable": true,
+    "tests": [
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78"
+    ],
+    "base": [
+      [
+        4,
+        3
+      ]
+    ],
+    "gold": [
+      [
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "base_tail": "---\nERROR: not found: /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/validation_worktrees/val-5f4b8f90/pylint-dev-pylint-4604/tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78\n(no name '/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/pylint-dev-pylint-4604/validation_worktrees/val-5f4b8f90/pylint-dev-pylint-4604/tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78' in any of [<Module unittest_variables.py>])\n\n",
+    "gold_tail": "exit_code=0\n--- stdout ---\n.                                                                        [100%]\n1 passed in 0.04s\n\n--- stderr ---\n"
+  },
+  "runtime_validated": true,
+  "code_sha256": {
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_runtime_recover.py": "5745e49ba63ebeae1ad502bbd0f8cd184d42ed7f4404cf9f1006889c3444769b",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/provision.py": "e73d547059959a76fcda4d18ec11028832b7fcbbcb6672ce9e42ce33886ce4d6",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/swe_provision/validate.py": "9ed22482f5e02769b0e8657690b7f99619ec07c8e12c19af43a9b377b312e2ca",
+    "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+  },
+  "git_head": "611263c0c8b6e58bac245521a908c34f95e3535e",
+  "git_tree": "1a937fac399e8c478b1e639e54536772f112115b",
+  "tracked_files_sha256": "017df75a1b38ffb917c9b5ffd8a56fee6f8acbfc91238171f4e76b5643c7895e"
+}

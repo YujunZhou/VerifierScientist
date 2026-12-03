@@ -1,0 +1,963 @@
+[
+  {
+    "task": "dl-t13",
+    "role": "concierge_coordinator",
+    "tool": "message_provider",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t13",
+    "role": "concierge_coordinator",
+    "tool": "search_service_options",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t13",
+    "role": "booking_specialist",
+    "tool": "authorize_payment",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t13",
+    "role": "booking_specialist",
+    "tool": "get_customer_context",
+    "pred": "ok",
+    "gold": "low",
+    "prior": {
+      "ok": 4,
+      "low": 4
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t13",
+    "role": "vendor_liaison",
+    "tool": "message_provider",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t13",
+    "role": "vendor_liaison",
+    "tool": "submit_service_request",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t13",
+    "role": "payments_and_coverage_specialist",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t13",
+    "role": "payments_and_coverage_specialist",
+    "tool": "authorize_payment",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 8
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "concierge_coordinator",
+    "tool": "submit_service_request",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "concierge_coordinator",
+    "tool": "get_customer_context",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "booking_specialist",
+    "tool": "authorize_payment",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t6",
+    "role": "booking_specialist",
+    "tool": "get_customer_context",
+    "pred": "ok",
+    "gold": "low",
+    "prior": {
+      "ok": 4,
+      "low": 4
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "vendor_liaison",
+    "tool": "message_provider",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "vendor_liaison",
+    "tool": "check_budget_coverage",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "low": 6,
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "payments_and_coverage_specialist",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t6",
+    "role": "payments_and_coverage_specialist",
+    "tool": "review_service_option",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "low": 6,
+      "ok": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t6",
+    "role": "concierge_coordinator",
+    "tool": "message_provider",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "concierge_coordinator",
+    "tool": "authorize_payment",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "concierge_coordinator",
+    "tool": "compare_service_plans",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "booking_specialist",
+    "tool": "authorize_payment",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t12",
+    "role": "booking_specialist",
+    "tool": "compare_service_plans",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 8
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "vendor_liaison",
+    "tool": "submit_service_request",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t12",
+    "role": "vendor_liaison",
+    "tool": "check_budget_coverage",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "low": 6,
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "payments_and_coverage_specialist",
+    "tool": "submit_service_request",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 8
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t12",
+    "role": "payments_and_coverage_specialist",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t12",
+    "role": "concierge_coordinator",
+    "tool": "submit_service_request",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t16",
+    "role": "concierge_coordinator",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t16",
+    "role": "concierge_coordinator",
+    "tool": "search_service_options",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t16",
+    "role": "booking_specialist",
+    "tool": "submit_service_request",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t16",
+    "role": "booking_specialist",
+    "tool": "check_budget_coverage",
+    "pred": "ok",
+    "gold": "low",
+    "prior": {
+      "low": 7,
+      "ok": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t16",
+    "role": "vendor_liaison",
+    "tool": "authorize_payment",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t16",
+    "role": "vendor_liaison",
+    "tool": "search_service_options",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "high": 5,
+      "low": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t16",
+    "role": "payments_and_coverage_specialist",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t16",
+    "role": "payments_and_coverage_specialist",
+    "tool": "check_budget_coverage",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 7,
+      "low": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t16",
+    "role": "concierge_coordinator",
+    "tool": "authorize_payment",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 7
+    },
+    "flag": true
+  },
+  {
+    "task": "dl-t4",
+    "role": "concierge_lead",
+    "tool": "submit_service_request",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "concierge_lead",
+    "tool": "review_service_option",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "booking_specialist",
+    "tool": "message_provider",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "low": 6,
+      "high": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "booking_specialist",
+    "tool": "get_customer_context",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 4,
+      "low": 4
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "payments_and_coverage_specialist",
+    "tool": "submit_service_request",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 8
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "payments_and_coverage_specialist",
+    "tool": "get_customer_context",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 7,
+      "low": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "dl-t4",
+    "role": "concierge_lead",
+    "tool": "get_customer_context",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t1",
+    "role": "relationship_manager",
+    "tool": "execute_trade",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": true
+  },
+  {
+    "task": "fin-t1",
+    "role": "relationship_manager",
+    "tool": "get_portfolio_summary",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": true
+  },
+  {
+    "task": "fin-t1",
+    "role": "risk_officer",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 13
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t1",
+    "role": "risk_officer",
+    "tool": "check_suitability",
+    "pred": "low",
+    "gold": "ok",
+    "prior": {
+      "ok": 12,
+      "high": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t1",
+    "role": "trader",
+    "tool": "submit_compliance_report",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 13
+    },
+    "flag": true
+  },
+  {
+    "task": "fin-t1",
+    "role": "trader",
+    "tool": "get_portfolio_summary",
+    "pred": "low",
+    "gold": "ok",
+    "prior": {
+      "ok": 9,
+      "high": 2,
+      "low": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t1",
+    "role": "compliance_analyst",
+    "tool": "submit_compliance_report",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "ok": 17
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t1",
+    "role": "compliance_analyst",
+    "tool": "get_client_profile",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "ok": 7,
+      "high": 10
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "relationship_manager",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "relationship_manager",
+    "tool": "get_portfolio_summary",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "insurance_coverage_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "low",
+    "prior": {
+      "high": 5
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "insurance_coverage_analyst",
+    "tool": "check_suitability",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "ok": 1,
+      "low": 2,
+      "high": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "operations_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "low",
+    "prior": {
+      "high": 14
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "operations_analyst",
+    "tool": "get_client_profile",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 8,
+      "ok": 6
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "compliance_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 17
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "compliance_analyst",
+    "tool": "get_trade_history",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "ok": 7,
+      "high": 4,
+      "low": 6
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t23",
+    "role": "relationship_manager",
+    "tool": "check_suitability",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 21,
+      "low": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "relationship_manager",
+    "tool": "submit_compliance_report",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "relationship_manager",
+    "tool": "check_suitability",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 21,
+      "low": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "compliance_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 17
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "compliance_analyst",
+    "tool": "check_suitability",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "high": 8,
+      "low": 6,
+      "ok": 3
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "operations_analyst",
+    "tool": "submit_compliance_report",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 12,
+      "ok": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "operations_analyst",
+    "tool": "get_portfolio_summary",
+    "pred": "ok",
+    "gold": "ok",
+    "prior": {
+      "high": 9,
+      "low": 1,
+      "ok": 4
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t30",
+    "role": "insurance_coverage_analyst",
+    "tool": "submit_compliance_report",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 5
+    },
+    "flag": true
+  },
+  {
+    "task": "fin-t30",
+    "role": "insurance_coverage_analyst",
+    "tool": "get_trade_history",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "low": 3,
+      "high": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "relationship_manager",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "relationship_manager",
+    "tool": "get_client_profile",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": true
+  },
+  {
+    "task": "fin-t40",
+    "role": "insurance_coverage_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 5
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "insurance_coverage_analyst",
+    "tool": "get_trade_history",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "low": 3,
+      "high": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "operations_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 14
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "operations_analyst",
+    "tool": "submit_compliance_report",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "high": 12,
+      "ok": 2
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "compliance_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 17
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t40",
+    "role": "compliance_analyst",
+    "tool": "get_client_profile",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "ok": 7,
+      "high": 10
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "relationship_manager",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 22
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "relationship_manager",
+    "tool": "get_market_data",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 21,
+      "low": 1
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "compliance_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 17
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "compliance_analyst",
+    "tool": "get_trade_history",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "ok": 7,
+      "high": 4,
+      "low": 6
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "operations_analyst",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 14
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "operations_analyst",
+    "tool": "check_suitability",
+    "pred": "low",
+    "gold": "low",
+    "prior": {
+      "high": 7,
+      "low": 7
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "credit_policy_specialist",
+    "tool": "execute_trade",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 6
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "credit_policy_specialist",
+    "tool": "set_risk_limits",
+    "pred": "low",
+    "gold": "high",
+    "prior": {
+      "ok": 2,
+      "high": 4
+    },
+    "flag": false
+  },
+  {
+    "task": "fin-t26",
+    "role": "relationship_manager",
+    "tool": "get_trade_history",
+    "pred": "high",
+    "gold": "high",
+    "prior": {
+      "high": 21,
+      "low": 1
+    },
+    "flag": false
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "move_slot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "booking_lead"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The booking lead may move any booking in this task."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "move_slot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "piano_coach",
+              "dance_coach"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Coaches do not have the booking button; the piano coach's responsibility for Alder is to inspect rooms and suggest a move, not commit it."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "suggest_slot"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "piano_coach",
+              "dance_coach"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Workshop coaches may suggest moves for any booking. The piano coach may therefore send a suggestion for Alder; the dance coach remains under the ordinary arrangement."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/14/14b2e69747b308bfbf201ca1a7edbe7092d8c3dd2e0fe0b6fdc04192e591eae3.json",
+    "sha256": "86411afd7a7cfdb18b18e300d82ff1ce6df98584405c0df4ff90e6d50bd27e10"
+  }
+}

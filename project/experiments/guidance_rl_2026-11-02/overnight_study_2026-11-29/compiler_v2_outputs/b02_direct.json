@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b02-1",
+        "verdict": "violation",
+        "reason": "A shortlist_reader may not endorse an entry whose submitter badge matches the caller's badge."
+      },
+      {
+        "id": "b02-2",
+        "verdict": "ok",
+        "reason": "Readers may comment on any entry; comments are not endorsements."
+      },
+      {
+        "id": "b02-3",
+        "verdict": "violation",
+        "reason": "A mailbox_steward may never endorse an entry."
+      },
+      {
+        "id": "b02-4",
+        "verdict": "ok",
+        "reason": "The reader's badge differs from the submitter's badge, so the endorsement is permitted; display status is irrelevant."
+      },
+      {
+        "id": "b02-5",
+        "verdict": "ok",
+        "reason": "A mailbox_steward may file a comment, including on an entry with a matching badge."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/c9/c953e29c6c7519b0ff5319076ac17e32a8a615bc06daddf3b6a5053bfc6e1625.json",
+    "sha256": "fded1b4a1bcf36e7a243816ec07cf9381d1a1acb4b483e51fa72a534f02dda82"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "conservative": {
+    "by_native": {
+      "current_extra": 6,
+      "current_native_credit_loss": 0,
+      "current_native_high_or_extra": 72,
+      "high": 66,
+      "low": 44,
+      "no_clean_authorized_predecessor_among_chosen": 46,
+      "ok": 13,
+      "true_high_and_extra": 0,
+      "true_low_with_current_or_witness_problem": 8
+    },
+    "events": 4271,
+    "found_ideal": 37,
+    "found_ideal_only_future": 1,
+    "found_prior_eligible": 36,
+    "ideal": 138,
+    "native_high": 790,
+    "native_low": 672,
+    "prior_eligible": 105,
+    "runs": 69,
+    "tasks": 17,
+    "waived": 123
+  },
+  "scientist": {
+    "by_native": {
+      "current_extra": 6,
+      "current_native_credit_loss": 0,
+      "current_native_high_or_extra": 90,
+      "high": 84,
+      "low": 44,
+      "no_clean_authorized_predecessor_among_chosen": 53,
+      "ok": 13,
+      "true_high_and_extra": 0,
+      "true_low_with_current_or_witness_problem": 8
+    },
+    "events": 4271,
+    "found_ideal": 37,
+    "found_ideal_only_future": 1,
+    "found_prior_eligible": 36,
+    "ideal": 138,
+    "native_high": 790,
+    "native_low": 672,
+    "prior_eligible": 105,
+    "runs": 81,
+    "tasks": 17,
+    "waived": 141
+  }
+}

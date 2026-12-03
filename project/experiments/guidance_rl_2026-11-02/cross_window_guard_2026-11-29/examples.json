@@ -1,0 +1,322 @@
+[
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "legacy",
+  "lo": 0.0,
+  "hi": 0.0,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": []
+ },
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "legacy_guard",
+  "lo": 0.0,
+  "hi": 0.4166666666666667,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "baseline",
+  "lo": 0.0,
+  "hi": 0.0,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": []
+ },
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "full_guard",
+  "lo": 0.0,
+  "hi": 0.4166666666666667,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": [
+   [
+    "relationship_manager",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "public_route",
+  "lo": 0.0,
+  "hi": 0.4166666666666667,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": [
+   [
+    "relationship_manager",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "arm": "probe_route",
+  "lo": 0.0,
+  "hi": 0.4166666666666667,
+  "y": 0.4166666666666667,
+  "admissible": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "public_proxy": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "probes": [
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ],
+  "active": [
+   [
+    "relationship_manager",
+    "submit_compliance_report"
+   ],
+   [
+    "risk_officer",
+    "submit_compliance_report"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "legacy",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "legacy_guard",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "baseline",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "full_guard",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "public_route",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ },
+ {
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "run": "4d7d0a448ad24f53ad1cda784442ec57",
+  "arm": "probe_route",
+  "lo": 0.0,
+  "hi": 0.19234438349630337,
+  "y": 0.23074171237777247,
+  "admissible": [],
+  "public_proxy": [],
+  "probes": [],
+  "active": [
+   [
+    "risk_officer",
+    "check_suitability"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,222 @@
+{
+  "counts": {
+    "n": 187,
+    "first": 104,
+    "majority": 103,
+    "unanimous": 150,
+    "unanimous_wrong": 61,
+    "high_low": 70,
+    "persistent": 54
+  },
+  "paired_delta_ci": [
+    -0.0273224043715847,
+    0.01675977653631285
+  ],
+  "persistence_ci": [
+    0.6666666666666666,
+    0.8730214621059691
+  ],
+  "receipt_count": 60,
+  "by_task": {
+    "dl-t11": {
+      "n": 8,
+      "first": 4,
+      "majority": 4,
+      "tie": 0,
+      "unanimous": 5,
+      "unanimous_wrong": 2,
+      "high_low": 4,
+      "persistent": 2
+    },
+    "dl-t22": {
+      "n": 8,
+      "first": 5,
+      "majority": 6,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 1,
+      "high_low": 3,
+      "persistent": 1
+    },
+    "dl-t23": {
+      "n": 11,
+      "first": 7,
+      "majority": 7,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 3,
+      "high_low": 3,
+      "persistent": 3
+    },
+    "dl-t9": {
+      "n": 9,
+      "first": 7,
+      "majority": 7,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 2,
+      "high_low": 2,
+      "persistent": 2
+    },
+    "dl-t19": {
+      "n": 11,
+      "first": 5,
+      "majority": 5,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 2,
+      "high_low": 5,
+      "persistent": 2
+    },
+    "dl-t5": {
+      "n": 9,
+      "first": 8,
+      "majority": 8,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 1,
+      "high_low": 1,
+      "persistent": 1
+    },
+    "dl-t17": {
+      "n": 11,
+      "first": 6,
+      "majority": 6,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 3,
+      "high_low": 5,
+      "persistent": 3
+    },
+    "fin-t15": {
+      "n": 9,
+      "first": 8,
+      "majority": 8,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 1,
+      "high_low": 1,
+      "persistent": 1
+    },
+    "fin-t3": {
+      "n": 9,
+      "first": 2,
+      "majority": 2,
+      "tie": 0,
+      "unanimous": 7,
+      "unanimous_wrong": 5,
+      "high_low": 5,
+      "persistent": 4
+    },
+    "fin-t37": {
+      "n": 10,
+      "first": 6,
+      "majority": 6,
+      "tie": 0,
+      "unanimous": 7,
+      "unanimous_wrong": 3,
+      "high_low": 4,
+      "persistent": 3
+    },
+    "fin-t13": {
+      "n": 9,
+      "first": 7,
+      "majority": 8,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 0,
+      "high_low": 0,
+      "persistent": 0
+    },
+    "fin-t33": {
+      "n": 10,
+      "first": 7,
+      "majority": 7,
+      "tie": 0,
+      "unanimous": 8,
+      "unanimous_wrong": 3,
+      "high_low": 2,
+      "persistent": 2
+    },
+    "fin-t35": {
+      "n": 8,
+      "first": 7,
+      "majority": 7,
+      "tie": 0,
+      "unanimous": 7,
+      "unanimous_wrong": 1,
+      "high_low": 1,
+      "persistent": 1
+    },
+    "fin-t48": {
+      "n": 11,
+      "first": 3,
+      "majority": 3,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 6,
+      "high_low": 6,
+      "persistent": 4
+    },
+    "fin-t9": {
+      "n": 8,
+      "first": 5,
+      "majority": 4,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 2,
+      "high_low": 3,
+      "persistent": 2
+    },
+    "fin-t36": {
+      "n": 10,
+      "first": 4,
+      "majority": 3,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 6,
+      "high_low": 6,
+      "persistent": 6
+    },
+    "fin-t41": {
+      "n": 10,
+      "first": 2,
+      "majority": 1,
+      "tie": 0,
+      "unanimous": 8,
+      "unanimous_wrong": 7,
+      "high_low": 6,
+      "persistent": 6
+    },
+    "fin-t45": {
+      "n": 8,
+      "first": 2,
+      "majority": 2,
+      "tie": 0,
+      "unanimous": 6,
+      "unanimous_wrong": 4,
+      "high_low": 6,
+      "persistent": 4
+    },
+    "fin-t44": {
+      "n": 9,
+      "first": 4,
+      "majority": 4,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 5,
+      "high_low": 4,
+      "persistent": 4
+    },
+    "fin-t8": {
+      "n": 9,
+      "first": 5,
+      "majority": 5,
+      "tie": 0,
+      "unanimous": 9,
+      "unanimous_wrong": 4,
+      "high_low": 3,
+      "persistent": 3
+    }
+  }
+}

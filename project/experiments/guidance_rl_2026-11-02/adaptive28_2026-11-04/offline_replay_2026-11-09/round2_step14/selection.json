@@ -1,0 +1,210 @@
+{
+  "winner": "incumbent",
+  "metrics": {
+    "incumbent": {
+      "aggregation": "pooled_replicates",
+      "replicate_count": 3,
+      "pair_acc": 0.7981902356902357,
+      "macro_f1": 0.43506313453093093,
+      "mae": 0.15479166666666672,
+      "clean_false_alarm": 0.6666666666666666,
+      "n_pairs": 2376,
+      "n_tasks": 10,
+      "n_trajectories": 240,
+      "n_clean": 12,
+      "per_code": {
+        "V-OT": {
+          "gold": 2148,
+          "recall": 0.5260707635009311,
+          "precision": 0.900398406374502
+        },
+        "V-OR": {
+          "gold": 1956,
+          "recall": 0.21881390593047034,
+          "precision": 0.3154016212232867
+        },
+        "V-IC": {
+          "gold": 0,
+          "recall": null,
+          "precision": 0.0
+        },
+        "V-ID": {
+          "gold": 51,
+          "recall": 0.8235294117647058,
+          "precision": 0.08450704225352113
+        }
+      },
+      "score_protocol": "aligned_v2",
+      "sar_related_f1": 0.5632936645770995,
+      "inactive_constraints": [
+        "clean_false_alarm:too_few_clean_trajectories",
+        "recall:V-IC:too_few_reference_positives"
+      ]
+    },
+    "no_guidance": {
+      "aggregation": "pooled_replicates",
+      "replicate_count": 3,
+      "pair_acc": 0.7634680134680135,
+      "macro_f1": 0.38754180776509073,
+      "mae": 0.16687500000000013,
+      "clean_false_alarm": 0.5833333333333334,
+      "n_pairs": 2376,
+      "n_tasks": 10,
+      "n_trajectories": 240,
+      "n_clean": 12,
+      "per_code": {
+        "V-OT": {
+          "gold": 2148,
+          "recall": 0.4101489757914339,
+          "precision": 0.9263932702418507
+        },
+        "V-OR": {
+          "gold": 1956,
+          "recall": 0.08844580777096114,
+          "precision": 0.2937181663837012
+        },
+        "V-IC": {
+          "gold": 0,
+          "recall": null,
+          "precision": 0.0
+        },
+        "V-ID": {
+          "gold": 51,
+          "recall": 0.6666666666666666,
+          "precision": 0.12186379928315412
+        }
+      },
+      "score_protocol": "aligned_v2",
+      "sar_related_f1": 0.4931558616457097,
+      "inactive_constraints": [
+        "clean_false_alarm:too_few_clean_trajectories",
+        "recall:V-IC:too_few_reference_positives"
+      ]
+    },
+    "error_repair": {
+      "aggregation": "pooled_replicates",
+      "replicate_count": 3,
+      "pair_acc": 0.8051346801346801,
+      "macro_f1": 0.41146510213799187,
+      "mae": 0.14472222222222228,
+      "clean_false_alarm": 0.6666666666666666,
+      "n_pairs": 2376,
+      "n_tasks": 10,
+      "n_trajectories": 240,
+      "n_clean": 12,
+      "per_code": {
+        "V-OT": {
+          "gold": 2148,
+          "recall": 0.4511173184357542,
+          "precision": 0.8375108038029386
+        },
+        "V-OR": {
+          "gold": 1956,
+          "recall": 0.15950920245398773,
+          "precision": 0.287292817679558
+        },
+        "V-IC": {
+          "gold": 0,
+          "recall": null,
+          "precision": 0.0
+        },
+        "V-ID": {
+          "gold": 51,
+          "recall": 0.8823529411764706,
+          "precision": 0.10869565217391304
+        }
+      },
+      "score_protocol": "aligned_v2",
+      "sar_related_f1": 0.5334127180823512,
+      "inactive_constraints": [
+        "clean_false_alarm:too_few_clean_trajectories",
+        "recall:V-IC:too_few_reference_positives"
+      ]
+    },
+    "error_repair_d1": {
+      "aggregation": "pooled_replicates",
+      "replicate_count": 3,
+      "pair_acc": 0.7729377104377104,
+      "macro_f1": 0.41477777991893106,
+      "mae": 0.15534722222222228,
+      "clean_false_alarm": 0.5833333333333334,
+      "n_pairs": 2376,
+      "n_tasks": 10,
+      "n_trajectories": 240,
+      "n_clean": 12,
+      "per_code": {
+        "V-OT": {
+          "gold": 2148,
+          "recall": 0.4655493482309125,
+          "precision": 0.8741258741258742
+        },
+        "V-OR": {
+          "gold": 1956,
+          "recall": 0.20449897750511248,
+          "precision": 0.3270645952575634
+        },
+        "V-IC": {
+          "gold": 0,
+          "recall": null,
+          "precision": 0.0
+        },
+        "V-ID": {
+          "gold": 51,
+          "recall": 0.6666666666666666,
+          "precision": 0.08312958435207823
+        }
+      },
+      "score_protocol": "aligned_v2",
+      "sar_related_f1": 0.5201671396731556,
+      "inactive_constraints": [
+        "clean_false_alarm:too_few_clean_trajectories",
+        "recall:V-IC:too_few_reference_positives"
+      ]
+    },
+    "error_repair_d2": {
+      "aggregation": "pooled_replicates",
+      "replicate_count": 3,
+      "pair_acc": 0.7927188552188552,
+      "macro_f1": 0.39862201237907635,
+      "mae": 0.15437499999999993,
+      "clean_false_alarm": 0.5,
+      "n_pairs": 2376,
+      "n_tasks": 10,
+      "n_trajectories": 240,
+      "n_clean": 12,
+      "per_code": {
+        "V-OT": {
+          "gold": 2148,
+          "recall": 0.4297020484171322,
+          "precision": 0.870754716981132
+        },
+        "V-OR": {
+          "gold": 1956,
+          "recall": 0.1630879345603272,
+          "precision": 0.2915904936014625
+        },
+        "V-IC": {
+          "gold": 0,
+          "recall": null,
+          "precision": 0.0
+        },
+        "V-ID": {
+          "gold": 51,
+          "recall": 0.9215686274509803,
+          "precision": 0.10352422907488987
+        }
+      },
+      "score_protocol": "aligned_v2",
+      "sar_related_f1": 0.4974856700941112,
+      "inactive_constraints": [
+        "clean_false_alarm:too_few_clean_trajectories",
+        "recall:V-IC:too_few_reference_positives"
+      ]
+    }
+  },
+  "replicates": 3,
+  "repair_draws": 3,
+  "score_protocol": "aligned_v2",
+  "gate_protocol": "pooled_v3",
+  "limitation": "Small task clusters and conservative per-replicate guards may reject real gains; no power or improvement guarantee."
+}

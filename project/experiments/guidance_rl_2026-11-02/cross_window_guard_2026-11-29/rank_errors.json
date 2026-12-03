@@ -1,0 +1,62 @@
+[
+ {
+  "arm": "baseline",
+  "policy": "none",
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "left": "df4776506a9549bbb7c01874194ae9f8",
+  "right": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "interval": [
+   0.0,
+   0.0
+  ],
+  "truth_difference": 0.4166666666666667,
+  "judgment": 0
+ },
+ {
+  "arm": "baseline",
+  "policy": "none",
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "left": "6628bfbce13147e68f4f0f39bf2864bf",
+  "right": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "interval": [
+   0.0,
+   0.0
+  ],
+  "truth_difference": 0.4166666666666667,
+  "judgment": 0
+ },
+ {
+  "arm": "baseline",
+  "policy": "none",
+  "task": "fin-t3",
+  "window": 4,
+  "fold": 1,
+  "left": "f79175ac59bd40f9bf5c6e6eb250bc7a",
+  "right": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "interval": [
+   -0.75,
+   -0.41666666666666663
+  ],
+  "truth_difference": 5.551115123125783e-17,
+  "judgment": -1
+ },
+ {
+  "arm": "legacy_guard",
+  "policy": "width2",
+  "task": "fin-t48",
+  "window": 2,
+  "fold": 0,
+  "left": "4d7d0a448ad24f53ad1cda784442ec57",
+  "right": "e032b17a8d2241c1bfeb94c20b397f58",
+  "interval": [
+   0.15382780825184827,
+   0.15382780825184827
+  ],
+  "truth_difference": -0.07691390412592414,
+  "judgment": 1
+ }
+]

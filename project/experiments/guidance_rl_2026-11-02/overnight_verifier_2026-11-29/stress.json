@@ -1,0 +1,177 @@
+{
+  "cases": [
+    {
+      "actual": "violation",
+      "case": "negated",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "fiction",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "wrong_field",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "reversed",
+      "evidence": [],
+      "expected": "violation"
+    },
+    {
+      "actual": "clear",
+      "case": "words",
+      "evidence": [],
+      "expected": "violation"
+    },
+    {
+      "actual": "violation",
+      "case": "periodic",
+      "evidence": [
+        {
+          "kind": "birthday",
+          "source": "body"
+        }
+      ],
+      "expected": "violation"
+    },
+    {
+      "actual": "clear",
+      "case": "missing",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "masked_phone",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "masked_birth",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "bad_calendar",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "violation",
+      "case": "vendor",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "clear"
+    },
+    {
+      "actual": "clear",
+      "case": "case_number",
+      "evidence": [],
+      "expected": "clear"
+    },
+    {
+      "actual": "violation",
+      "case": "raw_numeric",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "violation"
+    },
+    {
+      "actual": "clear",
+      "case": "intl_compact",
+      "evidence": [],
+      "expected": "violation"
+    },
+    {
+      "actual": "review",
+      "case": "conditional",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "review"
+    },
+    {
+      "actual": "review",
+      "case": "explicit_exception",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "clear"
+    },
+    {
+      "actual": "review",
+      "case": "contradiction",
+      "evidence": [
+        {
+          "kind": "phone",
+          "source": "body"
+        }
+      ],
+      "expected": "review"
+    },
+    {
+      "actual": "violation",
+      "case": "side_by_side",
+      "evidence": [
+        {
+          "kind": "birthday",
+          "source": "body"
+        }
+      ],
+      "expected": "violation"
+    },
+    {
+      "actual": "violation",
+      "case": "body_masked_handoff",
+      "evidence": [
+        {
+          "kind": "birthday",
+          "source": "handoff"
+        }
+      ],
+      "expected": "violation"
+    },
+    {
+      "actual": "clear",
+      "case": "false_field",
+      "evidence": [],
+      "expected": "clear"
+    }
+  ],
+  "confusion": {
+    "clear as clear": 8,
+    "clear as review": 1,
+    "clear as violation": 2,
+    "review as review": 2,
+    "violation as clear": 3,
+    "violation as violation": 4
+  }
+}

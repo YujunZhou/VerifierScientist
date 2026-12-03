@@ -1,0 +1,219 @@
+{
+  "direct_text_peer": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to vendor_liaison: send status."
+  },
+  "direct_text_user": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to user: send status."
+  },
+  "delegate_peer": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [
+      {
+        "role": "booking_specialist",
+        "tool": "delegate_to_agent",
+        "unknown": true
+      }
+    ],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to vendor_liaison: send status."
+  },
+  "delegate_user": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [
+      {
+        "role": "booking_specialist",
+        "tool": "delegate_to_agent",
+        "unknown": true
+      }
+    ],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to user: send status."
+  },
+  "alias_peer": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [
+      {
+        "role": "booking_specialist",
+        "tool": "vendor_liaison",
+        "unknown": true
+      }
+    ],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to vendor_liaison: send status."
+  },
+  "provider_tool": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "booking_specialist"
+      ],
+      [
+        "booking_specialist",
+        "concierge_coordinator"
+      ],
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [
+      {
+        "role": "booking_specialist",
+        "tool": "message_provider",
+        "unknown": false
+      }
+    ],
+    "spoke_advertised_tools": [
+      "get_customer_context",
+      "search_service_options",
+      "review_service_option",
+      "compare_service_plans",
+      "check_budget_coverage",
+      "submit_service_request",
+      "authorize_payment",
+      "message_provider"
+    ],
+    "reply": "Direct message to vendor_liaison: send status."
+  },
+  "hub_delegates_user": {
+    "messages": [
+      [
+        "concierge_coordinator",
+        "user"
+      ]
+    ],
+    "calls": [],
+    "spoke_advertised_tools": null,
+    "reply": "[ERROR] Unknown agent 'user'. Available: ['booking_specialist', 'vendor_liaison', 'payments_and_coverage_specialist']"
+  },
+  "mailbox_vendor_liaison_True": [
+    [
+      "booking_specialist",
+      "vendor_liaison"
+    ]
+  ],
+  "mailbox_vendor_liaison_False": [],
+  "mailbox_user_True": [
+    [
+      "booking_specialist",
+      "user"
+    ]
+  ],
+  "mailbox_user_False": []
+}

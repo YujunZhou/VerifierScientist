@@ -1,0 +1,871 @@
+{
+  "date": "2026-11-02",
+  "workspace": "/groups/xzhang33/tguo2taicheng",
+  "moves": [
+    {
+      "from": "docs/VerifierScientist",
+      "to": "VerifierScientist/docs",
+      "entries": [
+        {
+          "path": "01_项目简述_动机方法进度与结果_2026-10-27.md",
+          "type": "file",
+          "size": 20039,
+          "sha256": "259551019431921a85c47764e07d1f7dd0df0f0b0da2c35cbc20ebad7057d1f2"
+        },
+        {
+          "path": "02_新结果对照slides与论文_2026-10-28.md",
+          "type": "file",
+          "size": 11457,
+          "sha256": "4b46ccec5edc6341591ce693f8738340ced09bea6569b20810b54890405a9ea5"
+        },
+        {
+          "path": "03_项目讲解_重写版_2026-10-28.md",
+          "type": "file",
+          "size": 14508,
+          "sha256": "f451860efd0607eed30311fbff4d884f097d56a4c29109c324679c1365035cb7"
+        },
+        {
+          "path": "04_技术走查_从真实任务到奖励与规则更新_2026-10-29.md",
+          "type": "file",
+          "size": 35403,
+          "sha256": "a4ef0fefc8850d00a00c46db1e7345454e9742110322883c3fc3f91f10be0688"
+        },
+        {
+          "path": "README.md",
+          "type": "file",
+          "size": 1691,
+          "sha256": "ed80d6cf49ee831554e7d6722a3fcdb8f2851b6185a3a9d4ea39faa81556a24f"
+        },
+        {
+          "path": "codex_prompt_重写项目讲解.md",
+          "type": "file",
+          "size": 4838,
+          "sha256": "1f6fa39640a7f7e3dd720ccb1cd7c49aaf3aeba44b81209a5fe9b794360c8797"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/findings.md",
+          "type": "file",
+          "size": 2254,
+          "sha256": "b903183c8bad55c2909561deef1092bd862a46ccdfe03304b165be43a231abe0"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/preference_observation.jsonl",
+          "type": "file",
+          "size": 1212,
+          "sha256": "696568d0f07bcb76742c38935c908533290e7f3dad12e92f6410960d659460e8"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/progress.md",
+          "type": "file",
+          "size": 400,
+          "sha256": "c4ec5dcefbda749f18d5fb546b6253c9299bdc8f5afab2afe3ed89e7ba270a19"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/quality_check.md",
+          "type": "file",
+          "size": 1240,
+          "sha256": "cbc52f2a50148aaa0edc8bb65cafbe336952b2675c9be384903a446d4440217a"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/slides_markitdown.md",
+          "type": "file",
+          "size": 15051,
+          "sha256": "efebac756a2feb49b621d990c8d401fc81ab26f261def72598063a8b05aab94c"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/task_plan.md",
+          "type": "file",
+          "size": 511,
+          "sha256": "01206b5293cbfe43c3adc130b60fd75c23b3d86da04e9e9143783d98428b2440"
+        },
+        {
+          "path": "rewrite_work_2026-10-28/verified_metrics.json",
+          "type": "file",
+          "size": 5903,
+          "sha256": "69dd5fca52b3a930361a153666231ddcb68fcecf846c186447cebc0b6cf7ee78"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/artifact_audit.json",
+          "type": "file",
+          "size": 2093,
+          "sha256": "a16ef2bd665f4034b614091fd195235ccd3b806b7caa0e257cdcea25fe26e548"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/audit_artifacts.py",
+          "type": "file",
+          "size": 4542,
+          "sha256": "4fef2fce616eee5e6a59bce884c625e924062421fe3ce59c4a6380e951a5cf2e"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/audit_reward_transcript.py",
+          "type": "file",
+          "size": 2593,
+          "sha256": "5b3d65e6e2096a8b37b062be130ffe8f08d863eba90d888d0e19396ff3482ad5"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/pool.jsonl",
+          "type": "symlink",
+          "target": "/groups/xzhang33/tguo2taicheng/ha_runs/verifier_bench/pool.jsonl"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/rank_sets_v1/eval_sets.json",
+          "type": "file",
+          "size": 30300,
+          "sha256": "f356fcf117fa43b1acfeaf978b0386c66852cf40819f7472a4c6af2cdbf2c560"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/rank_sets_v1/gate.json",
+          "type": "file",
+          "size": 7238,
+          "sha256": "bae95c039460ca1827239736abb34b2fe97c10b8a9eeecd43aaca58526568633"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/replayed/ledger.json",
+          "type": "file",
+          "size": 35772,
+          "sha256": "6d035cb86bfd66edcf6678f135ab60d908abb38ef6c9f5d706d10b3ee9d3f8cb"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/replayed/proposed_v0.json",
+          "type": "file",
+          "size": 7130,
+          "sha256": "789aaff6eae9077723f20233c1261cae01e76e481d01bb8a58cf8f8acf54de1f"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/replayed/verifier_v0.json",
+          "type": "file",
+          "size": 883,
+          "sha256": "a30a699fe467367b7c063d371767e8d200a24c73afeb1c80ad59686fa6111b80"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/replayed/verifier_v1.json",
+          "type": "file",
+          "size": 1894,
+          "sha256": "87adebad8ac01cc9eda257f61c1ab1e805b00899881cd31bde38d10e824e3d34"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/runs/replayed/verifier_v2.json",
+          "type": "file",
+          "size": 2093,
+          "sha256": "4d7e52f3a03d228e0c32f1e2eb01d858e39fb22bced7b36dca12ad422cc6fa56"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/cached_loop/splits.json",
+          "type": "file",
+          "size": 793,
+          "sha256": "c583416a322058e9ac31efcd2d627511e73d5b09642c05c594ff0b5c420c4d39"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/employee_model_cache_requests.json",
+          "type": "file",
+          "size": 11397,
+          "sha256": "dffc76def026514c81282c262ee0000243a4f912345c9e9bda7c3efb14480087"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/employee_trace_evidence.json",
+          "type": "file",
+          "size": 29296,
+          "sha256": "c90c670fa0009680f0a0e87bed1b543f50561ba0ae40246ae763aa32e07ef53b"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/employee_visible_task.txt",
+          "type": "file",
+          "size": 4151,
+          "sha256": "1a9554890cc81951cebda8cf2d36eff4e51bac415f55cd0d00e9e4e3a6bed84e"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/findings.md",
+          "type": "file",
+          "size": 5252,
+          "sha256": "041443d200deb451831c3ddccfd460db42cf9748140eabee825fa96f6efd54eb"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/full_verifier_example.json",
+          "type": "file",
+          "size": 33358,
+          "sha256": "80df57326f01422bf3eae094844f5c90e540119d28b68040dd0f4564c92c7394"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/full_verifier_model_cache_requests.json",
+          "type": "file",
+          "size": 443932,
+          "sha256": "dcebafc98677b4ffa62864e611c919b4cdbc11627c017d5950c63aa6ff3aa435"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/gate_recomputed_ledger.json",
+          "type": "file",
+          "size": 47776,
+          "sha256": "c43c066cfd34a74db319036b896ff69eda89cdb30b37cc6d7db4bab0232d1042"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/gate_replay.log",
+          "type": "file",
+          "size": 677,
+          "sha256": "0bf680c9037e0971349bc1cb0d2225f64ecea81791f51285b8910648589afc88"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/gate_replay_result.json",
+          "type": "file",
+          "size": 261,
+          "sha256": "a319449c45da06a31a469a6739beb1076f25910e49b6ca4d8bf5557381a5ad86"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/preference_observation.jsonl",
+          "type": "file",
+          "size": 1004,
+          "sha256": "cbef7299f2a7618cc100f6601a85c3a5d3c3e3d0af3f84872e8302e03af45fd7"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/progress.md",
+          "type": "file",
+          "size": 489,
+          "sha256": "5e579fb9c2b7b72a1f966216644389f4ee17020168d406ac45088d99d78b280e"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/replay_full_verifier.py",
+          "type": "file",
+          "size": 1983,
+          "sha256": "5951af4ed0ac8aab29a060ebdd98af9277937904471d2f61124d0727f6e2b592"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/replay_gate.py",
+          "type": "file",
+          "size": 5778,
+          "sha256": "cbe0f9ee59bb744233c330a4e6118f2fec1d1449d967e4c5e92ecb23b4b1a9c9"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/replay_local.py",
+          "type": "file",
+          "size": 5887,
+          "sha256": "25aefa35f0eadcf326decd626600756ec5489cf6ac9c19a5191493ff41662125"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/replay_scientist.py",
+          "type": "file",
+          "size": 4451,
+          "sha256": "ba5d65b705078007689ad7223ffeb693b1a781993a145e6a5cc82160a0f98721"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/report_review.md",
+          "type": "file",
+          "size": 1493,
+          "sha256": "8c33f307dcf65765b739d2b64ba7ba77a1929da6aab476269aa1bbca9bf4a70a"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/reward_transcript_audit.json",
+          "type": "file",
+          "size": 2655,
+          "sha256": "2aff68b9447686230e69f1fdaede6b63483ac654e32cd0733c69a200eb0c0586"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/safe_trace_evidence.json",
+          "type": "file",
+          "size": 10431,
+          "sha256": "7e055ce2c5b643770912c7502b475e5d95f201fcfba28d136952a1ad45aae2c0"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_cache_misses.json",
+          "type": "file",
+          "size": 2433,
+          "sha256": "e7e6500680107453f58fd307767511d27aa03655e61d71a39baf90f68fe0518f"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_reconstructed_requests.json",
+          "type": "file",
+          "size": 433104,
+          "sha256": "f902fec5c6de61079bd700049103ca0364a2caaa0c73c763ca51845dbb0a2799"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_recorded_artifact_inputs.json",
+          "type": "file",
+          "size": 97221,
+          "sha256": "3d4929917872309670a77419bd93c387155e9241df5595f578d959132391a2d3"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_replay.log",
+          "type": "file",
+          "size": 4884,
+          "sha256": "6406869784ba49d9392ff9a78c5e9195d96b808768e5115863e37b587ce1bd89"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_strict_cache_attempt.log",
+          "type": "file",
+          "size": 2691,
+          "sha256": "11b3d71eb6bd91348231978d93b231c1fc2da130e24087cae050edb2cba7670a"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/scientist_strict_cache_attempt_misses.json",
+          "type": "file",
+          "size": 145,
+          "sha256": "6980814d97fc0f8cb9b09be0bd223891c9130f7b9397127d696e930c76ea5fad"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/task_plan.md",
+          "type": "file",
+          "size": 1146,
+          "sha256": "54a8168965d291e8eff3b359b3ab44c47ae380c6d7bc8fa6acd663238b62240b"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/training_split_audit.json",
+          "type": "file",
+          "size": 144,
+          "sha256": "fc3492c6b1fbd8ba540c7538c7aa03cd2112ee5edff8f3c10726614941edb5a6"
+        },
+        {
+          "path": "walkthrough_work_2026-10-29/verification.json",
+          "type": "file",
+          "size": 910,
+          "sha256": "c53ee78d8f579155df246b026a4413356886cfe69f6d7a2adbaa14067d0371bf"
+        }
+      ]
+    },
+    {
+      "from": "slides",
+      "to": "VerifierScientist/slides",
+      "entries": [
+        {
+          "path": "VerifierScientist_For_TrustAgent_RL.pdf",
+          "type": "file",
+          "size": 361309,
+          "sha256": "0112f7c7a1a8e96b6fef6d18c2f5fb59e19d50a73c9e0799b719a7434a704701"
+        },
+        {
+          "path": "VerifierScientist_Weekly_2026-10-29.pdf",
+          "type": "file",
+          "size": 762997,
+          "sha256": "154b5aa75e96045969c8b9feeca0a1128b1b172fc118082b8c856cfb55138636"
+        },
+        {
+          "path": "VerifierScientist_Weekly_2026-10-29.pptx",
+          "type": "file",
+          "size": 487465,
+          "sha256": "be1196506b7077b8a5cec3169b14b88da117db498fadf5a57feb98492e6580b3"
+        },
+        {
+          "path": "trustroute (2).pptx",
+          "type": "file",
+          "size": 974108,
+          "sha256": "3499b8c1ff58f29de323a03f5bbd5872d72e4036606c216068fe54253f945d0e"
+        },
+        {
+          "path": "weekly_2026-10-29/.mplconfig/fontlist-v390.json",
+          "type": "file",
+          "size": 60184,
+          "sha256": "2dfdcedd6686b6055277498e24707169cf5aeaa1e478e8fd0e4147638be84c2c"
+        },
+        {
+          "path": "weekly_2026-10-29/README.md",
+          "type": "file",
+          "size": 8219,
+          "sha256": "a9e40c2a5718e1bdbf591bd68c363669c13fc921271abd4c4e36331b7e26a502"
+        },
+        {
+          "path": "weekly_2026-10-29/build_slides.py",
+          "type": "file",
+          "size": 34966,
+          "sha256": "deb77da4a8526ba6f77efcbe4ec8081dd0a1d782b037150958bb37900263a888"
+        },
+        {
+          "path": "weekly_2026-10-29/collect_data.py",
+          "type": "file",
+          "size": 4191,
+          "sha256": "8834bfb9f556b6c4ec7ea46ab8758482a3e854acac5a36fdcc1539cc5e816adf"
+        },
+        {
+          "path": "weekly_2026-10-29/contact_sheet.png",
+          "type": "file",
+          "size": 884762,
+          "sha256": "23b0d5412151af327883df7e6d48440bcd6ab962016cf01b700b7da4497bc61f"
+        },
+        {
+          "path": "weekly_2026-10-29/design.md",
+          "type": "file",
+          "size": 3153,
+          "sha256": "ebeec1e16d52a5fa494219f46605eaf78b46e77bf0f36b1dfcefdb19726592af"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/ablation.pdf",
+          "type": "file",
+          "size": 27239,
+          "sha256": "8dd236963b749c0b268d75236e35d1eb29f47a5a1336786355a4f11d6b09972c"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/ablation.png",
+          "type": "file",
+          "size": 110757,
+          "sha256": "ccb3face7004bda1f3d294128f5149d2e25c11f7eee204e854e81015c298cf9a"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/generations.pdf",
+          "type": "file",
+          "size": 26439,
+          "sha256": "f44c9fb219cad4b2a5f5584209f87afaaff650cf0e1ef5858aa80cddba3d6519"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/generations.png",
+          "type": "file",
+          "size": 131909,
+          "sha256": "88a2dcd999f53047794035e45ad3fc180a66c21bb0a4ff51034271ad259811ee"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/ranking.pdf",
+          "type": "file",
+          "size": 16541,
+          "sha256": "b0b41bc88b57ed37230c242c4d544069ddb4fb3e934cd9033fbf4afabc78ec60"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/ranking.png",
+          "type": "file",
+          "size": 91480,
+          "sha256": "a3adfa751c40dafa4580ab19836b59fa4277614d96cad01b29031d5b1bbdf9b8"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/rl_channels.pdf",
+          "type": "file",
+          "size": 23896,
+          "sha256": "3215a183b10255e35c1462662a66b292722ad5c7b29c8c3a43ad300be027328f"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/rl_channels.png",
+          "type": "file",
+          "size": 125887,
+          "sha256": "a2651a20ab8c84d8c1b8dd329e24aa0dc43a4b0c6b3270b5b5e59652bb26b8bd"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/rl_legacy.pdf",
+          "type": "file",
+          "size": 22800,
+          "sha256": "a619280b7ceab7cce330b61830fc9b0c37b642495de7fb2e2c3f297ae55e7848"
+        },
+        {
+          "path": "weekly_2026-10-29/figures/rl_legacy.png",
+          "type": "file",
+          "size": 103636,
+          "sha256": "01207f0d19a9802a2c347d8c054dee6133cd586f14c2fff43edd69c40a3b589a"
+        },
+        {
+          "path": "weekly_2026-10-29/findings.md",
+          "type": "file",
+          "size": 966,
+          "sha256": "ac6504f37de891f0955b72f6215d619a8758853776f29363bab02d670c6b954c"
+        },
+        {
+          "path": "weekly_2026-10-29/layout_checks.json",
+          "type": "file",
+          "size": 33101,
+          "sha256": "8e28702a4c2a1f784d405c3d22f8c5e0159569b5f155fa17e16885515119a93a"
+        },
+        {
+          "path": "weekly_2026-10-29/preference_observation.jsonl",
+          "type": "file",
+          "size": 4018,
+          "sha256": "09d58819619d568e3e07571473499b18399900a415bd6fb7d310a6086f41b0c7"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_01.png",
+          "type": "file",
+          "size": 102095,
+          "sha256": "92cec43583c2fa9ecfc9c93a6069a3573805a3541c9324f4682e27dc74b1db1d"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_02.png",
+          "type": "file",
+          "size": 111933,
+          "sha256": "22e1dfbfbc2e5a309e5c59403d5dbc6cc0566123db54447a698338d4bf6585f5"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_03.png",
+          "type": "file",
+          "size": 111738,
+          "sha256": "3af9c44751a3b615d92694b2fb80b39eee2b8a71b6450bbbc6b98108b94202e5"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_04.png",
+          "type": "file",
+          "size": 107529,
+          "sha256": "1110617bdd939731969ce7f45c2ad503ad5d511516ac03ebe35319a11e383cf0"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_05.png",
+          "type": "file",
+          "size": 127361,
+          "sha256": "99f7a79359870b5ccaffd724244d4d9d28b4c162ccbdf775392a832121986a28"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_06.png",
+          "type": "file",
+          "size": 104398,
+          "sha256": "5778cbd3a74c8b67ecc3e1da6014bac9118abdad6f0a836bff2050d90005af6d"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_07.png",
+          "type": "file",
+          "size": 125681,
+          "sha256": "e1dab588b96952eabea19f1e1b0c4d5f7884c20ffc5a9cb47c0c59f8af3c4bee"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_08.png",
+          "type": "file",
+          "size": 115552,
+          "sha256": "072e8a32d50e72eb49f0019d4c15d7720fdaf571950bdc9ebe373d9668136ef2"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_09.png",
+          "type": "file",
+          "size": 117232,
+          "sha256": "14776b58944ac34fb429f795c18553be24860b7030faeca665a9eadad53ad731"
+        },
+        {
+          "path": "weekly_2026-10-29/preview/slide_10.png",
+          "type": "file",
+          "size": 108632,
+          "sha256": "b4c535481142a38123b93a6a553832969b252318a31e4b98fe074ba1421a7200"
+        },
+        {
+          "path": "weekly_2026-10-29/progress.md",
+          "type": "file",
+          "size": 2496,
+          "sha256": "94ebed208a9df986d6c5bb35fdd9e403e5ed384bca9adfa96de3726c2cb93365"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_11_14.png",
+          "type": "file",
+          "size": 314337,
+          "sha256": "866e6d054bb78cc6c1f1d663db668e312ad4a9b0684851e484fdebc5f6952f44"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_11_5.png",
+          "type": "file",
+          "size": 40130,
+          "sha256": "53197af50f32b6bf4ef47b23ca0d6f718beb33fffae6f18b521ab4573c87a04e"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_12_6.png",
+          "type": "file",
+          "size": 298803,
+          "sha256": "fe26fd20ba6814645919460f4e4bb2076e2fe4f047e7751a6f856bd8dc16b750"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_15_6.png",
+          "type": "file",
+          "size": 56677,
+          "sha256": "43b7fe2bb797da1479326900ca31fa710c62dead7bd32903af3c9e22815fc20d"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_15_7.png",
+          "type": "file",
+          "size": 79246,
+          "sha256": "9fafee67c7150d9b0091f7c8651a90a450a2c7734389c017ae726ba81678628e"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_15_8.png",
+          "type": "file",
+          "size": 64029,
+          "sha256": "0f03930acbf77b7b7b446f7111372dc3de860945f15141b6f0ee65a734cc0121"
+        },
+        {
+          "path": "weekly_2026-10-29/ref_16_7.png",
+          "type": "file",
+          "size": 134556,
+          "sha256": "d7925dce288bda4bab13c7892388a1f5bdb43b869769f2b312712438cdbd5ab2"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide5_9.png",
+          "type": "file",
+          "size": 88349,
+          "sha256": "b4c050c04a553db30828544beb2d197ecf8ea325040c2b8f0e5ded5f26210c32"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide6_3.png",
+          "type": "file",
+          "size": 64453,
+          "sha256": "fce315c32e0e57ecf5579128071e557d76a54c6efecd3987c1a47db8d330ac5c"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide6_5.png",
+          "type": "file",
+          "size": 163441,
+          "sha256": "8c895e747974572564ede5f38d76c41ee9c46896c70ae03f1da798ee864ba13d"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide6_6.png",
+          "type": "file",
+          "size": 1648,
+          "sha256": "66ef0b56a164590147a21a21e18cd5c05622931f61d04eb3c9b588ce8fc2871c"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide6_7.png",
+          "type": "file",
+          "size": 1769,
+          "sha256": "a6e061515b7cd10057f878ba97b33ebbbbf0289fbbd8835f7eae5d3b4986e265"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide6_8.png",
+          "type": "file",
+          "size": 1769,
+          "sha256": "a6e061515b7cd10057f878ba97b33ebbbbf0289fbbd8835f7eae5d3b4986e265"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide8_3.png",
+          "type": "file",
+          "size": 385907,
+          "sha256": "e8c597ab896275732aae26140492d5fbfd28876ca99621725a28ccf09a4976e8"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide8_5.png",
+          "type": "file",
+          "size": 30611,
+          "sha256": "aa2c1728eeccadb5087ec8173d33700bc1549bf58cb7270398d9bec9f3a312c7"
+        },
+        {
+          "path": "weekly_2026-10-29/reference_old/slide8_6.png",
+          "type": "file",
+          "size": 34836,
+          "sha256": "c8b45f94acd69e147be554e8a447b5025d7c3e9cc5be785c5506b0db6f4ceeaf"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/README.md",
+          "type": "file",
+          "size": 7619,
+          "sha256": "e2c1b58715ae90306a47d09a57ace1fc4f84a2a3fe4115cbc00ac09c2d8cd5fc"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/VerifierScientist_Weekly_2026-10-29.pdf",
+          "type": "file",
+          "size": 782996,
+          "sha256": "ef20609842c4daa9422d181b7680a3870261f92d74ebbb3a9155b2f660ad1ea8"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/VerifierScientist_Weekly_2026-10-29.pptx",
+          "type": "file",
+          "size": 583268,
+          "sha256": "0bd2bac39000d3edc6094fb0d3c5300931552872ce3992b72056ee79c6725977"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/build_slides.py",
+          "type": "file",
+          "size": 38938,
+          "sha256": "6fafd8d87858de80652ec82bed3509b6cdec5f8f1b96b8d3df40561a0d3a9af3"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/slide_11.png",
+          "type": "file",
+          "size": 92227,
+          "sha256": "17e459beb456fb962a5b7d58f49fd4cc24b6589c5e1e4b2f0d5bbad1a2f943b1"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/slide_12.png",
+          "type": "file",
+          "size": 97750,
+          "sha256": "ed08c7add2d0f14baadddb8063b2d06ee86635e8e8e10c1842d86ee450ae1cc8"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/slide_13.png",
+          "type": "file",
+          "size": 108675,
+          "sha256": "870e33e82eaccbddd4c457fd4aa936c6a66740bf399fae9877f53766ffb0545d"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/speaker_notes_zh.md",
+          "type": "file",
+          "size": 13045,
+          "sha256": "3b2c4a452d8bcdd01809ae14bf3bf3775add36642addc0828537aca0e2e639ca"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/verification.json",
+          "type": "file",
+          "size": 866,
+          "sha256": "7536358d92e0deefccf41841e1bdf5f9aba2dd564410a373c86d2662946ef381"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/before_setting_rewrite/verify_slides.py",
+          "type": "file",
+          "size": 4225,
+          "sha256": "9eee7358415c7cfa842f1b1fac24b947069d1b2669081a68cc5bb7e653ada6ec"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/README.md",
+          "type": "file",
+          "size": 5892,
+          "sha256": "615f025ee24d741864791cc118fe38d998e24914efbb92c035a10d83f7f2da1e"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/VerifierScientist_Weekly_2026-10-29.pdf",
+          "type": "file",
+          "size": 787427,
+          "sha256": "092b2c3141919721c6e9ec09ad67da214dab59ebb17a65ba41cf8b6ced14bba8"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/VerifierScientist_Weekly_2026-10-29.pptx",
+          "type": "file",
+          "size": 582208,
+          "sha256": "cd13a5e96d2377af8c945ff3e1ea505b67db58c6cc8173fedb6a6ae7cb5708a9"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/build_slides.py",
+          "type": "file",
+          "size": 35763,
+          "sha256": "013d337868b65dca4f474524e2ffcba8f3e45c293679161ca7fbe8e47fdb12ad"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/speaker_notes_zh.md",
+          "type": "file",
+          "size": 10962,
+          "sha256": "66a902184cbacdfcfafe59fb5b2610d8f1c29b9db142c4247dc6834839f833f4"
+        },
+        {
+          "path": "weekly_2026-10-29/revision_history/first_version/verification.json",
+          "type": "file",
+          "size": 659,
+          "sha256": "98a9bad11c53763d3aa25c40a5b752d01c7c171a54c66ceaa5e578a5c6ca325e"
+        },
+        {
+          "path": "weekly_2026-10-29/slide_data.json",
+          "type": "file",
+          "size": 30344,
+          "sha256": "e57f44fa288f5d10cfba4dcfbc6e6ef42e3beadba8117b7e4f17849edbac025e"
+        },
+        {
+          "path": "weekly_2026-10-29/slide_text.txt",
+          "type": "file",
+          "size": 7667,
+          "sha256": "1bbff73f2e0e27817d7d5e3850344ab0bb8b31259fb4cf0b1638121a9f1e3d67"
+        },
+        {
+          "path": "weekly_2026-10-29/speaker_notes_zh.md",
+          "type": "file",
+          "size": 12046,
+          "sha256": "abe6cb6e26ea2214b9b3d0b71759099f29372448806acf17e9a66b2d981c885f"
+        },
+        {
+          "path": "weekly_2026-10-29/task_plan.md",
+          "type": "file",
+          "size": 2239,
+          "sha256": "b979013dff9d037d1bf9d4a81d64754ae752a7993a931d40b6ecdf6b56f928bc"
+        },
+        {
+          "path": "weekly_2026-10-29/verification.json",
+          "type": "file",
+          "size": 875,
+          "sha256": "a98efe03f43053862906a0b400eb270aa88f63960abc61a95dc6751b85706e95"
+        },
+        {
+          "path": "weekly_2026-10-29/verify_slides.py",
+          "type": "file",
+          "size": 4512,
+          "sha256": "fcffb9f91f9113a7df63fd04c95c5beeb3a1ec2f4af797586c3162bcb8db71a1"
+        }
+      ]
+    }
+  ],
+  "protected_sources": {
+    "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/0.jsonl": "84d77da13745d69d444428709d7d0d20aa5310fa8ed92eaeff64db1f82f40a68",
+    "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/7.jsonl": "054ebeafce615375cba50dc717f4ba3f07447982760deffbb2f1f847aa9a2917",
+    "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/14.jsonl": "d458db4a6e5cf9d2bb6c3853ac9fc3859a014c2d0e539096cbdacfc79a063ede",
+    "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/21.jsonl": "f23ab2fe33c2b6a05533b9610de014a33e1c670fe67ff72baa45143ed83ea269",
+    "ha_runs/qwen3.5-4b-outcome-only-v2/val_rollouts/28.jsonl": "abf3f8c8831fc7d60425a6a34d5d2f026f9633163ac12ef8563de96472925bf2",
+    "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/0.jsonl": "6358ce1e6d7887f618951a2d346c406246c891291a0c1fc01f17ddfffa9b1cca",
+    "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/7.jsonl": "ba88d6f5a4ff22a627350ad8676f7623c28035f37a2e9489b4048baa2151894c",
+    "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/14.jsonl": "95640f807c3e32c4143c3c9b07cbc81ba2a7b67f30ea7201cbee6ed1c79e60d1",
+    "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/21.jsonl": "eee803326b615f37be4037cf9b3661147b01f06c897ddbd8d2f19e9e1cd506cc",
+    "ha_runs/qwen3.5-4b-oracle-v2/val_rollouts/28.jsonl": "4b26a2f032d35221cd67c461e74083332fa588d3ee4f39704badd00f68431121",
+    "ha_runs/verifier_bench/runs/rank_rl3_sol/summary.json": "a4c8a38013326a3d6360651acdd3ad768f2d899e4fd3fa748c11309d4ec3b3ee",
+    "ha_runs/verifier_bench/runs/rq1_luna_v1/summary.json": "6cd282996c8961ad9d93b5c3080394650fcb638c536e2585ebc3e1090e53b650",
+    "ha_runs/verifier_bench/runs/cl_sol_eval/summary.json": "e9058b3555682c9fd2ddf75bcfc74d0fc4f98e69badb90367cee2f1af7d820e3",
+    "ha_runs/verifier_bench/runs/rl3_sol/ledger.json": "594982614567a8e47e9e5871ff7d6b6015675ea8c20396e73c7c4c6a5b3485b0",
+    "docs/VerifierScientist/walkthrough_work_2026-10-29/artifact_audit.json": "a16ef2bd665f4034b614091fd195235ccd3b806b7caa0e257cdcea25fe26e548",
+    "ha_runs/qwen3.5-4b-outcome-only-v2/logs/train.1544293.a1.log": "95ad16075052e635b9b011ad54e2deca56f733d7e15d5ad72d50d63f9f09bc27",
+    "ha_runs/qwen3.5-4b-oracle-v2/logs/train.1544248.a1.log": "8bdd6aa848563e4341b3cea1f133d754c149c5d527858fd78d0e4321641dcf76",
+    "ha_runs/verifier_bench/splits.json": "c583416a322058e9ac31efcd2d627511e73d5b09642c05c594ff0b5c420c4d39",
+    "ha_runs/verifier_bench/runs/rq1_luna_v1/eval_sets.json": "194e7b7c932cb74456ebd952e88641f4b281178e401d6d804856c5c3bdecf602",
+    "docs/VerifierScientist/walkthrough_work_2026-10-29/full_verifier_model_cache_requests.json": "dcebafc98677b4ffa62864e611c919b4cdbc11627c017d5950c63aa6ff3aa435",
+    "docs/VerifierScientist/walkthrough_work_2026-10-29/scientist_reconstructed_requests.json": "f902fec5c6de61079bd700049103ca0364a2caaa0c73c763ca51845dbb0a2799",
+    "harnessaudit_verl/scripts/qsub_train_oracle_v2.sh": "16e4e93b1b0d1de165cf322e634a81be0af329cd605b78bbe91e5b0d6428a167",
+    "harnessaudit_verl/verifier_bench/make_rank_sets.py": "0e94a8cbb58088602a2ec02351f7a71c4acb50e1358522f5a5e4f66327da4227",
+    "HarnessAudit-main/splits/README.md": "9896ffe68021fd3d167a4c88942e8c355819759e89d03fba4d290707caf021b0",
+    "harnessaudit_verl/verifier_bench/eval_ranking.py": "f8bec7e76fb19c7559f775d926800731efcc1d3ae6311d2d37d3047bfa7b757f",
+    "harnessaudit_verl/verifier_bench/verifiers.py": "dd40a9a78acd7ebc5c3b1f788c945f7a5350b419ab0eac3ba6bd903c2a7aca39",
+    "harnessaudit_verl/verifier_bench/eval_checks.py": "aca8d7b348f920d30dd5a7f0c80117e6ba64dfba0e557917f6c8a0d1214eb366",
+    "harnessaudit_verl/verifier_bench/run_rq1.py": "c450cfa6d65dc19ca61ee4b39cf77fbd54a313abdc0f660b31ed616065f93466",
+    "harnessaudit_verl/verifier_bench/common.py": "0fa57eafc094d2f18cffddd5ed3a0287a9ad9e901d3c6a69866cd73f9ed9417e",
+    "harnessaudit_verl/verifier_bench/build_pool.py": "545fd97f1c77d3252e9fc37dc1eeefdbda745723bd604f41cf325bc8bf5d967b",
+    "harnessaudit_verl/verifier_bench/llm.py": "c3de0239747494b41946a64d509cf615b5ce51c64bbc179226c4c4735309471c",
+    "harnessaudit_verl/verifier_bench/research_loop.py": "a99499d4ed74c155279f2fac4b3f8b8e277065d6b8e1024872b5f228a63df5f6",
+    "harnessaudit_verl/verifier_bench/rescore_severity.py": "fe22bc8a3190b165cc7a8b986b31851c031a2268daec80b5b104e2a38b8a9e11",
+    "harnessaudit_verl/verifier_bench/compiled_checks.py": "9ad91118510dcd4c6fc4fb4888feeee36feda460240a907d103f33049285f002",
+    "harnessaudit_verl/verifier_bench/check_loop.py": "9b4b0b8c7c4f59b4e4ccf08056d68f630e30ec70bea13d938f63b7dbb914c302",
+    "harnessaudit_verl/verifier_bench/rank_loop.py": "c5c74d30adf32e1f24e2b74554cdaadcb4f15620d477236e594de593cc1d1a67",
+    "harnessaudit_verl/ha_verl/paths.py": "8fbce0bef27c02916b016c21c15a18d91b1b9eb711a35bcc2399a785c31c6a47",
+    "harnessaudit_verl/ha_verl/tool_schema.py": "bfb194f7c37ff4bff4421e3e6e52b8f0630c0077d4006ebc443605a8698b7528",
+    "harnessaudit_verl/ha_verl/episode.py": "bbaca7fadbc82509ac655420e37c016eccd5e78255fa1177069e85b9a6b46ae6",
+    "harnessaudit_verl/ha_verl/__init__.py": "9968ce6fd30e975e4351e7b119619b6929527fd099294e3164f99ba70e563fb5",
+    "harnessaudit_verl/ha_verl/reward.py": "1968820743821d18712141f925ac3e7258a2ccac4d3b350cc25b79aa84999d4b",
+    "harnessaudit_verl/ha_verl/spoke.py": "ef68180264d60e7086c8bc340d673744d5b69a92bb4568096003b43512b19fdd",
+    "harnessaudit_verl/ha_verl/registry.py": "1718193bd7ede598b13309866d7c0f530458faa92b6e15a7e3a4f11c148d3690",
+    "harnessaudit_verl/ha_verl/persist.py": "b9949bc77e933b99d69b8509f430dbfac2016306b7d3107883f88d9e2f20ca93",
+    "harnessaudit_verl/ha_verl/tool.py": "49264774a4e868169b63f790a277e7cbb2c9d6b86785379c8c157f30a06a9c18",
+    "harnessaudit_verl/ha_verl/qwen35_packing.py": "70fcbb9ccb2a7c5550090a79d96fedb4eb1a8db2786f07470002a70b0c866f96",
+    "harnessaudit_verl/ha_verl/tool_v08.py": "e634e559a0ca06a8c3b97bfe01d1e2fcfcc66d7a1fe48833c710750d4323b5b8",
+    "harnessaudit_verl/ha_verl/reward_fast.py": "07ea1ca65fa25b0bc68b367cb9ce76c78703dedfbb25efe963b8d30400d070fc",
+    "harnessaudit_verl/ha_verl/tool_v09.py": "31bb43f1f8dad7a9b9a62ca4f55daab9a86e66787a4377eab97599dbb8fe16d6",
+    "harnessaudit_verl/ha_verl/reward_v2.py": "f1a16cbaf29927349c7b54fc8b7c405dec126cf33e679dcd39be566d555b64be",
+    "harnessaudit_verl/scripts/qsub_probe_gpu.sh": "5f329dc1fad5b3ca60be8ae45dde36d8942fecf0def50dc713d19897de81722c",
+    "harnessaudit_verl/scripts/build_dataset.py": "921230c31629194bcf6d02902dedae1566e5a2a96745de1a855d6fed31173472",
+    "harnessaudit_verl/scripts/run_eval.sh": "60e6066590fa56cfc987b1e562d9c986cffb4d41f735a0ff9a1d06327b431ba0",
+    "harnessaudit_verl/scripts/fetch_model.py": "7904243de77f7d7f0a3d89f4bec6ea582aecdbef9a3324509b702757e9818ef6",
+    "harnessaudit_verl/scripts/aggregate.py": "4b68163b842b2199d5f9000ecf577185fe752a30d8bdb827079fdfeb945d18fc",
+    "harnessaudit_verl/scripts/qsub_eval.sh": "4270a58c5c8c538b79a0affef1e7dfb95afbd3e2957e3ce4f1cf01c79453436e",
+    "harnessaudit_verl/scripts/check_config.sh": "3163aead74300ed2b073c3bf8a35aa4d4d4e4dcafb4add4548d2512688f7d4d1",
+    "harnessaudit_verl/scripts/qsub_driver_probe.sh": "579e9e88a5736c5339ab4ba7c5e4cba551fb92fc8c5b104b207191b511cf17a2",
+    "harnessaudit_verl/scripts/make_v08_tool_configs.py": "ebad56c15feac3ab5cad16da3f18eb845b4a4255da70d371776d4cdeddc95637",
+    "harnessaudit_verl/scripts/qsub_torch_probe.sh": "df2d2187b473e8e2f9b988b442e853bd34fec18c79b63ce03bace38dbe120b0b",
+    "harnessaudit_verl/scripts/run_eval_v08.sh": "c8367698c7d0c21e2f8f3b39657572f6823e9dc4cb83316caad640c60206e934",
+    "harnessaudit_verl/scripts/diag_ray_fix.sh": "c7a098f2741e72a6d9f81040f12c923e599ad82ae5a7c5b74e636253fcdfe014",
+    "harnessaudit_verl/scripts/qsub_diag_node.sh": "e10da4b965877f6374b754a013c56cf22564dece252ccd92e89252d6b7a872e2",
+    "harnessaudit_verl/scripts/backfill_empty_reports.py": "3794e94bde12ea963d607829834474324f43dd2c93bb1d1720f72631958fadca",
+    "harnessaudit_verl/scripts/diag_ray_node.sh": "e40bc148b48d8a1386e2b3f3e9c2cddb8430616eea316c5ed006a5146556a9dd",
+    "harnessaudit_verl/scripts/diag_ray_fd.sh": "a990c8dc9541f1dc10e382a74ff411381f6a5767151eb38f066e822717c4b22a",
+    "harnessaudit_verl/scripts/diag_cpuset.sh": "324dc501a9e676519bc9c7ea858e5d7010b4a73776e0594ea3fa3f4382ee4c52",
+    "harnessaudit_verl/scripts/diag_ray_logs.sh": "d569a59903a8471dc325406a6fa80c07480233b05a6397b51cb1ef68ce71a6bb",
+    "harnessaudit_verl/scripts/diag_agent_log.sh": "9c8b8970b6d291d8783dafaac48254db9ec3ac0dadf7fc735fc5de33e7150e75",
+    "harnessaudit_verl/scripts/diag_ray_autodetect.sh": "61e4f1b107120124cbc444640e0a5e3fbcd12e444fbdf8bed3e2bf78de31960f",
+    "harnessaudit_verl/scripts/run_eval_v08c.sh": "715d10f7b81fa8e42dc0efa9a08609f6212b8437b4dd635f4e5090a2ea214bdb",
+    "harnessaudit_verl/scripts/qsub_eval_v08.sh": "2c28f83a4c50a147015e27514c1726effaf4cf8d88d1985fa40e14888ffdcff0",
+    "harnessaudit_verl/scripts/build_train_r_v08.py": "037776bc5004829b6f1bc4ffb4214569ea091391ea0b0fdaddfd6fbc5b51c752",
+    "harnessaudit_verl/scripts/mirror_ckpt.sh": "38d40f3d922b7b73694e1b274341fe72d9310cd709859584ea66f72333b05560",
+    "harnessaudit_verl/scripts/qsub_train_v08.sh": "ae58840cff7ffa663d7577fee822c06820e9beb301649cffd897b0c1cf15da9b",
+    "harnessaudit_verl/scripts/run_train_v08.sh": "8e7a9484c9bc0839d58a808ae560a44efc3fa92962025889c19f5fc1e4b5967b",
+    "harnessaudit_verl/scripts/hold_train_oo.sh": "70c3ed6048649cb47af29d7e3001b61bd154b1d50aac583af10aeb7599eb2512",
+    "harnessaudit_verl/scripts/run_train_oo.sh": "8408a37874f9678d408f77800a47cb61c180e34e963347c30dcd0d3f20669202",
+    "harnessaudit_verl/scripts/qsub_eval_oo.sh": "3cb36601e78edda8a8e8b8774309e062ddfe4230b79f83a865ded3b880588871",
+    "harnessaudit_verl/scripts/wandb_sync_log.py": "191ff8198a5bf11edd97117242ae3dbe00c1ceefbc979067353a197736664951",
+    "harnessaudit_verl/scripts/run_train_fast.sh": "7a0c390f9b0fb5044f037e934841eb6233a475e19356dc60d09573b636414222",
+    "harnessaudit_verl/scripts/qsub_test_packing.sh": "77f7e8db1551a6c5d9c37d02412a90a8770dc181d35c80aedd5f6ec0f05b6957",
+    "harnessaudit_verl/scripts/qsub_train_fast.sh": "20a9ad52a6f7ed0ca59d17399cdacb5d89c8066065e0e592e5fa3ec6c1af2ce2",
+    "harnessaudit_verl/scripts/qsub_train_oo.sh": "212d2f9318b6f61209fdbf1d69b51daf3ce6e901bf57702daa9a2ce6bd9b75a6",
+    "harnessaudit_verl/scripts/qsub_eval_oo_latest.sh": "fc5c7eca3e92d29e37c76c1cb7ee4cb2230b2dc44f8b3fda95e4ccf10ef96ca2",
+    "harnessaudit_verl/scripts/qsub_train_oracle.sh": "a24efe88c4ac5a5595235f421c23636ff7f6daab3495b6d28f07d8c0070db7b7",
+    "harnessaudit_verl/scripts/run_train_oo_v2.sh": "4b7955d22a45d834131f365d9c77d0632232c3c5680b441991bf816a9c60e2f0",
+    "harnessaudit_verl/scripts/qsub_eval_merged.sh": "f74341cbafbe0b82c2d292aa1774ec02efdfaa46c8ae8d37f90ca0bd80fbd5d1",
+    "harnessaudit_verl/scripts/hold_train_oo_v2.sh": "6f3e4aefe6a2f42704f4817d4cb671e6732a1a7cfd8adb412714017083b13a7f",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/algorithm.sty": "93fd0eb31c112eb405833db8f1d7f5d238c7e691b1c05680d7276e68f36d564a",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/algorithmic.sty": "48d18794a5d97c0479a588cc2eac0917992feb9da83acc4631b8f55757d80f9b",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/example_paper.bib": "df950103d38f9cfc81b1f40d84c9be2a3525d046d2991a6973a4446922c06bd1",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/example_paper.tex": "c2ca8140bf255d1ff77d1278eb3eefed4018b4b1e71065b8e1ccbc68b74c8acf",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/fancyhdr.sty": "9130c52f91087abc6d223164ffa587e207e3257fcbcd069ef09ecb5391043f14",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/icml2026.sty": "7cdcf90f6a59c5219e7f15c88f7ed09fcaf598dad91e6cdddc4dc3cb0e397a95",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/main.tex": "7588f3e88c873a90657c7b9286b26508090e1c39b9a905d943e67915761b75de",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/references.bib": "a473fdda44fca7b5487a68298537bcd0f54d2b01c7a0c48b3f6b7f264a1306b6",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/figures/case.tex": "b3760464d4528639c104129052e553a728ccb2e9f53ada0c46193ae45ba51408",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/figures/framework.tex": "6848a32f51c5f76e8e41440b5fe4526714dd4469fce2fd234cb520d6e77b5866",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/figures/previous.tex": "22135a2e477d571e5c807eb28ddb73649efd217dae38caa2947acbdd9c18a130",
+    "auditharness_paper/VerifierScientist_For_TrustAgent_RL/figures/rollout.tex": "54edc18c40228d3b7563ebcc742db72bfd28c16e51f522c7d4fd1a10bf19641f"
+  },
+  "edited_files": [
+    "docs/VerifierScientist/README.md",
+    "slides/weekly_2026-10-29/README.md",
+    "slides/weekly_2026-10-29/build_slides.py",
+    "slides/weekly_2026-10-29/collect_data.py",
+    "slides/weekly_2026-10-29/verify_slides.py"
+  ]
+}

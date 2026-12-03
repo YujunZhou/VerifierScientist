@@ -1,0 +1,19 @@
+{
+ "frozen_at": "2026-12-03",
+ "note": "hashes taken before the four no-answer domains were scored",
+ "sha256": {
+  "wo_common.py": "6383faa422da0a6e4671e6db01a657bcadd140361fae843083af8e9daf3e5ebb",
+  "wo_features.py": "4a991a1831474f7a4d7b195457868f429235b169df222d329670811f1ba1243a",
+  "checkers.py": "c7799af83fc20b58756f6a480cc7f2edb44cec694b1e9eb04d7e68cca5191364",
+  "intent.py": "1574fecec49829cc520bcef0cebcca872108f8450db0ea8911cd2d17b4047920",
+  "taxonomy.py": "18b2daa72cb83b3d469cf085b60a1ac5dd87851ca5c05d65b4e0a8dbb6978d6f",
+  "wo_agg.py": "964326fde2b25e7549de593260d0f0f03ea2f0f214f9af4f5e9bd73836da8d48",
+  "build_known.py": "4ddae5f4db723a5347e1278bcdc995b53607e7e17666e7705a03a627bcb57787",
+  "apply_four.py": "7b3f5e8f7c4500cfe38756a9f21237174933d73e8a9fbe21625d8e0be81e9857",
+  "FROZEN_CHECKERS.md": "ecd9789934c0e1caaab023d50eead1f0d5601f1ab374e49dfb2e37695bd21d25",
+  "PREDICTIONS.md": "e396e5f97b71d9ed7a45d202ce1a67d852a4fd26702307fa7be6c1a44c002caa"
+ },
+ "reused": {
+  "signal_audit/signals.py": "6cd3120827cdbf55af24a1bbc514d5e4822c4acd992a773b2189009de6cfd2e8"
+ }
+}

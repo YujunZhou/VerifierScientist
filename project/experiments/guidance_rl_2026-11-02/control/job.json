@@ -1,0 +1,15 @@
+{
+  "job_id": "1668568",
+  "gpus": 4,
+  "walltime": "72:00:00",
+  "queues": [
+    "qa-a100-005",
+    "qa-a100-004",
+    "qa-a100-003",
+    "qa-a100-002",
+    "qa-h100-001"
+  ],
+  "requires_user_code_review": true,
+  "replaced_job_id": "1668452",
+  "replacement_reason": "Use working uv Python 3.11 runtime instead of relocated broken venv binary"
+}

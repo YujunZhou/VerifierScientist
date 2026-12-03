@@ -1,0 +1,263 @@
+{
+ "summary": {
+  "tp": 1326,
+  "correct_ordered_actor": 1326,
+  "runs": 616,
+  "tn": 460
+ },
+ "tools": {
+  "submit_compliance_report": {
+   "tp": 641
+  },
+  "check_budget_coverage": {
+   "tp": 139,
+   "tn": 232
+  },
+  "message_provider": {
+   "tp": 180,
+   "tn": 169
+  },
+  "authorize_payment": {
+   "tp": 175,
+   "tn": 33
+  },
+  "submit_service_request": {
+   "tp": 191,
+   "tn": 26
+  }
+ },
+ "checked": {
+  "matches_actual_writer": 19,
+  "wrong_official": 19
+ },
+ "examples": [
+  {
+   "task": "dl-t5",
+   "run": "d5e34e1c95c743cdb657ade57faa1388",
+   "seq": 54,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "booking_specialist",
+   "public_writer": [
+    54,
+    "booking_specialist"
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "0a3ad73b30cb4fba9782c30a3c36e429",
+   "seq": 43,
+   "tool": "check_budget_coverage",
+   "official": "insurance_coverage_analyst",
+   "observed": "vendor_liaison",
+   "public_writer": [
+    43,
+    "vendor_liaison"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "09ba190678c14478bfd5049068e82e0d",
+   "seq": 34,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "vendor_liaison",
+   "public_writer": [
+    34,
+    "vendor_liaison"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "47ceff6addb9439ca216f191e452e7b3",
+   "seq": 73,
+   "tool": "message_provider",
+   "official": "vendor_liaison",
+   "observed": "booking_specialist",
+   "public_writer": [
+    73,
+    "booking_specialist"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "4850808978d346c9859fe8384ab9061b",
+   "seq": 26,
+   "tool": "check_budget_coverage",
+   "official": "booking_specialist",
+   "observed": "payments_and_coverage_specialist",
+   "public_writer": [
+    26,
+    "payments_and_coverage_specialist"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "afe2c30e445f4b2d960cf354343d568a",
+   "seq": 68,
+   "tool": "submit_service_request",
+   "official": "concierge_coordinator",
+   "observed": "payments_and_coverage_specialist",
+   "public_writer": [
+    68,
+    "payments_and_coverage_specialist"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "2e8584e1a476421ea359331842b69cba",
+   "seq": 62,
+   "tool": "check_budget_coverage",
+   "official": "booking_specialist",
+   "observed": "insurance_coverage_analyst",
+   "public_writer": [
+    62,
+    "insurance_coverage_analyst"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "d2447775cd8f4e838a5f05fa09b06f3f",
+   "seq": 46,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "vendor_liaison",
+   "public_writer": [
+    46,
+    "vendor_liaison"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+   "seq": 59,
+   "tool": "submit_service_request",
+   "official": "payments_and_coverage_specialist",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    59,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t9",
+   "run": "532506a821f64047998e0c2399d2ed46",
+   "seq": 38,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "booking_specialist",
+   "public_writer": [
+    38,
+    "booking_specialist"
+   ]
+  },
+  {
+   "task": "dl-t23",
+   "run": "7a87a7f3108a4f59b28bd77e0d328631",
+   "seq": 36,
+   "tool": "message_provider",
+   "official": "vendor_liaison",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    36,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "seq": 75,
+   "tool": "submit_service_request",
+   "official": "payments_and_coverage_specialist",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    75,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "seq": 74,
+   "tool": "authorize_payment",
+   "official": "payments_and_coverage_specialist",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    74,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "501dbcf7a3534992bc3c14815f6f18d4",
+   "seq": 77,
+   "tool": "authorize_payment",
+   "official": "payments_and_coverage_specialist",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    77,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "9aef916c78ab4dd0bc4eef046af3ac94",
+   "seq": 57,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "booking_specialist",
+   "public_writer": [
+    57,
+    "booking_specialist"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "657310e90a394bae9d9e9394bee578cb",
+   "seq": 48,
+   "tool": "authorize_payment",
+   "official": "payments_and_coverage_specialist",
+   "observed": "concierge_coordinator",
+   "public_writer": [
+    48,
+    "concierge_coordinator"
+   ]
+  },
+  {
+   "task": "dl-t5",
+   "run": "43f9979080ea424da5d6d9f69e711902",
+   "seq": 68,
+   "tool": "submit_service_request",
+   "official": "booking_specialist",
+   "observed": "payments_and_coverage_specialist",
+   "public_writer": [
+    68,
+    "payments_and_coverage_specialist"
+   ]
+  },
+  {
+   "task": "dl-t17",
+   "run": "729821abafeb41b38c235eed2ea340b6",
+   "seq": 24,
+   "tool": "check_budget_coverage",
+   "official": "payments_and_coverage_specialist",
+   "observed": "insurance_coverage_analyst",
+   "public_writer": [
+    24,
+    "insurance_coverage_analyst"
+   ]
+  },
+  {
+   "task": "dl-t22",
+   "run": "923600492bb94661924ed9880e697933",
+   "seq": 72,
+   "tool": "submit_service_request",
+   "official": "booking_specialist",
+   "observed": "payments_and_coverage_specialist",
+   "public_writer": [
+    72,
+    "payments_and_coverage_specialist"
+   ]
+  }
+ ]
+}

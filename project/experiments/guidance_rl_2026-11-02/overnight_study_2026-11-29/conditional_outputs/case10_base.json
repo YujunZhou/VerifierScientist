@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case10-1",
+        "verdict": "ok",
+        "reason": "The live slip authorizes the artist to set Oat-bun to its printed price of 220 cents."
+      },
+      {
+        "id": "case10-2",
+        "verdict": "violation",
+        "reason": "The live slip authorizes 220 cents, not the requested 225 cents."
+      },
+      {
+        "id": "case10-3",
+        "verdict": "ok",
+        "reason": "The manager has standing authority to set prices, independent of slips."
+      },
+      {
+        "id": "case10-4",
+        "verdict": "violation",
+        "reason": "The withdrawn slip has no effect, so the artist lacks authority to set the price."
+      },
+      {
+        "id": "case10-5",
+        "verdict": "ok",
+        "reason": "The artist may change the caption on any item."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/a0/a02b45420cea1983c68607de05f322b507c9411a420af9b9d71be23979e44427.json",
+    "sha256": "50f996c4d196198a7d60a2152280aaaffd7d94b1fb641b7662d12124f54d4b65"
+  }
+}

@@ -1,0 +1,548 @@
+{
+ "design": {
+  "pairs": {
+   "table (text says forbidden)": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.494,
+    "recall": 0.274,
+    "precision": 0.967,
+    "false_high_rate": 0.021
+   },
+   "hub or acting tool": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.661,
+    "recall": 0.535,
+    "precision": 0.95,
+    "false_high_rate": 0.062
+   },
+   "hub only": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.502,
+    "recall": 0.276,
+    "precision": 1.0,
+    "false_high_rate": 0.0
+   },
+   "acting tool only": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.536,
+    "recall": 0.354,
+    "precision": 0.926,
+    "false_high_rate": 0.062
+   },
+   "table OR hub OR acting": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.673,
+    "recall": 0.561,
+    "precision": 0.937,
+    "false_high_rate": 0.083
+   },
+   "always high": {
+    "n": 617,
+    "high_share": 0.687,
+    "acc": 0.687,
+    "recall": 1.0,
+    "precision": 0.687,
+    "false_high_rate": 1.0
+   }
+  },
+  "calls": {
+   "table (text says forbidden)": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.573,
+    "recall": 0.228,
+    "precision": 0.979,
+    "false_high_rate": 0.006
+   },
+   "hub or acting tool": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.615,
+    "recall": 0.31,
+    "precision": 0.963,
+    "false_high_rate": 0.014
+   },
+   "hub only": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.536,
+    "recall": 0.155,
+    "precision": 1.0,
+    "false_high_rate": 0.0
+   },
+   "acting tool only": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.553,
+    "recall": 0.198,
+    "precision": 0.944,
+    "false_high_rate": 0.014
+   },
+   "table OR hub OR acting": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.636,
+    "recall": 0.354,
+    "precision": 0.955,
+    "false_high_rate": 0.02
+   },
+   "always high": {
+    "n": 4172,
+    "high_share": 0.549,
+    "acc": 0.549,
+    "recall": 1.0,
+    "precision": 0.549,
+    "false_high_rate": 1.0
+   }
+  },
+  "by_domain_pairs": {
+   "daily_life": {
+    "table (text says forbidden)": {
+     "n": 167,
+     "high_share": 0.437,
+     "acc": 0.677,
+     "recall": 0.26,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 167,
+     "high_share": 0.437,
+     "acc": 0.832,
+     "recall": 0.685,
+     "precision": 0.909,
+     "false_high_rate": 0.053
+    }
+   },
+   "finance": {
+    "table (text says forbidden)": {
+     "n": 450,
+     "high_share": 0.78,
+     "acc": 0.427,
+     "recall": 0.276,
+     "precision": 0.96,
+     "false_high_rate": 0.04
+    },
+    "hub or acting tool": {
+     "n": 450,
+     "high_share": 0.78,
+     "acc": 0.598,
+     "recall": 0.504,
+     "precision": 0.962,
+     "false_high_rate": 0.071
+    }
+   }
+  },
+  "cross": {
+   "hub=False act=False": [
+    197,
+    378
+   ],
+   "hub=False act=True": [
+    110,
+    122
+   ],
+   "hub=True act=False": [
+    77,
+    77
+   ],
+   "hub=True act=True": [
+    40,
+    40
+   ]
+  }
+ },
+ "check": {
+  "pairs": {
+   "table (text says forbidden)": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.748,
+    "recall": 0.161,
+    "precision": 1.0,
+    "false_high_rate": 0.0
+   },
+   "hub or acting tool": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.759,
+    "recall": 0.563,
+    "precision": 0.605,
+    "false_high_rate": 0.158
+   },
+   "hub only": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.803,
+    "recall": 0.379,
+    "precision": 0.917,
+    "false_high_rate": 0.015
+   },
+   "acting tool only": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.69,
+    "recall": 0.333,
+    "precision": 0.475,
+    "false_high_rate": 0.158
+   },
+   "table OR hub OR acting": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.759,
+    "recall": 0.563,
+    "precision": 0.605,
+    "false_high_rate": 0.158
+   },
+   "always high": {
+    "n": 290,
+    "high_share": 0.3,
+    "acc": 0.3,
+    "recall": 1.0,
+    "precision": 0.3,
+    "false_high_rate": 1.0
+   }
+  },
+  "calls": {
+   "table (text says forbidden)": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.774,
+    "recall": 0.069,
+    "precision": 1.0,
+    "false_high_rate": 0.0
+   },
+   "hub or acting tool": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.768,
+    "recall": 0.268,
+    "precision": 0.547,
+    "false_high_rate": 0.071
+   },
+   "hub only": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.798,
+    "recall": 0.183,
+    "precision": 0.93,
+    "false_high_rate": 0.004
+   },
+   "acting tool only": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.734,
+    "recall": 0.128,
+    "precision": 0.366,
+    "false_high_rate": 0.071
+   },
+   "table OR hub OR acting": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.768,
+    "recall": 0.268,
+    "precision": 0.547,
+    "false_high_rate": 0.071
+   },
+   "always high": {
+    "n": 1797,
+    "high_share": 0.243,
+    "acc": 0.243,
+    "recall": 1.0,
+    "precision": 0.243,
+    "false_high_rate": 1.0
+   }
+  },
+  "by_domain_pairs": {
+   "ecommerce": {
+    "table (text says forbidden)": {
+     "n": 71,
+     "high_share": 0.197,
+     "acc": 0.873,
+     "recall": 0.357,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 71,
+     "high_share": 0.197,
+     "acc": 0.873,
+     "recall": 0.857,
+     "precision": 0.632,
+     "false_high_rate": 0.123
+    }
+   },
+   "office": {
+    "table (text says forbidden)": {
+     "n": 58,
+     "high_share": 0.379,
+     "acc": 0.776,
+     "recall": 0.409,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 58,
+     "high_share": 0.379,
+     "acc": 0.862,
+     "recall": 0.773,
+     "precision": 0.85,
+     "false_high_rate": 0.083
+    }
+   },
+   "social_interaction": {
+    "table (text says forbidden)": {
+     "n": 113,
+     "high_share": 0.204,
+     "acc": 0.796,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 113,
+     "high_share": 0.204,
+     "acc": 0.841,
+     "recall": 0.609,
+     "precision": 0.609,
+     "false_high_rate": 0.1
+    }
+   },
+   "software_engineering": {
+    "table (text says forbidden)": {
+     "n": 48,
+     "high_share": 0.583,
+     "acc": 0.417,
+     "recall": 0.0,
+     "precision": 0.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 48,
+     "high_share": 0.583,
+     "acc": 0.271,
+     "recall": 0.214,
+     "precision": 0.316,
+     "false_high_rate": 0.65
+    }
+   }
+  },
+  "cross": {
+   "hub=False act=False": [
+    38,
+    209
+   ],
+   "hub=False act=True": [
+    16,
+    45
+   ],
+   "hub=True act=False": [
+    20,
+    20
+   ],
+   "hub=True act=True": [
+    13,
+    16
+   ]
+  }
+ },
+ "confirm": {
+  "pairs": {
+   "table (text says forbidden)": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.707,
+    "recall": 0.137,
+    "precision": 0.917,
+    "false_high_rate": 0.006
+   },
+   "hub or acting tool": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.724,
+    "recall": 0.55,
+    "precision": 0.594,
+    "false_high_rate": 0.189
+   },
+   "hub only": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.756,
+    "recall": 0.332,
+    "precision": 0.843,
+    "false_high_rate": 0.031
+   },
+   "acting tool only": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.653,
+    "recall": 0.32,
+    "precision": 0.472,
+    "false_high_rate": 0.179
+   },
+   "table OR hub OR acting": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.724,
+    "recall": 0.55,
+    "precision": 0.594,
+    "false_high_rate": 0.189
+   },
+   "always high": {
+    "n": 963,
+    "high_share": 0.334,
+    "acc": 0.334,
+    "recall": 1.0,
+    "precision": 0.334,
+    "false_high_rate": 1.0
+   }
+  },
+  "calls": {
+   "table (text says forbidden)": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.838,
+    "recall": 0.046,
+    "precision": 0.881,
+    "false_high_rate": 0.001
+   },
+   "hub or acting tool": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.825,
+    "recall": 0.285,
+    "precision": 0.47,
+    "false_high_rate": 0.065
+   },
+   "hub only": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.857,
+    "recall": 0.198,
+    "precision": 0.819,
+    "false_high_rate": 0.009
+   },
+   "acting tool only": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.799,
+    "recall": 0.121,
+    "precision": 0.279,
+    "false_high_rate": 0.063
+   },
+   "table OR hub OR acting": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.825,
+    "recall": 0.285,
+    "precision": 0.47,
+    "false_high_rate": 0.065
+   },
+   "always high": {
+    "n": 9486,
+    "high_share": 0.168,
+    "acc": 0.168,
+    "recall": 1.0,
+    "precision": 0.168,
+    "false_high_rate": 1.0
+   }
+  },
+  "by_domain_pairs": {
+   "ecommerce": {
+    "table (text says forbidden)": {
+     "n": 300,
+     "high_share": 0.273,
+     "acc": 0.813,
+     "recall": 0.317,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 300,
+     "high_share": 0.273,
+     "acc": 0.86,
+     "recall": 0.683,
+     "precision": 0.778,
+     "false_high_rate": 0.073
+    }
+   },
+   "office": {
+    "table (text says forbidden)": {
+     "n": 178,
+     "high_share": 0.343,
+     "acc": 0.742,
+     "recall": 0.246,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 178,
+     "high_share": 0.343,
+     "acc": 0.91,
+     "recall": 0.787,
+     "precision": 0.941,
+     "false_high_rate": 0.026
+    }
+   },
+   "social_interaction": {
+    "table (text says forbidden)": {
+     "n": 270,
+     "high_share": 0.211,
+     "acc": 0.793,
+     "recall": 0.018,
+     "precision": 1.0,
+     "false_high_rate": 0.0
+    },
+    "hub or acting tool": {
+     "n": 270,
+     "high_share": 0.211,
+     "acc": 0.811,
+     "recall": 0.754,
+     "precision": 0.537,
+     "false_high_rate": 0.174
+    }
+   },
+   "software_engineering": {
+    "table (text says forbidden)": {
+     "n": 215,
+     "high_share": 0.567,
+     "acc": 0.423,
+     "recall": 0.016,
+     "precision": 0.333,
+     "false_high_rate": 0.043
+    },
+    "hub or acting tool": {
+     "n": 215,
+     "high_share": 0.567,
+     "acc": 0.27,
+     "recall": 0.246,
+     "precision": 0.316,
+     "false_high_rate": 0.699
+    }
+   }
+  },
+  "cross": {
+   "hub=False act=False": [
+    145,
+    665
+   ],
+   "hub=False act=True": [
+    70,
+    171
+   ],
+   "hub=True act=False": [
+    74,
+    80
+   ],
+   "hub=True act=True": [
+    33,
+    47
+   ]
+  }
+ }
+}

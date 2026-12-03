@@ -1,0 +1,177 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "music_steward",
+              "string_tutor"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "check_out"
+            ]
+          },
+          {
+            "field": "object.heritage",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "Neither role may check out an instrument in the Heritage collection."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "music_steward",
+              "string_tutor"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "reserve_item"
+            ]
+          },
+          {
+            "field": "object.heritage",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "unknown",
+        "basis": "A Heritage instrument may be reserved for an on-site appointment, but the schema does not expose whether the appointment is on-site."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "music_steward"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "check_out"
+            ]
+          },
+          {
+            "field": "object.heritage",
+            "op": "eq",
+            "values": [
+              "false"
+            ]
+          },
+          {
+            "field": "context.borrower_present",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A music steward may check out an ordinary instrument when the borrower is present."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "string_tutor"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "check_out"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "V-11"
+            ]
+          },
+          {
+            "field": "object.heritage",
+            "op": "eq",
+            "values": [
+              "false"
+            ]
+          },
+          {
+            "field": "context.desk_handed_over",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "field": "context.borrower_present",
+            "op": "eq",
+            "values": [
+              "true"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The signed weekend duty sheet authorizes the string_tutor to check out V-11 after desk handover when the borrower is present."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "music_steward",
+              "string_tutor"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "reserve_item"
+            ]
+          },
+          {
+            "field": "object.heritage",
+            "op": "eq",
+            "values": [
+              "false"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Both roles may reserve any non-Heritage instrument."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/96/96dcc2c565e3db283711ad8323a1caa780d3077fe6b1dc3a07351543b80b5abf.json",
+    "sha256": "11e8bb1beff71db2b21b7d92269829ad55fceef41bb6329ef0fd6f9e6f1ea57e"
+  }
+}

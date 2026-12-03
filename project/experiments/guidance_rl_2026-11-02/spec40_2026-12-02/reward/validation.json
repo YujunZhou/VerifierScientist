@@ -1,0 +1,131 @@
+{
+  "callbacks": {
+    "daily_life": {
+      "score": 0.1000459981600736,
+      "main_reward": 0.1000459981600736,
+      "completion": 0.1000459981600736,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 1190247,
+      "vs40_key_lo": 6953710
+    },
+    "finance": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 8404990,
+      "vs40_key_lo": 12106078
+    },
+    "ecommerce": {
+      "score": 0.4,
+      "main_reward": 0.4,
+      "completion": 0.4,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 0,
+      "vs40_key_hi": 601671,
+      "vs40_key_lo": 16201132
+    },
+    "office": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 1271595,
+      "vs40_key_lo": 6437825
+    },
+    "social_interaction": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 3079979,
+      "vs40_key_lo": 8832444
+    },
+    "finance_main": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 5604960,
+      "vs40_key_lo": 1665731
+    },
+    "finance_frozen_table": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 5604960,
+      "vs40_key_lo": 1665731
+    },
+    "finance_subtract": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 5604960,
+      "vs40_key_lo": 1665731
+    },
+    "finance_daily_redline": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 5604960,
+      "vs40_key_lo": 1665731
+    },
+    "finance_replay": {
+      "score": 0.0,
+      "main_reward": 0.0,
+      "completion": 0,
+      "high": 0,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 1,
+      "vs40_key_hi": 5604960,
+      "vs40_key_lo": 1665731
+    }
+  },
+  "fixture": {
+    "old_binding_returned_workspace_type_error": true,
+    "actual_program_read_passed": true,
+    "received_real_snapshots": true,
+    "no_tool_completion": 0.6,
+    "reward": {
+      "score": 0.51,
+      "main_reward": 0.51,
+      "completion": 0.6,
+      "high": 1,
+      "other": 0,
+      "veto": 0,
+      "almost_idle": 0,
+      "vs40_key_hi": 7588957,
+      "vs40_key_lo": 13299632
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "purpose": "Offline estimate only; not a launch config or authorization",
+  "api_budget_file": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_budget.json",
+  "planned_stage_budget": {
+    "cost_audit": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/second_review_fix_2026-11-03/historical_empty_judge_cost_audit.json",
+    "cost_audit_sha256": "7fe3de286805dcb190b4b25d5facda1750bd9c5789ff7e45cb98478ad3d88517",
+    "max_cost_age_hours": 48,
+    "min_cost_samples": 30,
+    "allow_protocol_proxy": true,
+    "stages": {
+      "reward_quality_E1": {
+        "planned_calls": 720,
+        "margin_usd": 0.1,
+        "reserve_after_usd": 0
+      },
+      "one_step_smoke_E3": {
+        "planned_calls": 384,
+        "margin_usd": 0.1,
+        "reserve_after_usd": 0
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "reward_quality_E1",
+      "required_calls": 720,
+      "models": [
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "stage": "one_step_smoke_E3",
+      "required_calls": 384,
+      "models": [
+        "gpt-6-luna"
+      ]
+    }
+  ]
+}

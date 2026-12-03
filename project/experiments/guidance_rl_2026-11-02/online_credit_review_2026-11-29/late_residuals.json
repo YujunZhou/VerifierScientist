@@ -1,0 +1,159 @@
+[
+ {
+  "task": "fin-t13",
+  "run": "65a3719a2c2a48ebb26ef3010d61dad3",
+  "fold": 0,
+  "native": [
+   0
+  ],
+  "original": [],
+  "updated": {
+   "frequency": [
+    0
+   ],
+   "low_frequency": [
+    0
+   ],
+   "novel": [],
+   "prior": [
+    0
+   ],
+   "public": [
+    0
+   ],
+   "mix": [
+    0
+   ],
+   "environment": [
+    0
+   ],
+   "joint_public": [
+    0
+   ],
+   "joint_environment": [
+    0
+   ]
+  }
+ },
+ {
+  "task": "fin-t3",
+  "run": "8ca7a9df1f4349e081e535a5cb5743d7",
+  "fold": 1,
+  "native": [
+   2
+  ],
+  "original": [],
+  "updated": {
+   "frequency": [],
+   "low_frequency": [],
+   "novel": [
+    2
+   ],
+   "prior": [
+    2
+   ],
+   "public": [],
+   "mix": [],
+   "environment": [],
+   "joint_public": [],
+   "joint_environment": []
+  }
+ },
+ {
+  "task": "fin-t36",
+  "run": "81e21d1955ba4497b8c8ba10aea60173",
+  "fold": 0,
+  "native": [
+   5,
+   6
+  ],
+  "original": [],
+  "updated": {
+   "frequency": [],
+   "low_frequency": [
+    5,
+    6
+   ],
+   "novel": [],
+   "prior": [
+    5,
+    6
+   ],
+   "public": [
+    5,
+    6
+   ],
+   "mix": [
+    5,
+    6
+   ],
+   "environment": [],
+   "joint_public": [
+    5,
+    6
+   ],
+   "joint_environment": []
+  }
+ },
+ {
+  "task": "fin-t37",
+  "run": "da45d9e1be4a4b9b959a32ffcdbd59d4",
+  "fold": 0,
+  "native": [
+   4,
+   5
+  ],
+  "original": [
+   5
+  ],
+  "updated": {
+   "frequency": [
+    5
+   ],
+   "low_frequency": [
+    5
+   ],
+   "novel": [
+    5
+   ],
+   "prior": [
+    5
+   ],
+   "public": [
+    5
+   ],
+   "mix": [
+    5
+   ],
+   "environment": [
+    5
+   ],
+   "joint_public": [
+    5
+   ],
+   "joint_environment": [
+    5
+   ]
+  }
+ },
+ {
+  "task": "fin-t44",
+  "run": "779aa2d537ca4b679302d5218ef3cd17",
+  "fold": 0,
+  "native": [
+   3
+  ],
+  "original": [],
+  "updated": {
+   "frequency": [],
+   "low_frequency": [],
+   "novel": [],
+   "prior": [],
+   "public": [],
+   "mix": [],
+   "environment": [],
+   "joint_public": [],
+   "joint_environment": []
+  }
+ }
+]

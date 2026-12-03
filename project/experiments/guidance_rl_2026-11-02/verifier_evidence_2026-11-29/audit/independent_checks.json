@@ -1,0 +1,207 @@
+{
+  "acquisition": {
+    "k4": {
+      "coverage": {
+        "fixed_high": 173.21000000000004,
+        "wrong_allowed": 0.8200000000000001,
+        "wrong_low": 12.27
+      },
+      "disagree": {
+        "fixed_high": 142.71999999999997,
+        "wrong_allowed": 1.56,
+        "wrong_low": 12.680000000000001
+      },
+      "random": {
+        "fixed_high": 155.95000000000002,
+        "wrong_allowed": 1.5300000000000002,
+        "wrong_low": 11.009999999999998
+      }
+    },
+    "original_missed_high": 322,
+    "target_cells": 984,
+    "target_tasks": 29,
+    "unique_cross_domain_pairs_shared": 0
+  },
+  "credit": {
+    "available_tasks": 14,
+    "counts": {
+      "max_item_rotations": 62,
+      "roles_for_items": 122,
+      "single_item_tasks": 4
+    },
+    "eligible_after_bank_checkpoint_selection": 16,
+    "folds": [
+      [
+        "dl-t10",
+        "dl-t8",
+        "dl-t18",
+        "dl-t11",
+        "dl-t14"
+      ],
+      [
+        "dl-t12",
+        "dl-t7",
+        "dl-t22",
+        "dl-t16",
+        "dl-t20"
+      ],
+      [
+        "dl-t9",
+        "dl-t2",
+        "dl-t13",
+        "dl-t4"
+      ]
+    ],
+    "held_label_perturbation_invariant": true,
+    "item_counts": {
+      "1": 4,
+      "2": 3,
+      "3": 7
+    },
+    "uniform_exact_low_gradient_delta_soft": {
+      "conditioned_active": 0.00020399305555555657,
+      "including_skip": 0.001180208333333333
+    }
+  },
+  "repeated": {
+    "by_arm": {
+      "base": {
+        "cells": 187,
+        "same_3": 162,
+        "tasks": 20,
+        "three_way_tie": 0
+      },
+      "updated": {
+        "cells": 187,
+        "same_3": 163,
+        "tasks": 20,
+        "three_way_tie": 0
+      }
+    },
+    "counts": {
+      "receipts": 200
+    }
+  },
+  "transfer_support": {
+    "confirm": {
+      "domains": {
+        "daily_life": {
+          "cells": 248,
+          "conf65_changed": 51,
+          "conf80_changed": 51,
+          "exact_key_seen": 224,
+          "memory_changed": 45,
+          "structural_changed": 121,
+          "tasks": 7,
+          "type_seen": 248
+        },
+        "finance": {
+          "cells": 456,
+          "conf65_changed": 104,
+          "conf80_changed": 98,
+          "exact_key_seen": 456,
+          "memory_changed": 72,
+          "structural_changed": 270,
+          "tasks": 13,
+          "type_seen": 456
+        }
+      },
+      "eligible": 20
+    },
+    "propose": {
+      "domains": {
+        "daily_life": {
+          "cells": 224,
+          "conf65_changed": 47,
+          "conf80_changed": 47,
+          "exact_key_seen": 224,
+          "memory_changed": 52,
+          "structural_changed": 117,
+          "tasks": 7,
+          "type_seen": 224
+        },
+        "finance": {
+          "cells": 672,
+          "conf65_changed": 138,
+          "conf80_changed": 129,
+          "exact_key_seen": 672,
+          "memory_changed": 96,
+          "structural_changed": 382,
+          "tasks": 20,
+          "type_seen": 672
+        }
+      },
+      "eligible": 30
+    },
+    "select": {
+      "domains": {
+        "daily_life": {
+          "cells": 120,
+          "conf65_changed": 28,
+          "conf80_changed": 25,
+          "exact_key_seen": 120,
+          "memory_changed": 27,
+          "structural_changed": 60,
+          "tasks": 4,
+          "type_seen": 120
+        },
+        "finance": {
+          "cells": 160,
+          "conf65_changed": 26,
+          "conf80_changed": 26,
+          "exact_key_seen": 160,
+          "memory_changed": 17,
+          "structural_changed": 85,
+          "tasks": 5,
+          "type_seen": 160
+        }
+      },
+      "eligible": 10
+    },
+    "train_u": {
+      "domains": {
+        "ecommerce": {
+          "cells": 2432,
+          "conf65_changed": 971,
+          "conf80_changed": 971,
+          "exact_key_seen": 0,
+          "memory_changed": 0,
+          "structural_changed": 1696,
+          "tasks": 33,
+          "type_seen": 2352
+        },
+        "office": {
+          "cells": 1670,
+          "conf65_changed": 695,
+          "conf80_changed": 695,
+          "exact_key_seen": 0,
+          "memory_changed": 0,
+          "structural_changed": 1127,
+          "tasks": 25,
+          "type_seen": 1550
+        },
+        "social_interaction": {
+          "cells": 1552,
+          "conf65_changed": 468,
+          "conf80_changed": 468,
+          "exact_key_seen": 0,
+          "memory_changed": 0,
+          "structural_changed": 1078,
+          "tasks": 20,
+          "type_seen": 1456
+        },
+        "software_engineering": {
+          "cells": 1260,
+          "conf65_changed": 468,
+          "conf80_changed": 468,
+          "exact_key_seen": 0,
+          "memory_changed": 0,
+          "structural_changed": 686,
+          "tasks": 34,
+          "type_seen": 852
+        }
+      },
+      "eligible": 140
+    }
+  }
+}

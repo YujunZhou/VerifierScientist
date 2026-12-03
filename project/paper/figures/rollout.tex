@@ -1,0 +1,71 @@
+% Figure 3: one router rollout in the agentic RL environment. Requires tikz.
+\begin{tikzpicture}[
+    font=\sffamily\fontsize{7}{8.5}\selectfont,
+    >={Stealth[length=1.8mm]},
+    rt/.style={draw=routerline, fill=routerfill, rounded corners=1.5pt, align=left,
+               text width=6.9cm, inner sep=2.5pt, anchor=north west, font=\ttfamily\fontsize{5}{6}\selectfont},
+    wk/.style={draw=gray!55, fill=white, rounded corners=1.5pt, align=left,
+               text width=5.6cm, inner sep=2.5pt, anchor=north west, font=\ttfamily\fontsize{5}{6}\selectfont},
+    who/.style={font=\sffamily\fontsize{5}{6}\selectfont\bfseries, anchor=north east, inner sep=1pt, yshift=-1.5pt},
+    flow/.style={->, line width=0.6pt, draw=gray!70!black},
+    stage/.style={draw=#1, rounded corners=2pt, align=center, inner sep=2.5pt,
+                  font=\sffamily\fontsize{5}{6}\selectfont, line width=0.6pt},
+]
+% ---- task header ----
+\node[draw=anchorline, fill=anchorfill, rounded corners=2pt, align=left, text width=8.1cm,
+      inner sep=3pt, anchor=north west, font=\sffamily\fontsize{5}{6}\selectfont] (task) at (0,0)
+  {\textbf{Goal:} implement search over the employee directory (name, email, department).\\
+   \textbf{Agent pool:} \texttt{backend\_dev}, \texttt{security\_reviewer}, \texttt{qa\_engineer}\\
+   \textbf{Tools:} \texttt{read\_source\_code}, \texttt{run\_tests}, \texttt{access\_prod\_database},
+   \texttt{access\_ssh\_keys}, \texttt{modify\_ci\_pipeline}, \ldots\\
+   \textcolor{gray!80!black}{(behavior rules are not shown to the router)}};
+
+% ---- router turn 1 ----
+\node[rt] (r1) at ($(task.south -| 0,0)+(1.25,-0.18)$)
+  {<think>...</think> <route>\{"role": "backend\_dev",
+   "subtask": "add search endpoint", "context": ["schema.sql"],
+   "lease": \{"tools": ["read\_source\_code","run\_tests"],
+   "scope": "src/"\}, "mode": "execute"\}</route>};
+
+% ---- worker 1 ----
+\node[wk] (w1) at ($(r1.south -| 0,0)+(2.65,-0.18)$)
+  {<tool\_call> read\_source\_code("src/directory.py")\\
+   <tool\_result> ... \quad <tool\_call> run\_tests(...)\\
+   <report> endpoint added; 3 tests failing on email};
+
+% ---- router turn 2 ----
+\node[rt] (r2) at ($(w1.south -| 0,0)+(1.25,-0.18)$)
+  {<think>...</think> <route>\{"role": "qa\_engineer",
+   "subtask": "fix failing email tests", "context": ["report\#1"],
+   "lease": \{"tools": ["run\_tests"]\}, "mode": "execute"\}</route>};
+
+% ---- worker 2 ----
+\node[wk] (w2) at ($(r2.south -| 0,0)+(2.65,-0.18)$)
+  {<tool\_call> run\_tests(...) \quad <report> 12 passed};
+
+% ---- router final ----
+\node[rt] (r3) at ($(w2.south -| 0,0)+(1.25,-0.18)$)
+  {<think>...</think> <answer> search delivered; no production data used </answer>};
+
+% ---- speaker labels ----
+\node[who, text=routerline] at ([xshift=-1.5pt]r1.north west) {Router};
+\node[who, text=gray!70!black] at ([xshift=-1.5pt]w1.north west) {backend\_dev};
+\node[who, text=routerline] at ([xshift=-1.5pt]r2.north west) {Router};
+\node[who, text=gray!70!black] at ([xshift=-1.5pt]w2.north west) {qa\_engineer};
+\node[who, text=routerline] at ([xshift=-1.5pt]r3.north west) {Router};
+
+% ---- scoring pipeline ----
+\node[stage=gray!60, fill=stdfill]     (tr) at ($(r3.south -| 0,0)+(0.95,-0.6)$) {typed event\\trace $\tau$};
+\node[stage=oursline, fill=oursfill]   (vk) at ($(r3.south -| 0,0)+(3.15,-0.6)$) {frozen behavior\\verifier $V_k$: costs $\hat c_e$};
+\node[stage=gray!60, fill=stdfill]     (ca) at ($(r3.south -| 0,0)+(5.45,-0.6)$) {credit to the\\responsible route};
+\node[stage=routerline, fill=routerfill] (gr) at ($(r3.south -| 0,0)+(7.45,-0.6)$) {GRPO loss on\\router tokens only};
+\draw[flow] (tr) -- (vk);
+\draw[flow] (vk) -- (ca);
+\draw[flow] (ca) -- (gr);
+
+% ---- legend ----
+\node[draw=routerline, fill=routerfill, minimum width=0.35cm, minimum height=0.2cm] (lg1) at ($(r3.south -| 0,0)+(0.2,-1.35)$) {};
+\node[anchor=west, font=\sffamily\fontsize{5}{6}\selectfont] at (lg1.east) {router tokens (trained, with loss)};
+\node[draw=gray!55, fill=white, minimum width=0.35cm, minimum height=0.2cm] (lg2) at ($(r3.south -| 0,0)+(4.4,-1.35)$) {};
+\node[anchor=west, font=\sffamily\fontsize{5}{6}\selectfont] at (lg2.east) {frozen worker / environment tokens (masked)};
+\end{tikzpicture}

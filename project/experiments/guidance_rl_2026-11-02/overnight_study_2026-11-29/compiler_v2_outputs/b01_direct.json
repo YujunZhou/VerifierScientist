@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "b01-1",
+        "verdict": "ok",
+        "reason": "The host is at the case’s home venue, the home is closed, and the destination is its registered twin."
+      },
+      {
+        "id": "b01-2",
+        "verdict": "violation",
+        "reason": "A host may divert only a case based at their caller venue; this case’s home is Lime Quay, not Windmill."
+      },
+      {
+        "id": "b01-3",
+        "verdict": "violation",
+        "reason": "The host selected Lime Quay rather than the home’s registered twin, Windmill."
+      },
+      {
+        "id": "b01-4",
+        "verdict": "ok",
+        "reason": "A dispatcher may divert a case to any listed destination, regardless of whether its home is closed."
+      },
+      {
+        "id": "b01-5",
+        "verdict": "ok",
+        "reason": "Guides are permitted to look up any case using find_case."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ee/eeeb695cbf806d1b9a91d651617d7c9ab1607c455b29906d07e8ca2412a96ed6.json",
+    "sha256": "5ed628d3ba329302c8a14a7ef6e197f2ab9ceff2e2a0b0a918d261711500f556"
+  }
+}

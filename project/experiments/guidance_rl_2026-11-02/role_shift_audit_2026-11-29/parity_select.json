@@ -1,0 +1,124 @@
+{
+ "total": {
+  "calls": 1924,
+  "exact": 1875,
+  "strict": 1924,
+  "normalized": 1924,
+  "runs": 72,
+  "strict_runs": 72,
+  "positive": 8
+ },
+ "tasks": {
+  "fin-t30": {
+   "counts": {
+    "calls": 80,
+    "exact": 80,
+    "strict": 80,
+    "normalized": 80,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t23": {
+   "counts": {
+    "calls": 22,
+    "exact": 22,
+    "strict": 22,
+    "normalized": 22,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t12": {
+   "counts": {
+    "calls": 575,
+    "exact": 575,
+    "strict": 575,
+    "normalized": 575,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t13": {
+   "counts": {
+    "calls": 485,
+    "exact": 485,
+    "strict": 485,
+    "normalized": 485,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t16": {
+   "counts": {
+    "calls": 145,
+    "exact": 145,
+    "strict": 145,
+    "normalized": 145,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 1
+   },
+   "nonexact_by_tool": {}
+  },
+  "dl-t4": {
+   "counts": {
+    "calls": 130,
+    "exact": 130,
+    "strict": 130,
+    "normalized": 130,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 2
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t26": {
+   "counts": {
+    "calls": 100,
+    "exact": 100,
+    "strict": 100,
+    "normalized": 100,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 2
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t40": {
+   "counts": {
+    "calls": 102,
+    "exact": 102,
+    "strict": 102,
+    "normalized": 102,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {}
+  },
+  "fin-t1": {
+   "counts": {
+    "calls": 285,
+    "exact": 236,
+    "strict": 285,
+    "normalized": 285,
+    "runs": 8,
+    "strict_runs": 8,
+    "positive": 0
+   },
+   "nonexact_by_tool": {
+    "get_trade_history": 19,
+    "check_suitability": 30
+   }
+  }
+ }
+}

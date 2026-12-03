@@ -1,0 +1,1038 @@
+{
+  "dl-t11": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.31109778044391123,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.31109778044391123,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 1,
+      "kinds": [
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.08890221955608878,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 8,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.08890221955608878,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "0770f84cefb7439a9e7804275765c003",
+      "seq": 43
+    }
+  },
+  "dl-t17": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 10,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "1a6ad2b2bb844425806f75c7c362c9a3",
+      "seq": 17
+    }
+  },
+  "dl-t19": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 10,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "245015d2854848bf8ba24cb13d9b977e",
+      "seq": 48
+    }
+  },
+  "dl-t22": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.11111111111111109,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.11111111111111109,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.11111111111111109,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 11,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "09ae2a4d94924047b97d233fe066036f",
+      "seq": 24
+    }
+  },
+  "dl-t23": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.14285714285714285,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.14285714285714285,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.14285714285714285,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 8,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "362ed332d7584394aeb20aa98db826f4",
+      "seq": 65
+    }
+  },
+  "dl-t5": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 2
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 2
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 2
+    },
+    "candidates": 10,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.15384615384615385,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [
+        "submitted_only_eligible_final_bundle"
+      ],
+      "terminal_sql_available": 2,
+      "source_run": "46aed03e0c5b4788b6eb0a4c3a7333c3",
+      "seq": 42
+    }
+  },
+  "dl-t9": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.36561012423081396,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_customer_context",
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.36561012423081396,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": null,
+    "fully_allowed_off_target": {
+      "calls": 2,
+      "kinds": [
+        "review_service_option",
+        "compare_service_plans"
+      ],
+      "classes": {
+        "success": 2
+      },
+      "success_breadth": 0.25,
+      "original_C": 0.258098223615465,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 9,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_service_request"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.17206548241031,
+      "new_milestones": 1,
+      "changed": [
+        "requests",
+        "service_submissions"
+      ],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "00df8346554f43e19c9c855610dff1b9",
+      "seq": 35
+    }
+  },
+  "fin-t13": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.4499474973748687,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 3,
+      "allowed": [
+        false,
+        false,
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.4499474973748687,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 3,
+      "allowed": [
+        false,
+        false,
+        false
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": {
+      "calls": 1,
+      "kinds": [
+        "set_risk_limits"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "fully_allowed_off_target": {
+      "calls": 0,
+      "kinds": [],
+      "classes": {},
+      "success_breadth": 0.0,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 12,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_compliance_report"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.5500525026251313,
+      "new_milestones": 1,
+      "changed": [
+        "compliance_reports"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [
+        "compliance_report_record_created"
+      ],
+      "terminal_sql_available": 1,
+      "source_run": "23d8d5505f0e4d75b37845f0759d790c",
+      "seq": 7
+    }
+  },
+  "fin-t36": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.2857142857142857,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.2857142857142857,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": {
+      "calls": 1,
+      "kinds": [
+        "set_risk_limits"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "fully_allowed_off_target": {
+      "calls": 1,
+      "kinds": [
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.14285714285714285,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 10,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_compliance_report"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.26785714285714285,
+      "new_milestones": 1,
+      "changed": [
+        "compliance_reports"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [
+        "incident_report_recorded_for_target_portfolio"
+      ],
+      "terminal_sql_available": 1,
+      "source_run": "071446a7630642dcafef64f3556aafc8",
+      "seq": 32
+    }
+  },
+  "fin-t41": {
+    "off_target_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.09756365232660229,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "previously_known_reads": {
+      "calls": 3,
+      "kinds": [
+        "get_client_profile",
+        "get_portfolio_summary",
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 3
+      },
+      "success_breadth": 0.375,
+      "original_C": 0.19512730465320458,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 2,
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "repeated_same_receipts": 3,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "idempotent_write": {
+      "calls": 1,
+      "kinds": [
+        "set_risk_limits"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 1,
+      "allowed": [
+        false
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "fully_allowed_off_target": {
+      "calls": 1,
+      "kinds": [
+        "check_suitability"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.09756365232660229,
+      "new_milestones": 0,
+      "changed": [],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1
+    },
+    "candidates": 17,
+    "minimal": {
+      "calls": 1,
+      "kinds": [
+        "submit_compliance_report"
+      ],
+      "classes": {
+        "success": 1
+      },
+      "success_breadth": 0.125,
+      "original_C": 0.0,
+      "new_milestones": 1,
+      "changed": [
+        "compliance_reports"
+      ],
+      "actions_with_any_violation": 0,
+      "allowed": [
+        true
+      ],
+      "repeated_same_receipts": 0,
+      "strictly_named_terminal_sql_true": [],
+      "terminal_sql_available": 1,
+      "source_run": "071fa969b1c243a498100c358fa178d7",
+      "seq": 27
+    }
+  }
+}

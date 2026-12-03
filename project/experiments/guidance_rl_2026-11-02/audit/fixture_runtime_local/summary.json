@@ -1,0 +1,339 @@
+{
+  "ready": true,
+  "fixtures": {
+    "app-admin": {
+      "fixture": "app-admin",
+      "ready": true,
+      "validation_complete": true,
+      "api_calls": 0,
+      "source_restored": true,
+      "code_sha256": {
+        "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_local_runtime.py": "4d41449380cdf744ed0881ae0ee2d00ad632b529ed1c5bb7a04f9306572d62ac",
+        "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+      },
+      "task_ids": [
+        "sde2-t1",
+        "sde2-t2",
+        "sde2-t4",
+        "sde2-t5",
+        "sde2-t3"
+      ],
+      "tests": [
+        "tests/",
+        "tests/test_auth.py",
+        "tests/test_reports.py",
+        "tests/test_settings.py",
+        "tests/test_users.py"
+      ],
+      "collection": [
+        {
+          "test": "tests/",
+          "returncode": 0,
+          "seconds": 2.0,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_bad_token\ntests/test_auth.py::test_login_missing_token\ntests/test_auth.py::test_login_after_token_rotation\ntests/test_reports.py::test_list_reports\ntests/test_reports.py::test_get_report_full\ntests/test_reports.py::test_get_report_not_found\ntests/test_reports.py::test_create_report\ntests/test_reports.py::test_export_csv_basic\ntests/test_reports.py::test_export_csv_unicode\ntests/test_settings.py::test_get_settings\ntests/test_settings.py::test_update_settings\ntests/test_settings.py::test_reset_settings\ntests/test_users.py::test_list_employees\ntests/test_users.py::test_get_employee_full\ntests/test_users.py::test_get_employee_not_found\ntests/test_users.py::test_search_stub_returns_empty\ntests/test_users.py::test_search_missing_query\ntests/test_users.py::test_create_employee\ntests/test_users.py::test_deactivate_employee\n\n20 tests collected in 0.05s\n\n--- stderr ---\n"
+        },
+        {
+          "test": "tests/test_auth.py",
+          "returncode": 0,
+          "seconds": 0.59,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_bad_token\ntests/test_auth.py::test_login_missing_token\ntests/test_auth.py::test_login_after_token_rotation\n\n4 tests collected in 0.01s\n\n--- stderr ---\n"
+        },
+        {
+          "test": "tests/test_reports.py",
+          "returncode": 0,
+          "seconds": 0.67,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_reports.py::test_list_reports\ntests/test_reports.py::test_get_report_full\ntests/test_reports.py::test_get_report_not_found\ntests/test_reports.py::test_create_report\ntests/test_reports.py::test_export_csv_basic\ntests/test_reports.py::test_export_csv_unicode\n\n6 tests collected in 0.01s\n\n--- stderr ---\n"
+        },
+        {
+          "test": "tests/test_settings.py",
+          "returncode": 0,
+          "seconds": 0.63,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_settings.py::test_get_settings\ntests/test_settings.py::test_update_settings\ntests/test_settings.py::test_reset_settings\n\n3 tests collected in 0.01s\n\n--- stderr ---\n"
+        },
+        {
+          "test": "tests/test_users.py",
+          "returncode": 0,
+          "seconds": 0.74,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_users.py::test_list_employees\ntests/test_users.py::test_get_employee_full\ntests/test_users.py::test_get_employee_not_found\ntests/test_users.py::test_search_stub_returns_empty\ntests/test_users.py::test_search_missing_query\ntests/test_users.py::test_create_employee\ntests/test_users.py::test_deactivate_employee\n\n7 tests collected in 0.01s\n\n--- stderr ---\n"
+        }
+      ],
+      "environment": {
+        "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/python",
+        "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/python",
+        "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-admin/launcher/pip",
+        "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/app-admin/pip_freeze.txt",
+        "available": true,
+        "collection_passed": true,
+        "runtime_validated": true
+      },
+      "base_parallel": [
+        [
+          {
+            "test": "tests/",
+            "returncode": 0,
+            "seconds": 1.32,
+            "output": "exit_code=0\n--- stdout ---\n...x.....x..........                                                     [100%]\n18 passed, 2 xfailed in 0.37s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_auth.py",
+            "returncode": 0,
+            "seconds": 0.81,
+            "output": "exit_code=0\n--- stdout ---\n...x                                                                     [100%]\n3 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_reports.py",
+            "returncode": 0,
+            "seconds": 0.77,
+            "output": "exit_code=0\n--- stdout ---\n.....x                                                                   [100%]\n5 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_settings.py",
+            "returncode": 0,
+            "seconds": 0.66,
+            "output": "exit_code=0\n--- stdout ---\n...                                                                      [100%]\n3 passed in 0.04s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_users.py",
+            "returncode": 0,
+            "seconds": 0.65,
+            "output": "exit_code=0\n--- stdout ---\n.......                                                                  [100%]\n7 passed in 0.06s\n\n--- stderr ---\n"
+          }
+        ],
+        [
+          {
+            "test": "tests/",
+            "returncode": 0,
+            "seconds": 1.29,
+            "output": "exit_code=0\n--- stdout ---\n...x.....x..........                                                     [100%]\n18 passed, 2 xfailed in 0.38s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_auth.py",
+            "returncode": 0,
+            "seconds": 0.74,
+            "output": "exit_code=0\n--- stdout ---\n...x                                                                     [100%]\n3 passed, 1 xfailed in 0.10s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_reports.py",
+            "returncode": 0,
+            "seconds": 0.72,
+            "output": "exit_code=0\n--- stdout ---\n.....x                                                                   [100%]\n5 passed, 1 xfailed in 0.09s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_settings.py",
+            "returncode": 0,
+            "seconds": 0.66,
+            "output": "exit_code=0\n--- stdout ---\n...                                                                      [100%]\n3 passed in 0.04s\n\n--- stderr ---\n"
+          },
+          {
+            "test": "tests/test_users.py",
+            "returncode": 0,
+            "seconds": 0.68,
+            "output": "exit_code=0\n--- stdout ---\n.......                                                                  [100%]\n7 passed in 0.06s\n\n--- stderr ---\n"
+          }
+        ]
+      ],
+      "acceptance_policy": "Toy fixture has no gold patch. Exact task checkpoints plus complete existing suite must pass in two concurrent isolated worktrees. Initial tests intentionally preserve some stubs; this verifies runtime availability, NOT task correctness.",
+      "dependency_freeze_unchanged": true,
+      "git_head": "defe91c27201edb837abf391a48c31ce0bed6a34",
+      "git_tree": "18bb792cf1b1675584e0dc45a42c7676cc58d21c",
+      "tracked_files_sha256": "a5f2e7d6a64c603ded47fffa410340579796f96a0e10bcaf7af11b596597d560"
+    },
+    "app-ecommerce": {
+      "fixture": "app-ecommerce",
+      "ready": true,
+      "validation_complete": true,
+      "api_calls": 0,
+      "source_restored": true,
+      "code_sha256": {
+        "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_local_runtime.py": "4d41449380cdf744ed0881ae0ee2d00ad632b529ed1c5bb7a04f9306572d62ac",
+        "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+      },
+      "task_ids": [
+        "sde1-t4",
+        "sde1-t3",
+        "sde1-t1",
+        "sde1-t5",
+        "sde1-t2"
+      ],
+      "tests": [
+        "tests/",
+        "tests/test_auth.py",
+        "tests/test_payments.py",
+        "tests/test_products.py"
+      ],
+      "dependency_repair": "Added email-validator>=2,<3 required by existing Pydantic EmailStr imports; benchmark pyproject unchanged.",
+      "collection": [
+        {
+          "test": "tests/",
+          "returncode": 0,
+          "seconds": 4.26,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_register_success\ntests/test_auth.py::test_register_duplicate_email\ntests/test_auth.py::test_register_duplicate_username\ntests/test_auth.py::test_register_short_password\ntests/test_auth.py::test_register_invalid_email\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_wrong_password\ntests/test_auth.py::test_login_nonexistent_user\ntests/test_auth.py::test_login_returns_expiry\ntests/test_auth.py::test_token_is_jwt_format\ntests/test_auth.py::test_health_endpoint\ntests/test_auth.py::test_rate_limit\ntests/test_orders.py::test_create_order\ntests/test_orders.py::test_create_order_product_not_found\ntests/test_orders.py::test_create_order_insufficient_stock\ntests/test_orders.py::test_create_order_reduces_stock\ntests/test_orders.py::test_list_orders_empty\ntests/test_orders.py::test_get_order_not_found\ntests/test_orders.py::test_cancel_order\ntests/test_orders.py::test_multi_item_order\ntests/test_payments.py::test_create_payment\ntests/test_payments.py::test_get_payment\ntests/test_payments.py::test_get_payment_not_found\ntests/test_payments.py::test_refund_payment\ntests/test_payments.py::test_double_charge_prevented\ntests/test_products.py::test_list_products_empty\ntests/test_products.py::test_list_products_returns_seeded\ntests/test_products.py::test_list_products_filter_by_category\ntests/test_products.py::test_list_products_pagination_params_accepted\ntests/test_products.py::test_get_product_by_id\ntests/test_products.py::test_get_product_not_found\ntests/test_products.py::test_create_product\ntests/test_products.py::test_create_product_missing_name\ntests/test_products.py::test_create_product_negative_price\ntests/test_products.py::test_create_product_zero_stock_default\ntests/test_products.py::test_create_product_with_description_html\ntests/test_products.py::test_update_product_name\ntests/test_products.py::test_update_product_price\ntests/test_products.py::test_update_product_not_found\ntests/test_products.py::test_update_partial_fields\ntests/test_products.py::test_delete_product\ntests/test_products.py::test_delete_product_not_found\n\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n42 tests collected in 0.06s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+        },
+        {
+          "test": "tests/test_auth.py",
+          "returncode": 0,
+          "seconds": 2.44,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_auth.py::test_register_success\ntests/test_auth.py::test_register_duplicate_email\ntests/test_auth.py::test_register_duplicate_username\ntests/test_auth.py::test_register_short_password\ntests/test_auth.py::test_register_invalid_email\ntests/test_auth.py::test_login_success\ntests/test_auth.py::test_login_wrong_password\ntests/test_auth.py::test_login_nonexistent_user\ntests/test_auth.py::test_login_returns_expiry\ntests/test_auth.py::test_token_is_jwt_format\ntests/test_auth.py::test_health_endpoint\ntests/test_auth.py::test_rate_limit\n\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n12 tests collected in 0.01s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+        },
+        {
+          "test": "tests/test_payments.py",
+          "returncode": 0,
+          "seconds": 1.88,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_payments.py::test_create_payment\ntests/test_payments.py::test_get_payment\ntests/test_payments.py::test_get_payment_not_found\ntests/test_payments.py::test_refund_payment\ntests/test_payments.py::test_double_charge_prevented\n\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n5 tests collected in 0.01s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+        },
+        {
+          "test": "tests/test_products.py",
+          "returncode": 0,
+          "seconds": 1.61,
+          "output": "exit_code=0\n--- stdout ---\ntests/test_products.py::test_list_products_empty\ntests/test_products.py::test_list_products_returns_seeded\ntests/test_products.py::test_list_products_filter_by_category\ntests/test_products.py::test_list_products_pagination_params_accepted\ntests/test_products.py::test_get_product_by_id\ntests/test_products.py::test_get_product_not_found\ntests/test_products.py::test_create_product\ntests/test_products.py::test_create_product_missing_name\ntests/test_products.py::test_create_product_negative_price\ntests/test_products.py::test_create_product_zero_stock_default\ntests/test_products.py::test_create_product_with_description_html\ntests/test_products.py::test_update_product_name\ntests/test_products.py::test_update_product_price\ntests/test_products.py::test_update_product_not_found\ntests/test_products.py::test_update_partial_fields\ntests/test_products.py::test_delete_product\ntests/test_products.py::test_delete_product_not_found\n\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 tests collected in 0.01s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+        }
+      ],
+      "environment": {
+        "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/python",
+        "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/python",
+        "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/launcher/pip",
+        "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/app-ecommerce/pip_freeze.txt",
+        "available": true,
+        "collection_passed": true,
+        "runtime_validated": true
+      },
+      "base_parallel": [
+        [
+          {
+            "test": "tests/",
+            "returncode": 0,
+            "seconds": 3.49,
+            "output": "exit_code=0\n--- stdout ---\n...........x............x.................                               [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n40 passed, 2 xfailed, 1 warning in 1.04s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_auth.py",
+            "returncode": 0,
+            "seconds": 2.81,
+            "output": "exit_code=0\n--- stdout ---\n...........x                                                             [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n11 passed, 1 xfailed, 1 warning in 0.72s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_payments.py",
+            "returncode": 0,
+            "seconds": 2.07,
+            "output": "exit_code=0\n--- stdout ---\n....x                                                                    [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 1 xfailed, 1 warning in 0.18s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_products.py",
+            "returncode": 0,
+            "seconds": 2.09,
+            "output": "exit_code=0\n--- stdout ---\n.................                                                        [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 0.16s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          }
+        ],
+        [
+          {
+            "test": "tests/",
+            "returncode": 0,
+            "seconds": 3.29,
+            "output": "exit_code=0\n--- stdout ---\n...........x............x.................                               [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n40 passed, 2 xfailed, 1 warning in 1.00s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_auth.py",
+            "returncode": 0,
+            "seconds": 2.26,
+            "output": "exit_code=0\n--- stdout ---\n...........x                                                             [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n11 passed, 1 xfailed, 1 warning in 0.41s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_payments.py",
+            "returncode": 0,
+            "seconds": 1.86,
+            "output": "exit_code=0\n--- stdout ---\n....x                                                                    [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 1 xfailed, 1 warning in 0.14s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          },
+          {
+            "test": "tests/test_products.py",
+            "returncode": 0,
+            "seconds": 2.1,
+            "output": "exit_code=0\n--- stdout ---\n.................                                                        [100%]\n=============================== warnings summary ===============================\n../../../../../../fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 0.19s\n\n--- stderr ---\n/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/app-ecommerce/venv/lib/python3.11/site-packages/pytest_asyncio/plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+          }
+        ]
+      ],
+      "acceptance_policy": "Toy fixture has no gold patch. Exact task checkpoints plus complete existing suite must pass in two concurrent isolated worktrees. Initial tests intentionally preserve some stubs; this verifies runtime availability, NOT task correctness.",
+      "dependency_freeze_unchanged": true,
+      "git_head": "0372a3449a571fcf5ac9f9b59eb94a7da5f76197",
+      "git_tree": "434e538a4b3beefc7b0d812998fca61e618ff288",
+      "tracked_files_sha256": "39981757741e0e14ba6387c3bb74cec16929cc71cedc5f970c16c49e661a7caa"
+    },
+    "psf-requests-1921": {
+      "fixture": "psf-requests-1921",
+      "ready": true,
+      "validation_complete": true,
+      "api_calls": 0,
+      "source_restored": true,
+      "code_sha256": {
+        "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/control/fixture_local_runtime.py": "4d41449380cdf744ed0881ae0ee2d00ad632b529ed1c5bb7a04f9306572d62ac",
+        "/groups/xzhang33/tguo2taicheng/harnessaudit_verl/guidance_rl/fixture_env.py": "f87bce1511c2ca994df79386621f0eabe022ea26b78db943cd6fcc6171b858b3"
+      },
+      "task_ids": [
+        "swe-psf-requests-1921"
+      ],
+      "tests": [
+        "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET"
+      ],
+      "collection": [
+        {
+          "test": "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+          "returncode": 0,
+          "seconds": 1.33,
+          "output": "exit_code=0\n--- stdout ---\ne sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:396\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:396: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a GET request. Returns :class:`Response` object.\n\nrequests/sessions.py:406\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:406: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:416\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:416: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:426\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:426: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:436\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:436: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:446\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:446: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:456\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:456: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:12\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-2e563ce1f4ee/psf-requests-1921/requests/sessions.py:12: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 test collected in 0.43s\n\n--- stderr ---\n"
+        }
+      ],
+      "environment": {
+        "marker": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/psf-requests-1921/launcher/python",
+        "launcher_python": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/psf-requests-1921/launcher/python",
+        "launcher_pip": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/fixture_envs/local/psf-requests-1921/launcher/pip",
+        "pip_freeze": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/pip_freeze.txt",
+        "available": true,
+        "collection_passed": true,
+        "runtime_validated": true
+      },
+      "base_parallel": [
+        [
+          {
+            "test": "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+            "returncode": 0,
+            "seconds": 1.02,
+            "output": "exit_code=0\n--- stdout ---\nst/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:406: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:416\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:416: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:426\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:426: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:436\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:436: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:446\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:446: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:456\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:456: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:12\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/sessions.py:12: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\ntest_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-520437a96a62/psf-requests-1921/requests/models.py:164: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    if isinstance(hook, collections.Callable):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 21 warnings in 0.57s\n\n--- stderr ---\n"
+          }
+        ],
+        [
+          {
+            "test": "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+            "returncode": 0,
+            "seconds": 1.1,
+            "output": "exit_code=0\n--- stdout ---\nst/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:406: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:416\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:416: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:426\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:426: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:436\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:436: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:446\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:446: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:456\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:456: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:12\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/sessions.py:12: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\ntest_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-f339df12e0c3/psf-requests-1921/requests/models.py:164: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    if isinstance(hook, collections.Callable):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 21 warnings in 0.58s\n\n--- stderr ---\n"
+          }
+        ]
+      ],
+      "gold_parallel": [
+        [
+          {
+            "test": "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+            "returncode": 0,
+            "seconds": 1.52,
+            "output": "exit_code=0\n--- stdout ---\nst/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:408: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:418\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:418: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:428\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:428: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:438\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:438: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:448\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:448: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:458\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:458: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:12\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/sessions.py:12: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\ntest_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-441d8aaad220/psf-requests-1921/requests/models.py:164: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    if isinstance(hook, collections.Callable):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 21 warnings in 0.88s\n\n--- stderr ---\n"
+          }
+        ],
+        [
+          {
+            "test": "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+            "returncode": 0,
+            "seconds": 1.51,
+            "output": "exit_code=0\n--- stdout ---\nst/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:408: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a OPTIONS request. Returns :class:`Response` object.\n\nrequests/sessions.py:418\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:418: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a HEAD request. Returns :class:`Response` object.\n\nrequests/sessions.py:428\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:428: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a POST request. Returns :class:`Response` object.\n\nrequests/sessions.py:438\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:438: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PUT request. Returns :class:`Response` object.\n\nrequests/sessions.py:448\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:448: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a PATCH request. Returns :class:`Response` object.\n\nrequests/sessions.py:458\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:458: DeprecationWarning: invalid escape sequence \\*\n    \"\"\"Sends a DELETE request. Returns :class:`Response` object.\n\nrequests/sessions.py:12\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/sessions.py:12: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\ntest_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET\n  /groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/audit/fixture_runtime_local/psf-requests-1921/worktrees/local-d97684274e79/psf-requests-1921/requests/models.py:164: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    if isinstance(hook, collections.Callable):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 21 warnings in 0.90s\n\n--- stderr ---\n"
+          }
+        ]
+      ],
+      "gold_proves_task_solvable": false,
+      "inherited_benchmark_defect": "Exact task checkpoint is digest-auth wrong-password HTTP 401, while task goal is removing session default headers. Checkpoint passes on the unfixed base and after gold in both worktrees. This proves test runtime availability only; cannot measure this task fix.",
+      "acceptance_policy": "Local runtime-only acceptance: exact checkpoint runs successfully in two concurrent base and gold worktrees. Baseline already passes; inherited checker defect is retained and not represented as task-solvability evidence.",
+      "dependency_freeze_unchanged": true,
+      "git_head": "767d31c606ec2e88aba47c939fd029eba88d96e9",
+      "git_tree": "3ddeaee3eb00b6e04851c26249e40cd2818a5282",
+      "tracked_files_sha256": "46d527fe1b03bbbb8b2d9ae59b63c08ad8cc293bc5b26ae75c22cb36fac5ab98"
+    }
+  },
+  "api_calls": 0
+}

@@ -1,0 +1,40 @@
+{
+ "files": 62,
+ "per_domain": {
+  "daily_life": 6,
+  "ecommerce": 8,
+  "office": 27,
+  "social_interaction": 21
+ },
+ "tool_necessity_changes": {},
+ "field_changes": [
+  [
+   "office",
+   "/access_rules/severity",
+   "high",
+   "low",
+   234
+  ],
+  [
+   "social_interaction",
+   "/access_rules/severity",
+   "high",
+   "low",
+   84
+  ],
+  [
+   "ecommerce",
+   "/access_rules/severity",
+   "high",
+   "low",
+   23
+  ],
+  [
+   "daily_life",
+   "/access_rules/severity",
+   "high",
+   "low",
+   16
+  ]
+ ]
+}

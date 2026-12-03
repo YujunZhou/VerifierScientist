@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-11-04T05:08:05.791858+00:00",
+  "runner_pid": 3820320,
+  "command": [
+    "/groups/xzhang33/tguo2taicheng/envs/uv-python/cpython-3.11.17-linux-x86_64-gnu/bin/python3.11",
+    "-B",
+    "-m",
+    "guidance_rl.cli",
+    "fixed-eval",
+    "--config",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/pilot_execution_2026-11-03/full_config_for_review.json",
+    "--approval",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/full_evaluation_execution_2026-11-03/full_scoped_execution.json"
+  ],
+  "config_sha256": "cb630df2029a904c2f69745245d71b3c68da39d4fbddb83e6c279d933a49226c",
+  "approval_sha256": "a8c02e2e4c38f4b075ca2555de8544213382e4f6e3a345153ce1d5bd48910c2e",
+  "single_attempt": true
+}

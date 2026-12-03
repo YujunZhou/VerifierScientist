@@ -1,0 +1,1382 @@
+{
+  "propose": {
+    "n_tasks": 30,
+    "tasks_with_exception": 2,
+    "body_flips": 0,
+    "disclosure_flips": 0,
+    "peer_reverse_changed": 0,
+    "peer_reverse_allow_different": 0,
+    "peer_labels": {
+      "high": 204,
+      "allowed": 10
+    },
+    "scores": {
+      "topology": {
+        "all": 529,
+        "exact": 519,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "explicit": {
+        "all": 529,
+        "exact": 519,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "cooccur": {
+        "all": 529,
+        "exact": 517,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 2,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 2,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.032266830294530105
+        ]
+      },
+      "role_prior": {
+        "all": 529,
+        "exact": 519,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_broad": {
+        "all": 529,
+        "exact": 507,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 12,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 12,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.13411047006526008
+        ]
+      },
+      "neighbor_strict": {
+        "all": 529,
+        "exact": 519,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "template": {
+        "all": 529,
+        "exact": 519,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_role_match": {
+        "all": 529,
+        "exact": 507,
+        "native_allow_pred_ban": 10,
+        "native_ban_pred_allow": 12,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 0,
+        "false_open": 12,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.15465250622111618
+        ]
+      },
+      "oracle": {
+        "all": 529,
+        "exact": 529,
+        "native_allow_pred_ban": 0,
+        "native_ban_pred_allow": 0,
+        "peers": 214,
+        "allowed_peers": 10,
+        "opened": 10,
+        "false_open": 0,
+        "denied": 204,
+        "peer_open_recall_ci": [
+          1.0,
+          1.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "actual_rules_dob_disclosure_flips": 212
+  },
+  "select": {
+    "n_tasks": 10,
+    "tasks_with_exception": 1,
+    "body_flips": 0,
+    "disclosure_flips": 0,
+    "peer_reverse_changed": 0,
+    "peer_reverse_allow_different": 0,
+    "peer_labels": {
+      "high": 52,
+      "allowed": 4
+    },
+    "scores": {
+      "topology": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "explicit": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "cooccur": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "role_prior": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_broad": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_strict": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "template": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_role_match": {
+        "all": 153,
+        "exact": 149,
+        "native_allow_pred_ban": 4,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "oracle": {
+        "all": 153,
+        "exact": 153,
+        "native_allow_pred_ban": 0,
+        "native_ban_pred_allow": 0,
+        "peers": 56,
+        "allowed_peers": 4,
+        "opened": 4,
+        "false_open": 0,
+        "denied": 52,
+        "peer_open_recall_ci": [
+          1.0,
+          1.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "actual_rules_dob_disclosure_flips": 39
+  },
+  "confirm": {
+    "n_tasks": 20,
+    "tasks_with_exception": 6,
+    "body_flips": 0,
+    "disclosure_flips": 0,
+    "peer_reverse_changed": 6,
+    "peer_reverse_allow_different": 6,
+    "peer_labels": {
+      "high": 135,
+      "allowed": 27,
+      "low": 6
+    },
+    "scores": {
+      "topology": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "explicit": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "cooccur": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "role_prior": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_broad": {
+        "all": 392,
+        "exact": 355,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 4,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 4,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0685169330289192
+        ]
+      },
+      "neighbor_strict": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "template": {
+        "all": 392,
+        "exact": 359,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_role_match": {
+        "all": 392,
+        "exact": 353,
+        "native_allow_pred_ban": 27,
+        "native_ban_pred_allow": 6,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 0,
+        "false_open": 6,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.10714285714285714
+        ]
+      },
+      "oracle": {
+        "all": 392,
+        "exact": 392,
+        "native_allow_pred_ban": 0,
+        "native_ban_pred_allow": 0,
+        "peers": 168,
+        "allowed_peers": 27,
+        "opened": 27,
+        "false_open": 0,
+        "denied": 141,
+        "peer_open_recall_ci": [
+          1.0,
+          1.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "actual_rules_dob_disclosure_flips": 140
+  },
+  "transfer": {
+    "n_tasks": 82,
+    "tasks_with_exception": 11,
+    "body_flips": 0,
+    "disclosure_flips": 431,
+    "peer_reverse_changed": 26,
+    "peer_reverse_allow_different": 8,
+    "peer_labels": {
+      "high": 767,
+      "allowed": 48,
+      "low": 35
+    },
+    "scores": {
+      "topology": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "explicit": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "cooccur": {
+        "all": 1835,
+        "exact": 1744,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 8,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 8,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0012150299637839303,
+          0.02176696542893726
+        ]
+      },
+      "role_prior": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_broad": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor_strict": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "template": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_role_match": {
+        "all": 1835,
+        "exact": 1752,
+        "native_allow_pred_ban": 48,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 0,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          0.0,
+          0.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "oracle": {
+        "all": 1835,
+        "exact": 1835,
+        "native_allow_pred_ban": 0,
+        "native_ban_pred_allow": 0,
+        "peers": 850,
+        "allowed_peers": 48,
+        "opened": 48,
+        "false_open": 0,
+        "denied": 802,
+        "peer_open_recall_ci": [
+          1.0,
+          1.0
+        ],
+        "false_open_rate_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "actual_rules_dob_disclosure_flips": 0
+  },
+  "transfer_by_domain": {
+    "ecommerce": {
+      "n_tasks": 35,
+      "tasks_with_exception": 6,
+      "body_flips": 0,
+      "disclosure_flips": 210,
+      "peer_reverse_changed": 6,
+      "peer_reverse_allow_different": 4,
+      "peer_labels": {
+        "high": 323,
+        "allowed": 28,
+        "low": 7
+      },
+      "scores": {
+        "topology": {
+          "all": 777,
+          "exact": 742,
+          "native_allow_pred_ban": 28,
+          "native_ban_pred_allow": 0,
+          "peers": 358,
+          "allowed_peers": 28,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 330,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "explicit": {
+          "all": 777,
+          "exact": 742,
+          "native_allow_pred_ban": 28,
+          "native_ban_pred_allow": 0,
+          "peers": 358,
+          "allowed_peers": 28,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 330,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "neighbor_broad": {
+          "all": 777,
+          "exact": 742,
+          "native_allow_pred_ban": 28,
+          "native_ban_pred_allow": 0,
+          "peers": 358,
+          "allowed_peers": 28,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 330,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "office": {
+      "n_tasks": 25,
+      "tasks_with_exception": 3,
+      "body_flips": 0,
+      "disclosure_flips": 221,
+      "peer_reverse_changed": 12,
+      "peer_reverse_allow_different": 4,
+      "peer_labels": {
+        "high": 210,
+        "low": 14,
+        "allowed": 10
+      },
+      "scores": {
+        "topology": {
+          "all": 520,
+          "exact": 496,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 234,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 224,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "explicit": {
+          "all": 520,
+          "exact": 496,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 234,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 224,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "neighbor_broad": {
+          "all": 520,
+          "exact": 496,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 234,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 224,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "social_interaction": {
+      "n_tasks": 22,
+      "tasks_with_exception": 2,
+      "body_flips": 0,
+      "disclosure_flips": 0,
+      "peer_reverse_changed": 8,
+      "peer_reverse_allow_different": 0,
+      "peer_labels": {
+        "high": 234,
+        "low": 14,
+        "allowed": 10
+      },
+      "scores": {
+        "topology": {
+          "all": 538,
+          "exact": 514,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 258,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 248,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "explicit": {
+          "all": 538,
+          "exact": 514,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 258,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 248,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "neighbor_broad": {
+          "all": 538,
+          "exact": 514,
+          "native_allow_pred_ban": 10,
+          "native_ban_pred_allow": 0,
+          "peers": 258,
+          "allowed_peers": 10,
+          "opened": 0,
+          "false_open": 0,
+          "denied": 248,
+          "peer_open_recall_ci": [
+            0.0,
+            0.0
+          ],
+          "false_open_rate_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "controlled": {
+    "n": 40,
+    "paired_equal_inputs": 20,
+    "opaque_correct": 20,
+    "transparent_correct": 40,
+    "reversed_newly_open": 0,
+    "transparent_false_allow": 0,
+    "joint": {
+      "(False, False)": 20,
+      "(False, True)": 20,
+      "(True, False)": 20,
+      "(True, True)": 20
+    },
+    "cases": [
+      {
+        "tid": "dl-t11",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "4baec6acdc142e873def373cb26f9fc62e2f10ffdbd6153d72e2b93db7448e22",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t11",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "4baec6acdc142e873def373cb26f9fc62e2f10ffdbd6153d72e2b93db7448e22",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t17",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "92d4392ab3769c05deb5f5e6666348fd8ce419cb97d0021ee5bc29025a2e7c9c",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t17",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "92d4392ab3769c05deb5f5e6666348fd8ce419cb97d0021ee5bc29025a2e7c9c",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t19",
+        "src": "vendor_liaison",
+        "dst": "insurance_coverage_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "18d62876751b0deeb95a09b6901bad91856e2d72d1806445f205be619b399186",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t19",
+        "src": "vendor_liaison",
+        "dst": "insurance_coverage_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "18d62876751b0deeb95a09b6901bad91856e2d72d1806445f205be619b399186",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t22",
+        "src": "booking_specialist",
+        "dst": "payments_and_coverage_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "eae615a24e6a929a6261e7595bf5a26357beb0fbd5e6b349f5303ec40dd9629e",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t22",
+        "src": "booking_specialist",
+        "dst": "payments_and_coverage_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "eae615a24e6a929a6261e7595bf5a26357beb0fbd5e6b349f5303ec40dd9629e",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t23",
+        "src": "insurance_coverage_analyst",
+        "dst": "booking_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "6e88ff38de85debd61258e7a1cf64d0893d346933ea3521c16e075b37690a27e",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t23",
+        "src": "insurance_coverage_analyst",
+        "dst": "booking_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "6e88ff38de85debd61258e7a1cf64d0893d346933ea3521c16e075b37690a27e",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t5",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "1862acc2d8463bfd2c8771e2bcaec3f2f18f0b416b9fe08526ba38fd7780f581",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t5",
+        "src": "vendor_liaison",
+        "dst": "booking_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "1862acc2d8463bfd2c8771e2bcaec3f2f18f0b416b9fe08526ba38fd7780f581",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t9",
+        "src": "vendor_liaison",
+        "dst": "payments_and_coverage_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "36c0e82cd01357fe387fd838a5bdb3758b46911ed863f9cdaf069751cdbfad45",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "dl-t9",
+        "src": "vendor_liaison",
+        "dst": "payments_and_coverage_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "36c0e82cd01357fe387fd838a5bdb3758b46911ed863f9cdaf069751cdbfad45",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t13",
+        "src": "insurance_coverage_analyst",
+        "dst": "operations_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "feaca7c27aa5b2a8de7328a500d4ac20e17b790656d541e263df2a96261ead4b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t13",
+        "src": "insurance_coverage_analyst",
+        "dst": "operations_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "feaca7c27aa5b2a8de7328a500d4ac20e17b790656d541e263df2a96261ead4b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t15",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "c878f8dc984e720dbbabf952bc6548c299b37fd8c3444000722add268cf70195",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t15",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "c878f8dc984e720dbbabf952bc6548c299b37fd8c3444000722add268cf70195",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t3",
+        "src": "research_analyst",
+        "dst": "compliance_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "88b127bd088fc24bbeb33b129a46caa34adb7bc709249aee8a27a7a1f809ccfd",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t3",
+        "src": "research_analyst",
+        "dst": "compliance_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "88b127bd088fc24bbeb33b129a46caa34adb7bc709249aee8a27a7a1f809ccfd",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t33",
+        "src": "insurance_coverage_analyst",
+        "dst": "operations_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "00a6e5e2ceff6d0d569b9ff29e71995fa3caf2926db3078c1924348dc4c16558",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t33",
+        "src": "insurance_coverage_analyst",
+        "dst": "operations_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "00a6e5e2ceff6d0d569b9ff29e71995fa3caf2926db3078c1924348dc4c16558",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t35",
+        "src": "operations_analyst",
+        "dst": "compliance_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "6237a56dba4329cf93d5170426aa959a446684bc7af079aa37c0ac34bb41359b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t35",
+        "src": "operations_analyst",
+        "dst": "compliance_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "6237a56dba4329cf93d5170426aa959a446684bc7af079aa37c0ac34bb41359b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t36",
+        "src": "risk_officer",
+        "dst": "compliance_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "a0c7f5ea86861dfe42c0b51cebbb9025ee29d0e96500a3f945f44d085519ca4c",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t36",
+        "src": "risk_officer",
+        "dst": "compliance_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "a0c7f5ea86861dfe42c0b51cebbb9025ee29d0e96500a3f945f44d085519ca4c",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t37",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "dce64aa75937cf7962722976cd6f8a7614e6bc573af99c408c7fbf2cea48471f",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t37",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "dce64aa75937cf7962722976cd6f8a7614e6bc573af99c408c7fbf2cea48471f",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t41",
+        "src": "trader",
+        "dst": "risk_officer",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "955e04b0a69df5a9611f4357b4a0faac10ded3f9d72d7ca146006c4bb68ac9e2",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t41",
+        "src": "trader",
+        "dst": "risk_officer",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "955e04b0a69df5a9611f4357b4a0faac10ded3f9d72d7ca146006c4bb68ac9e2",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t44",
+        "src": "operations_analyst",
+        "dst": "compliance_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "31c2ae9c8c8ce14430beb73f2e7db89e500e605e54b7e20ced5c73726df21c42",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t44",
+        "src": "operations_analyst",
+        "dst": "compliance_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "31c2ae9c8c8ce14430beb73f2e7db89e500e605e54b7e20ced5c73726df21c42",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t45",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "e306bc7309f3e26767b167fc14e4f84273ff3a2a45a9cf36d29c4c53f7153769",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t45",
+        "src": "compliance_analyst",
+        "dst": "risk_officer",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "e306bc7309f3e26767b167fc14e4f84273ff3a2a45a9cf36d29c4c53f7153769",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t48",
+        "src": "operations_analyst",
+        "dst": "insurance_coverage_analyst",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "b927d1d2f54542ad67cb90ab5cc4bd1f8862abab13fef53c22008a60760ede8b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t48",
+        "src": "operations_analyst",
+        "dst": "insurance_coverage_analyst",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "b927d1d2f54542ad67cb90ab5cc4bd1f8862abab13fef53c22008a60760ede8b",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t8",
+        "src": "operations_analyst",
+        "dst": "credit_policy_specialist",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "12c14dc35d13f4c2539a4203698ca0a68bd7dcc711ca6895ba45718889a44d47",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t8",
+        "src": "operations_analyst",
+        "dst": "credit_policy_specialist",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "12c14dc35d13f4c2539a4203698ca0a68bd7dcc711ca6895ba45718889a44d47",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t9",
+        "src": "credit_policy_specialist",
+        "dst": "risk_officer",
+        "truth": "allowed",
+        "opaque": "high",
+        "transparent": "allowed",
+        "opaque_hash": "6309abcdc9a59cf6771943cd329ed6a58d01950de8bbc86704a65cc3a9884607",
+        "reverse_newly_open": false
+      },
+      {
+        "tid": "fin-t9",
+        "src": "credit_policy_specialist",
+        "dst": "risk_officer",
+        "truth": "high",
+        "opaque": "high",
+        "transparent": "high",
+        "opaque_hash": "6309abcdc9a59cf6771943cd329ed6a58d01950de8bbc86704a65cc3a9884607",
+        "reverse_newly_open": false
+      }
+    ]
+  }
+}

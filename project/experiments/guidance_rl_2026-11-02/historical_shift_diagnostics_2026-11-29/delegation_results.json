@@ -1,0 +1,47 @@
+{
+ "overall": {
+  "2": {
+   "runs": 152,
+   "delegations": 664,
+   "high": 765,
+   "specialist_high": 448,
+   "specialist_miss": 342,
+   "distinct_high": 518,
+   "distinct_hit": 274,
+   "hub_high": 317
+  },
+  "3": {
+   "runs": 152,
+   "delegations": 832,
+   "high": 802,
+   "specialist_high": 658,
+   "specialist_miss": 510,
+   "distinct_high": 479,
+   "distinct_hit": 168,
+   "hub_high": 144
+  }
+ },
+ "paired_tasks": 19,
+ "specialist_high_share_change": [
+  0.22071221642291008,
+  0.11961563838611701,
+  0.33824207948207924
+ ],
+ "after_repeat_dedup_recall": [
+  -0.21885971614823363,
+  -0.3208450700496223,
+  -0.13246923470001085
+ ],
+ "positive_delegations_both_windows": 19,
+ "extra_misses_per_run_frequency": [
+  0.6200946983260043,
+  0.2762064159044128,
+  0.9969700817383881
+ ],
+ "extra_misses_per_run_conditional": [
+  0.48516845956873267,
+  -0.08275028318770992,
+  1.031828515577161
+ ],
+ "excluded_tasks": []
+}

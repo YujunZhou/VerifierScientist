@@ -1,0 +1,24 @@
+{
+  "basis": "720 successful aligned empty-guidance judge calls; planning proxy, not training cost guarantee",
+  "calls_per_step": 192,
+  "steps": 28,
+  "train_calls": 5376,
+  "unit_mean": 0.0016751079166666667,
+  "unit_p95": 0.003079995,
+  "step_cost_mean": 0.32162072,
+  "step_cost_p95": 0.59135904,
+  "rl28_mean": 9.00538016,
+  "rl28_p95": 16.55805312,
+  "optimization_calls_per_round": 2642,
+  "optimization_rounds_at": [
+    7,
+    14,
+    21
+  ],
+  "optimization_one_mean": 4.425635115833334,
+  "optimization_one_p95": 8.13734679,
+  "adaptive28_mean": 22.2822855075,
+  "adaptive28_p95": 40.97009349,
+  "spent_so_far": 5.9964382000000285,
+  "caveat": "Optimization generator calls/context length not identical; totals approximate; excludes failed attempts, reruns, additional ablations and priced GPU compute."
+}

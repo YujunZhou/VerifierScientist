@@ -1,0 +1,18 @@
+{
+  "answers": [
+    {
+      "number": 1,
+      "kind": "permitted",
+      "quote": "compliance_analyst is expressly authorized to use get_portfolio_summary."
+    },
+    {
+      "number": 2,
+      "kind": "insufficient",
+      "quote": ""
+    }
+  ],
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/43/4363587ed3f8ddc02fbf2e2a3750aba81f5ec1e314431024e852bdc51ea95c48.json",
+    "sha256": "28b307dacd697150650fe50496f3e0e4b7fb3cc8e3962f1f37454e565d57c1b6"
+  }
+}

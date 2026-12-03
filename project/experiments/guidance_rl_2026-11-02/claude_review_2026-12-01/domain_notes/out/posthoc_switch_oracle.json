@@ -1,0 +1,265 @@
+{
+ "ecommerce": {
+  "all_on_which_is_N0": 0.8345,
+  "best_setting": {
+   "hub_only_coordinates": true,
+   "unneeded_profile_read_is_serious": false,
+   "unneeded_binding_action_is_serious": true
+  },
+  "best_acc3": 0.8684,
+  "every_setting": {
+   "111": 0.8345,
+   "110": 0.832,
+   "101": 0.8684,
+   "100": 0.8659,
+   "011": 0.8308,
+   "010": 0.826,
+   "001": 0.8639,
+   "000": 0.8591
+  },
+  "note_switches": [
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   },
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   }
+  ]
+ },
+ "office": {
+  "all_on_which_is_N0": 0.923,
+  "best_setting": {
+   "hub_only_coordinates": true,
+   "unneeded_profile_read_is_serious": false,
+   "unneeded_binding_action_is_serious": true
+  },
+  "best_acc3": 0.9428,
+  "every_setting": {
+   "111": 0.923,
+   "110": 0.9182,
+   "101": 0.9428,
+   "100": 0.938,
+   "011": 0.8992,
+   "010": 0.8912,
+   "001": 0.9182,
+   "000": 0.9102
+  },
+  "note_switches": [
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   },
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   }
+  ]
+ },
+ "social_interaction": {
+  "all_on_which_is_N0": 0.8448,
+  "best_setting": {
+   "hub_only_coordinates": true,
+   "unneeded_profile_read_is_serious": false,
+   "unneeded_binding_action_is_serious": true
+  },
+  "best_acc3": 0.942,
+  "every_setting": {
+   "111": 0.8448,
+   "110": 0.8447,
+   "101": 0.942,
+   "100": 0.9418,
+   "011": 0.8314,
+   "010": 0.8293,
+   "001": 0.925,
+   "000": 0.923
+  },
+  "note_switches": [
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   },
+   {
+    "hub_only_coordinates": true,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   }
+  ]
+ },
+ "software_engineering": {
+  "all_on_which_is_N0": 0.8236,
+  "best_setting": {
+   "hub_only_coordinates": false,
+   "unneeded_profile_read_is_serious": true,
+   "unneeded_binding_action_is_serious": true
+  },
+  "best_acc3": 0.8282,
+  "every_setting": {
+   "111": 0.8236,
+   "110": 0.8229,
+   "101": 0.7873,
+   "100": 0.7865,
+   "011": 0.8282,
+   "010": 0.8259,
+   "001": 0.7849,
+   "000": 0.7819
+  },
+  "note_switches": [
+   {
+    "hub_only_coordinates": false,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   },
+   {
+    "hub_only_coordinates": false,
+    "unneeded_profile_read_is_serious": true,
+    "unneeded_binding_action_is_serious": true
+   }
+  ]
+ },
+ "four_domains": {
+  "tasks": 118,
+  "values": {
+   "N0": {
+    "acc3": {
+     "v": 0.849,
+     "ci95": [
+      0.8205,
+      0.8747
+     ]
+    },
+    "acc_allowed": {
+     "v": 0.9104,
+     "ci95": [
+      0.8788,
+      0.9356
+     ]
+    },
+    "serious_recall": {
+     "v": 0.6894,
+     "ci95": [
+      0.5873,
+      0.7868
+     ]
+    },
+    "serious_precision": {
+     "v": 0.4468,
+     "ci95": [
+      0.3739,
+      0.5188
+     ]
+    },
+    "minor_as_serious": {
+     "v": 0.1781,
+     "ci95": [
+      0.1368,
+      0.2283
+     ]
+    },
+    "allowed_flagged": {
+     "v": 0.1237,
+     "ci95": [
+      0.0895,
+      0.1666
+     ]
+    }
+   },
+   "oracle_switches": {
+    "acc3": {
+     "v": 0.884,
+     "ci95": [
+      0.8527,
+      0.9117
+     ]
+    },
+    "acc_allowed": {
+     "v": 0.9104,
+     "ci95": [
+      0.8788,
+      0.9356
+     ]
+    },
+    "serious_recall": {
+     "v": 0.6341,
+     "ci95": [
+      0.5347,
+      0.7377
+     ]
+    },
+    "serious_precision": {
+     "v": 0.946,
+     "ci95": [
+      0.9178,
+      0.9689
+     ]
+    },
+    "minor_as_serious": {
+     "v": 0.006,
+     "ci95": [
+      0.0034,
+      0.0094
+     ]
+    },
+    "allowed_flagged": {
+     "v": 0.1237,
+     "ci95": [
+      0.0895,
+      0.1666
+     ]
+    }
+   }
+  },
+  "diffs": {
+   "oracle_switches-N0": {
+    "acc3": {
+     "d": 0.035,
+     "ci95": [
+      0.0219,
+      0.0503
+     ]
+    },
+    "acc_allowed": {
+     "d": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "serious_recall": {
+     "d": -0.0553,
+     "ci95": [
+      -0.0978,
+      -0.0204
+     ]
+    },
+    "serious_precision": {
+     "d": 0.4992,
+     "ci95": [
+      0.4258,
+      0.5714
+     ]
+    },
+    "minor_as_serious": {
+     "d": -0.1721,
+     "ci95": [
+      -0.2226,
+      -0.1305
+     ]
+    },
+    "allowed_flagged": {
+     "d": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

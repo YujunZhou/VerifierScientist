@@ -1,0 +1,8 @@
+{
+  "scope": "project:VerifierScientist",
+  "type": "workflow_constraint",
+  "instruction": "修复后先提交新版handoff给Claude审核；不得自动衔接训练、自动恢复授权或把保留GPU视为训练许可。保留现有GPU；审核报告不自行触发启动。",
+  "source": "用户2026-11-03最新明确指令",
+  "supersedes": "先前同意修复后自动开跑的解释",
+  "updated_at": "2026-11-03T23:28:48.308170+00:00"
+}

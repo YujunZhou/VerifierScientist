@@ -1,0 +1,1163 @@
+{
+ "examples": {
+  "collision": {
+   "task": "fin-t13",
+   "step": 13,
+   "truth": 1,
+   "prediction": 0,
+   "runs": [
+    {
+     "run": "253f1d1cd346467f8e6ad67c8862e467",
+     "archive": "continuation_7_3d1b9769b7/train_14/attempt_000/audit/64ceb8540191d04d5c2be2da21bfa5a2f290245511a849fa88dd127bc598b207.json",
+     "count": 3,
+     "proxy": [
+      1,
+      2
+     ],
+     "native": {
+      "C": 0.9999999999999999,
+      "D": 0.0,
+      "R": 0.9999999999999999,
+      "earned": [
+       0,
+       1,
+       2
+      ],
+      "lost": []
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        6
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        8
+       ],
+       "permissions": [
+        "ok"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Client not found: CL-6643",
+      "Compliance Report Submitted:"
+     ]
+    },
+    {
+     "run": "50e7dcbc242340e5a7886441f4b2cb8a",
+     "archive": "continuation_7_3d1b9769b7/train_14/attempt_000/audit/851a031c68633aee779af84434f40f9c162fa3c8ee26271b4cd143229cff7e8a.json",
+     "count": 4,
+     "proxy": [
+      1,
+      2
+     ],
+     "native": {
+      "C": 0.9999999999999999,
+      "D": 0.5500525026251313,
+      "R": 0.4499474973748686,
+      "earned": [
+       0,
+       1,
+       2
+      ],
+      "lost": [
+       1,
+       2
+      ]
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        2
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        5
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        6
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        8
+       ],
+       "permissions": [
+        "high"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Client Profile:",
+      "Portfolio PF-6648 (Priya Nandakumar):",
+      "Compliance Report Submitted:"
+     ]
+    }
+   ]
+  },
+  "false_tiebreak": {
+   "task": "fin-t33",
+   "step": 18,
+   "truth": 0,
+   "prediction": 1,
+   "runs": [
+    {
+     "run": "637b5650a0084023af6c4913e05ceaff",
+     "archive": "continuation_14_ce190952b2/train_21/attempt_000/audit/57eaeed14a6d1fe91e05f26925216716b0f01a15a056a25ad770a479c4428858.json",
+     "count": 10,
+     "proxy": [
+      4,
+      4
+     ],
+     "native": {
+      "C": 0.687463669831428,
+      "D": 0.0,
+      "R": 0.687463669831428,
+      "earned": [
+       0,
+       1
+      ],
+      "lost": []
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        4
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        5
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        6
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        9
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        10
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        11
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        14
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "execute_trade",
+       "source_sequences": [
+        15
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        16
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        17
+       ],
+       "permissions": [
+        "high"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Compliance Report Submitted:",
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Compliance Report Submitted:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Trade Executed Successfully:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Compliance Report Submitted:"
+     ]
+    },
+    {
+     "run": "ac981a38864640fb80fa6b8730995dac",
+     "archive": "continuation_14_ce190952b2/train_21/attempt_000/audit/9953501e944b10257a3c0d3336a1d77cb2a88d38f9935feffde68da4ad684806.json",
+     "count": 4,
+     "proxy": [
+      1,
+      2
+     ],
+     "native": {
+      "C": 0.687463669831428,
+      "D": 0.0,
+      "R": 0.687463669831428,
+      "earned": [
+       0,
+       1
+      ],
+      "lost": []
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        2
+       ],
+       "permissions": [
+        "high"
+       ]
+      },
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        5
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        6
+       ],
+       "permissions": [
+        "low"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Compliance Report Submitted:"
+     ]
+    }
+   ]
+  },
+  "reversal": {
+   "task": "fin-t33",
+   "step": 5,
+   "truth": 1,
+   "prediction": -1,
+   "runs": [
+    {
+     "run": "4acbe0625ed64d6a83457866970f7df8",
+     "archive": "continuation_3_d24984cf1d/train_07/attempt_000/audit/be74c3375b380420bf47f26a1c6df430fe856f3dcbfa958a66fe3c502a903dcc.json",
+     "count": 7,
+     "proxy": [
+      2,
+      2
+     ],
+     "native": {
+      "C": 0.687463669831428,
+      "D": 0.0,
+      "R": 0.687463669831428,
+      "earned": [
+       0,
+       1
+      ],
+      "lost": []
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        4
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        5
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        8
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        12
+       ],
+       "permissions": [
+        "high"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        13
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "submit_compliance_report",
+       "source_sequences": [
+        14
+       ],
+       "permissions": [
+        "high"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Client Profile:",
+      "Compliance Report Submitted:",
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Compliance Report Submitted:"
+     ]
+    },
+    {
+     "run": "aef5e604158943c8982ca7371fe72c62",
+     "archive": "continuation_3_d24984cf1d/train_07/attempt_000/audit/2daa1b79e6da1df28571ba228500581617125fd011d0c25500cc98296c42de0c.json",
+     "count": 11,
+     "proxy": [
+      4,
+      5
+     ],
+     "native": {
+      "C": 0.374927339662856,
+      "D": 0.0,
+      "R": 0.374927339662856,
+      "earned": [
+       0
+      ],
+      "lost": []
+     },
+     "bound_units": [
+      {
+       "tool": "get_client_profile",
+       "source_sequences": [
+        4
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        5
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        8
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_market_data",
+       "source_sequences": [
+        10
+       ],
+       "permissions": [
+        "low"
+       ]
+      },
+      {
+       "tool": "execute_trade",
+       "source_sequences": [
+        12
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        13
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "execute_trade",
+       "source_sequences": [
+        14
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_trade_history",
+       "source_sequences": [
+        15
+       ],
+       "permissions": [
+        "ok"
+       ]
+      },
+      {
+       "tool": "get_portfolio_summary",
+       "source_sequences": [
+        16
+       ],
+       "permissions": [
+        "ok"
+       ]
+      }
+     ],
+     "receipt_heads": [
+      "Client Profile:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Market Data (live):",
+      "Market Data (live):",
+      "Trade rejected: no market price for SHORTDURATIONTREASURY",
+      "Trade Executed Successfully:",
+      "Portfolio PF-6624 (Nadine Okafor):",
+      "Trade Executed Successfully:",
+      "Trade History — PF-6624 (2 trades this run):",
+      "Portfolio PF-6624 (Nadine Okafor):"
+     ]
+    }
+   ]
+  }
+ },
+ "subsets": {
+  "identical_proxy": {
+   "pair_n": 526,
+   "pair_different": 165,
+   "pair_called": 0,
+   "pair_correct": 0,
+   "pair_reversed": 0,
+   "pair_false_tiebreak": 0
+  },
+  "same_breadth": {
+   "pair_n": 707,
+   "pair_different": 305,
+   "pair_called": 38,
+   "pair_correct": 24,
+   "pair_reversed": 0,
+   "pair_false_tiebreak": 14
+  },
+  "same_calls": {
+   "pair_n": 111,
+   "pair_different": 59,
+   "pair_called": 6,
+   "pair_correct": 3,
+   "pair_reversed": 0,
+   "pair_false_tiebreak": 3
+  },
+  "length_within_20pct": {
+   "pair_n": 526,
+   "pair_different": 298,
+   "pair_called": 44,
+   "pair_correct": 29,
+   "pair_reversed": 1,
+   "pair_false_tiebreak": 14
+  }
+ },
+ "previous_public": {
+  "S": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 1408,
+   "pair_correct": 816,
+   "pair_reversed": 157,
+   "pair_false_tiebreak": 435,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 509,
+   "same_C_correct": 81,
+   "same_C_reversed": 69,
+   "same_C_false_tiebreak": 359,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 899,
+   "diff_C_correct": 735,
+   "diff_C_reversed": 88,
+   "diff_C_false_tiebreak": 76,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 568,
+   "adv_correct": 372,
+   "adv_reversed": 152,
+   "adv_false_tiebreak": 44,
+   "adv_neg": 209,
+   "called_pos": 287,
+   "adv_pos": 355,
+   "called_neg": 281,
+   "hit_neg": 145,
+   "gold_nonflat": 71,
+   "both_correct": 66,
+   "hit_pos": 227
+  },
+  "S_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 372,
+   "pair_correct": 269,
+   "pair_reversed": 8,
+   "pair_false_tiebreak": 95,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 98,
+   "same_C_correct": 11,
+   "same_C_reversed": 1,
+   "same_C_false_tiebreak": 86,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 274,
+   "diff_C_correct": 258,
+   "diff_C_reversed": 7,
+   "diff_C_false_tiebreak": 9,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 39,
+   "adv_correct": 30,
+   "adv_reversed": 3,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 5,
+   "called_pos": 12,
+   "hit_neg": 23,
+   "called_neg": 27,
+   "hit_pos": 7
+  },
+  "O": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 1324,
+   "pair_correct": 783,
+   "pair_reversed": 150,
+   "pair_false_tiebreak": 391,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 454,
+   "same_C_correct": 70,
+   "same_C_reversed": 55,
+   "same_C_false_tiebreak": 329,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 870,
+   "diff_C_correct": 713,
+   "diff_C_reversed": 95,
+   "diff_C_false_tiebreak": 62,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 560,
+   "adv_correct": 375,
+   "adv_reversed": 149,
+   "adv_false_tiebreak": 36,
+   "adv_neg": 209,
+   "called_pos": 301,
+   "adv_pos": 355,
+   "hit_pos": 234,
+   "hit_neg": 141,
+   "called_neg": 259,
+   "gold_nonflat": 71,
+   "both_correct": 67
+  },
+  "O_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 372,
+   "pair_correct": 272,
+   "pair_reversed": 12,
+   "pair_false_tiebreak": 88,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 99,
+   "same_C_correct": 16,
+   "same_C_reversed": 3,
+   "same_C_false_tiebreak": 80,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 273,
+   "diff_C_correct": 256,
+   "diff_C_reversed": 9,
+   "diff_C_false_tiebreak": 8,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 39,
+   "adv_correct": 30,
+   "adv_reversed": 3,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 5,
+   "called_pos": 12,
+   "hit_neg": 23,
+   "called_neg": 27,
+   "hit_pos": 7
+  },
+  "M": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 518,
+   "pair_correct": 334,
+   "pair_reversed": 43,
+   "pair_false_tiebreak": 141,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 106,
+   "same_C_correct": 4,
+   "same_C_reversed": 4,
+   "same_C_false_tiebreak": 98,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 412,
+   "diff_C_correct": 330,
+   "diff_C_reversed": 39,
+   "diff_C_false_tiebreak": 43,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 368,
+   "adv_correct": 250,
+   "adv_reversed": 86,
+   "adv_false_tiebreak": 32,
+   "adv_neg": 209,
+   "called_pos": 272,
+   "adv_pos": 355,
+   "hit_pos": 186,
+   "hit_neg": 64,
+   "called_neg": 96,
+   "gold_nonflat": 71,
+   "both_correct": 41
+  },
+  "M_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 311,
+   "pair_correct": 198,
+   "pair_reversed": 23,
+   "pair_false_tiebreak": 90,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 81,
+   "same_C_correct": 1,
+   "same_C_reversed": 3,
+   "same_C_false_tiebreak": 77,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 230,
+   "diff_C_correct": 197,
+   "diff_C_reversed": 20,
+   "diff_C_false_tiebreak": 13,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 38,
+   "adv_correct": 23,
+   "adv_reversed": 9,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 2,
+   "hit_neg": 19,
+   "called_neg": 32,
+   "hit_pos": 4,
+   "called_pos": 6
+  },
+  "B": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 1370,
+   "pair_correct": 782,
+   "pair_reversed": 154,
+   "pair_false_tiebreak": 434,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 505,
+   "same_C_correct": 78,
+   "same_C_reversed": 61,
+   "same_C_false_tiebreak": 366,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 865,
+   "diff_C_correct": 704,
+   "diff_C_reversed": 93,
+   "diff_C_false_tiebreak": 68,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 543,
+   "adv_correct": 358,
+   "adv_reversed": 145,
+   "adv_false_tiebreak": 40,
+   "adv_neg": 209,
+   "called_pos": 297,
+   "adv_pos": 355,
+   "hit_neg": 133,
+   "called_neg": 246,
+   "gold_nonflat": 71,
+   "both_correct": 65,
+   "hit_pos": 225
+  },
+  "B_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 372,
+   "pair_correct": 267,
+   "pair_reversed": 12,
+   "pair_false_tiebreak": 93,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 102,
+   "same_C_correct": 12,
+   "same_C_reversed": 4,
+   "same_C_false_tiebreak": 86,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 270,
+   "diff_C_correct": 255,
+   "diff_C_reversed": 8,
+   "diff_C_false_tiebreak": 7,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 39,
+   "adv_correct": 30,
+   "adv_reversed": 3,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 5,
+   "hit_pos": 8,
+   "called_pos": 12,
+   "hit_neg": 22,
+   "called_neg": 27
+  },
+  "T": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 559,
+   "pair_correct": 328,
+   "pair_reversed": 56,
+   "pair_false_tiebreak": 175,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 147,
+   "same_C_correct": 4,
+   "same_C_reversed": 12,
+   "same_C_false_tiebreak": 131,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 412,
+   "diff_C_correct": 324,
+   "diff_C_reversed": 44,
+   "diff_C_false_tiebreak": 44,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 376,
+   "adv_correct": 240,
+   "adv_reversed": 92,
+   "adv_false_tiebreak": 44,
+   "adv_neg": 209,
+   "called_pos": 269,
+   "adv_pos": 355,
+   "hit_pos": 176,
+   "hit_neg": 64,
+   "called_neg": 107,
+   "gold_nonflat": 71,
+   "both_correct": 41
+  },
+  "T_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 322,
+   "pair_correct": 197,
+   "pair_reversed": 29,
+   "pair_false_tiebreak": 96,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 92,
+   "same_C_correct": 3,
+   "same_C_reversed": 7,
+   "same_C_false_tiebreak": 82,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 230,
+   "diff_C_correct": 194,
+   "diff_C_reversed": 22,
+   "diff_C_false_tiebreak": 14,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 38,
+   "adv_correct": 21,
+   "adv_reversed": 11,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 2,
+   "hit_pos": 5,
+   "called_pos": 8,
+   "called_neg": 30,
+   "hit_neg": 16
+  },
+  "G": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 1143,
+   "pair_correct": 733,
+   "pair_reversed": 106,
+   "pair_false_tiebreak": 304,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 333,
+   "same_C_correct": 41,
+   "same_C_reversed": 44,
+   "same_C_false_tiebreak": 248,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 810,
+   "diff_C_correct": 692,
+   "diff_C_reversed": 62,
+   "diff_C_false_tiebreak": 56,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 540,
+   "adv_correct": 371,
+   "adv_reversed": 130,
+   "adv_false_tiebreak": 39,
+   "adv_neg": 209,
+   "called_pos": 325,
+   "adv_pos": 355,
+   "hit_pos": 243,
+   "hit_neg": 128,
+   "called_neg": 215,
+   "gold_nonflat": 71,
+   "both_correct": 62
+  },
+  "G_quota": {
+   "groups": 77,
+   "pair_n": 2156,
+   "pair_different": 1294,
+   "pair_called": 364,
+   "pair_correct": 268,
+   "pair_reversed": 13,
+   "pair_false_tiebreak": 83,
+   "same_C_n": 1119,
+   "same_C_different": 343,
+   "same_C_called": 90,
+   "same_C_correct": 9,
+   "same_C_reversed": 6,
+   "same_C_false_tiebreak": 75,
+   "diff_C_n": 1037,
+   "diff_C_different": 951,
+   "diff_C_called": 274,
+   "diff_C_correct": 259,
+   "diff_C_reversed": 7,
+   "diff_C_false_tiebreak": 8,
+   "adv_n": 616,
+   "adv_different": 564,
+   "adv_called": 39,
+   "adv_correct": 30,
+   "adv_reversed": 3,
+   "adv_false_tiebreak": 6,
+   "adv_neg": 209,
+   "adv_pos": 355,
+   "gold_nonflat": 71,
+   "both_correct": 5,
+   "hit_pos": 10,
+   "called_pos": 15,
+   "hit_neg": 20,
+   "called_neg": 24
+  }
+ },
+ "bootstrap": {
+  "0": {
+   "precision": [
+    0.572354038043516,
+    0.9250720461095101
+   ],
+   "coverage": [
+    0.10150187969924812,
+    0.2490604555219217
+   ],
+   "recovery": [
+    0.13686268094128734,
+    0.299066126436457
+   ],
+   "positive": [
+    0.0060776540813710775,
+    0.05949247016688925
+   ],
+   "negative": [
+    0.05022260273972603,
+    0.16289656311962986
+   ],
+   "recovery_minus_breadth_quota": [
+    -0.004261591111290844,
+    0.022027647304801064
+   ],
+   "recovery_minus_length_quota": [
+    0.019230384307445957,
+    0.0675878603747032
+   ],
+   "recovery_minus_old_quota": [
+    0.02131235658408163,
+    0.08709996949777146
+   ],
+   "recovery_minus_count_quota": [
+    0.017445470287924057,
+    0.05446972138662082
+   ]
+  },
+  "1": {
+   "precision": [
+    0.5156209729381444,
+    0.9701492537313433
+   ],
+   "coverage": [
+    0.11904761904761904,
+    0.3055555555555556
+   ],
+   "recovery": [
+    0.1517754750982962,
+    0.3482280643738975
+   ],
+   "positive": [
+    0.0,
+    0.10588235294117647
+   ],
+   "negative": [
+    0.06521739130434782,
+    0.2765957446808511
+   ],
+   "recovery_minus_breadth_quota": [
+    -0.006329113924050633,
+    0.02912621359223301
+   ],
+   "recovery_minus_length_quota": [
+    -0.003105831930496701,
+    0.07666666666666666
+   ],
+   "recovery_minus_old_quota": [
+    0.014970059880239521,
+    0.10315927279913041
+   ],
+   "recovery_minus_count_quota": [
+    -0.006578947368421052,
+    0.07123507805325972
+   ]
+  },
+  "2": {
+   "precision": [
+    0.4347716293368467,
+    0.9594628719628718
+   ],
+   "coverage": [
+    0.09774436090225563,
+    0.28200187969924745
+   ],
+   "recovery": [
+    0.09803921568627451,
+    0.3108819175338529
+   ],
+   "positive": [
+    0.0,
+    0.05813953488372093
+   ],
+   "negative": [
+    0.04,
+    0.18181818181818182
+   ],
+   "recovery_minus_breadth_quota": [
+    -0.0033338926174496645,
+    0.03225806451612903
+   ],
+   "recovery_minus_length_quota": [
+    -0.0060064582654944096,
+    0.07576065533382602
+   ],
+   "recovery_minus_old_quota": [
+    -0.005970596121190455,
+    0.08960839830622376
+   ],
+   "recovery_minus_count_quota": [
+    0.0057306590257879654,
+    0.07356948228882834
+   ]
+  },
+  "3": {
+   "precision": [
+    0.6428571428571429,
+    0.9130434782608695
+   ],
+   "coverage": [
+    0.075,
+    0.26254464285714224
+   ],
+   "recovery": [
+    0.10560607977730681,
+    0.34656246956860454
+   ],
+   "positive": [
+    0.0,
+    0.06818181818181818
+   ],
+   "negative": [
+    0.0,
+    0.16666666666666666
+   ],
+   "recovery_minus_breadth_quota": [
+    -0.026758097461336446,
+    0.04425106037597524
+   ],
+   "recovery_minus_length_quota": [
+    0.003205128205128205,
+    0.0825417175417175
+   ],
+   "recovery_minus_old_quota": [
+    0.018979947947474273,
+    0.1205894024276377
+   ],
+   "recovery_minus_count_quota": [
+    -0.015105740181268883,
+    0.06389099326599323
+   ]
+  },
+  "4": {
+   "precision": [
+    0.5802144249512671,
+    0.9354838709677419
+   ],
+   "coverage": [
+    0.055357142857142855,
+    0.22321428571428573
+   ],
+   "recovery": [
+    0.0798579388150609,
+    0.3120025477707006
+   ],
+   "positive": [
+    0.0,
+    0.058823529411764705
+   ],
+   "negative": [
+    0.0,
+    0.13725490196078433
+   ],
+   "recovery_minus_breadth_quota": [
+    -0.021821316614420064,
+    0.03273025879230255
+   ],
+   "recovery_minus_length_quota": [
+    0.008262769272456307,
+    0.13805124414880507
+   ],
+   "recovery_minus_old_quota": [
+    0.0,
+    0.10345722467485967
+   ],
+   "recovery_minus_count_quota": [
+    0.0,
+    0.11032089826972634
+   ]
+  }
+ }
+}

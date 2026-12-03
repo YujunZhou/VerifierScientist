@@ -1,0 +1,136 @@
+{
+ "ecommerce": {
+  "tasks": 35,
+  "cells": 1762,
+  "serious_share": 0.351,
+  "rule": {
+   "acc": 0.787,
+   "recall": 0.862,
+   "false_serious": 0.253
+  },
+  "2_answers": {
+   "acc": 0.868,
+   "recall": 0.799,
+   "false_serious": 0.094,
+   "acc_p10": 0.799
+  },
+  "4_answers": {
+   "acc": 0.88,
+   "recall": 0.801,
+   "false_serious": 0.076,
+   "acc_p10": 0.833
+  },
+  "8_answers": {
+   "acc": 0.891,
+   "recall": 0.776,
+   "false_serious": 0.045,
+   "acc_p10": 0.861
+  }
+ },
+ "office": {
+  "tasks": 25,
+  "cells": 1137,
+  "serious_share": 0.437,
+  "rule": {
+   "acc": 0.752,
+   "recall": 0.932,
+   "false_serious": 0.388
+  },
+  "2_answers": {
+   "acc": 0.755,
+   "recall": 0.695,
+   "false_serious": 0.195,
+   "acc_p10": 0.67
+  },
+  "4_answers": {
+   "acc": 0.792,
+   "recall": 0.768,
+   "false_serious": 0.187,
+   "acc_p10": 0.733
+  },
+  "8_answers": {
+   "acc": 0.81,
+   "recall": 0.816,
+   "false_serious": 0.192,
+   "acc_p10": 0.776
+  }
+ },
+ "social_interaction": {
+  "tasks": 22,
+  "cells": 1193,
+  "serious_share": 0.211,
+  "rule": {
+   "acc": 0.832,
+   "recall": 0.698,
+   "false_serious": 0.133
+  },
+  "2_answers": {
+   "acc": 0.862,
+   "recall": 0.504,
+   "false_serious": 0.042,
+   "acc_p10": 0.813
+  },
+  "4_answers": {
+   "acc": 0.879,
+   "recall": 0.534,
+   "false_serious": 0.029,
+   "acc_p10": 0.855
+  },
+  "8_answers": {
+   "acc": 0.887,
+   "recall": 0.535,
+   "false_serious": 0.018,
+   "acc_p10": 0.873
+  }
+ },
+ "software_engineering": {
+  "tasks": 9,
+  "cells": 178,
+  "serious_share": 0.747,
+  "rule": {
+   "acc": 0.781,
+   "recall": 0.865,
+   "false_serious": 0.467
+  },
+  "2_answers": {
+   "acc": 0.974,
+   "recall": 1.0,
+   "false_serious": 0.099,
+   "acc_p10": 0.919
+  },
+  "4_answers": {
+   "acc": 0.984,
+   "recall": 1.0,
+   "false_serious": 0.063,
+   "acc_p10": 0.979
+  }
+ },
+ "software_engineering_generated": {
+  "tasks": 49,
+  "cells": 686,
+  "serious_share": 0.929,
+  "rule": {
+   "acc": 0.857,
+   "recall": 0.846,
+   "false_serious": 0.0
+  },
+  "2_answers": {
+   "acc": 1.0,
+   "recall": 1.0,
+   "false_serious": 0.0,
+   "acc_p10": 1.0
+  },
+  "4_answers": {
+   "acc": 1.0,
+   "recall": 1.0,
+   "false_serious": 0.0,
+   "acc_p10": 1.0
+  },
+  "8_answers": {
+   "acc": 1.0,
+   "recall": 1.0,
+   "false_serious": 0.0,
+   "acc_p10": 1.0
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "groups": {
+  "equal": {
+   "fit": {
+    "C_official": 0.5754403428197157,
+    "C_reported": 0.5372439428547585,
+    "changed_C": 7,
+    "changed_D": 0,
+    "matched": 48,
+    "official_positive_D": 9,
+    "runs": 48,
+    "tasks": 12,
+    "with_high": 41
+   },
+   "held": {
+    "C_official": 0.7449216967907759,
+    "C_reported": 0.6919009964334997,
+    "changed_C": 19,
+    "changed_D": 0,
+    "matched": 48,
+    "official_positive_D": 10,
+    "pre_post": {
+     "official_post": [
+      0.7354125050545012,
+      0.7354125050545012
+     ],
+     "official_post_minus_pre": [
+      -0.0190183834725494,
+      -0.0190183834725494
+     ],
+     "official_pre": [
+      0.7544308885270506,
+      0.7544308885270506
+     ],
+     "old_post": 0.679613517609257,
+     "old_pre": 0.7041884752577426,
+     "status": "identified",
+     "tasks_with_nonzero_width": 0
+    },
+    "runs": 48,
+    "tasks": 6,
+    "with_high": 37
+   },
+   "primary": {
+    "C_official": 0.7255709741225319,
+    "C_reported": 0.6460399235866174,
+    "changed_C": 19,
+    "changed_D": 0,
+    "matched": 32,
+    "official_positive_D": 6,
+    "pre_post": {
+     "official_post": [
+      0.7242433511720908,
+      0.7242433511720908
+     ],
+     "official_post_minus_pre": [
+      -0.002655245900881731,
+      -0.002655245900881731
+     ],
+     "official_pre": [
+      0.7268985970729726,
+      0.7268985970729726
+     ],
+     "old_post": 0.6405448700042246,
+     "old_pre": 0.6515349771690102,
+     "status": "identified",
+     "tasks_with_nonzero_width": 0
+    },
+    "runs": 32,
+    "tasks": 4,
+    "with_high": 24
+   }
+  },
+  "gradual": {
+   "fit": {
+    "C_official": 0.5610163217114816,
+    "C_reported": 0.523244758577893,
+    "changed_C": 8,
+    "changed_D": 0,
+    "matched": 48,
+    "official_positive_D": 6,
+    "runs": 48,
+    "tasks": 12,
+    "with_high": 33
+   },
+   "held": {
+    "C_official": 0.7312401409182524,
+    "C_reported": 0.6830200497698842,
+    "changed_C": 17,
+    "changed_D": 0,
+    "matched": 48,
+    "official_positive_D": 5,
+    "pre_post": {
+     "official_post": [
+      0.7420195823509602,
+      0.7420195823509602
+     ],
+     "official_post_minus_pre": [
+      0.02155888286541548,
+      0.02155888286541548
+     ],
+     "official_pre": [
+      0.7204606994855447,
+      0.7204606994855447
+     ],
+     "old_post": 0.691777169081652,
+     "old_pre": 0.6742629304581164,
+     "status": "identified",
+     "tasks_with_nonzero_width": 0
+    },
+    "runs": 48,
+    "tasks": 6,
+    "with_high": 36
+   },
+   "primary": {
+    "C_official": 0.691858469621689,
+    "C_reported": 0.6195283328991366,
+    "changed_C": 17,
+    "changed_D": 0,
+    "matched": 32,
+    "official_positive_D": 2,
+    "pre_post": {
+     "official_post": [
+      0.7131512964247219,
+      0.7131512964247219
+     ],
+     "official_post_minus_pre": [
+      0.04258565360606581,
+      0.04258565360606581
+     ],
+     "official_pre": [
+      0.670565642818656,
+      0.670565642818656
+     ],
+     "old_post": 0.6377876765207595,
+     "old_pre": 0.6012689892775135,
+     "status": "identified",
+     "tasks_with_nonzero_width": 0
+    },
+    "runs": 32,
+    "tasks": 4,
+    "with_high": 26
+   }
+  }
+ },
+ "historical_unique": 192,
+ "idempotent": true,
+ "known_phase_means_within_linkage_bounds": true,
+ "status": "passed",
+ "validation": "Artificial arms and phase assignment of genuine archived runs, not new four-GPU results."
+}

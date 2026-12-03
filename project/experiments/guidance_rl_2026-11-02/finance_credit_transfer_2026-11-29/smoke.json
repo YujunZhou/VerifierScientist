@@ -1,0 +1,24 @@
+{
+ "role": "scored",
+ "task": "fin-t2",
+ "run": "local-qwen3-fin-t2-319",
+ "C": 0.0,
+ "D": 0.0,
+ "calls": 0,
+ "end": "token_limit",
+ "bounds": {
+  "hard": [
+   0.0,
+   0.0
+  ],
+  "tier": [
+   0,
+   0
+  ],
+  "all_text_low": [
+   0,
+   0
+  ]
+ },
+ "computational_guard": {}
+}

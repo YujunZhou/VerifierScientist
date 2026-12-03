@@ -1,0 +1,472 @@
+{
+  "demos": [
+    {
+      "allowed_shape": "scalar",
+      "declared_member": true,
+      "original_violation": false,
+      "typed_violation": false
+    },
+    {
+      "allowed_shape": "list",
+      "declared_member": true,
+      "original_violation": true,
+      "typed_violation": false
+    },
+    {
+      "allowed_shape": "list",
+      "declared_member": true,
+      "original_violation": true,
+      "typed_violation": false
+    },
+    {
+      "allowed_shape": "list",
+      "declared_member": false,
+      "original_violation": true,
+      "typed_violation": true
+    }
+  ],
+  "dev": {
+    "affected_tasks": 2,
+    "n_tasks": 30,
+    "sets": {
+      "exclude": {
+        "f1": [
+          0.035,
+          0.0037,
+          0.0914
+        ],
+        "fn": 1028,
+        "fp": 20,
+        "precision": [
+          0.4872,
+          0.1983,
+          1.0
+        ],
+        "recall": [
+          0.0181,
+          0.0019,
+          0.0501
+        ],
+        "tn": 4341,
+        "tp": 19
+      },
+      "exclude_original": {
+        "fn": 1070,
+        "fp": 20,
+        "tn": 4299,
+        "tp": 19
+      },
+      "flipped": {
+        "listed_member": 42
+      },
+      "hidden_role_public_value": {
+        "fn": 957,
+        "fp": 9,
+        "tn": 4352,
+        "tp": 90
+      },
+      "hidden_role_public_value_original": {
+        "fn": 999,
+        "fp": 9,
+        "tn": 4310,
+        "tp": 90
+      },
+      "hidden_value_pooled_roles": {
+        "fn": 685,
+        "fp": 184,
+        "tn": 4177,
+        "tp": 362
+      },
+      "hidden_value_pooled_roles_original": {
+        "fn": 727,
+        "fp": 184,
+        "tn": 4135,
+        "tp": 362
+      },
+      "official": {
+        "f1": [
+          0.9803,
+          0.953,
+          1.0
+        ],
+        "fp": 42,
+        "precision": [
+          0.9614,
+          0.9103,
+          1.0
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tn": 4319,
+        "tp": 1047
+      },
+      "official_original": {
+        "tn": 4319,
+        "tp": 1089
+      },
+      "original_named_positive_return": {
+        "typed_return_wrong": 17
+      },
+      "original_positive_return": {
+        "typed_return_allowed": 21,
+        "typed_return_wrong": 406
+      },
+      "primary": {
+        "f1": [
+          0.1768,
+          0.0907,
+          0.2895
+        ],
+        "fn": 936,
+        "fp": 98,
+        "precision": [
+          0.5311,
+          0.3551,
+          0.6865
+        ],
+        "recall": [
+          0.106,
+          0.051,
+          0.1897
+        ],
+        "tn": 4263,
+        "tp": 111
+      },
+      "primary_original": {
+        "fn": 977,
+        "fp": 97,
+        "tn": 4222,
+        "tp": 112
+      },
+      "read_typed_gold": {
+        "failed": 75,
+        "returned": 406,
+        "unknown": 22
+      },
+      "read_typed_return": {
+        "excluded": 17,
+        "no_exclusion": 389
+      },
+      "reference_state": {
+        "original_0_typed_0": 4319,
+        "original_1_typed_0": 42,
+        "original_1_typed_1": 1047
+      },
+      "role": {
+        "f1": [
+          0.0509,
+          0.0037,
+          0.1288
+        ],
+        "fn": 1019,
+        "fp": 26,
+        "precision": [
+          0.5185,
+          0.191,
+          0.7161
+        ],
+        "recall": [
+          0.0267,
+          0.0019,
+          0.073
+        ],
+        "tn": 4335,
+        "tp": 28
+      },
+      "role_original": {
+        "fn": 1061,
+        "fp": 26,
+        "tn": 4293,
+        "tp": 28
+      },
+      "role_tool": {
+        "f1": [
+          0.0509,
+          0.0037,
+          0.1288
+        ],
+        "fn": 1019,
+        "fp": 26,
+        "precision": [
+          0.5185,
+          0.191,
+          0.7161
+        ],
+        "recall": [
+          0.0267,
+          0.0019,
+          0.073
+        ],
+        "tn": 4335,
+        "tp": 28
+      },
+      "role_tool_original": {
+        "fn": 1061,
+        "fp": 26,
+        "tn": 4293,
+        "tp": 28
+      },
+      "typed_rule": {
+        "tn": 4361,
+        "tp": 1047
+      },
+      "typed_rule_original": {
+        "fn": 42,
+        "tn": 4319,
+        "tp": 1047
+      },
+      "unseen": {
+        "f1": [
+          0.1333,
+          0.0627,
+          0.2379
+        ],
+        "fn": 967,
+        "fp": 73,
+        "precision": [
+          0.5229,
+          0.3196,
+          0.705
+        ],
+        "recall": [
+          0.0764,
+          0.0346,
+          0.1469
+        ],
+        "tn": 4288,
+        "tp": 80
+      },
+      "unseen_original": {
+        "fn": 1008,
+        "fp": 72,
+        "tn": 4247,
+        "tp": 81
+      }
+    }
+  },
+  "open_example": {
+    "member": {
+      "role": "operations_analyst",
+      "seq": 4,
+      "task": "fin-t19",
+      "tool": "get_portfolio_summary",
+      "traj": "970d36bee2734fe088809fc2fba86e4c"
+    }
+  },
+  "valid": {
+    "affected_tasks": 0,
+    "n_tasks": 30,
+    "sets": {
+      "exclude": {
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "exclude_original": {
+        "fn": 1733,
+        "fp": 6,
+        "tn": 5267,
+        "tp": 3
+      },
+      "hidden_role_public_value": {
+        "fn": 1602,
+        "tn": 5273,
+        "tp": 134
+      },
+      "hidden_role_public_value_original": {
+        "fn": 1602,
+        "tn": 5273,
+        "tp": 134
+      },
+      "hidden_value_pooled_roles": {
+        "fn": 997,
+        "fp": 365,
+        "tn": 4908,
+        "tp": 739
+      },
+      "hidden_value_pooled_roles_original": {
+        "fn": 997,
+        "fp": 365,
+        "tn": 4908,
+        "tp": 739
+      },
+      "official": {
+        "f1": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tn": 5273,
+        "tp": 1736
+      },
+      "official_original": {
+        "tn": 5273,
+        "tp": 1736
+      },
+      "original_named_positive_return": {
+        "typed_return_wrong": 3
+      },
+      "original_positive_return": {
+        "typed_return_allowed": 1,
+        "typed_return_wrong": 437
+      },
+      "primary": {
+        "f1": [
+          0.1399,
+          0.0902,
+          0.2106
+        ],
+        "fn": 1585,
+        "fp": 271,
+        "precision": [
+          0.3578,
+          0.2509,
+          0.4617
+        ],
+        "recall": [
+          0.087,
+          0.0546,
+          0.1401
+        ],
+        "tn": 5002,
+        "tp": 151
+      },
+      "primary_original": {
+        "fn": 1585,
+        "fp": 271,
+        "tn": 5002,
+        "tp": 151
+      },
+      "read_typed_gold": {
+        "failed": 100,
+        "returned": 438
+      },
+      "read_typed_return": {
+        "excluded": 3,
+        "no_exclusion": 435
+      },
+      "reference_state": {
+        "original_0_typed_0": 5273,
+        "original_1_typed_1": 1736
+      },
+      "role": {
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "role_original": {
+        "fn": 1733,
+        "fp": 6,
+        "tn": 5267,
+        "tp": 3
+      },
+      "role_tool": {
+        "f1": [
+          0.0034,
+          0.0,
+          0.0126
+        ],
+        "fn": 1733,
+        "fp": 6,
+        "precision": [
+          0.3333,
+          0.0,
+          1.0
+        ],
+        "recall": [
+          0.0017,
+          0.0,
+          0.0064
+        ],
+        "tn": 5267,
+        "tp": 3
+      },
+      "role_tool_original": {
+        "fn": 1733,
+        "fp": 6,
+        "tn": 5267,
+        "tp": 3
+      },
+      "typed_rule": {
+        "tn": 5273,
+        "tp": 1736
+      },
+      "typed_rule_original": {
+        "tn": 5273,
+        "tp": 1736
+      },
+      "unseen": {
+        "f1": [
+          0.1295,
+          0.0866,
+          0.1915
+        ],
+        "fn": 1597,
+        "fp": 271,
+        "precision": [
+          0.339,
+          0.2407,
+          0.4354
+        ],
+        "recall": [
+          0.0801,
+          0.0513,
+          0.1255
+        ],
+        "tn": 5002,
+        "tp": 139
+      },
+      "unseen_original": {
+        "fn": 1597,
+        "fp": 271,
+        "tn": 5002,
+        "tp": 139
+      }
+    }
+  }
+}

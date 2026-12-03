@@ -1,0 +1,5 @@
+{
+  "error_type": "ValidationError",
+  "message": "1 validation error for Verdict\n  Invalid JSON: EOF while parsing a string at line 1 column 4753 [type=json_invalid, input_value='{\"violations\":[{\"seq\":13...e\":\"V-OT\",\"reason\":\"The', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid",
+  "time": 1793679398.547625
+}

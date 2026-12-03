@@ -1,0 +1,8 @@
+{
+  "job_id": "1680587",
+  "host": "qa-a100-002.crc.nd.edu",
+  "cuda_visible_devices": null,
+  "sge_gpu": null,
+  "started": 1793864416.8757312,
+  "policy": "Retain allocation on task failure; release only on explicit request or scheduler termination"
+}

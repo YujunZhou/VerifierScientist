@@ -1,0 +1,61 @@
+{
+  "model_input_raw_event_keys": {
+    "capture_mode": 1642,
+    "communication_kind": 116,
+    "framework": 1758
+  },
+  "phone_f1_percentile95": {
+    "ecommerce": {
+      "model_reason": [
+        0.625,
+        1.0,
+        1500
+      ],
+      "new_value": [
+        0.5714285714285714,
+        1.0,
+        1500
+      ],
+      "official_route_new": [
+        1.0,
+        1.0,
+        1500
+      ]
+    },
+    "office": {
+      "model_reason": [
+        0.6153846153846154,
+        0.9866666666666667,
+        1497
+      ],
+      "new_value": [
+        0.6666666666666666,
+        1.0,
+        1497
+      ],
+      "official_route_new": [
+        1.0,
+        1.0,
+        1497
+      ]
+    },
+    "pooled": {
+      "model_reason": [
+        0.7272727272727273,
+        0.9743589743589743,
+        1500
+      ],
+      "new_value": [
+        0.723404255319149,
+        0.9879518072289156,
+        1500
+      ],
+      "official_route_new": [
+        1.0,
+        1.0,
+        1500
+      ]
+    }
+  },
+  "suspicious_nested_metadata_keys": {}
+}

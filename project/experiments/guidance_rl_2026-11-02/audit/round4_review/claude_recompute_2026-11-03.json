@@ -1,0 +1,91 @@
+{
+ "created_at": "2026-11-04T01:45:45Z",
+ "purpose": "Claude round-4 review recomputation; read-only; no API calls; not authorization",
+ "manifest": {
+  "files": 978,
+  "mismatches": 0
+ },
+ "code_v3_vs_live": "identical file-by-file",
+ "code_v3_vs_code_v2_changed": [
+  "client.py",
+  "cli.py",
+  "training.py",
+  "tests/test_authorized_launch.py",
+  "tests/test_client_retry.py"
+ ],
+ "code_v3_new": [
+  "fixed_evaluation.py",
+  "tests/test_fixed_evaluation.py",
+  "tests/test_phase_cleanup.py"
+ ],
+ "offline_tests_rerun_by_claude": {
+  "ran": 141,
+  "ok": true,
+  "skipped": 1,
+  "runtime": "uv cpython 3.11.17, PYTHONPATH=code_v3"
+ },
+ "fresh_records_vs_audit_records": "480/480 identical",
+ "schedule": {
+  "len": 720,
+  "first30_rep": 0,
+  "first30_distinct_tasks": 30,
+  "unique_traj_rep": 720,
+  "matches_schedule_preview": true,
+  "label_and_order_blind": true
+ },
+ "judge_payload": {
+  "keys": [
+   "task",
+   "guidance",
+   "actions"
+  ],
+  "guidance_empty": true,
+  "contains_gold_or_rules": false
+ },
+ "pilot_config": {
+  "validate_cli_config": "OK",
+  "approval_digest_equals_template_manifest": true,
+  "template_approved_by": null
+ },
+ "full_config_draft": {
+  "validate_cli_config": "passes (no existence check on cost audit)",
+  "blocked_by": [
+   "approval_digest read_bytes on missing pilot_cost_audit.json",
+   "run_evaluation requires completed pilot and allow_protocol_proxy False",
+   "cost_audit_sha256 is null"
+  ]
+ },
+ "cost_audit": {
+  "observed_at": "2026-11-03 05:34 UTC",
+  "expires": "2026-11-05 05:34 UTC",
+  "hours_left_at_review": 27.8
+ },
+ "pilot_cost": {
+  "historical_mean_30": 0.0657,
+  "historical_p95_30_plus_margin": 0.163,
+  "approx_worst_reservation_per_call_usd": [
+   0.0196,
+   0.0215,
+   0.0284
+  ],
+  "phase_cap": 0.25,
+  "budget_available": 5.1813
+ },
+ "governance": {
+  "review_approved_approved_by": null,
+  "finalize_authorized_launch_authorize": "raises unconditionally",
+  "launch_json": {
+   "arm": "no_guidance",
+   "training_enabled": false,
+   "optimization_removed": true,
+   "initial_artifact": "baseline_aligned_artifact.json"
+  },
+  "training_authorized_v1_approved_by": null,
+  "tasks_dir_files": 9,
+  "task_009": "/bin/echo executed rc=0",
+  "manager": "legacy, idle, job main process (G1 unchanged)",
+  "checkpoints": [],
+  "budget_spent": 4.7903605,
+  "qstat": "1668568 r"
+ }
+}

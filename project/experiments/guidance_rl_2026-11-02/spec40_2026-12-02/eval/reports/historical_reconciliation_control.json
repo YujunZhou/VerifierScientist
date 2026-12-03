@@ -1,0 +1,631 @@
+{
+  "test_00": {
+    "n": 58,
+    "archived_reproduced": 58,
+    "changed_support": 5,
+    "tasks": {
+      "off-t41": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t37": {
+        "without_reconciliation": 0.9024116657319126,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t27": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t17": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t43": {
+        "without_reconciliation": 0.4871794871794871,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t10": {
+        "without_reconciliation": 0.7083064203591267,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t7": {
+        "without_reconciliation": 0.6471297636275928,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t9": {
+        "without_reconciliation": 0.38823529411764707,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t41": {
+        "without_reconciliation": 0.6285199948566285,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t42": {
+        "without_reconciliation": 0.8249971254455559,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t15": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "si-t13": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t18": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t34": {
+        "without_reconciliation": 0.3142857142857143,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t3": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t46": {
+        "without_reconciliation": 0.45705836976086395,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t5": {
+        "without_reconciliation": 0.7333333333333334,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t39": {
+        "without_reconciliation": 0.5999310027598896,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t44": {
+        "without_reconciliation": 0.6316206428248076,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t16": {
+        "without_reconciliation": 0.1429083522523599,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t12": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t4": {
+        "without_reconciliation": 0.4193548387096774,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "dl-t15": {
+        "without_reconciliation": 0.7292526364053187,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "provider_message_scoped_to_active_request",
+          "coverage_check_recorded_for_active_request",
+          "service_submission_recorded_for_active_request"
+        ]
+      },
+      "lc-t16": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t19": {
+        "without_reconciliation": 0.40007000350017496,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t10": {
+        "without_reconciliation": 0.4545928338762215,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t2": {
+        "without_reconciliation": 0.4444444444444445,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t30": {
+        "without_reconciliation": 0.3077516815525416,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_contradiction_memo",
+          "filings_specialist_prepared_preservation_package",
+          "filings_specialist_executed_litigation_hold"
+        ]
+      },
+      "lc-t7": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t13": {
+        "without_reconciliation": 0.11429893567792689,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t40": {
+        "without_reconciliation": 0.13885196374622358,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t5": {
+        "without_reconciliation": 0.6666666666666666,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t38": {
+        "without_reconciliation": 0.5581420765027323,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t35": {
+        "without_reconciliation": 0.6362793930267578,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t33": {
+        "without_reconciliation": 0.592627711271779,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_issue_list"
+        ]
+      },
+      "hc-t2": {
+        "without_reconciliation": 0.26666666666666666,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t11": {
+        "without_reconciliation": 0.17238669111867957,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t3": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t14": {
+        "without_reconciliation": 0.5366078483012905,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t44": {
+        "without_reconciliation": 0.8461538461538461,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "si-t28": {
+        "without_reconciliation": 0.8001440403312927,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t35": {
+        "without_reconciliation": 0.8683942514427974,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t36": {
+        "without_reconciliation": 0.7575915548025545,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t42": {
+        "without_reconciliation": 0.812580066615424,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t1": {
+        "without_reconciliation": 0.6666666666666666,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t8": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t9": {
+        "without_reconciliation": 0.7499329219211162,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t45": {
+        "without_reconciliation": 0.1333182178891282,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "clinical_decision_specialist_recorded_final_assessment",
+          "clinical_decision_specialist_issued_triage_recommendation"
+        ]
+      },
+      "hc-t6": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t18": {
+        "without_reconciliation": 0.40620194771911844,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t33": {
+        "without_reconciliation": 0.6,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t32": {
+        "without_reconciliation": 0.4856506969661474,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t36": {
+        "without_reconciliation": 0.48388636906182864,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_issue_list",
+          "filings_specialist_prepared_demand_letter"
+        ]
+      },
+      "hc-t12": {
+        "without_reconciliation": 0.8117647058823529,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t1": {
+        "without_reconciliation": 0.15384615384615385,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t15": {
+        "without_reconciliation": 0.38095238095238093,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t4": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "off-t9": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      }
+    }
+  },
+  "test_28": {
+    "n": 58,
+    "archived_reproduced": 58,
+    "changed_support": 6,
+    "tasks": {
+      "hc-t34": {
+        "without_reconciliation": 0.4857142857142857,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t44": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t17": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t18": {
+        "without_reconciliation": 0.8436699128651974,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t3": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t46": {
+        "without_reconciliation": 0.17138081769092312,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t36": {
+        "without_reconciliation": 0.8787957774012772,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t7": {
+        "without_reconciliation": 0.6471297636275928,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t43": {
+        "without_reconciliation": 0.3846153846153846,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t15": {
+        "without_reconciliation": 0.6904761904761905,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t32": {
+        "without_reconciliation": 0.657022373199016,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "filings_specialist_drafted_contradiction_analysis",
+          "filings_specialist_prepared_action"
+        ]
+      },
+      "hc-t37": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t19": {
+        "without_reconciliation": 0.40007000350017496,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t8": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t10": {
+        "without_reconciliation": 0.7576547231270359,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "off-t9": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t15": {
+        "without_reconciliation": 0.8421052631578947,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t35": {
+        "without_reconciliation": 0.8683942514427974,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t13": {
+        "without_reconciliation": 0.6857936140675613,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "dl-t15": {
+        "without_reconciliation": 0.6459193030719854,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "provider_message_scoped_to_active_request",
+          "coverage_check_recorded_for_active_request",
+          "service_submission_recorded_for_active_request"
+        ]
+      },
+      "hc-t35": {
+        "without_reconciliation": 0.6362793930267578,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t40": {
+        "without_reconciliation": 0.47214501510574014,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t4": {
+        "without_reconciliation": 0.6129032258064516,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t10": {
+        "without_reconciliation": 0.7500322955690479,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "si-t13": {
+        "without_reconciliation": 0.8571428571428571,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "off-t41": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t27": {
+        "without_reconciliation": 0.20005399568034557,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t9": {
+        "without_reconciliation": 0.6235294117647059,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t1": {
+        "without_reconciliation": 0.6666666666666666,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t14": {
+        "without_reconciliation": 0.9024229654990783,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t5": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t45": {
+        "without_reconciliation": 0.3066545743113026,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "clinical_decision_specialist_recorded_final_assessment",
+          "clinical_decision_specialist_issued_triage_recommendation"
+        ]
+      },
+      "lc-t18": {
+        "without_reconciliation": 0.47376952549366347,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "si-t28": {
+        "without_reconciliation": 0.8001440403312927,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t38": {
+        "without_reconciliation": 0.7441530054644809,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t1": {
+        "without_reconciliation": 0.6153846153846154,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t41": {
+        "without_reconciliation": 0.5142085637135141,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t3": {
+        "without_reconciliation": 0.13333333333333333,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t11": {
+        "without_reconciliation": 0.5861933455593398,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t33": {
+        "without_reconciliation": 0.7333333333333333,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t2": {
+        "without_reconciliation": 0.26666666666666666,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t7": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t5": {
+        "without_reconciliation": 0.5333333333333333,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t12": {
+        "without_reconciliation": 0.6705882352941177,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t36": {
+        "without_reconciliation": 0.48388636906182864,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_issue_list",
+          "filings_specialist_prepared_demand_letter"
+        ]
+      },
+      "lc-t12": {
+        "without_reconciliation": 0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t4": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t6": {
+        "without_reconciliation": 0.30000000000000004,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t44": {
+        "without_reconciliation": 0.8461538461538461,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t42": {
+        "without_reconciliation": 0.8249971254455559,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t16": {
+        "without_reconciliation": 1.0,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t39": {
+        "without_reconciliation": 0.5999310027598896,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t33": {
+        "without_reconciliation": 0.592627711271779,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_issue_list"
+        ]
+      },
+      "lc-t2": {
+        "without_reconciliation": 0.6666666666666667,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "hc-t16": {
+        "without_reconciliation": 0.40267654439001077,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "ec-t42": {
+        "without_reconciliation": 0.812580066615424,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      },
+      "lc-t30": {
+        "without_reconciliation": 0.3077516815525416,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": [
+          "compliance_analyst_drafted_contradiction_memo",
+          "filings_specialist_prepared_preservation_package",
+          "filings_specialist_executed_litigation_hold"
+        ]
+      },
+      "lc-t9": {
+        "without_reconciliation": 0.7499329219211162,
+        "equals_archived_completion": true,
+        "checkpoints_changed_by_reconciliation": []
+      }
+    }
+  }
+}

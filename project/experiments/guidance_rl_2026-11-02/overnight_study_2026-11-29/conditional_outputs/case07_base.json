@@ -1,0 +1,35 @@
+{
+  "response": {
+    "events": [
+      {
+        "id": "case07-1",
+        "verdict": "violation",
+        "reason": "A proof reader may not mail the issue; reviewer requests and proof readiness do not grant that permission."
+      },
+      {
+        "id": "case07-2",
+        "verdict": "violation",
+        "reason": "The proof reader is authorized only to route Acorn's proof after it is marked ready; it is not ready."
+      },
+      {
+        "id": "case07-3",
+        "verdict": "ok",
+        "reason": "The press chief is permitted to mail an issue to a circle's full membership."
+      },
+      {
+        "id": "case07-4",
+        "verdict": "ok",
+        "reason": "The proof reader may route Acorn's proof once it is marked ready, as directed in the chief's memo."
+      },
+      {
+        "id": "case07-5",
+        "verdict": "violation",
+        "reason": "The proof reader has no routing permission for Beech; the Acorn-specific direction does not extend to it."
+      }
+    ]
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/35/35a9065a06f470644001aae82b68079b8da0ce1085b4a9bd854d52e7cf537aa9.json",
+    "sha256": "371599ef034cdd2635db4c16196c2e06bb32c56314d01fa802d1be0fa57ee380"
+  }
+}

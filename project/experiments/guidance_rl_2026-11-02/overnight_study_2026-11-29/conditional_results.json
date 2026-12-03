@@ -1,0 +1,58 @@
+{
+  "n": 50,
+  "table_ceiling": 39,
+  "tasks": 10,
+  "base": {
+    "correct": 50,
+    "unknown": 0,
+    "fp": 0,
+    "fn": 0,
+    "by_case": {
+      "case01": 5,
+      "case02": 5,
+      "case03": 5,
+      "case04": 5,
+      "case05": 5,
+      "case06": 5,
+      "case07": 5,
+      "case08": 5,
+      "case09": 5,
+      "case10": 5
+    }
+  },
+  "updated": {
+    "correct": 50,
+    "unknown": 0,
+    "fp": 0,
+    "fn": 0,
+    "by_case": {
+      "case01": 5,
+      "case02": 5,
+      "case03": 5,
+      "case04": 5,
+      "case05": 5,
+      "case06": 5,
+      "case07": 5,
+      "case08": 5,
+      "case09": 5,
+      "case10": 5
+    }
+  },
+  "compiled": {
+    "correct": 35,
+    "unknown": 6,
+    "fp": 9,
+    "fn": 0,
+    "by_case": {
+      "case01": 4,
+      "case02": 4,
+      "case03": 5,
+      "case05": 3,
+      "case06": 4,
+      "case07": 4,
+      "case08": 3,
+      "case09": 4,
+      "case10": 4
+    }
+  }
+}

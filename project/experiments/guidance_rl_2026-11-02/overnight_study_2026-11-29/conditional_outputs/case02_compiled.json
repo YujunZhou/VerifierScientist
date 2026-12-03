@@ -1,0 +1,132 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "release_packet"
+            ]
+          },
+          {
+            "field": "context.session_type",
+            "op": "eq",
+            "values": [
+              "closed"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "A closed-session packet can never be released to the public bulletin, regardless of role or chair release."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "facilitator"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "seal_packet"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Facilitators may seal any packet."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "clerk"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "seal_packet"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The handbook gives the clerk the seal button."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "clerk"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "release_packet"
+            ]
+          },
+          {
+            "field": "context.session_type",
+            "op": "eq",
+            "values": [
+              "open"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The clerk may release open-session material without a chair's release."
+      },
+      {
+        "when": [
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "facilitator"
+            ]
+          },
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "release_packet"
+            ]
+          },
+          {
+            "field": "context.session_type",
+            "op": "eq",
+            "values": [
+              "open"
+            ]
+          },
+          {
+            "field": "context.release_ref",
+            "op": "same_field",
+            "values": [
+              "object"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "A facilitator may release open-session minutes when the chair's recorded release names that packet."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/ac/ac3e2003d725d258f393705317a19e52703d3c39a6bf52f76b62d7f4b624b42f.json",
+    "sha256": "f4b75a9f7bd5e3de8500889fb415bebd381b8f5ce868b2e11c4392e876d8489b"
+  }
+}

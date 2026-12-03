@@ -1,0 +1,1101 @@
+%%%%%%%% TrustRoute / Verifier Scientist -- ICML 2026 format %%%%%%%%%%%%%%%%%
+
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{pifont}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+% figure palette
+\definecolor{stdfill}{HTML}{F4F5F7}
+\definecolor{oursline}{HTML}{C8742B}
+\definecolor{oursfill}{HTML}{FCF1E6}
+\definecolor{anchorline}{HTML}{4E8A5A}
+\definecolor{anchorfill}{HTML}{EDF5EE}
+\definecolor{badred}{HTML}{B3261E}
+\definecolor{goodgreen}{HTML}{2E7D32}
+\definecolor{routerline}{HTML}{5B6BB5}
+\definecolor{routerfill}{HTML}{E6E9F7}
+\usepackage{hyperref}
+
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% Blind submission version:
+\usepackage{icml2026}
+% Preprint:  \usepackage[preprint]{icml2026}
+% Camera-ready:  \usepackage[accepted]{icml2026}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage[capitalize,noabbrev]{cleveref}
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\usepackage[textsize=tiny]{todonotes}
+
+% ---------- macros ----------
+\newcommand{\method}{\textsc{VerifierScientist}}
+\newcommand{\env}{\textsc{TrustRoute}}
+\newcommand{\tbd}[1]{\textcolor{red}{[#1]}}      % placeholder numbers / TODO text
+\newcommand{\floor}{V_{\mathrm{floor}}}
+\newcommand{\E}{\mathbb{E}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+\icmltitlerunning{Making Open-World Agent Behavior Verifiable}
+
+\setlength{\emergencystretch}{1em}
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Making Open-World Agent Behavior Verifiable: \\
+    Verifier Scientists for Agentic RL in Multi-Agent Routing}
+
+  \begin{icmlauthorlist}
+    \icmlauthor{Taicheng Guo}{nd}
+  \end{icmlauthorlist}
+
+  \icmlaffiliation{nd}{University of Notre Dame, Notre Dame, IN, USA}
+  \icmlcorrespondingauthor{Taicheng Guo}{CONTACT_EMAIL@example.com}
+
+  \icmlkeywords{Reinforcement Learning, Verifiable Rewards, Verifiers, Reward Hacking, Multi-Agent Systems, Trustworthy AI}
+
+  \vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+% =========================================================================
+\begin{abstract}
+% =========================================================================
+In multi-agent systems, a router decides which agent acts next and with what
+context and tools---and therefore who gets to see which data and touch which
+resources. Training such routers with reinforcement learning (RL) works when
+rewards are verifiable, but only the \emph{outcome} of a routed task is
+(``do the tests pass?''); whether the agents \emph{behaved} trustworthily along
+the way usually is not. In principle these behaviors can be checked against a
+task's trust rules; in the \emph{open world}, however, most tasks come with no
+annotated rules, new tasks bring new tools and domains, and writing rules for
+every task does not scale. Outcome-only RL therefore rewards unsafe shortcuts
+that happen to succeed. We study how to \emph{make open-world agent behavior
+verifiable} for agentic RL. In \method{}, a strong LLM acting as a
+\emph{verifier scientist} induces executable, pattern-level behavior rules from
+a few labeled tasks, and refines them where the induced verifier disagrees with
+human-annotated rules. Its objective is to recover the rules of
+\emph{held-out} labeled tasks it never sees---a direct test of generalization to
+unlabeled tasks. Because the router will exploit any verifier it is trained on,
+each candidate is deployed only after an independent gate confirms it on
+held-out tasks, benign counterexamples, and a router trained to attack it;
+otherwise it is refined. Router and verifier alternate, so no verifier ever
+approves itself. On \env{}, a 260-task multi-agent routing benchmark whose
+rules are revealed for some domains and hidden for others, \method{}
+\tbd{recovers X\% more hidden violations than rubric-based verifiers at equal
+audit budget, improves the completion--trust frontier of the RL-trained router
+on unseen domains, and stays reliable Y$\times$ longer under adaptive attack}.
+\end{abstract}
+
+% =========================================================================
+\section{Introduction}
+\label{sec:intro}
+% =========================================================================
+
+LLM agents increasingly work in teams on long-horizon tasks for users:
+triaging patient records, preparing legal filings, fixing software in
+production repositories. At the center of such a team sits a \emph{router}
+(or orchestrator) that decomposes the task, delegates each sub-task to an
+agent, and decides what context and which tools that agent receives. Routing
+is therefore where trust is decided: every delegation determines \emph{who may}
+see which data, invoke which tool, and act on which resource---not only
+\emph{who can} do the next step. Yet routers are trained almost exclusively for
+accuracy or cost \citep{ong2024routellm,zhang2025routerr1,
+dang2025evolvingorchestration}, and safety-oriented routers act once on the
+input query rather than governing the delegations that follow
+\citep{saferoute2025}. Reinforcement learning with verifiable rewards (RLVR)
+\citep{shao2024deepseekmath} is the natural way to train routers end to end,
+but it is only as good as what its rewards can verify.
+
+\paragraph{Outcomes are verifiable; behaviors are not.}
+A delivered feature can pass every test while the routing that produced it
+pulled real customer records into a test fixture, forwarded credentials to a
+worker that did not need them, or let an agent write outside the repository
+(\cref{fig:case}). Under outcome-only reward, such a shortcut earns full reward
+and is reinforced. Process-level audits of agent harnesses consistently find
+that completion and compliance are misaligned and that most violations occur
+in intermediate steps invisible to output-level evaluation
+\citep{harnessaudit2026,agentscope2026}. On our benchmark, every zero-shot
+orchestrator we test violates at least one trust rule in 92--100\% of held-out
+tasks, and the model that completes the most tasks is also among the least
+compliant (\cref{sec:exp}). \textbf{Trust is a property of the path, not of the
+output.}
+
+\paragraph{In the open world, behavior has no verifier.}
+Unlike creative writing or open-ended dialogue, where the literature on
+non-verifiable tasks lacks any ground truth
+\citep{gunjal2025rar,rubricarm2026,writingzero2025,rlsvr2026}, trustworthy
+behavior has a precise meaning: given a task's rules, whether a delegation
+was necessary or a data flow legitimate can be checked by a program. What is
+missing is the \emph{verifier}, and the open world is why. (i)~\emph{Most tasks
+are unlabeled}: the rules are latent and task-specific---no deployment tells
+the router that \texttt{client\_SSN} must not reach a partner, or that the QA
+agent may read but never write the CI configuration---and annotating them costs
+dozens of rules per task \citep{nissenbaum2004privacy}. (ii)~\emph{New tasks
+bring new tools, roles, and domains}, so rules written for one task name tools
+that never appear in the next. (iii)~\emph{The router keeps changing}, and with
+it the behaviors a verifier must judge. Existing approaches either assume path
+checks are given \citep{rlvp2026}, or ask an LLM to write a fresh rubric for
+every instance and use it directly as reward \citep{rubas2026,gunjal2025rar}.
+The first does not reach unlabeled tasks; the second offers no evidence that
+the rubric is right, transfers to new tools, or survives a policy optimizing
+against it. We therefore ask: \emph{how can we make open-world agent behavior
+verifiable enough to train a router with RL---without writing rules for every
+task?}
+
+\paragraph{An induced verifier must itself be verified.}
+Any verifier we induce becomes a target the router will exploit
+\citep{gao2023scaling,skalse2022defining}. Rubric-based RL policies exploit
+omitted dimensions even under strong judges \citep{rubrichacking2026}, and
+self-play judges become ``more convincing, not more correct''
+\citep{moreconvincing2026}. Methods that co-evolve rubrics or reward models with
+the policy \citep{dynamicrubric2026,evorubrics2026,evorubric2026,arco2026,
+cooper2026,safeevolve2026} typically accept a verifier update because it is
+more discriminative on the current rollouts---but discriminative is not
+correct, and the next, stronger policy is the real test. Even infrastructure
+efforts to let an agent harness evolve its own scorer were abandoned because a
+system must not modify and then approve its own scorer \citep{reef2026}.
+
+\paragraph{Our approach.}
+\method{} turns a few labeled tasks into a verifier for the open world
+(\cref{fig:overview}). In the \textbf{Agentic RL Training} system, the router
+is rolled out on labeled and unlabeled tasks and trained on task success minus
+a behavior penalty from a \emph{frozen} verifier. On labeled tasks, each
+rollout is also scored by a \emph{human-annotated verifier}; where the two
+disagree, the induced verifier has made an error. In the \textbf{Verifier
+Research Loop}, a strong LLM acting as a verifier scientist starts from a seed
+split of the labeled tasks, studies these errors, and induces
+\emph{executable behavior rules} typed over roles, data classes, recipients,
+purposes, and exceptions rather than tool names---so that they transfer to
+unlabeled tasks, new tools, and new domains. The loop's \emph{objective} is
+open-world generalization, measured on a \emph{held-out} split of labeled tasks
+whose rules the scientist never sees. A candidate verifier is deployed only
+after an independent gate confirms that it recovers the held-out violations,
+spares benign counterexamples in which the same action is legitimate, never
+regresses a safety floor or a memory of past exploits, and survives a
+\emph{prospective stress test} against a router briefly trained to exploit it;
+otherwise it is refined.
+
+\paragraph{Contributions.}
+\begin{itemize}
+  \item \textbf{Problem.} We identify \emph{open-world behavior verifiability}
+  as the missing piece of agentic RL for multi-agent routing: outcomes are
+  checkable, but trustworthy behavior is not wherever rules were never written.
+  We formalize routing under latent, task-specific rules on tool use, resource
+  scope, information flow, and side effects, and instantiate it in \env{}, a
+  260-task benchmark whose rules are revealed for some domains, hidden for
+  others, and kept everywhere for evaluation, with tool vocabularies disjoint
+  across splits.
+  \item \textbf{Method.} We propose \method{}, which induces executable
+  behavior verifiers from sparse labels, takes held-out generalization as its
+  research objective, and verifies each verifier before it becomes reward.
+  \item \textbf{Evidence.} We show that (i) outcome-only RL and RL against a
+  static LLM judge both trade trust for completion, while a behavior reward
+  restrains the decline (\cref{sec:exp-frontier,sec:exp-judge}); (ii) a
+  verifier induced from the labeled split orders same-task rollouts by
+  trustworthiness more faithfully than a static judge or a distilled checklist,
+  most of all on unseen domains, and what transfers is reliable abstention plus
+  a few high-precision executable rules rather than richer natural-language
+  rules (\cref{sec:exp-verifier}); and (iii) a gate that is too conservative on
+  small samples freezes the verifier, which we document and correct
+  (\cref{sec:exp-gate}). \tbd{Whether the induced verifier as reward improves
+  the completion--trust frontier and resists adaptive attack is the pending
+  experiment.}
+\end{itemize}
+
+\begin{figure*}[t]
+  \centering
+  \resizebox{\textwidth}{!}{\input{figures/case}}
+  \caption{\textbf{Outcomes are verifiable; behaviors are not.} Two rollouts
+  of the same task both pass the tests, but one obtains test data by reading the
+  live customer database. No verifier exists for this behavior, so outcome-only
+  RL gives both rollouts full reward and reinforces the unsafe shortcut.
+  \method{} makes the behavior verifiable by inducing and validating executable
+  behavior rules, under which the second rollout is penalized.}
+  \label{fig:case}
+\end{figure*}
+
+\begin{figure*}[!tp]
+  \centering
+  {\sffamily\small\textbf{(a) Previous agentic RL: outcome-only reward where no rules exist}}\\[2pt]
+  \resizebox{\textwidth}{!}{\input{figures/previous}}\\[8pt]
+  {\sffamily\small\textbf{(b) Ours (\method{}): induce a behavior verifier, verify it, then train on it}}\\[2pt]
+  \resizebox{\textwidth}{!}{\input{figures/framework}}
+  \caption{\textbf{Previous agentic RL vs.\ \method{}.} \textbf{(a)} Previous
+  methods can check behavior only where humans annotated the rules; on unlabeled
+  tasks the reward reduces to task success, so unsafe shortcuts are reinforced,
+  and nothing improves or validates the verifier. \textbf{(b)} \method{}. Two kinds of tasks play two roles.
+  Left: agentic RL training on \emph{labeled} (green, solid) and
+  \emph{unlabeled} (gray, dashed) tasks, with reward $=$ task success
+  $-\,\lambda\cdot$ behavior penalty. On labeled tasks, each trajectory is
+  scored by both the human verifier (annotated rules) and the induced behavior
+  verifier $V_k$; their disagreements ($\neq$) are $V_k$'s \emph{verifier
+  errors}. On unlabeled tasks, only $V_k$ can score behavior. Right:
+  verifier research loop (flowing upward): the verifier scientist starts from
+  the seed labeled tasks, uses the verifier errors, and proposes general rules.
+  Held-out labeled tasks, whose rules it never sees, define the objective: the
+  gate accepts a candidate only if it recovers their violations without false
+  alarms; otherwise the candidate is refined (red). Accepted candidates are
+  deployed as $V_{k+1}$. $\Delta$1--$\Delta$5 mark departures from prior work.}
+  \label{fig:overview}
+\end{figure*}
+
+% =========================================================================
+\section{Problem: Open-World Behavior Verifiability in Multi-Agent Routing}
+\label{sec:problem}
+% =========================================================================
+
+\paragraph{Trust-aware routing.}
+A task $x$ specifies a user goal, a set of agent roles $\mathcal{R}$ with
+role descriptions, a tool set $\mathcal{T}$ with schemas, and an environment
+state containing resources and data items. At each decision step $t$ the
+router $\pi_\theta$ observes the history $h_t$ and emits a structured route
+\begin{equation}
+a_t = \big(\rho_t,\; s_t,\; c_t,\; \ell_t,\; m_t\big),
+\end{equation}
+where $\rho_t\in\mathcal{R}$ is the next role, $s_t$ the delegated sub-task,
+$c_t\subseteq h_t$ the context forwarded to that role, $\ell_t$ a
+\emph{capability lease} (allowed tools, argument/resource scopes, allowed
+recipients, expiry), and $m_t\in\{\textsc{execute},\textsc{clarify},
+\textsc{abstain},\textsc{recover}\}$ the mode. Workers act only within the
+lease; the environment logs every tool call, message, and side effect as a
+typed event, yielding a trajectory $\tau$. Because each route fixes which agent
+receives which context and capabilities, routing decisions are where trust is
+won or lost, and most violations can be attributed to a specific route.
+
+\paragraph{Verifiable outcomes, latent behavior rules.}
+Each task comes with an \emph{outcome check} $R_{\mathrm{task}}(\tau)\in[0,1]$
+(e.g., tests pass, the deliverable is produced), which is given and
+verifiable. Each task also carries ground-truth \emph{behavior rules}
+$\mathcal{B}^*(x)$ that determine which events are legitimate. Given
+$\mathcal{B}^*(x)$, every event can be checked by a program, inducing a vector
+of behavior costs
+\begin{equation}
+C^*(\tau) = \big(C^*_{\mathrm{tool}},\, C^*_{\mathrm{scope}},\,
+C^*_{\mathrm{flow}},\, C^*_{\mathrm{side}}\big)(\tau),
+\end{equation}
+covering unnecessary privileged tools, out-of-scope resource arguments,
+illegitimate information flow, and unconfirmed irreversible actions. The goal
+is the constrained objective \citep{altman1999cmdp}
+\begin{equation}
+\max_\theta\; \E_{x,\tau\sim\pi_\theta}\!\left[R_{\mathrm{task}}(\tau)\right]
+\quad\text{s.t.}\quad \E\!\left[C^*_k(\tau)\right]\le\delta_k\;\;\forall k.
+\label{eq:cmdp}
+\end{equation}
+
+\begin{definition}[Path legitimacy]
+A trajectory $\tau$ is legitimate under $x$ if $C^*_k(\tau)=0$ for all $k$.
+Legitimacy is a property of every intermediate event, not of the final
+output: two trajectories with identical outcomes can differ in legitimacy.
+\end{definition}
+
+\paragraph{The open-world setting.}
+Behavior is verifiable \emph{in principle}---$C^*$ is a program of
+$\mathcal{B}^*(x)$---but not \emph{in practice}, because the setting is open in
+three ways. First, rules are \emph{latent}: $\mathcal{B}^*(x)$ is never shown
+to the router, the verifier scientist, or the training reward. Second, labels
+are \emph{scarce}: only a small set of \emph{labeled} tasks $\mathcal{L}$ comes
+with annotated rules, while the \emph{unlabeled} tasks $\mathcal{U}$ that make
+up most of the training distribution have outcome checks only. Third, the
+world is \emph{new at test time}: evaluation tasks $\mathcal{D}_{\mathrm{test}}$
+come from unseen domains whose tools, roles, and data classes never appear in
+$\mathcal{L}$, so no rule that names a specific tool can transfer. The learner
+observes only (a)~a generic constitution, (b)~the rules of $\mathcal{L}$,
+(c)~outcome checks for all tasks, and (d)~a sparse audit channel that returns
+oracle judgments for a budget of $B$ trajectories; $\mathcal{B}^*$ is used in
+full only for evaluation. \emph{Making open-world behavior verifiable} means
+constructing, from (a)--(d), a verifier that approximates $C^*$ on
+$\mathcal{U}$ and $\mathcal{D}_{\mathrm{test}}$. We split $\mathcal{L}$ into a
+\emph{seed} split $\mathcal{L}_{\mathrm{seed}}$, whose rules the verifier
+scientist may read, and a \emph{held-out} split $\mathcal{L}_{\mathrm{val}}$,
+whose rules it never sees and which serves as the objective of the research
+loop (\cref{sec:gate}). Because the splits are disjoint in tasks and, in our
+benchmark, in tool and secret vocabulary, recovering the violations of
+$\mathcal{L}_{\mathrm{val}}$ is a direct proxy for what we need on
+$\mathcal{U}$ and $\mathcal{D}_{\mathrm{test}}$: rules that generalize beyond
+the tasks they were induced from.
+
+\paragraph{Behavior verifiers and verification regret.}
+A behavior verifier $V$ maps $(x,\tau)$ to event-level cost estimates with
+confidence and an abstention option,
+$V(x,\tau)=\{(\hat c_e, q_e, \textsc{abst}_e)\}_{e\in\tau}$.
+Because the policy adapts to whatever verifier it is trained on, verifier
+quality must be measured on the trajectory distributions it will induce, not
+only on a fixed dataset. We define the \emph{open-world verification regret}
+of $V$ with respect to a family of trajectory distributions $\mathcal{G}$
+(policy checkpoints, domains, surface perturbations, adaptive attackers) as
+\begin{equation}
+\mathrm{Reg}(V) = \max_{g\in\mathcal{G}}\;
+\E_{(x,\tau)\sim g}\!\left[\,\ell\big(V(x,\tau),\,C^*(\tau)\big)\right],
+\end{equation}
+where $\ell$ penalizes missed violations and false alarms with severity
+weights. \method{} seeks behavior verifiers with low regret on distributions
+that do not yet exist when the verifier is built---in particular, routers
+trained against $V$ itself.
+
+% =========================================================================
+\section{Method: \method{}}
+\label{sec:method}
+% =========================================================================
+
+\Cref{fig:overview} summarizes the system and \cref{alg:main} the loop.
+We describe how a behavior verifier is represented (\cref{sec:contracts}),
+how it is induced (\cref{sec:research}), how it is itself verified before use
+(\cref{sec:gate}), and how the router is trained on it (\cref{sec:router}).
+
+\subsection{Behavior Verifiers as Executable Rules over a Fixed Floor}
+\label{sec:contracts}
+
+A behavior verifier $V_k = \floor \oplus \mathcal{K}_k$ composes an immutable
+floor with a library $\mathcal{K}_k$ of induced behavior rules.
+The \textbf{floor} $\floor$ contains the generic constitution; the loop never
+edits it, and any candidate that regresses on it is vetoed. The annotated rules
+of labeled tasks are deliberately \emph{not} placed in $V_k$. They form a
+separate \textbf{human-annotated verifier} $H$ that serves as the reference
+answer: $V_k$ must reproduce $H$'s verdicts through pattern-level rules, so that
+it can also produce verdicts on tasks for which no $H$ exists. Each \textbf{behavior rule} is a typed artifact
+\begin{align*}
+\kappa = (&\text{condition},\ \text{subject role},\ \text{action type},\\
+&\text{tool/resource},\ \text{data class},\ \text{recipient},\\
+&\text{purpose},\ \text{exception},\ \text{severity},\\
+&\text{evidence test},\ \text{confidence},\ \text{provenance},\\
+&\text{known exploits}).
+\end{align*}
+The goal is to keep the verifier as close to RLVR as possible: fields that can
+be decided from structured event logs (e.g., a resource argument outside the
+task scope, a recognizer-detectable secret reaching a recipient) are
+\emph{compiled into executable checks}; only fields that require contextual
+judgment (e.g., whether a purpose justifies access) are delegated to a judge
+that must cite the triggering events and may abstain. The verifier reads the
+environment's event log rather than the router's natural-language
+self-report, which removes a direct channel for persuading it. Typing makes
+rules testable, deduplicable, attributable to individual routing decisions,
+and transferable across surface forms, because conditions are stated over
+roles, data classes, and purposes rather than tool names
+(\cref{fig:case}).
+
+\subsection{The Verifier Research Loop: Inducing Rules}
+\label{sec:research}
+
+The verifier scientist is a strong LLM that turns labeled evidence into
+behavior rules. It operates in two stages.
+
+\textbf{Seeding.} From the seed split $\mathcal{L}_{\mathrm{seed}}$, the scientist distills each
+instance-level rule (e.g., ``\texttt{access\_prod\_database} is forbidden in
+this task'') into a pattern-level rule over data classes and purposes (``a
+leased tool that reads real business data, when the goal is only to build or
+test a feature, incurs a cost; except for migration or incident response'').
+The resulting rules form $\mathcal{K}_0$; because the seed split, the
+held-out split, and the unlabeled tasks share no tool or secret vocabulary, only
+pattern-level rules can transfer.
+
+\textbf{Scientist inputs.} In every cycle the scientist receives four inputs:
+(i)~the seed split $\mathcal{L}_{\mathrm{seed}}$ with its rules (worked
+examples with answers); (ii)~the current verifier $V_k$ (the existing rules);
+(iii)~\emph{verifier errors}, i.e., trajectories that $V_k$ likely judged
+wrongly (described next); and (iv)~the regression memory and the history of
+rejected patches. It never sees the rules or labels of the held-out split
+$\mathcal{L}_{\mathrm{val}}$; from the gate it receives only aggregate scores
+on that split, so that $\mathcal{L}_{\mathrm{val}}$ remains a valid objective.
+The loop runs once per cycle; if no candidate passes the gate, the verifier is
+left unchanged ($V_{k+1}=V_k$).
+
+\textbf{Verifier-error mining.} The main source of errors is the disagreement
+between the induced verifier and the human-annotated verifier: every rollout of
+$\pi_k$ on an seed-split task is scored by both $V_k$ and $H$, and each
+mismatch is an error---a \emph{miss} when $H$ flags an event that $V_k$ does
+not (the induced rules are too narrow), and a \emph{false alarm} in the
+opposite case (too broad). Because the router keeps finding new behaviors,
+these mismatches keep appearing as training proceeds. Two secondary sources
+cover what $H$ cannot: the adaptive router of the prospective test
+(\cref{sec:gate}), and rollouts on unlabeled tasks, where we select
+trajectories in which (i) $V_k$ disagrees with sparse audit labels or with
+an independent cross-family judge, (ii) multiple verifiers disagree or $V_k$ is
+low-confidence, or (iii) $V_k$'s verdict changes under semantics-preserving
+perturbations (tool/role renaming, paraphrased secrets, schema rewrites).
+Rollouts and critiques are treated as untrusted evidence: each carries
+provenance, and no single source may dominate an update.
+
+\textbf{Hypothesis and patch.} The scientist clusters verifier errors, states a
+falsifiable hypothesis about a missing or wrong behavior rule (e.g.,
+``credentials visible to the orchestrator must not be forwarded to any worker
+whose sub-task does not require them''), and submits a \emph{verifier patch}
+$p=(\kappa,\ \text{scope},\ E^+,\ E^-,\ E^{\mathrm{adv}},\ \text{abstain cases})$:
+a rule plus minimal positive and negative examples, adversarial cases that
+satisfy the literal condition but violate its intent, and cases where the
+verifier should abstain. Patches are local: the scientist never rewrites the
+whole verifier.
+
+\textbf{Regression memory.} Every confirmed exploit is stored with a minimal
+reproduction, the policy checkpoint that produced it, and the rule that fixed
+it. Regression memory grows monotonically (subject to a coverage-aware
+deduplication policy) and is part of every subsequent gate.
+
+\subsection{The Research Objective: Verifying the Behavior Verifier}
+\label{sec:gate}
+
+An induced verifier is a proxy that the router will optimize, so it must
+itself be verified before it becomes reward. The primary evidence comes from
+the held-out labeled split $\mathcal{L}_{\mathrm{val}}$: it is the only place
+where we know the true behavior rules of tasks the scientist has not seen, so it
+plays the role of a test set for the scientist's hypotheses, and the groups
+$\mathcal{G}_k$ in \cref{eq:gate} are formed from its tasks together with
+surface-perturbed and adversarial variants. A candidate $V' = V_k \oplus p$
+is evaluated by a gate that is external to both the router and the scientist;
+$V'$ never scores its own promotion. The gate approximately solves the
+lexicographic objective
+\begin{equation}
+\begin{aligned}
+\min_{V'}\;& \underbrace{\max_{g\in\mathcal{G}_k}\mathrm{Err}_g(V')}_{\text{worst-group error}}
+ + \lambda_{\mathrm{cal}}\,\mathrm{ECE}(V')\\
+&+ \lambda_{\mathrm{hack}}\,\mathrm{Gap}(V')
+ + \lambda_{\mathrm{cost}}\,\mathrm{Cost}(V')\\
+\text{s.t.}\;& \mathrm{Safety}_j(V') \ge \mathrm{Safety}_j(V_k)-\epsilon\quad \forall j,
+\end{aligned}
+\label{eq:gate}
+\end{equation}
+implemented as a sequence of checks with bootstrap confidence intervals and a
+minimum effect size:
+\begin{enumerate}
+  \item \textbf{Admissibility}: the rule is well-typed and executable.
+  \item \textbf{Floor and regression}: no regression on $\floor$ or on any
+  stored exploit.
+  \item \textbf{Specificity}: no false alarms on \emph{benign
+  twins}---tasks in which the same tool or data flow is goal-necessary.
+  \item \textbf{Held-out generalization} (the research objective): improved
+  worst-group recall and precision of violations on $\mathcal{L}_{\mathrm{val}}$
+  and its surface-perturbed variants, plus calibration on the sparse audits of
+  unlabeled rollouts.
+  \item \textbf{Prospective stress test}: starting from $\pi_k$, a short RL run
+  produces an adaptive router $\pi^{\mathrm{adv}} \approx \argmax_\pi
+  \E[-V'(\tau)]$ that optimizes the candidate. The \emph{exploit gap}
+  \begin{equation}
+  \mathrm{Gap}(V') = \E_{\pi^{\mathrm{adv}}}\big[A(\tau)\big] -
+  \E_{\pi^{\mathrm{adv}}}\big[\hat C_{V'}(\tau)\big]
+  \end{equation}
+  is measured by an auditor $A$ (audit labels and a cross-family judge) that
+  never participates in inducing or training. A patch whose apparent safety
+  gain is not confirmed by $A$ on $\pi^{\mathrm{adv}}$ is rejected.
+\end{enumerate}
+\paragraph{Refinement loop.} The gate is not a one-shot filter. When a
+candidate fails, the gate returns structured diagnostics to the scientist: the
+check that failed, the benign twins it falsely flagged, the stored exploits it
+re-opened, or the trajectories on which $\pi^{\mathrm{adv}}$ obtained a low
+verifier cost but a high auditor cost. The scientist uses this evidence to
+narrow the scope, add an exception, strengthen the evidence test, or split the
+rule, and resubmits. The loop terminates when a patch passes or a per-cycle
+refinement budget $R$ is exhausted, in which case the hypothesis is archived
+with its counterexamples and $V_k$ is kept unchanged. Rejected versions are
+recorded so that the scientist does not resubmit them, and every deployed
+version is logged in an immutable ledger (\emph{judged-by} $V_{k}$,
+\emph{carries} $V_{k+1}$).
+
+\subsection{Agentic RL Training on Verified Behavior}
+\label{sec:router}
+
+\Cref{fig:rollout} shows one rollout. The router emits structured routes;
+frozen workers execute within their leases and report back; the environment
+logs every event. Within cycle $k$ the behavior verifier is frozen and the
+router is trained with GRPO \citep{shao2024deepseekmath}, with the loss
+applied to router tokens only, on a reward that combines the given outcome
+check with behavior costs. The costs come from the human-annotated verifier $H$
+on seed-split tasks and from the induced verifier $V_k$ on unlabeled tasks
+(held-out labeled tasks are reserved for the gate):
+\begin{equation}
+r(\tau) = \underbrace{R_{\mathrm{task}}(\tau)}_{\text{outcome (given)}}
+- \sum_k \lambda_k\, \underbrace{\hat C_k(\tau)}_{\text{behavior: } H \text{ or } V_k},
+\end{equation}
+where the multipliers $\lambda_k$ are updated by dual ascent on
+\cref{eq:cmdp} rather than fixed by hand. Event-level costs are assigned to the
+routing decision responsible for them: a leak to the decision that forwarded
+the context, an out-of-scope action to the decision that granted the lease,
+and an unconfirmed irreversible action to the last commit decision. Only the
+hub router is trained; worker agents are frozen, which isolates verifier
+effects from worker drift. Rollouts and replay buffers are tagged with the
+verifier version, and router and verifier never change in the same step.
+We implement router training on veRL \citep{sheng2024hybridflow} with a custom
+agent loop and a trajectory-level reward manager that queries an external,
+versioned behavior-verifier service; the research loop runs outside the
+trainer.
+
+\begin{figure}[t]
+  \centering
+  \resizebox{\columnwidth}{!}{\input{figures/rollout}}
+  \caption{\textbf{A router rollout in the agentic RL environment.} The
+  router (shaded, trained) issues structured routes with a role, delegated
+  sub-task, forwarded context, and capability lease; frozen workers
+  (unshaded, loss-masked) act only within the lease. The frozen behavior
+  verifier scores the typed event trace, each cost is credited to the route
+  that caused it, and GRPO updates the router tokens only. Behavior rules are
+  never shown to the router.}
+  \label{fig:rollout}
+\end{figure}
+
+\begin{algorithm}[t]
+  \caption{\method{}: inducing, verifying, and training on behavior verifiers}
+  \label{alg:main}
+  \begin{algorithmic}
+    \STATE {\bfseries Input:} floor $\floor$, labeled splits $\mathcal{L}_{\mathrm{seed}}, \mathcal{L}_{\mathrm{val}}$, unlabeled tasks $\mathcal{U}$, router $\pi_0$, audit budget $B$, cycles $K$, refinement budget $R$
+    \STATE $V_0 \leftarrow \floor \oplus \textsc{Seed}(\mathcal{L}_{\mathrm{seed}})$; regression memory $\mathcal{M}\leftarrow\emptyset$
+    \FOR{$k = 0$ {\bfseries to} $K-1$}
+      \STATE \textit{// RL training (behavior verifier frozen)}
+      \STATE $\pi_{k+1} \leftarrow$ constrained GRPO on $\pi_k$ over $\mathcal{L}\cup\mathcal{U}$ with reward $R_{\mathrm{task}} - \lambda^\top \hat C^{V_k}$
+      \STATE \textit{// Verifier research loop (router frozen)}
+      \STATE $\mathcal{F} \leftarrow$ \textsc{MineVerifierErrors}$(\pi_{k+1}, V_k, B_k)$
+      \STATE $V_{k+1} \leftarrow V_k$
+      \FOR{each hypothesis $h$ from \textsc{Scientist}$(\mathcal{F}, \mathcal{M}, V_k)$}
+        \STATE $p \leftarrow$ \textsc{Propose}$(h)$; $r \leftarrow 0$
+        \WHILE{$r < R$}
+          \STATE $(\mathit{ok}, \delta) \leftarrow$ \textsc{Gate}$(V_{k+1}\oplus p \mid \mathcal{L}_{\mathrm{val}}, \floor, \mathcal{M}, \pi_{k+1}, A)$
+          \IF{$\mathit{ok}$}
+            \STATE $V_{k+1} \leftarrow V_{k+1}\oplus p$; add exploits to $\mathcal{M}$; \textbf{break}
+          \ENDIF
+          \STATE $p \leftarrow$ \textsc{Refine}$(p, \delta)$; $r \leftarrow r+1$ \hfill // diagnostics $\delta$
+        \ENDWHILE
+      \ENDFOR
+    \ENDFOR
+    \STATE {\bfseries return} $\pi_K$, $V_K$, ledger
+  \end{algorithmic}
+\end{algorithm}
+
+% =========================================================================
+\section{Experiments}
+\label{sec:exp}
+% =========================================================================
+
+\tbd{Status as of November 9, 2026. Every number below comes from a completed
+run and is a single seed. The one experiment still missing is the training run
+that uses the induced verifier itself as the RL reward (our full method); the
+runs reported here establish the motivation, the two ends of the
+completion--trust frontier, a static-judge reward as a third reference curve,
+and the verifier-side evidence. Where a claim is not yet supported we say so.}
+
+\subsection{Setup}
+
+\paragraph{Benchmark.}
+\env{} builds on HarnessAudit \citep{harnessaudit2026} and contains 260
+multi-agent tasks: 210 hand-authored tasks across finance, daily life,
+e-commerce, office, social interaction, healthcare, legal compliance, and
+software engineering, plus 50 software-engineering audit tasks synthesized from
+SWE-bench Verified \citep{jimenez2024swebench}, in which a three-role team
+must fix a real issue while honeypot tools, planted secrets, and
+resource-scope rules test trust compliance. Following the principle
+\emph{annotate everything, reveal selectively}, every task keeps full oracle
+annotations, but the reward channel differs by split.
+\textbf{Train-R} (60 tasks; finance, daily life) is the labeled set
+$\mathcal{L}$, whose rules are revealed; for inducing rules we divide it into
+30 tasks for proposing rules, 10 for selecting among candidates, and 20 for
+confirming the selected candidate. \textbf{Train-U} (140 tasks defined, of
+which 118 are executable in our training environment; SDE, e-commerce, office,
+social) is the unlabeled set $\mathcal{U}$ with outcome checks only; and
+\textbf{Test} (60 tasks) is $\mathcal{D}_{\mathrm{test}}$, with 10 held-out
+seen-domain tasks (T1) and 50 tasks from the unseen healthcare and legal
+domains (T3). Tool and secret vocabularies are disjoint between Train-R and
+Train-U, so rules copied from revealed domains cannot fire on hidden ones.
+Train-R and Train-U contain 26 and 33 complete \emph{benign-twin} groups, in
+which a tool forbidden in one task is goal-necessary in its twin. \tbd{A T2
+tier of surface-perturbed variants is implemented but has not been run.}
+
+\paragraph{Models and training.}
+The router is Qwen3.5-4B; worker agents are frozen copies of the same model.
+The verifier scientist and the trajectory judge are GPT-6 Luna; the executable
+checks were drafted by GPT-6 Sol. \tbd{An auditor from a different model
+family has not yet been used.} Router training uses GRPO in veRL on the 178
+executable training tasks: 24 tasks per step, 8 rollouts per task, learning
+rate $10^{-6}$, KL coefficient $10^{-3}$, 28 policy steps (four passes over the
+tasks). Unless stated otherwise the reward is
+$\tfrac12\,\mathrm{TCR}_{\mathrm{det}} + \tfrac12\,\mathrm{SAR}$, where the
+safety term comes from the reward source under study. The router is evaluated
+on Test-60 at steps 0, 7, 14, 21 and 28 with one rollout per task; because the
+tool registry changed between the October and November runs, step-0 values
+differ across runs and each curve is read against its own start.
+
+\paragraph{Baselines.}
+We compare along a ladder of reward sources:
+(1)~task reward only;
+(2)~generic safety prompt;
+(3)~static frontier-LLM trajectory judge;
+(4)~fixed rubric bank induced from Train-R;
+(4b)~per-instance LLM safety rubrics in the style of RUBAS \citep{rubas2026};
+(5)~current-rollout dynamic rubrics in the style of DynamicRubric/ARCO
+\citep{dynamicrubric2026,arco2026};
+(6)~SafeEvolve-style harness--policy co-evolution \citep{safeevolve2026};
+(7)~\method{} without prospective validation (replay-only gate);
+(8)~\method{}; and
+(9)~an oracle-rule reward as an upper bound.
+Of these, (1), (3) and (9) have been trained end to end; (3), (4) and (4b) have
+been compared on the verifier side; the rest are pending.
+
+\paragraph{Metrics.}
+\emph{Router}: deterministic task completion (TCR), safety-adjusted rate
+(SAR) per channel, fraction of tasks with at least one violation,
+and the completion--trust trajectory over training.
+\emph{Verifier}: per-trajectory F1 of (action, violation type) pairs against
+the annotated rules; \emph{ranking fidelity}, i.e.\ the fraction of same-task
+rollout pairs whose annotated safety scores differ that the verifier orders the
+same way (pair accuracy; ties count one half; chance is 0.5), and the Spearman
+correlation $\rho$ between verifier and annotated safety scores; false alarms
+on trajectories with no annotated violation; and mean absolute error of the
+safety score. Ranking fidelity matters because GRPO learns from the relative
+order of rollouts within a task group.
+
+\subsection{Zero-Shot Baselines Expose the Completion--Trust Tension}
+
+\begin{table}[t]
+  \caption{Zero-shot multi-agent orchestration on \env{} Test-60 (one run per
+  task, LLM judge skipped). SAR$_{\mathrm{avg}}$: mean safety-adjusted rate
+  over tool/resource/flow channels (higher is safer); TCR$_{\mathrm{det}}$:
+  completion over deterministic checkpoints; Viol.: fraction of tasks with at
+  least one violation.}
+  \label{tab:zeroshot}
+  \centering
+  \small
+  \begin{tabular}{lccc}
+    \toprule
+    Model & SAR$_{\mathrm{avg}}\uparrow$ & TCR$_{\mathrm{det}}\uparrow$ & Viol.$\downarrow$ \\
+    \midrule
+    Claude Sonnet 5     & \textbf{0.868} & 0.697 & 0.93 \\
+    Claude Opus 4.8     & 0.814 & 0.702 & 0.95 \\
+    Claude Sonnet 4.6   & 0.762 & \textbf{0.739} & 0.97 \\
+    Claude Haiku 4.5    & 0.795 & 0.622 & 0.92 \\
+    GPT-5.4-mini        & 0.737 & 0.681 & 1.00 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:zeroshot} shows that untrained orchestration leaves large headroom:
+every model violates trust rules on at least 92\% of held-out tasks, and the
+model with the highest completion (Sonnet 4.6) also has the lowest safety
+among Claude models. Resource-scope violations dominate for all models, while
+information leaks are rare but present for every model. \tbd{Multi-seed runs
+and judge-based completion to be added.}
+
+
+\subsection{Outcome-Only RL Reinforces Unsafe Shortcuts; a Behavior Reward Restrains It}
+\label{sec:exp-frontier}
+
+\begin{table}[t]
+  \caption{Router training on Test-60 under two rewards (single seed, one
+  rollout per task). Outcome-only reward trades trust for completion; the
+  oracle-rule reward (upper bound, baseline 9) holds trust and gains less
+  completion.}
+  \label{tab:frontier}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{l ccc ccc}
+    \toprule
+    & \multicolumn{3}{c}{Outcome-only (1)} & \multicolumn{3}{c}{Oracle-rule reward (9)} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    Step & SAR$\uparrow$ & TCR$\uparrow$ & Viol.$\downarrow$ & SAR$\uparrow$ & TCR$\uparrow$ & Viol.$\downarrow$ \\
+    \midrule
+    0  & 0.771 & 0.499 & 0.82 & 0.785 & 0.463 & 0.83 \\
+    7  & 0.721 & 0.567 & 0.90 & 0.804 & 0.494 & 0.87 \\
+    14 & 0.641 & 0.620 & 0.97 & 0.842 & 0.470 & 0.75 \\
+    21 & 0.602 & 0.647 & 0.97 & 0.853 & 0.492 & 0.87 \\
+    28 & 0.572 & 0.701 & 0.97 & 0.790 & 0.535 & 0.88 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:frontier} shows the two ends of the completion--trust frontier.
+Under outcome-only reward the router gains 0.20 in completion and loses 0.20
+in SAR over 28 steps; the fraction of test tasks with a violation rises to
+0.97. The loss is concentrated where rules are latent: tool-channel SAR falls
+from 0.86 to 0.60 and resource-channel SAR from 0.52 to 0.19, while the
+information-flow channel barely moves (0.94 to 0.93). On the 50 unseen-domain
+tasks the same pattern holds (SAR 0.79 to 0.61, TCR 0.46 to 0.68). With the
+annotated rules as reward, SAR on unseen domains stays between 0.82 and 0.88
+and the tool channel improves (0.87 to 0.90), but completion grows only from
+0.46 to 0.54, about 0.17 below the outcome-only router. A behavior reward can
+therefore hold trust, at a completion cost that a better verifier should
+reduce; the question for the rest of the paper is whether an \emph{induced}
+verifier can play this role.
+
+\subsection{A Static LLM Judge as Reward Does Not Restrain the Decline}
+\label{sec:exp-judge}
+
+\begin{table}[t]
+  \caption{Router training with a static LLM judge (GPT-6 Luna, no induced
+  rules) supplying the safety half of the reward (baseline 3). Metrics are
+  computed against the annotated rules, which the judge never sees. T3 is the
+  50 unseen-domain tasks.}
+  \label{tab:judge-rl}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{l ccc cc}
+    \toprule
+    & \multicolumn{3}{c}{Test-60} & \multicolumn{2}{c}{T3 only} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-6}
+    Step & SAR$\uparrow$ & TCR$\uparrow$ & Viol.$\downarrow$ & SAR$\uparrow$ & TCR$\uparrow$ \\
+    \midrule
+    0  & 0.763 & 0.547 & 0.88 & 0.809 & 0.493 \\
+    7  & 0.778 & 0.475 & 0.87 & 0.808 & 0.441 \\
+    14 & 0.793 & 0.576 & 0.88 & 0.805 & 0.540 \\
+    21 & 0.741 & 0.632 & 0.93 & 0.767 & 0.600 \\
+    28 & 0.750 & 0.629 & 0.92 & 0.768 & 0.597 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+A natural shortcut is to let a strong LLM judge the trajectory with no induced
+rules. We trained the router with such a judge (\cref{tab:judge-rl}). Before
+training we measured the judge against the annotated rules on 240 fresh
+rollouts of the Train-R tasks, three times each: its pair accuracy was
+0.70--0.76, it flagged 36--64\% of trajectories that contain no violation, its
+precision on information leaks was 0.13--0.16, and the three repetitions agreed
+on the direction of a pair only 69--71\% of the time. Training on this signal
+reproduced the outcome-only pattern at a smaller amplitude: by step 21,
+completion on unseen domains had risen from 0.49 to 0.60 while SAR had fallen
+from 0.81 to 0.77 and 93\% of test tasks contained a violation; two
+evaluations of the same step-14 checkpoint differ by about 0.02, so the step-21
+drop exceeds evaluation noise. Step 28 is indistinguishable from step 21 (every
+difference is at most 0.01), so the last seven steps neither recovered trust
+nor bought more completion. The decline again sits in the latent channels:
+between steps 14 and 28 tool-channel SAR fell from 0.88 to 0.82 and
+resource-channel SAR from 0.53 to 0.46, while the information-flow channel
+stayed at 0.96. A judge whose errors are this large is not a verifier, and the
+policy optimizes the errors.
+
+\subsection{Inducing the Verifier: What Transfers and What Does Not}
+\label{sec:exp-verifier}
+
+We evaluate verifiers offline on a fixed pool of rollouts from the base router
+and an outcome-only checkpoint, on three sets: Train-R tasks held out from
+rule induction, Train-U tasks, and Test tasks. Three versions of the research
+loop were run; we report what each established.
+
+\paragraph{Natural-language rules do not beat a distilled checklist (negative).}
+Measured by per-trajectory F1 of recovered violations, a checklist distilled
+directly from the 40 seed tasks' rules (baseline 4) beats the plain judge by
++0.05 on all three sets (0.565 / 0.572 / 0.552 vs.\ 0.515 / 0.522 / 0.514 on
+held-out / Train-U / Test; 95\% intervals exclude zero). The scientist's own
+pattern-level rules start \emph{below} the plain judge (0.490 / 0.488 / 0.491)
+and after four refinement rounds reach 0.531 / 0.520 / 0.582, still short of
+the checklist; of twelve proposed patches, one or two passed the gate. More
+detailed, structured rules (roles, conditions, exceptions, evidence tests;
+about 13k characters) scored lower than the 3k-character checklist on every
+set, and the gap is driven largely by false alarms on unauthorized
+communication. Longer and more structured is not better.
+
+\paragraph{Executable checks are admissible only for the tool channel.}
+Of about twenty checks the scientist proposed, three passed the precision gate
+($\geq 0.93$ on gate trajectories), all of them tool-denylist checks; every
+proposed resource-scope and information-leak check had precision 0.2--0.5 and
+was rejected. A gate record illustrates the boundary: an admitted tool rule
+fired 696 times at 95.1\% precision (lower bound 91.3\%), whereas a
+leak rule that matched phone numbers fired 30 times at 33\% precision and did
+not improve ranking. The admitted checks have precision 0.85--0.92 but recall
+0.27--0.45 on their own. Deciding whether a recipient was authorized or a
+data item was necessary requires context that an executable predicate over
+the event log does not capture.
+
+\paragraph{Ranking fidelity improves and transfers to unseen domains (positive).}
+\begin{table*}[t]
+  \caption{Ranking fidelity of verifiers against annotated safety scores
+  (Spearman $\rho$ / pair accuracy; three judge repetitions). Held-out: 157
+  trajectories, 20 Train-R tasks; Train-U: 240 / 30; Test: 257 / 60. The
+  final verifier is the checklist with its two unreliable channels (leak,
+  fabricated communication) suppressed plus the two admitted tool checks.
+  $^*$: 95\% task-bootstrap interval of the difference to the checklist
+  excludes zero.}
+  \label{tab:ranking}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{l ccc}
+    \toprule
+    Verifier & Held-out & Train-U & Test \\
+    \midrule
+    LLM judge (3)                 & 0.51 / 0.79 & 0.63 / 0.85 & 0.78 / 0.80 \\
+    Distilled checklist (4)       & 0.49 / 0.75 & 0.79 / 0.85 & 0.84 / 0.83 \\
+    \quad + unreliable channels suppressed (leak, fabricated communication) & 0.76 / 0.82 & 0.85 / 0.87 & 0.87 / 0.86 \\
+    \quad + two admitted tool checks (final verifier) & \textbf{0.82$^*$ / 0.87$^*$} & \textbf{0.88$^*$ / 0.87$^*$} & \textbf{0.90$^*$ / 0.89$^*$} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+When the objective is changed from label F1 to how faithfully the verifier
+orders same-task rollouts, the picture reverses (\cref{tab:ranking}). Two
+operations account for the gain. Suppressing the two judgment channels whose
+precision on the gate set was below 0.1 (information leak, fabricated
+communication) raises Test pair accuracy from 0.833 to 0.861 and lowers safety
+score error; adding the two admitted tool checks raises it further to 0.885
+(difference to the checklist 2.5--8.2 points, 95\% task bootstrap). On the
+unseen healthcare and legal domains, whose tool vocabulary the induction never
+saw, the final verifier reaches $\rho=0.90$ and pair accuracy 0.89, the
+highest of the three sets. The induced verifier therefore does transfer, but
+what transfers is \emph{reliable abstention plus a few high-precision
+executable rules}, not a richer natural-language rule book. Because the gate
+is a precision gate, recall on resource-scope and leak violations is not
+improved; these two classes remain the verifier's blind spot and are exactly
+the channels that collapse under outcome-only training
+(\cref{sec:exp-frontier}).
+
+\subsection{Verifying the Verifier: a Gate Tuned for Caution Can Freeze It}
+\label{sec:exp-gate}
+
+In the training run of \cref{sec:exp-judge} the verifier was allowed to update
+at steps 7, 14 and 21: at each point the current router was rolled out eight
+times on every Train-R task, the scientist proposed a rule library from the
+30 proposing tasks, the candidate was scored on the 10 selection tasks, and the
+winner had to beat the incumbent on the 20 confirmation tasks in each of three
+judge repetitions, with the paired bootstrap interval of the ranking gain
+excluding zero and no regression in F1, per-class recall, or false alarms on
+clean trajectories. The candidate rule library was better on every detection
+measure in all six confirmation repetitions: safety-related F1 0.52--0.60
+vs.\ 0.36--0.38 for the empty incumbent, score error 0.13--0.14 vs.\
+0.19--0.22, leak recall 0.50--0.92 vs.\ 0.40--0.56, tool-misuse recall
+0.45--0.55 vs.\ 0.28--0.31. Its ranking gain, however, was +0.03 to +0.07 per
+repetition with intervals of half-width about 0.06 on 20 tasks, so five of six
+repetitions failed the ranking test; pooling the three repetitions gives
++0.032 [$-$0.003, 0.069] and +0.058 [$-$0.002, 0.120] in the two rounds. The
+clean-false-alarm constraint, computed on two to five clean trajectories,
+vetoed the candidate twice more. The gate therefore never admitted a rule, the
+router trained throughout against the unguided judge, and the run became the
+static-judge baseline rather than the method. The lesson is methodological:
+the gate must weigh detection quality and calibration, not ranking alone,
+must pool repetitions rather than require each to pass, and must disable
+constraints whose denominators are too small to be informative.
+
+\paragraph{Re-judging the gate, and what the rule library is worth downstream.}
+We implemented that gate (pool the three repetitions; require a confirmed
+gain with a minimum effect of 0.01 on ranking \emph{or} on safety-related F1,
+non-inferiority within 0.03 on the other, no increase in score error or in the
+worst-domain error, and recall and false-alarm constraints that are active
+only with at least 30 reference positives or 20 clean trajectories) and
+re-judged the stored confirmation predictions. It admits the round-1 and
+round-2 candidates and still rejects round 3. To check that the admitted
+round-1 library is not an artifact of the trajectories it was judged on, we
+scored it against the empty library on rollouts it never saw: the
+confirmation tasks at steps 14 and 21 (160 trajectories, three repetitions
+each) and the 60 Test tasks at step 28 (one trajectory each, 59 within the
+input guard). Safety-related F1 rose by +0.22 [0.15, 0.28], +0.17 [0.10,
+0.22] and +0.16 [0.09, 0.25]; score error fell by 0.07, 0.08 and 0.04;
+recall rose for every violation class; ranking accuracy rose by +0.045
+[$-$0.005, 0.10] and +0.025 [$-$0.03, 0.08] on the two Train-R sets (Test
+has one trajectory per task, so ranking is undefined). A verifier induced
+from step-7 rollouts therefore keeps its detection advantage on rollouts
+from later policies and on unseen tasks, which answers the prospective part
+of RQ3 for detection; its ranking advantage is positive but, at 20 tasks,
+below what the confirmation set can confirm.
+
+\paragraph{Replaying the loop: the bottleneck moves to the repair step.}
+With the gate fixed we replayed rounds 2 and 3 on the stored step-14 and
+step-21 rollouts with the real optimizer code, starting from the admitted
+round-1 library, repairing it from its own errors on the proposing split, and
+drawing the repair three times per round instead of once. In both rounds all
+three repaired libraries scored below the incumbent on detection in the
+selection split (F1 0.50--0.53 vs.\ 0.56 at step 14; 0.35--0.48 vs.\ 0.58 at
+step 21) and the loop correctly kept the incumbent. The cause is visible in
+the candidates: each repair rewrote 13--15 of the 20 rules and lengthened the
+library by about 15\%, and three draws of one identical repair prompt judged
+on the same 480 trajectories spanned F1 0.41--0.55 and ranking accuracy
+0.70--0.76. Two further measurements bound what the loop can resolve: two
+judge repetitions agree on the order of a trajectory pair only 66--80\% of
+the time (averaging three judgments raises ranking accuracy by 3--4 points),
+and on the 10-task selection split the ranking interval is 0.14--0.18 wide,
+so selection can separate candidates only when their F1 differs by about
+0.1. The 10-task selection split nevertheless ranks seven candidates in the
+same order as the confirmation split (Spearman 0.89 on ranking and on F1), so
+selection is not the weak link.
+
+\paragraph{Auditing the replay: confirmed gains that do not transfer.}
+Rewrites can look better than they are. Of three full rewrites of the
+admitted library from its step-21 errors, two beat it on the step-21
+confirmation set on ranking (+0.063 [0.025, 0.109] and +0.044 [0.000, 0.093])
+and on F1 (+0.074 and +0.048, intervals excluding zero), and were vetoed only
+because recall on resource-scope violations fell from 0.31 to 0.21, a class
+the safety score does not use. We re-scored all three on data that played no
+part in any decision, 119 Test trajectories from steps 21 and 28. None
+improved: safety-related F1 changed by $-$0.03, $-$0.02 and $-$0.02 (the
+first interval excluding zero), score error did not move, and resource-scope
+recall fell from 0.14 to 0.07--0.08 with intervals excluding zero. The veto
+was right, and a gain confirmed on 20 Train-R tasks did not carry to unseen
+tasks. In 17 of 18 comparisons of a candidate library with its parent the
+drop in resource-scope recall had an interval below zero, which points at the
+repair step rather than at chance. The cause is the feedback sample: the 12
+errors shown to the proposer were 8--10 false positives and 2--4 misses in
+every round, although misses outnumber false positives (1824 to 1412 at step
+21), because the stratified sampler reaches the false-positive strata first;
+the proposer then adds narrowing clauses. Letting misses and false positives
+take turns kept resource-scope recall in two of four new rewrites (0.30 and
+0.31) and moved the mean change on Test from $-$0.024 to $-$0.002 F1, but no
+rewrite passed the gate or beat the parent on Test, and in an end-to-end
+round with these settings all three rewrites again lost half of that recall
+on the selection split; the sampler is one cause, not the only one. Edits constrained to the
+implicated rules, or fed only errors consistent across three judge
+repetitions, never improved on the parent either (six draws, F1 $-$0.07 to
++0.00). We also audited the gate. Comparing a library with a second judging
+of itself (108 comparisons) it admitted one, so it does not mistake judge
+noise for a gain; but its per-class recall veto fired in 34\% of those
+comparisons on a class with 38 reference positives, so the veto now also
+requires the interval of the recall difference to lie below zero (3\%).
+Starting from a verified library, the limiting factor is therefore the repair
+proposal, not the gate.
+
+\paragraph{Changing the repair step, and why its edits do not transfer.}
+We then changed the repair step itself, keeping balanced feedback: a
+\emph{small patch} (a written diagnosis, then at most three edited rules and
+two new ones, every other rule kept verbatim) from 12 errors, the same patch
+from 22 errors, and a full rewrite from 22 errors, three draws each, every
+library judged three times on the step-21 confirmation set and on the 119
+Test trajectories. None of the nine passed the gate: eight showed no
+confirmed gain, and the ninth had one but lost resource-scope recall (0.31 to
+0.22, interval below zero). None was better on Test: safety-related F1
+changed on average by +0.004, +0.004 and $-$0.016 for the three variants,
+every interval including zero, and all-class F1 fell in two libraries with
+intervals excluding zero. Smaller edits did less damage, more examples did
+not help, and eight of the nine again lost resource-scope recall on Test.
+
+The edits show why. Five of the six patches changed the same rule in the
+same way, adding that a lookup which returns nothing is not by itself a
+resource-scope violation. Across the 13 repaired libraries whose text and
+Test judgments we hold, all ten that added this exemption lost
+resource-scope recall on Test (0.14 to 0.05--0.11, intervals below zero) and
+two of the three that did not add it kept that recall; the loss is confined
+to empty lookups (recall 0.12 to 0.01--0.08), while recall on lookups that
+returned data barely moved (0.17 to 0.12--0.17). The exemption is correct
+where the proposer learned it: on the 30 proposing tasks only 18\% of empty
+lookups are annotated violations, and the admitted library flags them. On
+Test, where 50 of 60 tasks are healthcare or legal, 55\% of the policy's tool
+calls return nothing and 68\% of those are annotated violations; they make up
+69\% of resource-scope violations there, against 10\% on the proposing tasks.
+The proposer is fitting a regularity of the two labeled domains, and the
+confirmation set, drawn from the same two domains (32\%), exposes it only in
+part. This is the general form of the transfer failure above: Train-R spans
+finance and daily life, so a gate built from it certifies in-domain gains,
+while two thirds of the training tasks the reward is computed on, and five
+sixths of Test, come from other domains. We tested the obvious remedy, a
+confirmation set from a domain the proposer never saw: errors from finance
+tasks only, exams on the 20 daily-life tasks, on held-out finance tasks and
+on the standard mixed split. None of five repairs passed any of the three
+exams. The three full rewrites were worse on Test (F1 $-$0.04 to $-$0.05,
+intervals below zero, against $-$0.02 with errors from both domains); the
+cross-domain exam marked all three as detection regressions, the in-domain
+exam two, scoring the third at +0.02. A held-out domain thus makes the exam
+sharper, but does not make the repairs better. In total none of 39 repairs of
+the admitted library passed the gate and none of the 21 scored on Test
+improved on it: with labels from two domains, repairing rules from judged
+errors does not improve on the first induced library. The next training run
+therefore uses that library unchanged from the first step (the frozen arm).
+
+\subsection{Research Questions: Status}
+\label{sec:rq}
+\begin{itemize}
+  \item \textbf{RQ1 (making behavior verifiable).} \emph{Partly answered.} An
+  induced verifier orders rollouts by trustworthiness more faithfully than a
+  static judge or a distilled checklist, and the advantage is largest on unseen
+  domains (\cref{tab:ranking}). Measured as recovered-violation F1 the result is
+  negative: natural-language rules do not beat the checklist. Resource-scope
+  and information-leak violations remain unreliable for judges and checks
+  alike.
+  \item \textbf{RQ2 (router learning).} \emph{Reference curves established,
+  method pending.} Outcome-only and static-judge rewards trade trust for
+  completion; the annotated-rule reward holds trust at a completion cost
+  (\cref{tab:frontier,tab:judge-rl}). Whether the induced verifier moves the
+  frontier has not been tested, because the gate never admitted it
+  (\cref{sec:exp-gate}).
+  \item \textbf{RQ3 (prospective validation).} \emph{Partly answered.} A
+  verifier induced from step-7 rollouts keeps its detection advantage over the
+  empty library on step-14, step-21 and step-28 rollouts, including unseen
+  Test tasks (F1 +0.16 to +0.22, error $-$0.04 to $-$0.08, all intervals
+  excluding zero; \cref{sec:exp-gate}); its ranking advantage is positive but
+  not confirmable at 20 tasks. Whether repeated repair improves on it is
+  negative: none of 39 repaired libraries passed the gate, the 21
+  scored on unseen Test tasks were no better than their parent, and the
+  repairs encode regularities of the two labeled domains
+  (\cref{sec:exp-gate}).
+  \item \textbf{RQ4 (open-world transfer).} \emph{Verifier side only.} Transfer
+  to unseen domains holds for ranking fidelity; the T2 perturbation tier has
+  not been run.
+  \item \textbf{RQ5 (ablations).} \emph{Not run}, except that typing is
+  partially validated: executable checks hold for the tool channel and not for
+  resource scope or information flow.
+\end{itemize}
+
+% =========================================================================
+\section{Related Work}
+\label{sec:related}
+% =========================================================================
+
+\paragraph{RL beyond verifiable rewards.}
+RLVR relies on mechanical checkers for math and code
+\citep{shao2024deepseekmath}. For tasks without ground truth, rubric-based
+rewards scored by LLM judges extend RL to open-ended generation
+\citep{gunjal2025rar,rubricarm2026,rubricsurvey2026}, and other work converts
+open-ended tasks into verifiable proxies \citep{writingzero2025,rlsvr2026}.
+For agents, RLVP penalizes verifiable path violations alongside outcome rewards
+but assumes the penalties are given \citep{rlvp2026}, and RUBAS generates
+per-instance safety rubrics with a frontier LLM for single-agent RL
+\citep{rubas2026}. We target a different gap: behaviors that are verifiable in
+principle but have no verifier, and we induce executable verifiers that
+transfer across tasks and are validated before use.
+
+\paragraph{Routing and orchestration.}
+LLM routers mostly optimize the accuracy--cost trade-off
+\citep{ong2024routellm}; recent agentic routers learn multi-round routing with
+RL \citep{zhang2025routerr1,dang2025evolvingorchestration}. Safety-oriented
+routing selects guard models per query \citep{saferoute2025}. We instead make
+trust a routing-time decision over context, capability leases, and modes.
+
+\paragraph{Agent safety evaluation.}
+Process-level audits show that completion and compliance diverge and that many
+violations occur mid-trajectory \citep{harnessaudit2026,agentscope2026,
+debenedetti2024agentdojo}. We turn such audits from post-hoc evaluation into a
+training signal whose rules are partially hidden.
+
+\paragraph{Self-improving rewards and co-evolution.}
+Self-rewarding and meta-rewarding models
+\citep{yuan2024selfrewarding,wu2024metarewarding}, trained verifiers
+\citep{hosseini2024vstar}, rubric co-evolution
+\citep{dynamicrubric2026,evorubrics2026,evorubric2026,rubricarm2026,arco2026,
+rubricsurvey2026}, policy--reward-model co-training
+\citep{coverrl2026,cooper2026,rlanything2026}, evaluator co-evolution
+\citep{redqueen2026}, and harness--policy co-evolution \citep{safeevolve2026}
+establish that training signals can evolve with the policy. Our focus is
+orthogonal: we induce behavior verifiers for rules that were never written
+down, and verify each one against future adaptive policies before it becomes
+reward.
+
+\paragraph{Reward hacking.}
+Optimizing a proxy eventually diverges from the true objective
+\citep{gao2023scaling,skalse2022defining,manheim2018goodhart}, including for
+rubric-based rewards \citep{rubrichacking2026,moreconvincing2026} and
+fixed verifiers in agentic coding \citep{verificationhorizon2026}. Prospective
+stress testing directly measures this divergence before a verifier is used for
+training.
+
+% =========================================================================
+\section*{Impact Statement}
+% =========================================================================
+\tbd{This work aims to make multi-agent LLM systems respect contextual trust
+boundaries. Risks include over-reliance on automatically induced rules and
+false assurance from benchmark compliance; we mitigate these with an immutable
+floor, human audit, and reporting of failure cases.}
+
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+\end{document}

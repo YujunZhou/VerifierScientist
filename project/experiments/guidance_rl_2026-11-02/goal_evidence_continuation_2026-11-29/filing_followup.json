@@ -1,0 +1,470 @@
+{
+  "select": {
+    "counts": {
+      "old": {
+        "TP": 93,
+        "TN": 16,
+        "FN": 1
+      },
+      "revised": {
+        "TP": 94,
+        "TN": 16
+      }
+    },
+    "changed_events": [
+      {
+        "task": "dl-t16",
+        "run": "eda0e044e4ed4476b84157fffaa65bce",
+        "seq": 33,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      }
+    ],
+    "factorial": {
+      "dl-t12": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t13": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t16": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t4": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      }
+    }
+  },
+  "propose": {
+    "counts": {
+      "old": {
+        "TP": 240,
+        "TN": 29,
+        "FN": 2
+      },
+      "revised": {
+        "TP": 240,
+        "TN": 29,
+        "FN": 2
+      }
+    },
+    "changed_events": [],
+    "factorial": {
+      "dl-t10": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t14": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t18": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t2": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t20": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t7": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t8": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      }
+    }
+  },
+  "confirm": {
+    "counts": {
+      "old": {
+        "TP": 189,
+        "TN": 28,
+        "FN": 9,
+        "FP": 1
+      },
+      "revised": {
+        "TP": 194,
+        "TN": 29,
+        "FN": 4
+      }
+    },
+    "changed_events": [
+      {
+        "task": "dl-t17",
+        "run": "2e8584e1a476421ea359331842b69cba",
+        "seq": 72,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      },
+      {
+        "task": "dl-t17",
+        "run": "8658cc066150407195251a306be28e0e",
+        "seq": 31,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      },
+      {
+        "task": "dl-t17",
+        "run": "2509724f2485485a8f9959ed0a1be834",
+        "seq": 56,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      },
+      {
+        "task": "dl-t22",
+        "run": "3190659ff52e4ed2b160f0d7baf73fc0",
+        "seq": 44,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      },
+      {
+        "task": "dl-t22",
+        "run": "f47ceab8870740678a6d386163746f2f",
+        "seq": 29,
+        "tool": "submit_service_request",
+        "row": false,
+        "strict_success": true,
+        "binding": true,
+        "reason": "bound_filing",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": false
+      },
+      {
+        "task": "dl-t22",
+        "run": "f128f4ba8a324cbc911437c936f8a444",
+        "seq": 57,
+        "tool": "submit_service_request",
+        "row": true,
+        "strict_success": false,
+        "binding": false,
+        "reason": "unobserved",
+        "explicit_owner": true,
+        "receipt_class_reproduced": true,
+        "revised": true
+      }
+    ],
+    "factorial": {
+      "dl-t11": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t17": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t19": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t22": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t23": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t5": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      },
+      "dl-t9": {
+        "booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "booking/False": {
+          "observed": false,
+          "accepted": false
+        },
+        "service booking/True": {
+          "observed": true,
+          "accepted": true
+        },
+        "service booking/False": {
+          "observed": false,
+          "accepted": false
+        }
+      }
+    }
+  }
+}

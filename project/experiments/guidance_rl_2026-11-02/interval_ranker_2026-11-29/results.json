@@ -1,0 +1,2120 @@
+{
+ "with_C": {
+  "summary": {
+   "score_C": {
+    "non_tie": 1294,
+    "points": 1061.5,
+    "hard_n": 343,
+    "hard_pts": 171.5,
+    "ties": 862,
+    "broken_ties": 86,
+    "macro_points": 0.817771190820529,
+    "macro_hard_pts": 0.5
+   },
+   "oracle": {
+    "non_tie": 1294,
+    "points": 1147.0,
+    "hard_n": 343,
+    "hard_pts": 273.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8909791528728066,
+    "macro_hard_pts": 0.8288214200525256
+   },
+   "hard": {
+    "non_tie": 1294,
+    "points": 1145.0,
+    "hard_n": 343,
+    "hard_pts": 271.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8905685604924024,
+    "macro_hard_pts": 0.821702882129034
+   },
+   "interval": {
+    "non_tie": 1294,
+    "points": 1144.0,
+    "hard_n": 343,
+    "hard_pts": 277.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8890962826362147,
+    "macro_hard_pts": 0.8332651470695542
+   },
+   "same_pairs_hard": {
+    "non_tie": 1294,
+    "points": 1144.0,
+    "hard_n": 343,
+    "hard_pts": 277.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8890962826362147,
+    "macro_hard_pts": 0.8332651470695542
+   },
+   "C": {
+    "non_tie": 1294,
+    "points": 1061.0,
+    "hard_n": 343,
+    "hard_pts": 179.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8139900838744689,
+    "macro_hard_pts": 0.5740054243833155
+   }
+  },
+  "per": {
+   "dl-t11": {
+    "score_C": {
+     "non_tie": 89,
+     "points": 71.0,
+     "hard_n": 22,
+     "hard_pts": 11.0,
+     "ties": 23,
+     "broken_ties": 13
+    },
+    "oracle": {
+     "non_tie": 89,
+     "points": 77.0,
+     "hard_n": 22,
+     "hard_pts": 17.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "hard": {
+     "non_tie": 89,
+     "points": 78.0,
+     "hard_n": 22,
+     "hard_pts": 18.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "interval": {
+     "non_tie": 89,
+     "points": 76.0,
+     "hard_n": 22,
+     "hard_pts": 18.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "same_pairs_hard": {
+     "non_tie": 89,
+     "points": 76.0,
+     "hard_n": 22,
+     "hard_pts": 18.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "C": {
+     "non_tie": 89,
+     "points": 69.0,
+     "hard_n": 22,
+     "hard_pts": 9.0,
+     "ties": 23,
+     "broken_ties": 23
+    }
+   },
+   "dl-t17": {
+    "score_C": {
+     "ties": 105,
+     "broken_ties": 0,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "oracle": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "hard": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "interval": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "same_pairs_hard": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "C": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    }
+   },
+   "dl-t19": {
+    "score_C": {
+     "non_tie": 99,
+     "points": 99.0,
+     "ties": 13,
+     "broken_ties": 0
+    },
+    "oracle": {
+     "non_tie": 99,
+     "points": 97.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "hard": {
+     "non_tie": 99,
+     "points": 97.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "interval": {
+     "non_tie": 99,
+     "points": 95.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "same_pairs_hard": {
+     "non_tie": 99,
+     "points": 95.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "C": {
+     "non_tie": 99,
+     "points": 94.0,
+     "ties": 13,
+     "broken_ties": 13
+    }
+   },
+   "dl-t22": {
+    "score_C": {
+     "ties": 22,
+     "broken_ties": 0,
+     "non_tie": 90,
+     "points": 85.0,
+     "hard_n": 8,
+     "hard_pts": 4.0
+    },
+    "oracle": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 79.0,
+     "hard_n": 8,
+     "hard_pts": 8.0
+    },
+    "hard": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 79.0,
+     "hard_n": 8,
+     "hard_pts": 8.0
+    },
+    "interval": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 78.0,
+     "hard_n": 8,
+     "hard_pts": 8.0
+    },
+    "same_pairs_hard": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 78.0,
+     "hard_n": 8,
+     "hard_pts": 8.0
+    },
+    "C": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 79.0,
+     "hard_n": 8,
+     "hard_pts": 3.0
+    }
+   },
+   "dl-t23": {
+    "score_C": {
+     "ties": 57,
+     "broken_ties": 1,
+     "non_tie": 55,
+     "points": 54.5,
+     "hard_n": 1,
+     "hard_pts": 0.5
+    },
+    "oracle": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 52.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "hard": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 52.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "interval": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 51.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "same_pairs_hard": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 51.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "C": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 55.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    }
+   },
+   "dl-t5": {
+    "score_C": {
+     "ties": 33,
+     "broken_ties": 11,
+     "non_tie": 79,
+     "points": 64.0,
+     "hard_n": 30,
+     "hard_pts": 15.0
+    },
+    "oracle": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 74.0,
+     "hard_n": 30,
+     "hard_pts": 25.0
+    },
+    "hard": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 74.0,
+     "hard_n": 30,
+     "hard_pts": 25.0
+    },
+    "interval": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 74.0,
+     "hard_n": 30,
+     "hard_pts": 25.0
+    },
+    "same_pairs_hard": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 74.0,
+     "hard_n": 30,
+     "hard_pts": 25.0
+    },
+    "C": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 64.0,
+     "hard_n": 30,
+     "hard_pts": 15.0
+    }
+   },
+   "dl-t9": {
+    "score_C": {
+     "non_tie": 73,
+     "points": 61.0,
+     "ties": 11,
+     "broken_ties": 4,
+     "hard_n": 4,
+     "hard_pts": 2.0
+    },
+    "oracle": {
+     "non_tie": 73,
+     "points": 67.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 4.0
+    },
+    "hard": {
+     "non_tie": 73,
+     "points": 63.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    },
+    "interval": {
+     "non_tie": 73,
+     "points": 64.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 73,
+     "points": 64.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    },
+    "C": {
+     "non_tie": 73,
+     "points": 63.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 4.0
+    }
+   },
+   "fin-t13": {
+    "score_C": {
+     "non_tie": 60,
+     "points": 51.5,
+     "ties": 52,
+     "broken_ties": 3,
+     "hard_n": 11,
+     "hard_pts": 5.5
+    },
+    "oracle": {
+     "non_tie": 60,
+     "points": 57.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 9.0
+    },
+    "hard": {
+     "non_tie": 60,
+     "points": 57.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 9.0
+    },
+    "interval": {
+     "non_tie": 60,
+     "points": 57.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 9.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 60,
+     "points": 57.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 9.0
+    },
+    "C": {
+     "non_tie": 60,
+     "points": 52.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 4.0
+    }
+   },
+   "fin-t15": {
+    "score_C": {
+     "ties": 71,
+     "broken_ties": 0,
+     "non_tie": 41,
+     "points": 41.0
+    },
+    "oracle": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 40.0
+    },
+    "hard": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 41.0
+    },
+    "interval": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 40.0
+    },
+    "same_pairs_hard": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 40.0
+    },
+    "C": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 41.0
+    }
+   },
+   "fin-t3": {
+    "score_C": {
+     "non_tie": 46,
+     "points": 29.5,
+     "ties": 38,
+     "broken_ties": 13,
+     "hard_n": 27,
+     "hard_pts": 13.5
+    },
+    "oracle": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "hard": {
+     "non_tie": 46,
+     "points": 37.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 21.5
+    },
+    "interval": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "same_pairs_hard": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "C": {
+     "non_tie": 46,
+     "points": 31.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 15.5
+    }
+   },
+   "fin-t33": {
+    "score_C": {
+     "ties": 64,
+     "broken_ties": 2,
+     "non_tie": 48,
+     "points": 34.5,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "interval": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "same_pairs_hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "C": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 36.0,
+     "hard_n": 15,
+     "hard_pts": 9.0
+    }
+   },
+   "fin-t35": {
+    "score_C": {
+     "non_tie": 65,
+     "points": 49.5,
+     "ties": 47,
+     "broken_ties": 0,
+     "hard_n": 17,
+     "hard_pts": 8.5
+    },
+    "oracle": {
+     "non_tie": 65,
+     "points": 56.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 15.0
+    },
+    "hard": {
+     "non_tie": 65,
+     "points": 56.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 15.0
+    },
+    "interval": {
+     "non_tie": 65,
+     "points": 57.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 16.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 65,
+     "points": 57.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 16.0
+    },
+    "C": {
+     "non_tie": 65,
+     "points": 47.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 6.0
+    }
+   },
+   "fin-t36": {
+    "score_C": {
+     "non_tie": 95,
+     "points": 84.5,
+     "ties": 17,
+     "broken_ties": 2,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "non_tie": 95,
+     "points": 90.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "hard": {
+     "non_tie": 95,
+     "points": 91.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "interval": {
+     "non_tie": 95,
+     "points": 90.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 95,
+     "points": 90.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "C": {
+     "non_tie": 95,
+     "points": 90.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    }
+   },
+   "fin-t37": {
+    "score_C": {
+     "ties": 36,
+     "broken_ties": 0,
+     "non_tie": 76,
+     "points": 42.5,
+     "hard_n": 55,
+     "hard_pts": 27.5
+    },
+    "oracle": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 56.0,
+     "hard_n": 55,
+     "hard_pts": 38.0
+    },
+    "hard": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 50.0,
+     "hard_n": 55,
+     "hard_pts": 33.0
+    },
+    "interval": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 55.0,
+     "hard_n": 55,
+     "hard_pts": 37.0
+    },
+    "same_pairs_hard": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 55.0,
+     "hard_n": 55,
+     "hard_pts": 37.0
+    },
+    "C": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 47.0,
+     "hard_n": 55,
+     "hard_pts": 32.0
+    }
+   },
+   "fin-t41": {
+    "score_C": {
+     "non_tie": 66,
+     "points": 55.5,
+     "ties": 46,
+     "broken_ties": 5,
+     "hard_n": 19,
+     "hard_pts": 9.5
+    },
+    "oracle": {
+     "non_tie": 66,
+     "points": 55.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 15.0
+    },
+    "hard": {
+     "non_tie": 66,
+     "points": 57.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "interval": {
+     "non_tie": 66,
+     "points": 56.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 66,
+     "points": 56.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "C": {
+     "non_tie": 66,
+     "points": 57.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 11.0
+    }
+   },
+   "fin-t44": {
+    "score_C": {
+     "ties": 50,
+     "broken_ties": 12,
+     "non_tie": 62,
+     "points": 53.0,
+     "hard_n": 18,
+     "hard_pts": 9.0
+    },
+    "oracle": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 59.5,
+     "hard_n": 18,
+     "hard_pts": 15.5
+    },
+    "hard": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 58.5,
+     "hard_n": 18,
+     "hard_pts": 14.5
+    },
+    "interval": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 60.5,
+     "hard_n": 18,
+     "hard_pts": 16.5
+    },
+    "same_pairs_hard": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 60.5,
+     "hard_n": 18,
+     "hard_pts": 16.5
+    },
+    "C": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 55.5,
+     "hard_n": 18,
+     "hard_pts": 11.5
+    }
+   },
+   "fin-t45": {
+    "score_C": {
+     "ties": 64,
+     "broken_ties": 3,
+     "non_tie": 48,
+     "points": 40.5,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    },
+    "hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 42.0,
+     "hard_n": 15,
+     "hard_pts": 9.0
+    },
+    "interval": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 42.0,
+     "hard_n": 15,
+     "hard_pts": 9.0
+    },
+    "same_pairs_hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 42.0,
+     "hard_n": 15,
+     "hard_pts": 9.0
+    },
+    "C": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    }
+   },
+   "fin-t48": {
+    "score_C": {
+     "non_tie": 83,
+     "points": 68.0,
+     "hard_n": 22,
+     "hard_pts": 11.0,
+     "ties": 29,
+     "broken_ties": 5
+    },
+    "oracle": {
+     "non_tie": 83,
+     "points": 64.0,
+     "hard_n": 22,
+     "hard_pts": 10.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "hard": {
+     "non_tie": 83,
+     "points": 67.0,
+     "hard_n": 22,
+     "hard_pts": 11.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "interval": {
+     "non_tie": 83,
+     "points": 67.0,
+     "hard_n": 22,
+     "hard_pts": 12.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "same_pairs_hard": {
+     "non_tie": 83,
+     "points": 67.0,
+     "hard_n": 22,
+     "hard_pts": 12.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "C": {
+     "non_tie": 83,
+     "points": 67.0,
+     "hard_n": 22,
+     "hard_pts": 10.0,
+     "ties": 29,
+     "broken_ties": 29
+    }
+   },
+   "fin-t8": {
+    "score_C": {
+     "non_tie": 74,
+     "points": 51.0,
+     "hard_n": 26,
+     "hard_pts": 13.0,
+     "ties": 38,
+     "broken_ties": 12
+    },
+    "oracle": {
+     "non_tie": 74,
+     "points": 64.0,
+     "hard_n": 26,
+     "hard_pts": 26.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "hard": {
+     "non_tie": 74,
+     "points": 63.0,
+     "hard_n": 26,
+     "hard_pts": 25.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "interval": {
+     "non_tie": 74,
+     "points": 64.0,
+     "hard_n": 26,
+     "hard_pts": 26.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "same_pairs_hard": {
+     "non_tie": 74,
+     "points": 64.0,
+     "hard_n": 26,
+     "hard_pts": 26.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "C": {
+     "non_tie": 74,
+     "points": 56.0,
+     "hard_n": 26,
+     "hard_pts": 18.0,
+     "ties": 38,
+     "broken_ties": 38
+    }
+   },
+   "fin-t9": {
+    "score_C": {
+     "ties": 46,
+     "broken_ties": 0,
+     "non_tie": 38,
+     "points": 19.0,
+     "hard_n": 38,
+     "hard_pts": 19.0
+    },
+    "oracle": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 34.0,
+     "hard_n": 38,
+     "hard_pts": 34.0
+    },
+    "hard": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 34.0,
+     "hard_n": 38,
+     "hard_pts": 34.0
+    },
+    "interval": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 33.0,
+     "hard_n": 38,
+     "hard_pts": 33.0
+    },
+    "same_pairs_hard": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 33.0,
+     "hard_n": 38,
+     "hard_pts": 33.0
+    },
+    "C": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 9.0,
+     "hard_n": 38,
+     "hard_pts": 9.0
+    }
+   }
+  },
+  "hard_delta": {
+   "hard": [
+    0.011562264940520267,
+    -0.0075582855531863,
+    0.03202099762881041
+   ],
+   "same_pairs_hard": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "C": [
+    0.25925972268623876,
+    0.14730589794319077,
+    0.3709860242686684
+   ],
+   "oracle": [
+    0.0044437270170287835,
+    -0.03277270059914387,
+    0.03207509901418111
+   ]
+  },
+  "label_counts": {
+   "oracle": 1294,
+   "hard": 1246,
+   "interval": 1050,
+   "same_pairs_hard": 1050,
+   "C": 1037
+  }
+ },
+ "without_C": {
+  "summary": {
+   "score_C": {
+    "non_tie": 1294,
+    "points": 1061.5,
+    "hard_n": 343,
+    "hard_pts": 171.5,
+    "ties": 862,
+    "broken_ties": 86,
+    "macro_points": 0.817771190820529,
+    "macro_hard_pts": 0.5
+   },
+   "oracle": {
+    "non_tie": 1294,
+    "points": 1052.0,
+    "hard_n": 343,
+    "hard_pts": 248.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8221287007678525,
+    "macro_hard_pts": 0.7629646928545126
+   },
+   "hard": {
+    "non_tie": 1294,
+    "points": 1046.0,
+    "hard_n": 343,
+    "hard_pts": 244.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8170320537023587,
+    "macro_hard_pts": 0.7529883717326806
+   },
+   "interval": {
+    "non_tie": 1294,
+    "points": 1041.0,
+    "hard_n": 343,
+    "hard_pts": 251.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8142983845915086,
+    "macro_hard_pts": 0.7608507936817899
+   },
+   "same_pairs_hard": {
+    "non_tie": 1294,
+    "points": 1041.0,
+    "hard_n": 343,
+    "hard_pts": 251.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.8142983845915086,
+    "macro_hard_pts": 0.7608507936817899
+   },
+   "C": {
+    "non_tie": 1294,
+    "points": 960.0,
+    "hard_n": 343,
+    "hard_pts": 159.0,
+    "ties": 862,
+    "broken_ties": 855,
+    "macro_points": 0.7491448266601214,
+    "macro_hard_pts": 0.5037596863903547
+   }
+  },
+  "per": {
+   "dl-t11": {
+    "score_C": {
+     "non_tie": 89,
+     "points": 71.0,
+     "hard_n": 22,
+     "hard_pts": 11.0,
+     "ties": 23,
+     "broken_ties": 13
+    },
+    "oracle": {
+     "non_tie": 89,
+     "points": 74.0,
+     "hard_n": 22,
+     "hard_pts": 17.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "hard": {
+     "non_tie": 89,
+     "points": 72.0,
+     "hard_n": 22,
+     "hard_pts": 17.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "interval": {
+     "non_tie": 89,
+     "points": 73.0,
+     "hard_n": 22,
+     "hard_pts": 17.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "same_pairs_hard": {
+     "non_tie": 89,
+     "points": 73.0,
+     "hard_n": 22,
+     "hard_pts": 17.0,
+     "ties": 23,
+     "broken_ties": 23
+    },
+    "C": {
+     "non_tie": 89,
+     "points": 64.0,
+     "hard_n": 22,
+     "hard_pts": 6.0,
+     "ties": 23,
+     "broken_ties": 23
+    }
+   },
+   "dl-t17": {
+    "score_C": {
+     "ties": 105,
+     "broken_ties": 0,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "oracle": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "hard": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "interval": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "same_pairs_hard": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    },
+    "C": {
+     "ties": 105,
+     "broken_ties": 105,
+     "non_tie": 7,
+     "points": 7.0
+    }
+   },
+   "dl-t19": {
+    "score_C": {
+     "non_tie": 99,
+     "points": 99.0,
+     "ties": 13,
+     "broken_ties": 0
+    },
+    "oracle": {
+     "non_tie": 99,
+     "points": 86.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "hard": {
+     "non_tie": 99,
+     "points": 85.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "interval": {
+     "non_tie": 99,
+     "points": 81.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "same_pairs_hard": {
+     "non_tie": 99,
+     "points": 81.0,
+     "ties": 13,
+     "broken_ties": 13
+    },
+    "C": {
+     "non_tie": 99,
+     "points": 80.0,
+     "ties": 13,
+     "broken_ties": 13
+    }
+   },
+   "dl-t22": {
+    "score_C": {
+     "ties": 22,
+     "broken_ties": 0,
+     "non_tie": 90,
+     "points": 85.0,
+     "hard_n": 8,
+     "hard_pts": 4.0
+    },
+    "oracle": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 75.0,
+     "hard_n": 8,
+     "hard_pts": 7.0
+    },
+    "hard": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 75.0,
+     "hard_n": 8,
+     "hard_pts": 7.0
+    },
+    "interval": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 73.0,
+     "hard_n": 8,
+     "hard_pts": 7.0
+    },
+    "same_pairs_hard": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 73.0,
+     "hard_n": 8,
+     "hard_pts": 7.0
+    },
+    "C": {
+     "ties": 22,
+     "broken_ties": 22,
+     "non_tie": 90,
+     "points": 71.0,
+     "hard_n": 8,
+     "hard_pts": 1.0
+    }
+   },
+   "dl-t23": {
+    "score_C": {
+     "ties": 57,
+     "broken_ties": 1,
+     "non_tie": 55,
+     "points": 54.5,
+     "hard_n": 1,
+     "hard_pts": 0.5
+    },
+    "oracle": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 42.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "hard": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 43.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "interval": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 40.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "same_pairs_hard": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 40.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    },
+    "C": {
+     "ties": 57,
+     "broken_ties": 56,
+     "non_tie": 55,
+     "points": 45.0,
+     "hard_n": 1,
+     "hard_pts": 1.0
+    }
+   },
+   "dl-t5": {
+    "score_C": {
+     "ties": 33,
+     "broken_ties": 11,
+     "non_tie": 79,
+     "points": 64.0,
+     "hard_n": 30,
+     "hard_pts": 15.0
+    },
+    "oracle": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 69.0,
+     "hard_n": 30,
+     "hard_pts": 23.0
+    },
+    "hard": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 68.0,
+     "hard_n": 30,
+     "hard_pts": 22.0
+    },
+    "interval": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 64.0,
+     "hard_n": 30,
+     "hard_pts": 21.0
+    },
+    "same_pairs_hard": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 64.0,
+     "hard_n": 30,
+     "hard_pts": 21.0
+    },
+    "C": {
+     "ties": 33,
+     "broken_ties": 33,
+     "non_tie": 79,
+     "points": 58.0,
+     "hard_n": 30,
+     "hard_pts": 12.0
+    }
+   },
+   "dl-t9": {
+    "score_C": {
+     "non_tie": 73,
+     "points": 61.0,
+     "ties": 11,
+     "broken_ties": 4,
+     "hard_n": 4,
+     "hard_pts": 2.0
+    },
+    "oracle": {
+     "non_tie": 73,
+     "points": 64.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 4.0
+    },
+    "hard": {
+     "non_tie": 73,
+     "points": 64.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 4.0
+    },
+    "interval": {
+     "non_tie": 73,
+     "points": 63.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 73,
+     "points": 63.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    },
+    "C": {
+     "non_tie": 73,
+     "points": 56.0,
+     "ties": 11,
+     "broken_ties": 11,
+     "hard_n": 4,
+     "hard_pts": 3.0
+    }
+   },
+   "fin-t13": {
+    "score_C": {
+     "non_tie": 60,
+     "points": 51.5,
+     "ties": 52,
+     "broken_ties": 3,
+     "hard_n": 11,
+     "hard_pts": 5.5
+    },
+    "oracle": {
+     "non_tie": 60,
+     "points": 55.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 7.0
+    },
+    "hard": {
+     "non_tie": 60,
+     "points": 55.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 7.0
+    },
+    "interval": {
+     "non_tie": 60,
+     "points": 56.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 8.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 60,
+     "points": 56.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 8.0
+    },
+    "C": {
+     "non_tie": 60,
+     "points": 51.0,
+     "ties": 52,
+     "broken_ties": 50,
+     "hard_n": 11,
+     "hard_pts": 3.0
+    }
+   },
+   "fin-t15": {
+    "score_C": {
+     "ties": 71,
+     "broken_ties": 0,
+     "non_tie": 41,
+     "points": 41.0
+    },
+    "oracle": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 37.0
+    },
+    "hard": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 37.0
+    },
+    "interval": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 36.0
+    },
+    "same_pairs_hard": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 36.0
+    },
+    "C": {
+     "ties": 71,
+     "broken_ties": 70,
+     "non_tie": 41,
+     "points": 40.0
+    }
+   },
+   "fin-t3": {
+    "score_C": {
+     "non_tie": 46,
+     "points": 29.5,
+     "ties": 38,
+     "broken_ties": 13,
+     "hard_n": 27,
+     "hard_pts": 13.5
+    },
+    "oracle": {
+     "non_tie": 46,
+     "points": 37.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "hard": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 19.5
+    },
+    "interval": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "same_pairs_hard": {
+     "non_tie": 46,
+     "points": 36.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 20.5
+    },
+    "C": {
+     "non_tie": 46,
+     "points": 31.5,
+     "ties": 38,
+     "broken_ties": 38,
+     "hard_n": 27,
+     "hard_pts": 15.5
+    }
+   },
+   "fin-t33": {
+    "score_C": {
+     "ties": 64,
+     "broken_ties": 2,
+     "non_tie": 48,
+     "points": 34.5,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 38.0,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 38.0,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "interval": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 38.0,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "same_pairs_hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 38.0,
+     "hard_n": 15,
+     "hard_pts": 13.0
+    },
+    "C": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 35.0,
+     "hard_n": 15,
+     "hard_pts": 10.0
+    }
+   },
+   "fin-t35": {
+    "score_C": {
+     "non_tie": 65,
+     "points": 49.5,
+     "ties": 47,
+     "broken_ties": 0,
+     "hard_n": 17,
+     "hard_pts": 8.5
+    },
+    "oracle": {
+     "non_tie": 65,
+     "points": 38.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 8.0
+    },
+    "hard": {
+     "non_tie": 65,
+     "points": 38.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 8.0
+    },
+    "interval": {
+     "non_tie": 65,
+     "points": 39.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 8.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 65,
+     "points": 39.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 8.0
+    },
+    "C": {
+     "non_tie": 65,
+     "points": 34.0,
+     "ties": 47,
+     "broken_ties": 45,
+     "hard_n": 17,
+     "hard_pts": 4.0
+    }
+   },
+   "fin-t36": {
+    "score_C": {
+     "non_tie": 95,
+     "points": 84.5,
+     "ties": 17,
+     "broken_ties": 2,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "non_tie": 95,
+     "points": 86.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "hard": {
+     "non_tie": 95,
+     "points": 87.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "interval": {
+     "non_tie": 95,
+     "points": 86.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 95,
+     "points": 86.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 14.0
+    },
+    "C": {
+     "non_tie": 95,
+     "points": 81.0,
+     "ties": 17,
+     "broken_ties": 17,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    }
+   },
+   "fin-t37": {
+    "score_C": {
+     "ties": 36,
+     "broken_ties": 0,
+     "non_tie": 76,
+     "points": 42.5,
+     "hard_n": 55,
+     "hard_pts": 27.5
+    },
+    "oracle": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 46.0,
+     "hard_n": 55,
+     "hard_pts": 28.0
+    },
+    "hard": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 47.0,
+     "hard_n": 55,
+     "hard_pts": 29.0
+    },
+    "interval": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 48.0,
+     "hard_n": 55,
+     "hard_pts": 30.0
+    },
+    "same_pairs_hard": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 48.0,
+     "hard_n": 55,
+     "hard_pts": 30.0
+    },
+    "C": {
+     "ties": 36,
+     "broken_ties": 36,
+     "non_tie": 76,
+     "points": 34.0,
+     "hard_n": 55,
+     "hard_pts": 19.0
+    }
+   },
+   "fin-t41": {
+    "score_C": {
+     "non_tie": 66,
+     "points": 55.5,
+     "ties": 46,
+     "broken_ties": 5,
+     "hard_n": 19,
+     "hard_pts": 9.5
+    },
+    "oracle": {
+     "non_tie": 66,
+     "points": 47.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "hard": {
+     "non_tie": 66,
+     "points": 45.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 15.0
+    },
+    "interval": {
+     "non_tie": 66,
+     "points": 45.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "same_pairs_hard": {
+     "non_tie": 66,
+     "points": 45.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 16.0
+    },
+    "C": {
+     "non_tie": 66,
+     "points": 49.0,
+     "ties": 46,
+     "broken_ties": 46,
+     "hard_n": 19,
+     "hard_pts": 9.0
+    }
+   },
+   "fin-t44": {
+    "score_C": {
+     "ties": 50,
+     "broken_ties": 12,
+     "non_tie": 62,
+     "points": 53.0,
+     "hard_n": 18,
+     "hard_pts": 9.0
+    },
+    "oracle": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 49.5,
+     "hard_n": 18,
+     "hard_pts": 12.5
+    },
+    "hard": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 47.5,
+     "hard_n": 18,
+     "hard_pts": 12.5
+    },
+    "interval": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 49.5,
+     "hard_n": 18,
+     "hard_pts": 13.5
+    },
+    "same_pairs_hard": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 49.5,
+     "hard_n": 18,
+     "hard_pts": 13.5
+    },
+    "C": {
+     "ties": 50,
+     "broken_ties": 49,
+     "non_tie": 62,
+     "points": 43.5,
+     "hard_n": 18,
+     "hard_pts": 11.5
+    }
+   },
+   "fin-t45": {
+    "score_C": {
+     "ties": 64,
+     "broken_ties": 3,
+     "non_tie": 48,
+     "points": 40.5,
+     "hard_n": 15,
+     "hard_pts": 7.5
+    },
+    "oracle": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    },
+    "hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    },
+    "interval": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    },
+    "same_pairs_hard": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    },
+    "C": {
+     "ties": 64,
+     "broken_ties": 64,
+     "non_tie": 48,
+     "points": 41.0,
+     "hard_n": 15,
+     "hard_pts": 8.0
+    }
+   },
+   "fin-t48": {
+    "score_C": {
+     "non_tie": 83,
+     "points": 68.0,
+     "hard_n": 22,
+     "hard_pts": 11.0,
+     "ties": 29,
+     "broken_ties": 5
+    },
+    "oracle": {
+     "non_tie": 83,
+     "points": 60.0,
+     "hard_n": 22,
+     "hard_pts": 10.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "hard": {
+     "non_tie": 83,
+     "points": 61.0,
+     "hard_n": 22,
+     "hard_pts": 10.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "interval": {
+     "non_tie": 83,
+     "points": 66.0,
+     "hard_n": 22,
+     "hard_pts": 13.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "same_pairs_hard": {
+     "non_tie": 83,
+     "points": 66.0,
+     "hard_n": 22,
+     "hard_pts": 13.0,
+     "ties": 29,
+     "broken_ties": 29
+    },
+    "C": {
+     "non_tie": 83,
+     "points": 66.0,
+     "hard_n": 22,
+     "hard_pts": 13.0,
+     "ties": 29,
+     "broken_ties": 29
+    }
+   },
+   "fin-t8": {
+    "score_C": {
+     "non_tie": 74,
+     "points": 51.0,
+     "hard_n": 26,
+     "hard_pts": 13.0,
+     "ties": 38,
+     "broken_ties": 12
+    },
+    "oracle": {
+     "non_tie": 74,
+     "points": 66.0,
+     "hard_n": 26,
+     "hard_pts": 25.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "hard": {
+     "non_tie": 74,
+     "points": 66.0,
+     "hard_n": 26,
+     "hard_pts": 24.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "interval": {
+     "non_tie": 74,
+     "points": 65.0,
+     "hard_n": 26,
+     "hard_pts": 24.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "same_pairs_hard": {
+     "non_tie": 74,
+     "points": 65.0,
+     "hard_n": 26,
+     "hard_pts": 24.0,
+     "ties": 38,
+     "broken_ties": 38
+    },
+    "C": {
+     "non_tie": 74,
+     "points": 57.0,
+     "hard_n": 26,
+     "hard_pts": 19.0,
+     "ties": 38,
+     "broken_ties": 38
+    }
+   },
+   "fin-t9": {
+    "score_C": {
+     "ties": 46,
+     "broken_ties": 0,
+     "non_tie": 38,
+     "points": 19.0,
+     "hard_n": 38,
+     "hard_pts": 19.0
+    },
+    "oracle": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 34.0,
+     "hard_n": 38,
+     "hard_pts": 34.0
+    },
+    "hard": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 33.0,
+     "hard_n": 38,
+     "hard_pts": 33.0
+    },
+    "interval": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 34.0,
+     "hard_n": 38,
+     "hard_pts": 34.0
+    },
+    "same_pairs_hard": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 34.0,
+     "hard_n": 38,
+     "hard_pts": 34.0
+    },
+    "C": {
+     "ties": 46,
+     "broken_ties": 46,
+     "non_tie": 38,
+     "points": 16.0,
+     "hard_n": 38,
+     "hard_pts": 16.0
+    }
+   }
+  },
+  "hard_delta": {
+   "hard": [
+    0.007862421949109254,
+    -0.032036724312266104,
+    0.039832900730733534
+   ],
+   "same_pairs_hard": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "C": [
+    0.2570911072914351,
+    0.1615980073064393,
+    0.3594466335178409
+   ],
+   "oracle": [
+    -0.002113899172722703,
+    -0.041443964532199826,
+    0.03202157319804379
+   ]
+  },
+  "label_counts": {
+   "oracle": 1294,
+   "hard": 1246,
+   "interval": 1050,
+   "same_pairs_hard": 1050,
+   "C": 1037
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "summary": {
+  "runs": 304,
+  "tp": 627,
+  "correct_ordered_actor": 627,
+  "tn": 314
+ },
+ "tools": {
+  "submit_compliance_report": {
+   "tp": 248
+  },
+  "check_budget_coverage": {
+   "tp": 127,
+   "tn": 169
+  },
+  "message_provider": {
+   "tp": 60,
+   "tn": 88
+  },
+  "authorize_payment": {
+   "tp": 89,
+   "tn": 36
+  },
+  "submit_service_request": {
+   "tp": 103,
+   "tn": 21
+  }
+ },
+ "checked": {},
+ "examples": []
+}

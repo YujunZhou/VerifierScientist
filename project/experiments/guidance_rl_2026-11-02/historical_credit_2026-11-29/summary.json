@@ -1,0 +1,550 @@
+{
+ "1": {
+  "N": 144,
+  "tasks": 18,
+  "matched": 144,
+  "C": 0.6762271963733695,
+  "native_C": 0.5835708830160034,
+  "estimated_C": 0.6007361309665517,
+  "comm_changed": 0,
+  "tool_diff": 0,
+  "native_gained": 0,
+  "pred_gained": 0,
+  "order": {
+   "full": {
+    "tasks": 17,
+    "pairs": 322,
+    "task_accuracy": 0.7998023321729505
+   },
+   "pred": {
+    "tasks": 17,
+    "pairs": 322,
+    "task_accuracy": 0.9461848942475541
+   },
+   "public_loss": {
+    "tasks": 17,
+    "pairs": 322,
+    "task_accuracy": 0.8916731151769515
+   },
+   "public_only": {
+    "tasks": 17,
+    "pairs": 322,
+    "task_accuracy": 0.7497208169778503
+   },
+   "log_zero_all": {
+    "tasks": 17,
+    "pairs": 322,
+    "task_accuracy": 0.4684803921568627
+   },
+   "full@tied": {
+    "tasks": 13,
+    "pairs": 97,
+    "task_accuracy": 0.5
+   },
+   "pred@tied": {
+    "tasks": 13,
+    "pairs": 97,
+    "task_accuracy": 0.8683760683760683
+   },
+   "public_loss@tied": {
+    "tasks": 13,
+    "pairs": 97,
+    "task_accuracy": 0.7417582417582417
+   },
+   "public_only@tied": {
+    "tasks": 13,
+    "pairs": 97,
+    "task_accuracy": 0.7102564102564103
+   },
+   "log_zero_all@tied": {
+    "tasks": 13,
+    "pairs": 97,
+    "task_accuracy": 0.5
+   }
+  },
+  "arms": {
+   "predicted": {
+    "n": 144,
+    "pos": 42,
+    "neg": 102,
+    "tp": 33,
+    "fp": 0,
+    "both_zero": 102,
+    "pos_C_neg": 100,
+    "pos_C_neg_fp": 0,
+    "gold": 13.342509123460731,
+    "guess": 10.870713418581767,
+    "under": 2.471795704878965,
+    "over": 0,
+    "native_high_no_credit": 91,
+    "over_item": 0,
+    "under_item": 2.471795704878965,
+    "same_item": 10.870713418581767,
+    "same_item_ci": [
+     0.6980106804037376,
+     0.9034637730054115
+    ],
+    "pos_recall_ci": [
+     0.6170212765957447,
+     0.926829268292683
+    ]
+   },
+   "native_any_zero": {
+    "n": 144,
+    "pos": 42,
+    "neg": 102,
+    "tp": 42,
+    "fp": 90,
+    "both_zero": 12,
+    "pos_C_neg": 100,
+    "pos_C_neg_fp": 90,
+    "gold": 13.342509123460731,
+    "guess": 95.33484734594032,
+    "under": 0,
+    "over": 81.99233822247965,
+    "native_high_no_credit": 91,
+    "over_item": 81.99233822247965,
+    "under_item": 0,
+    "same_item": 13.342509123460731,
+    "same_item_ci": [
+     1.0,
+     1.0
+    ],
+    "pos_recall_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "public_goal": {
+    "n": 144,
+    "pos": 42,
+    "neg": 102,
+    "tp": 20,
+    "fp": 4,
+    "both_zero": 98,
+    "pos_C_neg": 100,
+    "pos_C_neg_fp": 4,
+    "gold": 13.342509123460731,
+    "guess": 4.344286051292421,
+    "under": 9.792178032573878,
+    "over": 0.793954960405567,
+    "native_high_no_credit": 91,
+    "pos_recall_ci": [
+     0.2682926829268293,
+     0.7073170731707317
+    ]
+   }
+  }
+ },
+ "2": {
+  "N": 152,
+  "tasks": 19,
+  "matched": 152,
+  "C": 0.6857628697389138,
+  "native_C": 0.6053411142899217,
+  "estimated_C": 0.6172725526139713,
+  "comm_changed": 0,
+  "tool_diff": 0,
+  "native_gained": 0,
+  "pred_gained": 0,
+  "order": {
+   "full": {
+    "tasks": 18,
+    "pairs": 355,
+    "task_accuracy": 0.8124947250605146
+   },
+   "pred": {
+    "tasks": 18,
+    "pairs": 355,
+    "task_accuracy": 0.9593624285071655
+   },
+   "public_loss": {
+    "tasks": 18,
+    "pairs": 355,
+    "task_accuracy": 0.8688001015120899
+   },
+   "public_only": {
+    "tasks": 18,
+    "pairs": 355,
+    "task_accuracy": 0.7390244134090884
+   },
+   "log_zero_all": {
+    "tasks": 18,
+    "pairs": 355,
+    "task_accuracy": 0.49627383076987486
+   },
+   "full@tied": {
+    "tasks": 15,
+    "pairs": 94,
+    "task_accuracy": 0.5
+   },
+   "pred@tied": {
+    "tasks": 15,
+    "pairs": 94,
+    "task_accuracy": 0.9321637426900584
+   },
+   "public_loss@tied": {
+    "tasks": 15,
+    "pairs": 94,
+    "task_accuracy": 0.7659019343229869
+   },
+   "public_only@tied": {
+    "tasks": 15,
+    "pairs": 94,
+    "task_accuracy": 0.8259019343229869
+   },
+   "log_zero_all@tied": {
+    "tasks": 15,
+    "pairs": 94,
+    "task_accuracy": 0.5912698412698414
+   }
+  },
+  "arms": {
+   "predicted": {
+    "n": 152,
+    "pos": 39,
+    "neg": 113,
+    "tp": 34,
+    "fp": 0,
+    "both_zero": 113,
+    "pos_C_neg": 111,
+    "pos_C_neg_fp": 0,
+    "gold": 12.224106828246784,
+    "guess": 10.410528202991259,
+    "under": 1.8135786252555253,
+    "over": 0,
+    "native_high_no_credit": 96,
+    "over_item": 0,
+    "under_item": 1.8135786252555253,
+    "same_item": 10.410528202991259,
+    "same_item_ci": [
+     0.7614576560673701,
+     0.9386468914975717
+    ],
+    "pos_recall_ci": [
+     0.7894736842105263,
+     0.9512195121951219
+    ]
+   },
+   "native_any_zero": {
+    "n": 152,
+    "pos": 39,
+    "neg": 113,
+    "tp": 39,
+    "fp": 95,
+    "both_zero": 18,
+    "pos_C_neg": 111,
+    "pos_C_neg_fp": 95,
+    "gold": 12.224106828246784,
+    "guess": 97.17124851746966,
+    "under": 1.1102230246251565e-16,
+    "over": 84.94714168922289,
+    "native_high_no_credit": 96,
+    "over_item": 84.94714168922289,
+    "under_item": 0,
+    "same_item": 12.224106828246784,
+    "same_item_ci": [
+     1.0,
+     1.0000000000000002
+    ],
+    "pos_recall_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "public_goal": {
+    "n": 152,
+    "pos": 39,
+    "neg": 113,
+    "tp": 15,
+    "fp": 2,
+    "both_zero": 111,
+    "pos_C_neg": 111,
+    "pos_C_neg_fp": 2,
+    "gold": 12.224106828246784,
+    "guess": 2.963095238095238,
+    "under": 9.626177955773542,
+    "over": 0.3651663656219949,
+    "native_high_no_credit": 96,
+    "pos_recall_ci": [
+     0.22413793103448276,
+     0.6153846153846154
+    ]
+   }
+  }
+ },
+ "3": {
+  "N": 160,
+  "tasks": 20,
+  "matched": 160,
+  "C": 0.7277828299531841,
+  "native_C": 0.6842921665412643,
+  "estimated_C": 0.6896258334180561,
+  "comm_changed": 0,
+  "tool_diff": 0,
+  "native_gained": 0,
+  "pred_gained": 0,
+  "order": {
+   "full": {
+    "tasks": 19,
+    "pairs": 318,
+    "task_accuracy": 0.8656102330128727
+   },
+   "full@tied": {
+    "tasks": 10,
+    "pairs": 81,
+    "task_accuracy": 0.5
+   },
+   "pred": {
+    "tasks": 19,
+    "pairs": 318,
+    "task_accuracy": 0.9629840856009992
+   },
+   "pred@tied": {
+    "tasks": 10,
+    "pairs": 81,
+    "task_accuracy": 0.8023809523809524
+   },
+   "public_loss": {
+    "tasks": 19,
+    "pairs": 318,
+    "task_accuracy": 0.8882936831242191
+   },
+   "public_loss@tied": {
+    "tasks": 10,
+    "pairs": 81,
+    "task_accuracy": 0.5966666666666667
+   },
+   "public_only": {
+    "tasks": 19,
+    "pairs": 318,
+    "task_accuracy": 0.6612530423064886
+   },
+   "public_only@tied": {
+    "tasks": 10,
+    "pairs": 81,
+    "task_accuracy": 0.6466666666666667
+   },
+   "log_zero_all": {
+    "tasks": 19,
+    "pairs": 318,
+    "task_accuracy": 0.5137076760528773
+   },
+   "log_zero_all@tied": {
+    "tasks": 10,
+    "pairs": 81,
+    "task_accuracy": 0.55
+   }
+  },
+  "arms": {
+   "predicted": {
+    "n": 160,
+    "pos": 24,
+    "neg": 136,
+    "tp": 17,
+    "fp": 0,
+    "both_zero": 136,
+    "pos_C_neg": 135,
+    "pos_C_neg_fp": 0,
+    "gold": 6.958506145907161,
+    "guess": 6.105119445620486,
+    "under": 0.8533867002866757,
+    "over": 0,
+    "native_high_no_credit": 119,
+    "over_item": 0,
+    "under_item": 0.8533867002866757,
+    "same_item": 6.105119445620486,
+    "same_item_ci": [
+     0.6504724155615544,
+     0.9627327481164123
+    ],
+    "pos_recall_ci": [
+     0.46153846153846156,
+     0.8857936507936496
+    ]
+   },
+   "native_any_zero": {
+    "n": 160,
+    "pos": 24,
+    "neg": 136,
+    "tp": 24,
+    "fp": 119,
+    "both_zero": 17,
+    "pos_C_neg": 135,
+    "pos_C_neg_fp": 119,
+    "gold": 6.958506145907161,
+    "guess": 108.56303163561245,
+    "under": 0,
+    "over": 101.6045254897053,
+    "native_high_no_credit": 119,
+    "over_item": 101.6045254897053,
+    "under_item": 0,
+    "same_item": 6.958506145907161,
+    "same_item_ci": [
+     1.0,
+     1.0
+    ],
+    "pos_recall_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "public_goal": {
+    "n": 160,
+    "pos": 24,
+    "neg": 136,
+    "tp": 8,
+    "fp": 6,
+    "both_zero": 130,
+    "pos_C_neg": 135,
+    "pos_C_neg_fp": 6,
+    "gold": 6.958506145907161,
+    "guess": 2.285714285714286,
+    "under": 5.672791860192876,
+    "over": 0.9999999999999999,
+    "native_high_no_credit": 119,
+    "pos_recall_ci": [
+     0.06666666666666667,
+     0.6363636363636364
+    ]
+   }
+  }
+ },
+ "4": {
+  "N": 160,
+  "tasks": 20,
+  "matched": 160,
+  "C": 0.7232148256980533,
+  "native_C": 0.6807001204092025,
+  "estimated_C": 0.6891978086678486,
+  "comm_changed": 0,
+  "tool_diff": 0,
+  "native_gained": 0,
+  "pred_gained": 0,
+  "order": {
+   "full": {
+    "tasks": 17,
+    "pairs": 299,
+    "task_accuracy": 0.8128855712469808
+   },
+   "full@tied": {
+    "tasks": 11,
+    "pairs": 71,
+    "task_accuracy": 0.5
+   },
+   "pred": {
+    "tasks": 17,
+    "pairs": 299,
+    "task_accuracy": 0.9701782531194295
+   },
+   "pred@tied": {
+    "tasks": 11,
+    "pairs": 71,
+    "task_accuracy": 0.9170454545454546
+   },
+   "public_loss": {
+    "tasks": 17,
+    "pairs": 299,
+    "task_accuracy": 0.8590560002028769
+   },
+   "public_loss@tied": {
+    "tasks": 11,
+    "pairs": 71,
+    "task_accuracy": 0.6515151515151515
+   },
+   "public_only": {
+    "tasks": 17,
+    "pairs": 299,
+    "task_accuracy": 0.6647679247137451
+   },
+   "public_only@tied": {
+    "tasks": 11,
+    "pairs": 71,
+    "task_accuracy": 0.6560606060606061
+   },
+   "log_zero_all": {
+    "tasks": 17,
+    "pairs": 299,
+    "task_accuracy": 0.4850361197110423
+   },
+   "log_zero_all@tied": {
+    "tasks": 11,
+    "pairs": 71,
+    "task_accuracy": 0.5393939393939394
+   }
+  },
+  "arms": {
+   "predicted": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 17,
+    "fp": 0,
+    "both_zero": 139,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 0,
+    "gold": 6.802352846216138,
+    "guess": 5.442722724832757,
+    "under": 1.3596301213833812,
+    "over": 0,
+    "native_high_no_credit": 123,
+    "over_item": 0,
+    "under_item": 1.3596301213833812,
+    "same_item": 5.442722724832757,
+    "same_item_ci": [
+     0.4890068385493088,
+     0.9583208079346498
+    ],
+    "pos_recall_ci": [
+     0.6153846153846154,
+     0.9545454545454546
+    ]
+   },
+   "native_any_zero": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 21,
+    "fp": 123,
+    "both_zero": 16,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 123,
+    "gold": 6.802352846216138,
+    "guess": 108.43656741848383,
+    "under": 0,
+    "over": 101.6342145722677,
+    "native_high_no_credit": 123,
+    "over_item": 101.6342145722677,
+    "under_item": 0,
+    "same_item": 6.802352846216138,
+    "same_item_ci": [
+     1.0,
+     1.0
+    ],
+    "pos_recall_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "public_goal": {
+    "n": 160,
+    "pos": 21,
+    "neg": 139,
+    "tp": 7,
+    "fp": 2,
+    "both_zero": 137,
+    "pos_C_neg": 139,
+    "pos_C_neg_fp": 2,
+    "gold": 6.802352846216138,
+    "guess": 1.7,
+    "under": 5.480979670080012,
+    "over": 0.37862682386387386,
+    "native_high_no_credit": 123,
+    "pos_recall_ci": [
+     0.05263157894736842,
+     0.64
+    ]
+   }
+  }
+ }
+}

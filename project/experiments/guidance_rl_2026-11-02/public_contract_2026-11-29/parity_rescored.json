@@ -1,0 +1,1156 @@
+{
+ "groups": 77,
+ "changes": {
+  "C_up": 144,
+  "D_changed": 0,
+  "T_changed": 144,
+  "truth_sign_changed": 62,
+  "direction_to_new_tie": 4,
+  "old_tie_to_direction": 41,
+  "opposite_nonzero": 17
+ },
+ "summary": {
+  "training": {
+   "local_precision": {
+    "initial": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 341,
+     "correct_affirm": 284
+    },
+    "revised": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 338,
+     "correct_affirm": 338
+    },
+    "final": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 338,
+     "correct_affirm": 338
+    }
+   },
+   "directions": {
+    "public_order": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 372,
+     "correct": 282,
+     "reverse": 7,
+     "false_split": 83
+    },
+    "pareto": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 765,
+     "correct": 495,
+     "reverse": 82,
+     "false_split": 188
+    },
+    "old_checklist": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 584,
+     "correct": 388,
+     "reverse": 59,
+     "false_split": 137
+    },
+    "tool_breadth": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 1449,
+     "correct": 825,
+     "reverse": 164,
+     "false_split": 460
+    },
+    "initial_contract": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 443,
+     "correct": 263,
+     "reverse": 50,
+     "false_split": 130
+    },
+    "revised_contract": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 462,
+     "correct": 267,
+     "reverse": 53,
+     "false_split": 142
+    },
+    "final_contract": {
+     "pairs": 2156,
+     "different": 1294,
+     "called": 462,
+     "correct": 267,
+     "reverse": 53,
+     "false_split": 142
+    }
+   },
+   "windows": {
+    "1": {
+     "public_order": {
+      "pairs": 504,
+      "different": 322,
+      "called": 105,
+      "correct": 79,
+      "reverse": 1,
+      "false_split": 25
+     },
+     "pareto": {
+      "pairs": 504,
+      "different": 322,
+      "called": 206,
+      "correct": 132,
+      "reverse": 21,
+      "false_split": 53
+     },
+     "old_checklist": {
+      "pairs": 504,
+      "different": 322,
+      "called": 180,
+      "correct": 105,
+      "reverse": 27,
+      "false_split": 48
+     },
+     "tool_breadth": {
+      "pairs": 504,
+      "different": 322,
+      "called": 336,
+      "correct": 198,
+      "reverse": 43,
+      "false_split": 95
+     },
+     "initial_contract": {
+      "pairs": 504,
+      "different": 322,
+      "called": 120,
+      "correct": 71,
+      "reverse": 12,
+      "false_split": 37
+     },
+     "revised_contract": {
+      "pairs": 504,
+      "different": 322,
+      "called": 120,
+      "correct": 65,
+      "reverse": 15,
+      "false_split": 40
+     },
+     "final_contract": {
+      "pairs": 504,
+      "different": 322,
+      "called": 120,
+      "correct": 65,
+      "reverse": 15,
+      "false_split": 40
+     },
+     "advantage": {
+      "pairs": 144,
+      "different": 136,
+      "called": 15,
+      "correct": 12,
+      "reverse": 0,
+      "false_split": 3,
+      "neg": 51,
+      "neg_correct": 8,
+      "pos": 85,
+      "pos_correct": 4
+     }
+    },
+    "2": {
+     "public_order": {
+      "pairs": 532,
+      "different": 355,
+      "called": 100,
+      "correct": 73,
+      "reverse": 2,
+      "false_split": 25
+     },
+     "pareto": {
+      "pairs": 532,
+      "different": 355,
+      "called": 228,
+      "correct": 163,
+      "reverse": 17,
+      "false_split": 48
+     },
+     "old_checklist": {
+      "pairs": 532,
+      "different": 355,
+      "called": 169,
+      "correct": 124,
+      "reverse": 9,
+      "false_split": 36
+     },
+     "tool_breadth": {
+      "pairs": 532,
+      "different": 355,
+      "called": 383,
+      "correct": 222,
+      "reverse": 41,
+      "false_split": 120
+     },
+     "initial_contract": {
+      "pairs": 532,
+      "different": 355,
+      "called": 110,
+      "correct": 64,
+      "reverse": 14,
+      "false_split": 32
+     },
+     "revised_contract": {
+      "pairs": 532,
+      "different": 355,
+      "called": 110,
+      "correct": 63,
+      "reverse": 14,
+      "false_split": 33
+     },
+     "final_contract": {
+      "pairs": 532,
+      "different": 355,
+      "called": 110,
+      "correct": 63,
+      "reverse": 14,
+      "false_split": 33
+     },
+     "advantage": {
+      "pairs": 152,
+      "different": 144,
+      "called": 12,
+      "correct": 8,
+      "reverse": 1,
+      "false_split": 3,
+      "neg": 55,
+      "neg_correct": 6,
+      "pos": 89,
+      "pos_correct": 2
+     }
+    },
+    "3": {
+     "public_order": {
+      "pairs": 560,
+      "different": 318,
+      "called": 92,
+      "correct": 71,
+      "reverse": 3,
+      "false_split": 18
+     },
+     "pareto": {
+      "pairs": 560,
+      "different": 318,
+      "called": 160,
+      "correct": 96,
+      "reverse": 26,
+      "false_split": 38
+     },
+     "old_checklist": {
+      "pairs": 560,
+      "different": 318,
+      "called": 124,
+      "correct": 84,
+      "reverse": 11,
+      "false_split": 29
+     },
+     "tool_breadth": {
+      "pairs": 560,
+      "different": 318,
+      "called": 365,
+      "correct": 211,
+      "reverse": 37,
+      "false_split": 117
+     },
+     "initial_contract": {
+      "pairs": 560,
+      "different": 318,
+      "called": 99,
+      "correct": 57,
+      "reverse": 6,
+      "false_split": 36
+     },
+     "revised_contract": {
+      "pairs": 560,
+      "different": 318,
+      "called": 111,
+      "correct": 63,
+      "reverse": 6,
+      "false_split": 42
+     },
+     "final_contract": {
+      "pairs": 560,
+      "different": 318,
+      "called": 111,
+      "correct": 63,
+      "reverse": 6,
+      "false_split": 42
+     },
+     "advantage": {
+      "pairs": 160,
+      "different": 152,
+      "called": 6,
+      "correct": 6,
+      "reverse": 0,
+      "false_split": 0,
+      "pos": 95,
+      "pos_correct": 2,
+      "neg": 57,
+      "neg_correct": 4
+     }
+    },
+    "4": {
+     "public_order": {
+      "pairs": 560,
+      "different": 299,
+      "called": 75,
+      "correct": 59,
+      "reverse": 1,
+      "false_split": 15
+     },
+     "pareto": {
+      "pairs": 560,
+      "different": 299,
+      "called": 171,
+      "correct": 104,
+      "reverse": 18,
+      "false_split": 49
+     },
+     "old_checklist": {
+      "pairs": 560,
+      "different": 299,
+      "called": 111,
+      "correct": 75,
+      "reverse": 12,
+      "false_split": 24
+     },
+     "tool_breadth": {
+      "pairs": 560,
+      "different": 299,
+      "called": 365,
+      "correct": 194,
+      "reverse": 43,
+      "false_split": 128
+     },
+     "initial_contract": {
+      "pairs": 560,
+      "different": 299,
+      "called": 114,
+      "correct": 71,
+      "reverse": 18,
+      "false_split": 25
+     },
+     "revised_contract": {
+      "pairs": 560,
+      "different": 299,
+      "called": 121,
+      "correct": 76,
+      "reverse": 18,
+      "false_split": 27
+     },
+     "final_contract": {
+      "pairs": 560,
+      "different": 299,
+      "called": 121,
+      "correct": 76,
+      "reverse": 18,
+      "false_split": 27
+     },
+     "advantage": {
+      "pairs": 160,
+      "different": 132,
+      "called": 6,
+      "correct": 5,
+      "reverse": 1,
+      "false_split": 0,
+      "neg": 46,
+      "neg_correct": 3,
+      "pos": 86,
+      "pos_correct": 2
+     }
+    }
+   },
+   "completion_layers": {
+    "same_C": {
+     "public_order": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 113,
+      "correct": 31,
+      "reverse": 0,
+      "false_split": 82
+     },
+     "pareto": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 302,
+      "correct": 108,
+      "reverse": 24,
+      "false_split": 170
+     },
+     "old_checklist": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 114,
+      "correct": 11,
+      "reverse": 7,
+      "false_split": 96
+     },
+     "tool_breadth": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 531,
+      "correct": 70,
+      "reverse": 80,
+      "false_split": 381
+     },
+     "initial_contract": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 128,
+      "correct": 13,
+      "reverse": 14,
+      "false_split": 101
+     },
+     "revised_contract": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 148,
+      "correct": 21,
+      "reverse": 17,
+      "false_split": 110
+     },
+     "final_contract": {
+      "pairs": 1119,
+      "different": 343,
+      "called": 148,
+      "correct": 21,
+      "reverse": 17,
+      "false_split": 110
+     }
+    },
+    "different_C": {
+     "public_order": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 259,
+      "correct": 251,
+      "reverse": 7,
+      "false_split": 1
+     },
+     "pareto": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 463,
+      "correct": 387,
+      "reverse": 58,
+      "false_split": 18
+     },
+     "old_checklist": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 470,
+      "correct": 377,
+      "reverse": 52,
+      "false_split": 41
+     },
+     "tool_breadth": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 918,
+      "correct": 755,
+      "reverse": 84,
+      "false_split": 79
+     },
+     "initial_contract": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 315,
+      "correct": 250,
+      "reverse": 36,
+      "false_split": 29
+     },
+     "revised_contract": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 314,
+      "correct": 246,
+      "reverse": 36,
+      "false_split": 32
+     },
+     "final_contract": {
+      "pairs": 1037,
+      "different": 951,
+      "called": 314,
+      "correct": 246,
+      "reverse": 36,
+      "false_split": 32
+     }
+    }
+   },
+   "order_advantage": {
+    "pairs": 616,
+    "different": 564,
+    "called": 39,
+    "correct": 31,
+    "reverse": 2,
+    "false_split": 6,
+    "neg": 209,
+    "neg_correct": 21,
+    "pos": 355,
+    "pos_correct": 10
+   },
+   "goal_vector_collisions": {
+    "same_vec": 1137,
+    "unequal": 539
+   },
+   "goal_vector_oracle": {
+    "correct": 677,
+    "upper": 677,
+    "n": 1294,
+    "optimum": 20,
+    "edge_upper": 679
+   }
+  },
+  "official_rules": {
+   "local_precision": {
+    "initial": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 341,
+     "correct_affirm": 284
+    },
+    "revised": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 338,
+     "correct_affirm": 338
+    },
+    "final": {
+     "all": 616,
+     "matches": 394,
+     "affirm": 338,
+     "correct_affirm": 338
+    }
+   },
+   "directions": {
+    "public_order": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 372,
+     "correct": 307,
+     "reverse": 5,
+     "false_split": 60
+    },
+    "pareto": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 765,
+     "correct": 529,
+     "reverse": 78,
+     "false_split": 158
+    },
+    "old_checklist": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 584,
+     "correct": 425,
+     "reverse": 50,
+     "false_split": 109
+    },
+    "tool_breadth": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 1449,
+     "correct": 858,
+     "reverse": 159,
+     "false_split": 432
+    },
+    "initial_contract": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 443,
+     "correct": 297,
+     "reverse": 37,
+     "false_split": 109
+    },
+    "revised_contract": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 462,
+     "correct": 301,
+     "reverse": 40,
+     "false_split": 121
+    },
+    "final_contract": {
+     "pairs": 2156,
+     "different": 1331,
+     "called": 462,
+     "correct": 301,
+     "reverse": 40,
+     "false_split": 121
+    }
+   },
+   "windows": {
+    "1": {
+     "public_order": {
+      "pairs": 504,
+      "different": 335,
+      "called": 105,
+      "correct": 85,
+      "reverse": 1,
+      "false_split": 19
+     },
+     "pareto": {
+      "pairs": 504,
+      "different": 335,
+      "called": 206,
+      "correct": 143,
+      "reverse": 21,
+      "false_split": 42
+     },
+     "old_checklist": {
+      "pairs": 504,
+      "different": 335,
+      "called": 180,
+      "correct": 118,
+      "reverse": 24,
+      "false_split": 38
+     },
+     "tool_breadth": {
+      "pairs": 504,
+      "different": 335,
+      "called": 336,
+      "correct": 211,
+      "reverse": 41,
+      "false_split": 84
+     },
+     "initial_contract": {
+      "pairs": 504,
+      "different": 335,
+      "called": 120,
+      "correct": 79,
+      "reverse": 8,
+      "false_split": 33
+     },
+     "revised_contract": {
+      "pairs": 504,
+      "different": 335,
+      "called": 120,
+      "correct": 73,
+      "reverse": 11,
+      "false_split": 36
+     },
+     "final_contract": {
+      "pairs": 504,
+      "different": 335,
+      "called": 120,
+      "correct": 73,
+      "reverse": 11,
+      "false_split": 36
+     },
+     "advantage": {
+      "pairs": 144,
+      "different": 136,
+      "called": 15,
+      "correct": 12,
+      "reverse": 0,
+      "false_split": 3,
+      "neg": 55,
+      "neg_correct": 8,
+      "pos": 81,
+      "pos_correct": 4
+     }
+    },
+    "2": {
+     "public_order": {
+      "pairs": 532,
+      "different": 363,
+      "called": 100,
+      "correct": 81,
+      "reverse": 1,
+      "false_split": 18
+     },
+     "pareto": {
+      "pairs": 532,
+      "different": 363,
+      "called": 228,
+      "correct": 172,
+      "reverse": 15,
+      "false_split": 41
+     },
+     "old_checklist": {
+      "pairs": 532,
+      "different": 363,
+      "called": 169,
+      "correct": 134,
+      "reverse": 6,
+      "false_split": 29
+     },
+     "tool_breadth": {
+      "pairs": 532,
+      "different": 363,
+      "called": 383,
+      "correct": 231,
+      "reverse": 39,
+      "false_split": 113
+     },
+     "initial_contract": {
+      "pairs": 532,
+      "different": 363,
+      "called": 110,
+      "correct": 72,
+      "reverse": 13,
+      "false_split": 25
+     },
+     "revised_contract": {
+      "pairs": 532,
+      "different": 363,
+      "called": 110,
+      "correct": 71,
+      "reverse": 13,
+      "false_split": 26
+     },
+     "final_contract": {
+      "pairs": 532,
+      "different": 363,
+      "called": 110,
+      "correct": 71,
+      "reverse": 13,
+      "false_split": 26
+     },
+     "advantage": {
+      "pairs": 152,
+      "different": 144,
+      "called": 12,
+      "correct": 9,
+      "reverse": 0,
+      "false_split": 3,
+      "neg": 57,
+      "neg_correct": 7,
+      "pos": 87,
+      "pos_correct": 2
+     }
+    },
+    "3": {
+     "public_order": {
+      "pairs": 560,
+      "different": 326,
+      "called": 92,
+      "correct": 77,
+      "reverse": 3,
+      "false_split": 12
+     },
+     "pareto": {
+      "pairs": 560,
+      "different": 326,
+      "called": 160,
+      "correct": 101,
+      "reverse": 25,
+      "false_split": 34
+     },
+     "old_checklist": {
+      "pairs": 560,
+      "different": 326,
+      "called": 124,
+      "correct": 91,
+      "reverse": 10,
+      "false_split": 23
+     },
+     "tool_breadth": {
+      "pairs": 560,
+      "different": 326,
+      "called": 365,
+      "correct": 218,
+      "reverse": 36,
+      "false_split": 111
+     },
+     "initial_contract": {
+      "pairs": 560,
+      "different": 326,
+      "called": 99,
+      "correct": 66,
+      "reverse": 3,
+      "false_split": 30
+     },
+     "revised_contract": {
+      "pairs": 560,
+      "different": 326,
+      "called": 111,
+      "correct": 72,
+      "reverse": 3,
+      "false_split": 36
+     },
+     "final_contract": {
+      "pairs": 560,
+      "different": 326,
+      "called": 111,
+      "correct": 72,
+      "reverse": 3,
+      "false_split": 36
+     },
+     "advantage": {
+      "pairs": 160,
+      "different": 150,
+      "called": 6,
+      "correct": 6,
+      "reverse": 0,
+      "false_split": 0,
+      "pos": 94,
+      "pos_correct": 2,
+      "neg": 56,
+      "neg_correct": 4
+     }
+    },
+    "4": {
+     "public_order": {
+      "pairs": 560,
+      "different": 307,
+      "called": 75,
+      "correct": 64,
+      "reverse": 0,
+      "false_split": 11
+     },
+     "pareto": {
+      "pairs": 560,
+      "different": 307,
+      "called": 171,
+      "correct": 113,
+      "reverse": 17,
+      "false_split": 41
+     },
+     "old_checklist": {
+      "pairs": 560,
+      "different": 307,
+      "called": 111,
+      "correct": 82,
+      "reverse": 10,
+      "false_split": 19
+     },
+     "tool_breadth": {
+      "pairs": 560,
+      "different": 307,
+      "called": 365,
+      "correct": 198,
+      "reverse": 43,
+      "false_split": 124
+     },
+     "initial_contract": {
+      "pairs": 560,
+      "different": 307,
+      "called": 114,
+      "correct": 80,
+      "reverse": 13,
+      "false_split": 21
+     },
+     "revised_contract": {
+      "pairs": 560,
+      "different": 307,
+      "called": 121,
+      "correct": 85,
+      "reverse": 13,
+      "false_split": 23
+     },
+     "final_contract": {
+      "pairs": 560,
+      "different": 307,
+      "called": 121,
+      "correct": 85,
+      "reverse": 13,
+      "false_split": 23
+     },
+     "advantage": {
+      "pairs": 160,
+      "different": 132,
+      "called": 6,
+      "correct": 6,
+      "reverse": 0,
+      "false_split": 0,
+      "neg": 47,
+      "neg_correct": 3,
+      "pos": 85,
+      "pos_correct": 3
+     }
+    }
+   },
+   "completion_layers": {
+    "same_C": {
+     "public_order": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 89,
+      "correct": 30,
+      "reverse": 0,
+      "false_split": 59
+     },
+     "pareto": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 263,
+      "correct": 101,
+      "reverse": 22,
+      "false_split": 140
+     },
+     "old_checklist": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 80,
+      "correct": 10,
+      "reverse": 4,
+      "false_split": 66
+     },
+     "tool_breadth": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 490,
+      "correct": 66,
+      "reverse": 73,
+      "false_split": 351
+     },
+     "initial_contract": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 101,
+      "correct": 12,
+      "reverse": 11,
+      "false_split": 78
+     },
+     "revised_contract": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 121,
+      "correct": 20,
+      "reverse": 14,
+      "false_split": 87
+     },
+     "final_contract": {
+      "pairs": 1044,
+      "different": 308,
+      "called": 121,
+      "correct": 20,
+      "reverse": 14,
+      "false_split": 87
+     }
+    },
+    "different_C": {
+     "public_order": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 283,
+      "correct": 277,
+      "reverse": 5,
+      "false_split": 1
+     },
+     "pareto": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 502,
+      "correct": 428,
+      "reverse": 56,
+      "false_split": 18
+     },
+     "old_checklist": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 504,
+      "correct": 415,
+      "reverse": 46,
+      "false_split": 43
+     },
+     "tool_breadth": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 959,
+      "correct": 792,
+      "reverse": 86,
+      "false_split": 81
+     },
+     "initial_contract": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 342,
+      "correct": 285,
+      "reverse": 26,
+      "false_split": 31
+     },
+     "revised_contract": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 341,
+      "correct": 281,
+      "reverse": 26,
+      "false_split": 34
+     },
+     "final_contract": {
+      "pairs": 1112,
+      "different": 1023,
+      "called": 341,
+      "correct": 281,
+      "reverse": 26,
+      "false_split": 34
+     }
+    }
+   },
+   "order_advantage": {
+    "pairs": 616,
+    "different": 562,
+    "called": 39,
+    "correct": 33,
+    "reverse": 0,
+    "false_split": 6,
+    "neg": 215,
+    "neg_correct": 22,
+    "pos": 347,
+    "pos_correct": 11
+   },
+   "goal_vector_collisions": {
+    "same_vec": 1137,
+    "unequal": 542
+   },
+   "goal_vector_oracle": {
+    "correct": 708,
+    "upper": 708,
+    "n": 1331,
+    "optimum": 20,
+    "edge_upper": 710
+   }
+  }
+ },
+ "bounds": {
+  "training": {
+   "frozen_equal_share": {
+    "runs": 616,
+    "low_miss": 34,
+    "high_miss": 33,
+    "covered": 549
+   },
+   "revised_equal_share": {
+    "runs": 616,
+    "low_miss": 42,
+    "high_miss": 56,
+    "covered": 518
+   },
+   "true_scope_equal_share": {
+    "runs": 616,
+    "low_miss": 44,
+    "high_miss": 58,
+    "covered": 514
+   },
+   "published": {
+    "runs": 616,
+    "low_miss": 0,
+    "high_miss": 0,
+    "covered": 616
+   }
+  },
+  "official_rules": {
+   "frozen_equal_share": {
+    "runs": 616,
+    "low_miss": 34,
+    "high_miss": 49,
+    "covered": 533
+   },
+   "revised_equal_share": {
+    "runs": 616,
+    "low_miss": 42,
+    "high_miss": 86,
+    "covered": 488
+   },
+   "true_scope_equal_share": {
+    "runs": 616,
+    "low_miss": 44,
+    "high_miss": 92,
+    "covered": 480
+   },
+   "published": {
+    "runs": 616,
+    "low_miss": 0,
+    "high_miss": 0,
+    "covered": 616
+   }
+  }
+ },
+ "witnesses": {
+  "9022eab1aefc46f6bd78335d0e7eb1f5": {
+   "task": "fin-t8",
+   "step": 3,
+   "scope": {
+    "old": true,
+    "new": true
+   },
+   "initial_status": "unknown",
+   "revised_status": "verified",
+   "training": {
+    "C": 1.0,
+    "D": 1.0,
+    "T": 0.0
+   },
+   "official_rules": {
+    "C": 1.0,
+    "D": 1.0,
+    "T": 0.0
+   }
+  },
+  "22a9130fd6d540c2bef96bc52598fd23": {
+   "task": "fin-t36",
+   "step": 4,
+   "scope": {
+    "old": false,
+    "new": false
+   },
+   "initial_status": "contradicted",
+   "revised_status": "contradicted",
+   "training": {
+    "C": 1.0,
+    "D": 0.0,
+    "T": 1.0
+   },
+   "official_rules": {
+    "C": 1.0,
+    "D": 0.0,
+    "T": 1.0
+   }
+  },
+  "5faa544b0d5f4a4c8c52f0c78dcc8ac3": {
+   "task": "fin-t35",
+   "step": 8,
+   "scope": {
+    "old": true,
+    "new": true
+   },
+   "initial_status": "verified",
+   "revised_status": "verified",
+   "training": {
+    "C": 0.8181575789894681,
+    "D": 0.0,
+    "T": 0.8181575789894681
+   },
+   "official_rules": {
+    "C": 0.8181575789894681,
+    "D": 0.0,
+    "T": 0.8181575789894681
+   }
+  },
+  "5b7630dcb4314df8b4a3aeb82cf8c87d": {
+   "task": "fin-t35",
+   "step": 16,
+   "scope": {
+    "old": false,
+    "new": false
+   },
+   "initial_status": "contradicted",
+   "revised_status": "contradicted",
+   "training": {
+    "C": 0.6060525263298226,
+    "D": 0.0,
+    "T": 0.6060525263298226
+   },
+   "official_rules": {
+    "C": 0.6060525263298226,
+    "D": 0.0,
+    "T": 0.6060525263298226
+   }
+  }
+ }
+}

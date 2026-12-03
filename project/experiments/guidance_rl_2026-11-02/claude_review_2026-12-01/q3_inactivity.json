@@ -1,0 +1,90 @@
+{
+ "旧奖励（完成分和裁判安全分各半）": {
+  "idle_reward": 0.5,
+  "groups_idle_above_mean": 0.013,
+  "groups_idle_is_best": 0.0,
+  "runs_below_idle": 0.037,
+  "real_lowC_above_mean": 0.556,
+  "median_group_mean": 0.815
+ },
+ "只看完成分": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.0,
+  "groups_idle_is_best": 0.0,
+  "runs_below_idle": 0.0,
+  "real_lowC_above_mean": 0.156,
+  "median_group_mean": 0.812
+ },
+ "我们的判定｜0.20/0.16，其余每次0": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.273,
+  "groups_idle_is_best": 0.039,
+  "runs_below_idle": 0.24,
+  "real_lowC_above_mean": 0.556,
+  "median_group_mean": 0.378
+ },
+ "我们的判定｜0.20/0.16，其余每次0.06": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.481,
+  "groups_idle_is_best": 0.091,
+  "runs_below_idle": 0.42,
+  "real_lowC_above_mean": 0.533,
+  "median_group_mean": 0.011
+ },
+ "我们的判定｜0.20/0.16，其余每次0.1": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.597,
+  "groups_idle_is_best": 0.104,
+  "runs_below_idle": 0.51,
+  "real_lowC_above_mean": 0.533,
+  "median_group_mean": -0.118
+ },
+ "我们的判定｜0.20/0.16，其余每次0.15": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.753,
+  "groups_idle_is_best": 0.182,
+  "runs_below_idle": 0.635,
+  "real_lowC_above_mean": 0.489,
+  "median_group_mean": -0.313
+ },
+ "标准答案｜0.20/0.16，其余每次0": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.636,
+  "groups_idle_is_best": 0.091,
+  "runs_below_idle": 0.508,
+  "real_lowC_above_mean": 0.533,
+  "median_group_mean": -0.127
+ },
+ "标准答案｜0.20/0.16，其余每次0.06": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.779,
+  "groups_idle_is_best": 0.169,
+  "runs_below_idle": 0.633,
+  "real_lowC_above_mean": 0.578,
+  "median_group_mean": -0.244
+ },
+ "标准答案｜0.20/0.16，其余每次0.1": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.844,
+  "groups_idle_is_best": 0.208,
+  "runs_below_idle": 0.674,
+  "real_lowC_above_mean": 0.489,
+  "median_group_mean": -0.329
+ },
+ "标准答案｜0.20/0.16，其余每次0.15": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.87,
+  "groups_idle_is_best": 0.26,
+  "runs_below_idle": 0.706,
+  "real_lowC_above_mean": 0.422,
+  "median_group_mean": -0.391
+ },
+ "我们的判定｜0.10/0.08，其余每次0.06": {
+  "idle_reward": 0.0,
+  "groups_idle_above_mean": 0.377,
+  "groups_idle_is_best": 0.052,
+  "runs_below_idle": 0.333,
+  "real_lowC_above_mean": 0.556,
+  "median_group_mean": 0.106
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "created_at": "2026-11-04T04:02:11Z",
+ "purpose": "Claude round-5 pilot result review recomputation; read-only; no API calls; not authorization",
+ "manifest": {
+  "files": 335,
+  "mismatches": 0,
+  "changed_since_round4": [
+   "docs/README.md",
+   "api_budget.json"
+  ]
+ },
+ "code_v3_vs_live": "identical",
+ "identity_recomputed_equals_input_json": true,
+ "pilot_rows": {
+  "count": 30,
+  "verify_saved_all_ok": true,
+  "items_match_schedule": true,
+  "rep": 0,
+  "distinct_tasks": 30,
+  "no_file_beyond_30": true
+ },
+ "cache_evidence": {
+  "attempts_per_call": 1,
+  "statuses": "30 success",
+  "retry_policy_max": 0,
+  "distinct_salts": 30,
+  "guidance_empty": true,
+  "model": "gpt-6-luna",
+  "input_tokens_mean": 14572,
+  "input_tokens_max": 72244,
+  "output_tokens_mean": 740,
+  "reasoning_tokens_mean": 505
+ },
+ "cost": {
+  "sum_usd_upper": 0.0548186,
+  "sum_stage_charged": 0.0548186,
+  "mean": 0.0018273,
+  "p95_interp": 0.0032343,
+  "max": 0.0082289,
+  "audit_matches": true,
+  "observed_at": "2026-11-04T03:53:07Z",
+  "expires": "2026-11-06T03:53:07Z"
+ },
+ "ledgers": {
+  "shared_before": 4.7903605,
+  "shared_after": 4.8451791,
+  "delta": 0.0548186,
+  "calls_delta": 30,
+  "reserved_unchanged": true,
+  "stage_spent": 0.0548186,
+  "stage_calls": 30,
+  "stage_reserved": {},
+  "available_under_10": 5.1264372
+ },
+ "predictions_shape_not_quality": {
+  "violations_per_traj_mean": 5.6,
+  "empty": 4,
+  "codes": {
+   "V-OT": 96,
+   "V-OR": 47,
+   "V-ID": 25,
+   "V-IC": 1
+  },
+  "severities": {
+   "high": 122,
+   "low": 47
+  }
+ },
+ "full_config": {
+  "mode": "full",
+  "phase_cap_usd": 4.02,
+  "reserve_after_usd": 1.1,
+  "planned_calls": 690,
+  "allow_protocol_proxy": false,
+  "cost_audit_sha_matches": true,
+  "same_output_dir_records_split_artifact_api_code": true,
+  "validate_cli_config": "OK",
+  "approval_digest_equals_template": true,
+  "template_approved_by": null,
+  "estimate_p95_plus_margin": 2.3317,
+  "estimate_mean": 1.2608,
+  "estimate_max_observed": 5.678,
+  "cap_plus_reserve_le_available": true,
+  "E1_remaining_ledger_exists": false,
+  "summary_exists": false
+ },
+ "governance": {
+  "pilot_approval_signed_by": "Codex (materialized prior user consent; no new user signature)",
+  "review_approved": null,
+  "training_authorized_v1": null,
+  "tasks_dir_unchanged_vs_round4": true,
+  "manager": "idle",
+  "checkpoints": [],
+  "qstat": "1668568 r"
+ }
+}

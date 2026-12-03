@@ -1,0 +1,25 @@
+{
+ "artifacts": {
+  "alternate_policy/policy.py": "5b600780a420108c3a70a0fb0e67d9444622a599d9d3267105ec44f9a57e1c7c",
+  "alternate_policy/run.py": "70309ecf40525724b8ec2be4ec26c315b1a8c33a487f8ffb877287a08a199b34",
+  "alternate_policy/预注册.md": "0ee0a7eb7a8438c5f134b58482eefb47de5dc61e4ff4bd50c932f3a074c2982a",
+  "alternate_policy/cpu.sh": "61d38eb2de61a821b4ba7e87adcf06b0b7f493a47aefd57aca99ddc90d3bcc93",
+  "frozen.json": "6affc44e1e2e380a5f2e10f37b7e7d0b0ca7f39904cf06b5e205019ff28c77f1",
+  "low_exposure/locked.json": "29b760f7fe4dfb2f387f4d4215b783520709e56344f0ff9ed7ebbd8a7d9b6979"
+ },
+ "model": {
+  "original_weight_file": "/groups/xzhang33/tguo2taicheng/workAmazon/hf/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors",
+  "weight_blob": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "bytes": 3087467144,
+  "loaded_weight_dtype": "BF16",
+  "kernel_parameter_dtype": "float32",
+  "tensor_shapes_matched": 338,
+  "metadata_files": {
+   "config.json": "b5259a8aff1c8ad0f5ed658634681e9b3e4fa2811fb9085ab31e777bab684a1a",
+   "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+   "tokenizer_config.json": "056f2c058091cdc7af49f6dc7cc43e0440f1b7d2a76d95d1daea085db11db491",
+   "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+ }
+}

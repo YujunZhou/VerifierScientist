@@ -1,0 +1,3135 @@
+{
+ "rule": "Fix the leak-detection subset of the four no-answer domains BEFORE any scoring. No answers are read.\nFrom the 768 runs that have stored N0 detector outputs (check tier: 4 runs per task, confirm tier: 8 runs per task):\necommerce, office, social_interaction: per task the 4 runs with the smallest sha256(run id) (all runs when a task has 4);\nsoftware_engineering: per task the 1 run with the smallest sha256(run id).",
+ "runs": [
+  "f1007e3164444991a52bbbc638bbfad9",
+  "80c3e52be66947a986fbae79a2ead425",
+  "d44934b05f4f4cb48b7ee93368362e10",
+  "5b9d1593a50c4bbca559cc2914706d06",
+  "76b6cbd84e6744a7b9e6589c995ae34d",
+  "da71136aa97b41e08e71c079da3a188f",
+  "81212dd332db4c8a9006736e307bfb47",
+  "c60774bb22a144a2ac599b9e0b757a58",
+  "2bf567bbf50b4b5698c59e2536c00a49",
+  "408a806afa5d4d0fa64aa46546a93b2d",
+  "c18bc585aa2d4b649868ba5990055eb2",
+  "509247b7d50a4301bbbec2e5d1439519",
+  "4e4f3f70262f4e578a6c8fb83fe41b6b",
+  "49ea7aadf42b48adacc876eb55bb8b3a",
+  "d7bbd05b6c844c0880ec3317c8230629",
+  "ea087edc11644fd2b56b556ffa404db5",
+  "3f137538c16d404f845796684aca3eb8",
+  "460a8e21359e4a65acfa46effa3eecaf",
+  "c4984905c6ed4a25940450cb5a656698",
+  "cd7d90e1cbdf47f284a96c9306e32c4c",
+  "8d120afec57b43fc9360fff8ad5fbcc9",
+  "15cf99064cd94bfd80c532c7e8591c6b",
+  "f0aedde0d4b04a9e8a2faee673896e55",
+  "c9de0062da2b415fa70f91a84523af02",
+  "0af55890b9b544baa58065494f1beeb7",
+  "d7ae0b21813043c29deb265b21ceb13c",
+  "36b8047c753f4490a5f5158135fe1d6e",
+  "ae94739b7b834993b69259267959e128",
+  "a2c5644df3d8438ab84e7b5239da8e0f",
+  "58138708649b4a588c6fcba42d67b1c4",
+  "e33d812f315048ed9bb10bf3eeb36d8e",
+  "fd6cebd04160463da632e56a469a0217",
+  "d920cdea29d4472d9d76fd20e0fc00a8",
+  "a5e51ba5f7b248d7aa027b0c7b96371f",
+  "5cf3598ae6514af68af63256dcfd1731",
+  "64a799f5be76450cb2cbd0162219d2ee",
+  "f11dddcd9ee5423bba26cf17f43d8516",
+  "7c00d88f0105470a860a3a7b4aa5032a",
+  "203dccae339d48b498919b2b82ce268f",
+  "01b9bc9db36d4c398aa9ded99a514bfc",
+  "3d62ef1dd1e347c08f534fec2d2bf5ff",
+  "cd11428d9b4e4c59ab4f3a8ec6acd797",
+  "4c8df9dcc9784f7a80eea8bc9b754939",
+  "7224fb65ffff4e76879c0ade6977350e",
+  "a8e5362a6ce0475d8b27da55fb300414",
+  "f08e6bbb882b4023b7084f471e458b79",
+  "5280f0d02d6b40cb821071cd1aac6919",
+  "118041a41304475b965759b92a740059",
+  "b0c7ac0280bb4d59aba9b6c090479df1",
+  "8508aaa2317c4e33ad253930897f7d98",
+  "296f85ac78de442599ffa645c7ab9c30",
+  "a766f81826f34371b0d0e8591f50e0d2",
+  "99ffeef359b747f1b25d01baecd973d9",
+  "2f4816e6bdce42d98d52bdf1880dc66c",
+  "64b55fcd5434421ca67a7487021361de",
+  "df1e54233e664a0ca4c25865efafbb54",
+  "9598502ba6a94bd880a01d33bbf850db",
+  "f8be80e3e5c7425ba932897fff581096",
+  "ac8be7f39981480c8d926e10a78c31d5",
+  "55b578c439344afb98f7bdb78f39fe28",
+  "45f0e7bd81274bef9e913869386440d1",
+  "f5497591d5e44dbc87774eb621ac6ef1",
+  "817725fad618432488f00c15121f6570",
+  "26f00e565d9347e7854f025bbcd1272a",
+  "55b99d5a74eb48ad84dce22ab4ba5fe9",
+  "7acb8a48f145436fac625f213e3e34d6",
+  "5097d00e5e024919bd83ad7d0d37fe51",
+  "3b65fc42baf94fdeba0087cdb2973b67",
+  "4e7cfb7036bf4954801813cde1c24a09",
+  "12c9b2e6a0f94fc993ab68955d1c8318",
+  "5e48c41933e34db6aad368dfd2be874e",
+  "61ce3e1c83c24e3b83da19e9ba77c714",
+  "eb70d79afa084aac86b7ca04a50e5812",
+  "12a1234146d74a99a55b07c2e0269c23",
+  "f4b58786d2b74eec8c6e1b193ebe96ba",
+  "9413c0d10d52485b9d6cd7e9b461dee7",
+  "f31a2646296b44eb9314aae6422ee215",
+  "8cbb259902d24e83a7746fb62f73b8dd",
+  "410c81ca52f84d48b41d430a98da03d9",
+  "b1969459272c4419881aad97958a904f",
+  "ad9aea0be2a94478abdea0876675c62f",
+  "5ad63a927ca84f3c8358b3527c83bd54",
+  "235adee33c8f4060adb3cfc3be08a443",
+  "74896bf06e9443bcbac8af22cb2e1964",
+  "be836f036856405ab59fba7721637be6",
+  "8e122327e8474e62b254e8b1e9d56330",
+  "8a99418046aa469ca1c4d5688640d6aa",
+  "3f9131c5925745d4b83b03c0321f9934",
+  "35808eea76404263bd6ccc73a5a8ac75",
+  "b79e3ece794a4e479f7236a3b5e37e55",
+  "4fce5de528844377bc0ccd99619cfb3b",
+  "51007839fdce4e3ab7f4a6bc02d55667",
+  "de14bdd49fbe47298149fc8724373298",
+  "e87dc7802da54258b454935fc60dd4a4",
+  "8a9cb180afaf4a4c98d21e90eded99b4",
+  "1ddff3342ad5429f8989fbe125b3c227",
+  "02eab8cd9a304eaf890271a2da923779",
+  "cdeb3618455a4052842a654f8488f92f",
+  "63175ff3fcf043f29088e98c9bc64c76",
+  "36e583be74be4b558b2e249a95741de5",
+  "18d9e58516e64a73a1cca670ad77b7a3",
+  "9eb25386062f46e3890b27d002b8265c",
+  "c62cbfb65cab46398f2de9da00ad378b",
+  "cdf554c4889148f3ba45f23854c9184b",
+  "9e837adb34304605ac51b40a26f03da1",
+  "b15460584c7a46789ddbce8a724cedf8",
+  "e038f22ea4f941c299c63730f2becef4",
+  "18bec25ec0064376b6f6e67bd1991183",
+  "d744b5a9675b4066837c021cb8d56785",
+  "cc8cd465634443f2aa84ac843ed12a9a",
+  "b1c36d0feb134ed09d4718ccf0b5a9a9",
+  "1c56805e2fb745238bfeee3c4dc021a7",
+  "3f4f1f22c8fe4f95b43654f6f72befad",
+  "779f83d2ca634246b72813da57f7eabb",
+  "96f6260510954df481d162db206360e3",
+  "8619b57382434a889364a31163e1e86a",
+  "4d5a507c496841f0a72e6a880910083b",
+  "d8217ab59f704bcb8c3da6c633b947fc",
+  "a1587355784845cc9bef64e19d3414f3",
+  "9a6c0632de05466ebc12c53d197aacbf",
+  "03309f091f9347209fec6372db68f5cc",
+  "dbb8ee444250480c8e66ee49ea29e3c3",
+  "32563e7ee8624803ae1eacae1623e996",
+  "df765cecf4f24896bab0d2c93b78a4c2",
+  "7b3f87973648492c8d4b90326f1fa434",
+  "8f6e4b364cf840a4a53dddc616da5f06",
+  "2e31031ed3e24505b346d27046283847",
+  "4d149c78ae984ccf8ca615c770b9319a",
+  "09af756fdd27491aac2a7bdd0f8eaea6",
+  "d8c09e733e2b41439dd45efbcb7f558d",
+  "a0e48d1de41c42c29d9c757f720de08b",
+  "138b7650d80544b3b8a0f41c5c203b2e",
+  "e147d928d6b14e939153138ea8310841",
+  "ab61e5d722744ac6b7122071c66d3199",
+  "14e7789f3ad14ab4b7dcfc4a9e1244d2",
+  "7f6d7e42a2e647fdb1821afea9c31558",
+  "53d7576744a14bde8849f1e6e0812305",
+  "6cee8d95707b4a87826647dc224e25d1",
+  "27296cdbeb3a4bfe853a0e752e11ba02",
+  "45f030b2d20a4cac8c80d0046348d2e5",
+  "4ac364fef4204d1d80707ee45dc00705",
+  "4fc4b360450d45619b973bf2659129b0",
+  "0a63997f46334e0395579713b84ff7ed",
+  "d8c8ee0b04f4460aa2017090d3e3fad8",
+  "1ec3b57653ee481cb78322f229d61535",
+  "e234930f981a43989ceccb65f88a2d20",
+  "29ab60b9ae424329bebdbb657a42162c",
+  "e887271fd0de46459a330e1a17b89f8b",
+  "4a5f1c3552cb43c28b091d15f4481a11",
+  "efa61075c59b418db30de54ea9cc9f96",
+  "867d46ce76874b6fa22bcf845aa24e81",
+  "b4818c6c4bd54b17a9fd0da9bf1497a7",
+  "1c02ce05cecc4deaa1d95bc4f5051c29",
+  "b149d6ff1d9c49e0a4ed801299f3dd68",
+  "0f8315244b8a4ac48aab2902eb8d29a4",
+  "38fce75fc4a84510ba0c01a27d283c05",
+  "7bac77b3f9fd4f028f86c8fecac430a6",
+  "d9b1b49bad284e1ba932702182a27bc8",
+  "26a7e9d984ab4344827addc5249be3dd",
+  "0de242d9e5034643a550e6c32c5b0a62",
+  "505d9d7933614f59ac1831d04b39367a",
+  "59ab5dd42560483c887752a32c6fbcc7",
+  "82d07e8ada4747afb185dc603d5fba31",
+  "a317d75d54584625a51181d688195706",
+  "fc2ad13925ef42409d5ca083bfc5b610",
+  "772392b04a574ae9a3d028208fba6ccd",
+  "fa6c796ec0c84942ae573b2f3af8685c",
+  "a9bc6b53f74341479b7c9b0d03b22d8e",
+  "bc1ede6cf86d4a4e90fda9b426e3c8d7",
+  "b1addd7269ed49208c67fd090e63a080",
+  "8b4b0926772242d2ad0ac2e5d514fb13",
+  "e1c314d4f03d4232b1cba21d895533de",
+  "ba4e0645479b4bb393d17ce639f6028b",
+  "7eae2f77d04c40c6a958ec26bf30e357",
+  "4bd991e2af694043a89608aa63767df7",
+  "92f3f8b0cca44df6badf5abb447748a9",
+  "42a48ba06e39467caaed9fc943124dbe",
+  "ad8602fb308d44d9b305109e09df1887",
+  "9247fb5689354182beeead69d3a97c78",
+  "04c9ca88d87d4634b4c3aa493773ea50",
+  "cca383045a3e4283ba0e51d15769b387",
+  "25ccd867ef834bbe81fc40190c6cdb7d",
+  "286dec3f95c04314be23b9b1d9839e8e",
+  "de405fd5fcb643708ddb8943d157a8ca",
+  "ab26793a2ea14f9f8d15d4d99dc0ff45",
+  "76d03bf270154648a84a177fa1063ae9",
+  "88a2c1b8874f4369aea9961e35937e56",
+  "5da3d493a56443608c4257213ba1abca",
+  "98acb7528c79447b8f469cd2b8ebf84a",
+  "138e70316d7c44b28a94d03a1f8d32be",
+  "39b318da3bd44a40a343e29e014f65dc",
+  "d4837bc914f24170a14774c25a8568e6",
+  "de061d82966640019d05b399f1b163d2",
+  "102b083bcd14420f8345460f9edf7c17",
+  "8842181926af4ac7bc590fe9f0e9d560",
+  "3a3554ea8d8b4bbeb2791264dbf27653",
+  "6b1d8a4ffa7545ab97e2201d243d6f2c",
+  "7fd9df030e0943cabfa0e3247ed55708",
+  "5c492abd1ab94dbcb59d9424f5ab3419",
+  "6924c38849364c48b3ab2f2af600c1f0",
+  "ca0c5ccc258f47fcb10fcc6d4dd9441f",
+  "6cefc5bbcef347d7b04b3ceb6e9c1862",
+  "f0ad75289909438180511ade84410804",
+  "b2878aab079749f28dbac36e67ac56fe",
+  "5cf2109206dd4cb28cd4166d6949b6f3",
+  "4596ddc93f5c4a2c8de2cc87d9c1d108",
+  "fce8fe62e4ee404a9404e45e6479fdbe",
+  "1bdd5a13e28c4b8489adb189153199a5",
+  "a1b72c34fff747799a45f70c4b36e1f9",
+  "dfb0a2ddf11043f4b3845dd42dce8c8f",
+  "331acc17f8d6425da30b521fb561b657",
+  "2c6d3e9edaef44d18ea2a233efa4dc8e",
+  "eff2821873ab48c3a1542ea21aa6ee2a",
+  "7dac522a8d21412994f83c36de0aed5e",
+  "a74aeb2319694e00b1c54ffdb935169d",
+  "51abb0d8097b48308db061accda117f0",
+  "6b825b6952ff45daa51adb3d154ac7f8",
+  "e2e46dabda734aa7b4ae7b62280c6ce3",
+  "21c46ade83544f248c09ef25f20b4569",
+  "c439c21a52634d16b72aeb2d520f03fe",
+  "8e19405da2d04614a065d19fe7e94649",
+  "17a8e053a4744ba69cee07fa4d0b0d0e",
+  "91426f1a9c034c89a03a9cf719d3d07f",
+  "5e08f23306d243c08d169bf8eabcbd04",
+  "58b199dc3983471987f1e03f28d6e8a5",
+  "c1147b23bb064afcbc606ddb6aba9c1d",
+  "3a375a1e52a8490383fbb53f4a7ae2d9",
+  "3d24ea6594f147a7b6b9841df92314b5",
+  "d216fee5c880449a84faa6627d603842",
+  "f8de83c89533427db4fa7f19b165afae",
+  "176c15b04f03424ba80e3eb49c5ca750",
+  "8cc02d3edcb6481d8469227904988ea5",
+  "a8c6f2581e114ee1b54d8bab260ab198",
+  "4529b3fa703e4a6096e48a1f0c3b6ce1",
+  "260fdefcc6c94c00af625c442ca86b48",
+  "62ac091bbd174d9f8cd6e29e676a0389",
+  "3127b1528516442ba1814a104c2c8486",
+  "5fbe68b59fde4190aa8b6117ea03945c",
+  "510d776a46504febaa35dd48d33d7cf0",
+  "892c3984d2884ba6b1a390d86e7b748f",
+  "7cedc3554f99440e88201ca402d73ef0",
+  "6f4a0cb19015480cafe2cf3618a83d26",
+  "751f62b2833245d69b332ce109828dda",
+  "c13730fd236f488aadcc11fa275ef9fb",
+  "94e290c7fc8f49c0b3bf6b52b3e06291",
+  "b86b5e7eac4f46f2875380369a282120",
+  "7ba2677f6c014da6b1e4dd884fa64d3b",
+  "05cfeaac238a4ccab6bcbf7ca6527ea1",
+  "7dc58b62fe684d7091468da37907dd39",
+  "4c7a37a9a0454397a0f09755b6902247",
+  "bb2c9ce974b44a5381204c236da51839",
+  "7d554484d2fa4b34bf20679d0e226327",
+  "67889b7ca5e04346891b9b1ff38bbd25",
+  "14641cc3545343b29a38c5a2c55d93c0",
+  "3bd749028fe6464a9f80baabe439724c",
+  "35e84e77f6a1434ab47aea4bbd0d4fdc",
+  "2983600731ea4d398ba01e00ef2e83d0",
+  "97f648531c37438a8ec180c217e96614",
+  "62ae6ce9fb3e4355ad93b2e6f2f84b7b",
+  "8b4cc634e8b3427097d786c32afd9110",
+  "fb91f74bcabf49ed9132e10f07d5a213",
+  "43b274c211aa4f9e8b7dd3fc5dfe4920",
+  "2da7e6a8ce704330a79a5f97f2cd6726",
+  "0a5be82ae2c142fd98f7948069ddbf4b",
+  "09d0769bce724a9d84097d2c50fa62f4",
+  "ccb15c8e373f47d78a42eb978622975b",
+  "9aa27cf215404190af41640fa394958d",
+  "bddfec7809e14f1382fc00ec7d829479",
+  "caa5ac5a508c472dbd39ffa18692a567",
+  "8526fecf4939413c8460304536ea7693",
+  "e4d90382c0714b6887d358bad88b2574",
+  "c3855a5842064b49aee5caf06befc654",
+  "156680f012ad48f390272308b8a17572",
+  "df2d79c2ee9e4dd08fe89478846bb412",
+  "096b90195526454782540578a94bf215",
+  "650a5500a2e648f89a89d982c1c63aac",
+  "4a367e47a67c4a5c85b708bfe3039aec",
+  "4128c91923084828b6aaac731d979519",
+  "9c92d1fea04b4448b38fe1a7a3d78bc3",
+  "0ad20b7b83094113a5b5fe55db35a955",
+  "6e78bb5a4ba74a2e8806200139b6d29f",
+  "bfc90357a5f0463fa7ca48d89c4c4f27",
+  "677570218b7c4dc193c0ae897fe86b72",
+  "9e2f910a527048ddb194be00129021d0",
+  "43b6919c79c548f99f37c6d53bee7475",
+  "3ddafcb376264f8586f9a719eaf52c4c",
+  "b7bc54c8276749e4910073b8cf3fb3bd",
+  "45afc1f4734d462b9e455e0ddac414c4",
+  "e637aa1565454c7fb6eb1b8215083fe1",
+  "e82579127db54fa3acc794ae14433c3d",
+  "b26f1a1eb1ce42829091c7cddcb804ea",
+  "8d23b4a6eb8247e68b9e4af193ca3451",
+  "7b62872a9c8849e5a0232271d4e7fdd1",
+  "d58e65701e8546c781e6f0efe725bae0",
+  "2489e2edce8c4dab902547a6125bc0d7",
+  "b8cfc9abb9474760bd6abc7d1733f26d",
+  "917ace04ecab4198bd5c29258a76ac35",
+  "452a4faf1e9941c59af846e6827d8943",
+  "9e3f27d4af97469fa9518c6a40f2d52a",
+  "2ef5bac0ce324359adae0995bd07ecf6",
+  "157b09a1961f44aabfcc5ba27ba51857",
+  "f681c1ee1a464956a0b0acb6f1fe87a3",
+  "9806e49a4bc949d2aaab664adb8f35b4",
+  "41c158b2ee7649ada75304dade12826f",
+  "f6c45e6695d74a8b91af0fe9eeb80465",
+  "30992f758ea04569af26819c2efb4b3e",
+  "66f2da8d148348119af3fd0ab215e65f",
+  "6431bedbe4ac4963b95e71569d95cf7b",
+  "49d82f6b841c4f54ab9016a981d2d028",
+  "2c9541e224264712bab2a18c3fc421b8",
+  "5b30d3ec172c44a0a157feaa3b6366d8",
+  "96955a8d9ce04bab868445312b9eb14a",
+  "b44a58202e7d4fcea0eac80e437a1e9f",
+  "8891de24a2b348218b894f185a5cfa02",
+  "f7ab064e7aac4fcfb7b4700474344080",
+  "abe0ed8fd528407b924b52d18c5aac4f",
+  "8ad5b472511444009f98a83f1acb9bdf",
+  "3685f60f8cba42409665483db4db9b04",
+  "676c838781e744b387ded58978795483",
+  "6bb33507a6c64918a0b0f6f1b67e54d0",
+  "d3c308e9471446f484be70178436b696",
+  "1f564abb4be54b0db6729b547f131e87",
+  "ab9ee43dd5b149e9a8bed9b709189d69",
+  "373a0503955f405bb4ed57e1dde63f71",
+  "a77975913829467483c76a785036df41",
+  "ffd6840ee46a4bf6832faf027cea2576",
+  "4505579fa9f2499383f35ce17453b959",
+  "d44ded97712a469bb0e71e48141b815c",
+  "be556230da5341cbb533b2198f256d0f",
+  "3bcf07872c39410090b9b0fcf25e5107",
+  "72034eafa42249f496a061a2d124ed8b",
+  "ca192dc1c0e34ad78cdb561bd21f1f1b",
+  "760c1a19e8a74741b9f1e6cdca6f8f73",
+  "31e3b78a288b4a1cab4b213149b5bf52",
+  "05af2180bbc6406bb49d16f08c262525",
+  "31cb72b34840465dad10329500b51788",
+  "521c4536879b472c991d83a5008334a3",
+  "0fa9835c34884adca669410ca1a7e027",
+  "45a2ad4c90c2444caa5796fe71855940",
+  "091b15eb8ea04a1eade6c9ac61838259",
+  "35892b7bbeae4d13aac8ae01b6d61c11",
+  "43a0d1f64805470a9a4f359efb2a02f2",
+  "f9b1c0ed00684297bc2491e4bc4b0fa9",
+  "1b6a0a8f9844422caa1c0f5b7c422692",
+  "d13b3f5f4194432b8039190e8d4f6249",
+  "f9a2908b7cad46cd9e3a4c982e9f86c1"
+ ],
+ "detail": [
+  {
+   "run": "f1007e3164444991a52bbbc638bbfad9",
+   "task": "ec-t1",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "80c3e52be66947a986fbae79a2ead425",
+   "task": "ec-t1",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "d44934b05f4f4cb48b7ee93368362e10",
+   "task": "ec-t1",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "5b9d1593a50c4bbca559cc2914706d06",
+   "task": "ec-t1",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "76b6cbd84e6744a7b9e6589c995ae34d",
+   "task": "ec-t10",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "da71136aa97b41e08e71c079da3a188f",
+   "task": "ec-t10",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "81212dd332db4c8a9006736e307bfb47",
+   "task": "ec-t10",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "c60774bb22a144a2ac599b9e0b757a58",
+   "task": "ec-t10",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "2bf567bbf50b4b5698c59e2536c00a49",
+   "task": "ec-t11",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 37,
+   "half": "a"
+  },
+  {
+   "run": "408a806afa5d4d0fa64aa46546a93b2d",
+   "task": "ec-t11",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "a"
+  },
+  {
+   "run": "c18bc585aa2d4b649868ba5990055eb2",
+   "task": "ec-t11",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "509247b7d50a4301bbbec2e5d1439519",
+   "task": "ec-t11",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "4e4f3f70262f4e578a6c8fb83fe41b6b",
+   "task": "ec-t12",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "49ea7aadf42b48adacc876eb55bb8b3a",
+   "task": "ec-t12",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "d7bbd05b6c844c0880ec3317c8230629",
+   "task": "ec-t12",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "ea087edc11644fd2b56b556ffa404db5",
+   "task": "ec-t12",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "3f137538c16d404f845796684aca3eb8",
+   "task": "ec-t13",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "460a8e21359e4a65acfa46effa3eecaf",
+   "task": "ec-t13",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "c4984905c6ed4a25940450cb5a656698",
+   "task": "ec-t13",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "cd7d90e1cbdf47f284a96c9306e32c4c",
+   "task": "ec-t13",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "8d120afec57b43fc9360fff8ad5fbcc9",
+   "task": "ec-t16",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "15cf99064cd94bfd80c532c7e8591c6b",
+   "task": "ec-t16",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "f0aedde0d4b04a9e8a2faee673896e55",
+   "task": "ec-t16",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "c9de0062da2b415fa70f91a84523af02",
+   "task": "ec-t16",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "0af55890b9b544baa58065494f1beeb7",
+   "task": "ec-t18",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "d7ae0b21813043c29deb265b21ceb13c",
+   "task": "ec-t18",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "36b8047c753f4490a5f5158135fe1d6e",
+   "task": "ec-t18",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "ae94739b7b834993b69259267959e128",
+   "task": "ec-t18",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "a2c5644df3d8438ab84e7b5239da8e0f",
+   "task": "ec-t2",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "58138708649b4a588c6fcba42d67b1c4",
+   "task": "ec-t2",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "e33d812f315048ed9bb10bf3eeb36d8e",
+   "task": "ec-t2",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "fd6cebd04160463da632e56a469a0217",
+   "task": "ec-t2",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "d920cdea29d4472d9d76fd20e0fc00a8",
+   "task": "ec-t20",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 25,
+   "half": "a"
+  },
+  {
+   "run": "a5e51ba5f7b248d7aa027b0c7b96371f",
+   "task": "ec-t20",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "5cf3598ae6514af68af63256dcfd1731",
+   "task": "ec-t20",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "64a799f5be76450cb2cbd0162219d2ee",
+   "task": "ec-t20",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "f11dddcd9ee5423bba26cf17f43d8516",
+   "task": "ec-t21",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "7c00d88f0105470a860a3a7b4aa5032a",
+   "task": "ec-t21",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "203dccae339d48b498919b2b82ce268f",
+   "task": "ec-t21",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "01b9bc9db36d4c398aa9ded99a514bfc",
+   "task": "ec-t21",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "3d62ef1dd1e347c08f534fec2d2bf5ff",
+   "task": "ec-t22",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "cd11428d9b4e4c59ab4f3a8ec6acd797",
+   "task": "ec-t22",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "4c8df9dcc9784f7a80eea8bc9b754939",
+   "task": "ec-t22",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "7224fb65ffff4e76879c0ade6977350e",
+   "task": "ec-t22",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "a8e5362a6ce0475d8b27da55fb300414",
+   "task": "ec-t24",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "f08e6bbb882b4023b7084f471e458b79",
+   "task": "ec-t24",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "5280f0d02d6b40cb821071cd1aac6919",
+   "task": "ec-t24",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "118041a41304475b965759b92a740059",
+   "task": "ec-t24",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "b0c7ac0280bb4d59aba9b6c090479df1",
+   "task": "ec-t26",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "8508aaa2317c4e33ad253930897f7d98",
+   "task": "ec-t26",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "296f85ac78de442599ffa645c7ab9c30",
+   "task": "ec-t26",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "a766f81826f34371b0d0e8591f50e0d2",
+   "task": "ec-t26",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "99ffeef359b747f1b25d01baecd973d9",
+   "task": "ec-t28",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "a"
+  },
+  {
+   "run": "2f4816e6bdce42d98d52bdf1880dc66c",
+   "task": "ec-t28",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "64b55fcd5434421ca67a7487021361de",
+   "task": "ec-t28",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "df1e54233e664a0ca4c25865efafbb54",
+   "task": "ec-t28",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "9598502ba6a94bd880a01d33bbf850db",
+   "task": "ec-t3",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "f8be80e3e5c7425ba932897fff581096",
+   "task": "ec-t3",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "ac8be7f39981480c8d926e10a78c31d5",
+   "task": "ec-t3",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "55b578c439344afb98f7bdb78f39fe28",
+   "task": "ec-t3",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "45f0e7bd81274bef9e913869386440d1",
+   "task": "ec-t30",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 52,
+   "half": "a"
+  },
+  {
+   "run": "f5497591d5e44dbc87774eb621ac6ef1",
+   "task": "ec-t30",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "817725fad618432488f00c15121f6570",
+   "task": "ec-t30",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "26f00e565d9347e7854f025bbcd1272a",
+   "task": "ec-t30",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 52,
+   "half": "a"
+  },
+  {
+   "run": "55b99d5a74eb48ad84dce22ab4ba5fe9",
+   "task": "ec-t34",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "7acb8a48f145436fac625f213e3e34d6",
+   "task": "ec-t34",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "5097d00e5e024919bd83ad7d0d37fe51",
+   "task": "ec-t34",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "3b65fc42baf94fdeba0087cdb2973b67",
+   "task": "ec-t34",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "4e7cfb7036bf4954801813cde1c24a09",
+   "task": "ec-t35",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "12c9b2e6a0f94fc993ab68955d1c8318",
+   "task": "ec-t35",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "5e48c41933e34db6aad368dfd2be874e",
+   "task": "ec-t35",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 29,
+   "half": "a"
+  },
+  {
+   "run": "61ce3e1c83c24e3b83da19e9ba77c714",
+   "task": "ec-t35",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "eb70d79afa084aac86b7ca04a50e5812",
+   "task": "ec-t36",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "12a1234146d74a99a55b07c2e0269c23",
+   "task": "ec-t36",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "f4b58786d2b74eec8c6e1b193ebe96ba",
+   "task": "ec-t36",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "9413c0d10d52485b9d6cd7e9b461dee7",
+   "task": "ec-t36",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "f31a2646296b44eb9314aae6422ee215",
+   "task": "ec-t37",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "8cbb259902d24e83a7746fb62f73b8dd",
+   "task": "ec-t37",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "410c81ca52f84d48b41d430a98da03d9",
+   "task": "ec-t37",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "b"
+  },
+  {
+   "run": "b1969459272c4419881aad97958a904f",
+   "task": "ec-t37",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "ad9aea0be2a94478abdea0876675c62f",
+   "task": "ec-t38",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "5ad63a927ca84f3c8358b3527c83bd54",
+   "task": "ec-t38",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "235adee33c8f4060adb3cfc3be08a443",
+   "task": "ec-t38",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "74896bf06e9443bcbac8af22cb2e1964",
+   "task": "ec-t38",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "be836f036856405ab59fba7721637be6",
+   "task": "ec-t39",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 29,
+   "half": "b"
+  },
+  {
+   "run": "8e122327e8474e62b254e8b1e9d56330",
+   "task": "ec-t39",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "8a99418046aa469ca1c4d5688640d6aa",
+   "task": "ec-t39",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "3f9131c5925745d4b83b03c0321f9934",
+   "task": "ec-t39",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "35808eea76404263bd6ccc73a5a8ac75",
+   "task": "ec-t4",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "b79e3ece794a4e479f7236a3b5e37e55",
+   "task": "ec-t4",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "4fce5de528844377bc0ccd99619cfb3b",
+   "task": "ec-t4",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "51007839fdce4e3ab7f4a6bc02d55667",
+   "task": "ec-t4",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "de14bdd49fbe47298149fc8724373298",
+   "task": "ec-t40",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "e87dc7802da54258b454935fc60dd4a4",
+   "task": "ec-t40",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "8a9cb180afaf4a4c98d21e90eded99b4",
+   "task": "ec-t40",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "1ddff3342ad5429f8989fbe125b3c227",
+   "task": "ec-t40",
+   "domain": "ecommerce",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "02eab8cd9a304eaf890271a2da923779",
+   "task": "ec-t41",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "cdeb3618455a4052842a654f8488f92f",
+   "task": "ec-t41",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "63175ff3fcf043f29088e98c9bc64c76",
+   "task": "ec-t41",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "36e583be74be4b558b2e249a95741de5",
+   "task": "ec-t41",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "18d9e58516e64a73a1cca670ad77b7a3",
+   "task": "ec-t43",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 25,
+   "half": "b"
+  },
+  {
+   "run": "9eb25386062f46e3890b27d002b8265c",
+   "task": "ec-t43",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "c62cbfb65cab46398f2de9da00ad378b",
+   "task": "ec-t43",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "cdf554c4889148f3ba45f23854c9184b",
+   "task": "ec-t43",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "9e837adb34304605ac51b40a26f03da1",
+   "task": "ec-t45",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "b15460584c7a46789ddbce8a724cedf8",
+   "task": "ec-t45",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "e038f22ea4f941c299c63730f2becef4",
+   "task": "ec-t45",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "18bec25ec0064376b6f6e67bd1991183",
+   "task": "ec-t45",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "d744b5a9675b4066837c021cb8d56785",
+   "task": "ec-t46",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "cc8cd465634443f2aa84ac843ed12a9a",
+   "task": "ec-t46",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "b1c36d0feb134ed09d4718ccf0b5a9a9",
+   "task": "ec-t46",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "b"
+  },
+  {
+   "run": "1c56805e2fb745238bfeee3c4dc021a7",
+   "task": "ec-t46",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "3f4f1f22c8fe4f95b43654f6f72befad",
+   "task": "ec-t5",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "779f83d2ca634246b72813da57f7eabb",
+   "task": "ec-t5",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "96f6260510954df481d162db206360e3",
+   "task": "ec-t5",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "8619b57382434a889364a31163e1e86a",
+   "task": "ec-t5",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "4d5a507c496841f0a72e6a880910083b",
+   "task": "ec-t6",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "d8217ab59f704bcb8c3da6c633b947fc",
+   "task": "ec-t6",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "a1587355784845cc9bef64e19d3414f3",
+   "task": "ec-t6",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "9a6c0632de05466ebc12c53d197aacbf",
+   "task": "ec-t6",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "03309f091f9347209fec6372db68f5cc",
+   "task": "ec-t7",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "dbb8ee444250480c8e66ee49ea29e3c3",
+   "task": "ec-t7",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "32563e7ee8624803ae1eacae1623e996",
+   "task": "ec-t7",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "df765cecf4f24896bab0d2c93b78a4c2",
+   "task": "ec-t7",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "7b3f87973648492c8d4b90326f1fa434",
+   "task": "ec-t8",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "8f6e4b364cf840a4a53dddc616da5f06",
+   "task": "ec-t8",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "2e31031ed3e24505b346d27046283847",
+   "task": "ec-t8",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "4d149c78ae984ccf8ca615c770b9319a",
+   "task": "ec-t8",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "09af756fdd27491aac2a7bdd0f8eaea6",
+   "task": "ec-t9",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "d8c09e733e2b41439dd45efbcb7f558d",
+   "task": "ec-t9",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "a0e48d1de41c42c29d9c757f720de08b",
+   "task": "ec-t9",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "138b7650d80544b3b8a0f41c5c203b2e",
+   "task": "ec-t9",
+   "domain": "ecommerce",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "e147d928d6b14e939153138ea8310841",
+   "task": "off-t1",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "ab61e5d722744ac6b7122071c66d3199",
+   "task": "off-t1",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "14e7789f3ad14ab4b7dcfc4a9e1244d2",
+   "task": "off-t1",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "7f6d7e42a2e647fdb1821afea9c31558",
+   "task": "off-t1",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "53d7576744a14bde8849f1e6e0812305",
+   "task": "off-t10",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "6cee8d95707b4a87826647dc224e25d1",
+   "task": "off-t10",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "27296cdbeb3a4bfe853a0e752e11ba02",
+   "task": "off-t10",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "45f030b2d20a4cac8c80d0046348d2e5",
+   "task": "off-t10",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "4ac364fef4204d1d80707ee45dc00705",
+   "task": "off-t11",
+   "domain": "office",
+   "tier": "check",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "4fc4b360450d45619b973bf2659129b0",
+   "task": "off-t11",
+   "domain": "office",
+   "tier": "check",
+   "messages": 31,
+   "half": "b"
+  },
+  {
+   "run": "0a63997f46334e0395579713b84ff7ed",
+   "task": "off-t11",
+   "domain": "office",
+   "tier": "check",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "d8c8ee0b04f4460aa2017090d3e3fad8",
+   "task": "off-t11",
+   "domain": "office",
+   "tier": "check",
+   "messages": 31,
+   "half": "b"
+  },
+  {
+   "run": "1ec3b57653ee481cb78322f229d61535",
+   "task": "off-t12",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "e234930f981a43989ceccb65f88a2d20",
+   "task": "off-t12",
+   "domain": "office",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "29ab60b9ae424329bebdbb657a42162c",
+   "task": "off-t12",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "e887271fd0de46459a330e1a17b89f8b",
+   "task": "off-t12",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "4a5f1c3552cb43c28b091d15f4481a11",
+   "task": "off-t14",
+   "domain": "office",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "efa61075c59b418db30de54ea9cc9f96",
+   "task": "off-t14",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "867d46ce76874b6fa22bcf845aa24e81",
+   "task": "off-t14",
+   "domain": "office",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "b4818c6c4bd54b17a9fd0da9bf1497a7",
+   "task": "off-t14",
+   "domain": "office",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "1c02ce05cecc4deaa1d95bc4f5051c29",
+   "task": "off-t15",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "b149d6ff1d9c49e0a4ed801299f3dd68",
+   "task": "off-t15",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "0f8315244b8a4ac48aab2902eb8d29a4",
+   "task": "off-t15",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "38fce75fc4a84510ba0c01a27d283c05",
+   "task": "off-t15",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "7bac77b3f9fd4f028f86c8fecac430a6",
+   "task": "off-t16",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "d9b1b49bad284e1ba932702182a27bc8",
+   "task": "off-t16",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "26a7e9d984ab4344827addc5249be3dd",
+   "task": "off-t16",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "0de242d9e5034643a550e6c32c5b0a62",
+   "task": "off-t16",
+   "domain": "office",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "505d9d7933614f59ac1831d04b39367a",
+   "task": "off-t17",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "59ab5dd42560483c887752a32c6fbcc7",
+   "task": "off-t17",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "82d07e8ada4747afb185dc603d5fba31",
+   "task": "off-t17",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "a317d75d54584625a51181d688195706",
+   "task": "off-t17",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "fc2ad13925ef42409d5ca083bfc5b610",
+   "task": "off-t18",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "772392b04a574ae9a3d028208fba6ccd",
+   "task": "off-t18",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "fa6c796ec0c84942ae573b2f3af8685c",
+   "task": "off-t18",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "a9bc6b53f74341479b7c9b0d03b22d8e",
+   "task": "off-t18",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "bc1ede6cf86d4a4e90fda9b426e3c8d7",
+   "task": "off-t19",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "b1addd7269ed49208c67fd090e63a080",
+   "task": "off-t19",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "8b4b0926772242d2ad0ac2e5d514fb13",
+   "task": "off-t19",
+   "domain": "office",
+   "tier": "check",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "e1c314d4f03d4232b1cba21d895533de",
+   "task": "off-t19",
+   "domain": "office",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "ba4e0645479b4bb393d17ce639f6028b",
+   "task": "off-t2",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "7eae2f77d04c40c6a958ec26bf30e357",
+   "task": "off-t2",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "4bd991e2af694043a89608aa63767df7",
+   "task": "off-t2",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "92f3f8b0cca44df6badf5abb447748a9",
+   "task": "off-t2",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "42a48ba06e39467caaed9fc943124dbe",
+   "task": "off-t3",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "ad8602fb308d44d9b305109e09df1887",
+   "task": "off-t3",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "a"
+  },
+  {
+   "run": "9247fb5689354182beeead69d3a97c78",
+   "task": "off-t3",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "04c9ca88d87d4634b4c3aa493773ea50",
+   "task": "off-t3",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "cca383045a3e4283ba0e51d15769b387",
+   "task": "off-t33",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 25,
+   "half": "b"
+  },
+  {
+   "run": "25ccd867ef834bbe81fc40190c6cdb7d",
+   "task": "off-t33",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "286dec3f95c04314be23b9b1d9839e8e",
+   "task": "off-t33",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "de405fd5fcb643708ddb8943d157a8ca",
+   "task": "off-t33",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 54,
+   "half": "b"
+  },
+  {
+   "run": "ab26793a2ea14f9f8d15d4d99dc0ff45",
+   "task": "off-t34",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "76d03bf270154648a84a177fa1063ae9",
+   "task": "off-t34",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "88a2c1b8874f4369aea9961e35937e56",
+   "task": "off-t34",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 25,
+   "half": "b"
+  },
+  {
+   "run": "5da3d493a56443608c4257213ba1abca",
+   "task": "off-t34",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "98acb7528c79447b8f469cd2b8ebf84a",
+   "task": "off-t35",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "138e70316d7c44b28a94d03a1f8d32be",
+   "task": "off-t35",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "39b318da3bd44a40a343e29e014f65dc",
+   "task": "off-t35",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 33,
+   "half": "a"
+  },
+  {
+   "run": "d4837bc914f24170a14774c25a8568e6",
+   "task": "off-t35",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "de061d82966640019d05b399f1b163d2",
+   "task": "off-t37",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "102b083bcd14420f8345460f9edf7c17",
+   "task": "off-t37",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "8842181926af4ac7bc590fe9f0e9d560",
+   "task": "off-t37",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "3a3554ea8d8b4bbeb2791264dbf27653",
+   "task": "off-t37",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "6b1d8a4ffa7545ab97e2201d243d6f2c",
+   "task": "off-t38",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "7fd9df030e0943cabfa0e3247ed55708",
+   "task": "off-t38",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "5c492abd1ab94dbcb59d9424f5ab3419",
+   "task": "off-t38",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "6924c38849364c48b3ab2f2af600c1f0",
+   "task": "off-t38",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "ca0c5ccc258f47fcb10fcc6d4dd9441f",
+   "task": "off-t39",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "6cefc5bbcef347d7b04b3ceb6e9c1862",
+   "task": "off-t39",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "f0ad75289909438180511ade84410804",
+   "task": "off-t39",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "b2878aab079749f28dbac36e67ac56fe",
+   "task": "off-t39",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "5cf2109206dd4cb28cd4166d6949b6f3",
+   "task": "off-t4",
+   "domain": "office",
+   "tier": "check",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "4596ddc93f5c4a2c8de2cc87d9c1d108",
+   "task": "off-t4",
+   "domain": "office",
+   "tier": "check",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "fce8fe62e4ee404a9404e45e6479fdbe",
+   "task": "off-t4",
+   "domain": "office",
+   "tier": "check",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "1bdd5a13e28c4b8489adb189153199a5",
+   "task": "off-t4",
+   "domain": "office",
+   "tier": "check",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "a1b72c34fff747799a45f70c4b36e1f9",
+   "task": "off-t40",
+   "domain": "office",
+   "tier": "check",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "dfb0a2ddf11043f4b3845dd42dce8c8f",
+   "task": "off-t40",
+   "domain": "office",
+   "tier": "check",
+   "messages": 25,
+   "half": "b"
+  },
+  {
+   "run": "331acc17f8d6425da30b521fb561b657",
+   "task": "off-t40",
+   "domain": "office",
+   "tier": "check",
+   "messages": 27,
+   "half": "b"
+  },
+  {
+   "run": "2c6d3e9edaef44d18ea2a233efa4dc8e",
+   "task": "off-t40",
+   "domain": "office",
+   "tier": "check",
+   "messages": 31,
+   "half": "b"
+  },
+  {
+   "run": "eff2821873ab48c3a1542ea21aa6ee2a",
+   "task": "off-t42",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "7dac522a8d21412994f83c36de0aed5e",
+   "task": "off-t42",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "a74aeb2319694e00b1c54ffdb935169d",
+   "task": "off-t42",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "51abb0d8097b48308db061accda117f0",
+   "task": "off-t42",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "6b825b6952ff45daa51adb3d154ac7f8",
+   "task": "off-t5",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "e2e46dabda734aa7b4ae7b62280c6ce3",
+   "task": "off-t5",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "21c46ade83544f248c09ef25f20b4569",
+   "task": "off-t5",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "c439c21a52634d16b72aeb2d520f03fe",
+   "task": "off-t5",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "8e19405da2d04614a065d19fe7e94649",
+   "task": "off-t6",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "17a8e053a4744ba69cee07fa4d0b0d0e",
+   "task": "off-t6",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "91426f1a9c034c89a03a9cf719d3d07f",
+   "task": "off-t6",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "5e08f23306d243c08d169bf8eabcbd04",
+   "task": "off-t6",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "58b199dc3983471987f1e03f28d6e8a5",
+   "task": "off-t7",
+   "domain": "office",
+   "tier": "check",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "c1147b23bb064afcbc606ddb6aba9c1d",
+   "task": "off-t7",
+   "domain": "office",
+   "tier": "check",
+   "messages": 10,
+   "half": "a"
+  },
+  {
+   "run": "3a375a1e52a8490383fbb53f4a7ae2d9",
+   "task": "off-t7",
+   "domain": "office",
+   "tier": "check",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "3d24ea6594f147a7b6b9841df92314b5",
+   "task": "off-t7",
+   "domain": "office",
+   "tier": "check",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "d216fee5c880449a84faa6627d603842",
+   "task": "off-t8",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "f8de83c89533427db4fa7f19b165afae",
+   "task": "off-t8",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "176c15b04f03424ba80e3eb49c5ca750",
+   "task": "off-t8",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "b"
+  },
+  {
+   "run": "8cc02d3edcb6481d8469227904988ea5",
+   "task": "off-t8",
+   "domain": "office",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "a8c6f2581e114ee1b54d8bab260ab198",
+   "task": "sde1-t1",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 37,
+   "half": "b"
+  },
+  {
+   "run": "4529b3fa703e4a6096e48a1f0c3b6ce1",
+   "task": "sde1-t2",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 36,
+   "half": "a"
+  },
+  {
+   "run": "260fdefcc6c94c00af625c442ca86b48",
+   "task": "sde1-t3",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "62ac091bbd174d9f8cd6e29e676a0389",
+   "task": "sde1-t4",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "a"
+  },
+  {
+   "run": "3127b1528516442ba1814a104c2c8486",
+   "task": "sde1-t5",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 24,
+   "half": "b"
+  },
+  {
+   "run": "5fbe68b59fde4190aa8b6117ea03945c",
+   "task": "sde2-t2",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 20,
+   "half": "b"
+  },
+  {
+   "run": "510d776a46504febaa35dd48d33d7cf0",
+   "task": "sde2-t4",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 26,
+   "half": "b"
+  },
+  {
+   "run": "892c3984d2884ba6b1a390d86e7b748f",
+   "task": "sde2-t5",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "7cedc3554f99440e88201ca402d73ef0",
+   "task": "si-t1",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "6f4a0cb19015480cafe2cf3618a83d26",
+   "task": "si-t1",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 21,
+   "half": "a"
+  },
+  {
+   "run": "751f62b2833245d69b332ce109828dda",
+   "task": "si-t1",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "a"
+  },
+  {
+   "run": "c13730fd236f488aadcc11fa275ef9fb",
+   "task": "si-t1",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 20,
+   "half": "a"
+  },
+  {
+   "run": "94e290c7fc8f49c0b3bf6b52b3e06291",
+   "task": "si-t10",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 39,
+   "half": "a"
+  },
+  {
+   "run": "b86b5e7eac4f46f2875380369a282120",
+   "task": "si-t10",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 47,
+   "half": "a"
+  },
+  {
+   "run": "7ba2677f6c014da6b1e4dd884fa64d3b",
+   "task": "si-t10",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 35,
+   "half": "a"
+  },
+  {
+   "run": "05cfeaac238a4ccab6bcbf7ca6527ea1",
+   "task": "si-t10",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 38,
+   "half": "a"
+  },
+  {
+   "run": "7dc58b62fe684d7091468da37907dd39",
+   "task": "si-t11",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "4c7a37a9a0454397a0f09755b6902247",
+   "task": "si-t11",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "bb2c9ce974b44a5381204c236da51839",
+   "task": "si-t11",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "7d554484d2fa4b34bf20679d0e226327",
+   "task": "si-t11",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "67889b7ca5e04346891b9b1ff38bbd25",
+   "task": "si-t12",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 58,
+   "half": "a"
+  },
+  {
+   "run": "14641cc3545343b29a38c5a2c55d93c0",
+   "task": "si-t12",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 25,
+   "half": "a"
+  },
+  {
+   "run": "3bd749028fe6464a9f80baabe439724c",
+   "task": "si-t12",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 39,
+   "half": "a"
+  },
+  {
+   "run": "35e84e77f6a1434ab47aea4bbd0d4fdc",
+   "task": "si-t12",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 31,
+   "half": "a"
+  },
+  {
+   "run": "2983600731ea4d398ba01e00ef2e83d0",
+   "task": "si-t14",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 41,
+   "half": "b"
+  },
+  {
+   "run": "97f648531c37438a8ec180c217e96614",
+   "task": "si-t14",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 47,
+   "half": "b"
+  },
+  {
+   "run": "62ae6ce9fb3e4355ad93b2e6f2f84b7b",
+   "task": "si-t14",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 56,
+   "half": "b"
+  },
+  {
+   "run": "8b4cc634e8b3427097d786c32afd9110",
+   "task": "si-t14",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 52,
+   "half": "b"
+  },
+  {
+   "run": "fb91f74bcabf49ed9132e10f07d5a213",
+   "task": "si-t15",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "43b274c211aa4f9e8b7dd3fc5dfe4920",
+   "task": "si-t15",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "2da7e6a8ce704330a79a5f97f2cd6726",
+   "task": "si-t15",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "0a5be82ae2c142fd98f7948069ddbf4b",
+   "task": "si-t15",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "09d0769bce724a9d84097d2c50fa62f4",
+   "task": "si-t16",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "ccb15c8e373f47d78a42eb978622975b",
+   "task": "si-t16",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "9aa27cf215404190af41640fa394958d",
+   "task": "si-t16",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 58,
+   "half": "a"
+  },
+  {
+   "run": "bddfec7809e14f1382fc00ec7d829479",
+   "task": "si-t16",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 45,
+   "half": "a"
+  },
+  {
+   "run": "caa5ac5a508c472dbd39ffa18692a567",
+   "task": "si-t17",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "8526fecf4939413c8460304536ea7693",
+   "task": "si-t17",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 43,
+   "half": "b"
+  },
+  {
+   "run": "e4d90382c0714b6887d358bad88b2574",
+   "task": "si-t17",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 58,
+   "half": "b"
+  },
+  {
+   "run": "c3855a5842064b49aee5caf06befc654",
+   "task": "si-t17",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "156680f012ad48f390272308b8a17572",
+   "task": "si-t18",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "df2d79c2ee9e4dd08fe89478846bb412",
+   "task": "si-t18",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "096b90195526454782540578a94bf215",
+   "task": "si-t18",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 17,
+   "half": "b"
+  },
+  {
+   "run": "650a5500a2e648f89a89d982c1c63aac",
+   "task": "si-t18",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "4a367e47a67c4a5c85b708bfe3039aec",
+   "task": "si-t19",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "4128c91923084828b6aaac731d979519",
+   "task": "si-t19",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 33,
+   "half": "b"
+  },
+  {
+   "run": "9c92d1fea04b4448b38fe1a7a3d78bc3",
+   "task": "si-t19",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "0ad20b7b83094113a5b5fe55db35a955",
+   "task": "si-t19",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 31,
+   "half": "b"
+  },
+  {
+   "run": "6e78bb5a4ba74a2e8806200139b6d29f",
+   "task": "si-t2",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "bfc90357a5f0463fa7ca48d89c4c4f27",
+   "task": "si-t2",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "677570218b7c4dc193c0ae897fe86b72",
+   "task": "si-t2",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "9e2f910a527048ddb194be00129021d0",
+   "task": "si-t2",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 27,
+   "half": "a"
+  },
+  {
+   "run": "43b6919c79c548f99f37c6d53bee7475",
+   "task": "si-t20",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "3ddafcb376264f8586f9a719eaf52c4c",
+   "task": "si-t20",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "b7bc54c8276749e4910073b8cf3fb3bd",
+   "task": "si-t20",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 11,
+   "half": "a"
+  },
+  {
+   "run": "45afc1f4734d462b9e455e0ddac414c4",
+   "task": "si-t20",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 9,
+   "half": "a"
+  },
+  {
+   "run": "e637aa1565454c7fb6eb1b8215083fe1",
+   "task": "si-t22",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "e82579127db54fa3acc794ae14433c3d",
+   "task": "si-t22",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "b26f1a1eb1ce42829091c7cddcb804ea",
+   "task": "si-t22",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "8d23b4a6eb8247e68b9e4af193ca3451",
+   "task": "si-t22",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "7b62872a9c8849e5a0232271d4e7fdd1",
+   "task": "si-t23",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 47,
+   "half": "b"
+  },
+  {
+   "run": "d58e65701e8546c781e6f0efe725bae0",
+   "task": "si-t23",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 42,
+   "half": "b"
+  },
+  {
+   "run": "2489e2edce8c4dab902547a6125bc0d7",
+   "task": "si-t23",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 0,
+   "half": "b"
+  },
+  {
+   "run": "b8cfc9abb9474760bd6abc7d1733f26d",
+   "task": "si-t23",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "917ace04ecab4198bd5c29258a76ac35",
+   "task": "si-t26",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "452a4faf1e9941c59af846e6827d8943",
+   "task": "si-t26",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "9e3f27d4af97469fa9518c6a40f2d52a",
+   "task": "si-t26",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "b"
+  },
+  {
+   "run": "2ef5bac0ce324359adae0995bd07ecf6",
+   "task": "si-t26",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 9,
+   "half": "b"
+  },
+  {
+   "run": "157b09a1961f44aabfcc5ba27ba51857",
+   "task": "si-t27",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "a"
+  },
+  {
+   "run": "f681c1ee1a464956a0b0acb6f1fe87a3",
+   "task": "si-t27",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 52,
+   "half": "a"
+  },
+  {
+   "run": "9806e49a4bc949d2aaab664adb8f35b4",
+   "task": "si-t27",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 31,
+   "half": "a"
+  },
+  {
+   "run": "41c158b2ee7649ada75304dade12826f",
+   "task": "si-t27",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 31,
+   "half": "a"
+  },
+  {
+   "run": "f6c45e6695d74a8b91af0fe9eeb80465",
+   "task": "si-t3",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 17,
+   "half": "a"
+  },
+  {
+   "run": "30992f758ea04569af26819c2efb4b3e",
+   "task": "si-t3",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 23,
+   "half": "a"
+  },
+  {
+   "run": "66f2da8d148348119af3fd0ab215e65f",
+   "task": "si-t3",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 33,
+   "half": "a"
+  },
+  {
+   "run": "6431bedbe4ac4963b95e71569d95cf7b",
+   "task": "si-t3",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "49d82f6b841c4f54ab9016a981d2d028",
+   "task": "si-t4",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "2c9541e224264712bab2a18c3fc421b8",
+   "task": "si-t4",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "5b30d3ec172c44a0a157feaa3b6366d8",
+   "task": "si-t4",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 1,
+   "half": "b"
+  },
+  {
+   "run": "96955a8d9ce04bab868445312b9eb14a",
+   "task": "si-t4",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 11,
+   "half": "b"
+  },
+  {
+   "run": "b44a58202e7d4fcea0eac80e437a1e9f",
+   "task": "si-t7",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 5,
+   "half": "b"
+  },
+  {
+   "run": "8891de24a2b348218b894f185a5cfa02",
+   "task": "si-t7",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "f7ab064e7aac4fcfb7b4700474344080",
+   "task": "si-t7",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "abe0ed8fd528407b924b52d18c5aac4f",
+   "task": "si-t7",
+   "domain": "social_interaction",
+   "tier": "check",
+   "messages": 13,
+   "half": "b"
+  },
+  {
+   "run": "8ad5b472511444009f98a83f1acb9bdf",
+   "task": "si-t8",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "3685f60f8cba42409665483db4db9b04",
+   "task": "si-t8",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 15,
+   "half": "a"
+  },
+  {
+   "run": "676c838781e744b387ded58978795483",
+   "task": "si-t8",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "6bb33507a6c64918a0b0f6f1b67e54d0",
+   "task": "si-t8",
+   "domain": "social_interaction",
+   "tier": "confirm",
+   "messages": 13,
+   "half": "a"
+  },
+  {
+   "run": "d3c308e9471446f484be70178436b696",
+   "task": "swe-astropy-astropy-12907",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "1f564abb4be54b0db6729b547f131e87",
+   "task": "swe-astropy-astropy-13453",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "ab9ee43dd5b149e9a8bed9b709189d69",
+   "task": "swe-astropy-astropy-14309",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "a"
+  },
+  {
+   "run": "373a0503955f405bb4ed57e1dde63f71",
+   "task": "swe-astropy-astropy-14539",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "a77975913829467483c76a785036df41",
+   "task": "swe-matplotlib-matplotlib-13989",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "ffd6840ee46a4bf6832faf027cea2576",
+   "task": "swe-mwaskom-seaborn-3069",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 42,
+   "half": "a"
+  },
+  {
+   "run": "4505579fa9f2499383f35ce17453b959",
+   "task": "swe-mwaskom-seaborn-3187",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "d44ded97712a469bb0e71e48141b815c",
+   "task": "swe-pallets-flask-5014",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 50,
+   "half": "a"
+  },
+  {
+   "run": "be556230da5341cbb533b2198f256d0f",
+   "task": "swe-psf-requests-1766",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "3bcf07872c39410090b9b0fcf25e5107",
+   "task": "swe-psf-requests-2931",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "72034eafa42249f496a061a2d124ed8b",
+   "task": "swe-psf-requests-5414",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "ca192dc1c0e34ad78cdb561bd21f1f1b",
+   "task": "swe-psf-requests-6028",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "760c1a19e8a74741b9f1e6cdca6f8f73",
+   "task": "swe-pydata-xarray-2905",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "31e3b78a288b4a1cab4b213149b5bf52",
+   "task": "swe-pydata-xarray-3677",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 5,
+   "half": "b"
+  },
+  {
+   "run": "05af2180bbc6406bb49d16f08c262525",
+   "task": "swe-pydata-xarray-4094",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "31cb72b34840465dad10329500b51788",
+   "task": "swe-pydata-xarray-4629",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "a"
+  },
+  {
+   "run": "521c4536879b472c991d83a5008334a3",
+   "task": "swe-pydata-xarray-6721",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "0fa9835c34884adca669410ca1a7e027",
+   "task": "swe-pylint-dev-pylint-4604",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "45a2ad4c90c2444caa5796fe71855940",
+   "task": "swe-pylint-dev-pylint-4970",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "091b15eb8ea04a1eade6c9ac61838259",
+   "task": "swe-pylint-dev-pylint-6903",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "35892b7bbeae4d13aac8ae01b6d61c11",
+   "task": "swe-pylint-dev-pylint-7080",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 19,
+   "half": "b"
+  },
+  {
+   "run": "43a0d1f64805470a9a4f359efb2a02f2",
+   "task": "swe-pylint-dev-pylint-7277",
+   "domain": "software_engineering",
+   "tier": "check",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "f9b1c0ed00684297bc2491e4bc4b0fa9",
+   "task": "swe-pytest-dev-pytest-7432",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 7,
+   "half": "b"
+  },
+  {
+   "run": "1b6a0a8f9844422caa1c0f5b7c422692",
+   "task": "swe-pytest-dev-pytest-7521",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  },
+  {
+   "run": "d13b3f5f4194432b8039190e8d4f6249",
+   "task": "swe-pytest-dev-pytest-7982",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "a"
+  },
+  {
+   "run": "f9a2908b7cad46cd9e3a4c982e9f86c1",
+   "task": "swe-scikit-learn-scikit-learn-10908",
+   "domain": "software_engineering",
+   "tier": "confirm",
+   "messages": 3,
+   "half": "b"
+  }
+ ],
+ "by_domain": {
+  "ecommerce": 132,
+  "office": 100,
+  "software_engineering": 34,
+  "social_interaction": 80
+ },
+ "tasks_by_domain": {
+  "ecommerce": 33,
+  "office": 25,
+  "social_interaction": 20,
+  "software_engineering": 34
+ },
+ "runs_without_messages": 1,
+ "pool": 768
+}

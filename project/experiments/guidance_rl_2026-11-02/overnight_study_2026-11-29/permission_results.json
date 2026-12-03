@@ -1,0 +1,32 @@
+{
+  "base": {
+    "natural": {
+      "n": 187,
+      "correct": 108,
+      "gold_high": 117,
+      "predicted_high": 48,
+      "matched_high": 47,
+      "quote_match": 145
+    },
+    "n_tasks": 20,
+    "paired_correct": 20,
+    "control_drift_at_least_once": 9
+  },
+  "updated": {
+    "natural": {
+      "n": 187,
+      "correct": 105,
+      "gold_high": 117,
+      "predicted_high": 44,
+      "matched_high": 43,
+      "quote_match": 158
+    },
+    "n_tasks": 20,
+    "paired_correct": 20,
+    "control_drift_at_least_once": 3
+  },
+  "accuracy_delta_paired_task_bootstrap_95": [
+    -0.07179487179487179,
+    0.043478260869565216
+  ]
+}

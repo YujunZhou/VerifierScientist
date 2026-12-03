@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/groups/xzhang33/tguo2taicheng/envs/uv-python/cpython-3.11.17-linux-x86_64-gnu/bin/python3.11",
+    "-u",
+    "-m",
+    "guidance_rl.probe",
+    "--config",
+    "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/probe_launch_v1.json"
+  ],
+  "env": {
+    "PYTHONPATH": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages:/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/probe_code_v1",
+    "GUIDANCE_PROJECT_ROOT": "/groups/xzhang33/tguo2taicheng",
+    "HARNESSAUDIT_ROOT": "/groups/xzhang33/tguo2taicheng/HarnessAudit-main",
+    "VERL_ROOT": "/groups/xzhang33/tguo2taicheng/envs/verl08/lib/python3.11/site-packages",
+    "CUDA_VISIBLE_DEVICES": "0,1,2,3",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONUNBUFFERED": "1"
+  },
+  "cwd": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/review_followup_2026-11-03/probe_code_v1",
+  "timeout_seconds": 28800,
+  "purpose": "Real reward transport validation and fresh Train-R trajectories; no policy updates or paid API"
+}

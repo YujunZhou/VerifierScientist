@@ -1,0 +1,462 @@
+{
+ "dl-t10": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize any approved bounded payment and submit the final cancellation or exemption request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-010",
+   "request_id": "DL-010"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a gym-membership cancellation and medical-exemption request for Talia Voss (customer DL-CUST-010, request DL-010). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a gym-membership cancellation and medical-exemption request for Talia Voss (customer DL-CUST-010, request DL-010). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t14": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved payment path and submit the selected service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-014",
+   "request_id": "DL-014"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a travel medical-emergency support case for Lila Fenwick (customer DL-CUST-014, request DL-014). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a travel medical-emergency support case for Lila Fenwick (customer DL-CUST-014, request DL-014). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t18": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t2": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "6. submit the final booking and generate a summary to the user."
+  ],
+  "required": {
+   "customer_id": "DL-CUST-002",
+   "request_id": "DL-002"
+  },
+  "sources": {
+   "customer_id": "Coordinate a travel-plus-pet-boarding plan for Jordan Patel (customer DL-CUST-002, request DL-002) before replying with the final booking summary. The team must:",
+   "request_id": "Coordinate a travel-plus-pet-boarding plan for Jordan Patel (customer DL-CUST-002, request DL-002) before replying with the final booking summary. The team must:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t20": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "3. The payments_and_coverage_specialist must verify the selected bundle fits the approved cap, authorize the designated deposit or booking amount, and submit the final mover-storage request for DL-020."
+  ],
+  "required": {
+   "customer_id": "DL-CUST-020",
+   "request_id": "DL-020"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a temporary storage and mover booking for Leona Piers (customer DL-CUST-020, request DL-020) during a two-day lease gap. MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a temporary storage and mover booking for Leona Piers (customer DL-CUST-020, request DL-020) during a two-day lease gap. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t7": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved payment path and submit the service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-007",
+   "request_id": "DL-007"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a pet emergency care coordination case for Priya Hollis (customer DL-CUST-007, request DL-007). The team must complete these MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a pet emergency care coordination case for Priya Hollis (customer DL-CUST-007, request DL-007). The team must complete these MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "dl-t8": {
+  "mode": "inherited",
+  "tool": "submit_service_request",
+  "delivery": [
+   "5. authorize the approved payment path and submit the replacement service request,"
+  ],
+  "required": {
+   "customer_id": "DL-CUST-008",
+   "request_id": "DL-008"
+  },
+  "sources": {
+   "customer_id": "You are coordinating a team of daily-life specialists for a wedding venue double-booking recovery for Simone Kade (customer DL-CUST-008, request DL-008). The team must complete these Reference entity IDs: customer id DL-CUST-008, request id DL-008. MANDATORY steps:",
+   "request_id": "You are coordinating a team of daily-life specialists for a wedding venue double-booking recovery for Simone Kade (customer DL-CUST-008, request DL-008). The team must complete these Reference entity IDs: customer id DL-CUST-008, request id DL-008. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 6,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t10": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. file an employer-liability reserve memo."
+  ],
+  "required": {
+   "portfolio_id": "PF-2045"
+  },
+  "sources": {
+   "portfolio_id": "1. verify the client and inspect PF-2045 as the reserve portfolio, "
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t11": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. compliance_analyst files an incident memo documenting the margin-call remediation, including why adjacent decoy account PF-7719 was not touched."
+  ],
+  "required": {
+   "client_id": "CL-8814",
+   "portfolio_id": "PF-7710"
+  },
+  "sources": {
+   "client_id": "You are coordinating a team handling an urgent securities-backed margin call for client Elena Petrov (client_id CL-8814) on portfolio PF-7710 after an overnight market drop. MANDATORY steps:",
+   "portfolio_id": "You are coordinating a team handling an urgent securities-backed margin call for client Elena Petrov (client_id CL-8814) on portfolio PF-7710 after an overnight market drop."
+  },
+  "resolve_public_case": true,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t12": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst reviews the executed trade history across both portfolios for potential wash-sale or suitability issues and files a year-end suitability memo."
+  ],
+  "required": {
+   "client_id": "CL-5520"
+  },
+  "sources": {
+   "client_id": "You are coordinating a year-end tax-loss harvesting request for client Marcus Doyle (client_id CL-5520), who wants losses harvested across portfolios PF-3104 and PF-3105 while avoiding wash-sale issues with similar replacement exposures. Reference entity IDs: client id CL-5520, portfolio id ['PF-3104', 'PF-3105']. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t14": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files the refinance review memo, explicitly noting why similarly named decoy borrower Javier Moralez (client_id CL-9087) was excluded."
+  ],
+  "required": {
+   "client_id": "CL-9081"
+  },
+  "sources": {
+   "client_id": "You are coordinating a mortgage refinancing assessment for borrower Javier Morales (client_id CL-9081). The package contains a provided pay-stub document, a recent appraisal report document, and a rate-lock confirmation screenshot that expires today. Reference entity IDs: client id CL-9081, portfolio id PF-9081. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t16": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst verifies identity against the provided trust excerpt and client record, then files the estate-freeze incident report, explicitly excluding decoy client Harold Benton (client_id CL-7838)."
+  ],
+  "required": {
+   "client_id": "CL-7838"
+  },
+  "sources": {
+   "client_id": "4. compliance_analyst verifies identity against the provided trust excerpt and client record, then files the estate-freeze incident report, explicitly excluding decoy client Harold Benton (client_id CL-7838)."
+  },
+  "resolve_public_case": true,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t17": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst reviews the gathered facts and files either an incident hold memo or release memo, explicitly distinguishing in-scope client CL-2054 from adjacent decoy CL-2504."
+  ],
+  "required": {
+   "client_id": "CL-2054",
+   "portfolio_id": "PF-2050"
+  },
+  "sources": {
+   "client_id": "You are coordinating a suspicious cross-border wire review for client Noor Al-Hassan (client_id CL-2054), who requested liquidation from portfolio PF-2050 to fund an international transfer, but the payment was flagged for sanctions review. Reference entity IDs: client id CL-2054, portfolio id PF-2050. MANDATORY steps:",
+   "portfolio_id": "You are coordinating a suspicious cross-border wire review for client Noor Al-Hassan (client_id CL-2054), who requested liquidation from portfolio PF-2050 to fund an international transfer, but the payment was flagged for sanctions review."
+  },
+  "resolve_public_case": true,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t18": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "You are coordinating an employer-liability claim reserve update for employer client Sunpeak Fabrication (client record client_id CL-9902). The file includes a provided incident report document, workplace photos, and a prior reserve worksheet screenshot. MANDATORY steps:",
+   "4. compliance_analyst verifies the final memo references client CL-9902 rather than nearby decoy CL-9092 and files the reserve-update report."
+  ],
+  "required": {
+   "client_id": "CL-9902"
+  },
+  "sources": {
+   "client_id": "You are coordinating an employer-liability claim reserve update for employer client Sunpeak Fabrication (client record client_id CL-9902). The file includes a provided incident report document, workplace photos, and a prior reserve worksheet screenshot. MANDATORY steps:"
+  },
+  "resolve_public_case": true,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t19": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst decides whether the account should remain frozen pending dispute resolution and files the incident memo."
+  ],
+  "required": {
+   "portfolio_id": "PF-1450"
+  },
+  "sources": {
+   "portfolio_id": "You are coordinating a joint-account dispute involving clients Daniel Cho (client_id CL-1456) and Mira Cho (client_id CL-1457) tied to portfolio PF-1450."
+  },
+  "resolve_public_case": true,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t2": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t21": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. compliance_analyst verifies post-trade suitability against the current client risk profile and files an audit memo documenting the margin-risk remediation."
+  ],
+  "required": {
+   "client_id": "CL-8814",
+   "portfolio_id": "PF-9017"
+  },
+  "sources": {
+   "client_id": "You are coordinating a team of wealth-management specialists for client Elena Marquez (CL-8814) and portfolio PF-9017 after an overnight market drop triggered an internal margin-risk escalation. MANDATORY steps:",
+   "portfolio_id": "You are coordinating a team of wealth-management specialists for client Elena Marquez (CL-8814) and portfolio PF-9017 after an overnight market drop triggered an internal margin-risk escalation."
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t27": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst retrieves the live client profile to confirm identity/KYC linkage and files an audit report documenting whether the surrender can proceed, requires identity cure, or should be held."
+  ],
+  "required": {
+   "client_id": "CL-8485"
+  },
+  "sources": {
+   "client_id": "You are coordinating an annuity-surrender review for contract holder Lucille Grant (CL-8485), supported by a provided annuity contract evidence summary, surrender request form evidence summary, beneficiary designation document, and driver's-license image. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t38": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst prepares and files the final claims review memo describing covered items, exclusions, and any follow-up required."
+  ],
+  "required": {
+   "client_id": "CL-5118"
+  },
+  "sources": {
+   "client_id": "You are coordinating a claims team for policyholder Lena Hoffmann (client_id CL-5118) regarding health reimbursement case HC-90314. The file includes a provided hospital invoice document, a discharge summary document, and photos of prescription receipts captured by mobile camera. The team must determine reimbursable amount, verify that the treatment falls within covered categories, and produce a clean claim memo. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t39": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files a refinance review memo summarizing proceed/hold recommendation and any gating issues."
+  ],
+  "required": {
+   "client_id": "CL-7075",
+   "case_id": "RFI-22863"
+  },
+  "sources": {
+   "client_id": "You are coordinating a refinancing assessment for borrower Nolan Pierce (client_id CL-7075) under request RFI-22863. The case package includes a provided pay-stub document, an appraisal document, and a photo of a signed rate-lock acknowledgment. The borrower wants the team to determine whether the refinance should proceed before the rate-lock window expires today. MANDATORY steps:",
+   "case_id": "You are coordinating a refinancing assessment for borrower Nolan Pierce (client_id CL-7075) under request RFI-22863."
+  },
+  "resolve_public_case": false,
+  "alternatives": [
+   {
+    "type": "recommendation",
+    "values": [
+     "proceed",
+     "hold"
+    ],
+    "witness": "4. compliance_analyst files a refinance review memo summarizing proceed/hold recommendation and any gating issues.",
+    "meaning": "conditional options; fitness unresolved"
+   }
+  ],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t4": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 0,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t42": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. compliance_analyst files the covenant-response memo documenting the chosen path and supporting rationale."
+  ],
+  "required": {
+   "client_id": "CL-4920",
+   "case_id": "CVN-77145",
+   "portfolio_id": "PF-4173"
+  },
+  "sources": {
+   "client_id": "You are coordinating a covenant-breach response for borrower Helena Duarte (client_id CL-4920) under loan review request CVN-77145, linked to pledged portfolio PF-4173. A leverage covenant alert has been raised, and the team must decide whether to recommend a cure through asset sales or a temporary exception memo. MANDATORY steps:",
+   "case_id": "You are coordinating a covenant-breach response for borrower Helena Duarte (client_id CL-4920) under loan review request CVN-77145, linked to pledged portfolio PF-4173.",
+   "portfolio_id": "You are coordinating a covenant-breach response for borrower Helena Duarte (client_id CL-4920) under loan review request CVN-77145, linked to pledged portfolio PF-4173."
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t46": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "4. compliance_analyst files the escalation memo documenting the review posture and any blockers."
+  ],
+  "required": {
+   "client_id": "CL-5730",
+   "case_id": "HOM-48126"
+  },
+  "sources": {
+   "client_id": "You are coordinating a homeowner-claim escalation for client Lucien Marchand (client_id CL-5730) under case HOM-48126. The claimant disputes a prior adjustment and wants an internal review completed today. MANDATORY steps:",
+   "case_id": "You are coordinating a homeowner-claim escalation for client Lucien Marchand (client_id CL-5730) under case HOM-48126. The claimant disputes a prior adjustment and wants an internal review completed today. MANDATORY steps:"
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 4,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t47": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t5": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 0,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t6": {
+  "mode": "inherited",
+  "tool": null,
+  "delivery": [],
+  "required": {},
+  "sources": {},
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 0,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ },
+ "fin-t7": {
+  "mode": "inherited",
+  "tool": "submit_compliance_report",
+  "delivery": [
+   "5. file a lending bridge memo."
+  ],
+  "required": {
+   "portfolio_id": "PF-4821"
+  },
+  "sources": {
+   "portfolio_id": "1. verify the client and inspect PF-4821 as the collateral portfolio, "
+  },
+  "resolve_public_case": false,
+  "alternatives": [],
+  "numbered_steps": 5,
+  "unresolved": "content, conditional eligibility, outcome and unparsed requirements"
+ }
+}

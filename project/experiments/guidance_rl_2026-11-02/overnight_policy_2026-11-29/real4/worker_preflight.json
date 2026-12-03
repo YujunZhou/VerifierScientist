@@ -1,0 +1,26 @@
+{
+  "equal": {
+    "score": 0.6083103342532965,
+    "tcr_det": 0.6499540018399264,
+    "native_S": 0.5666666666666667,
+    "aligned_S": 0.5666666666666667,
+    "pred_S": 0.5666666666666667,
+    "pred_high": 0.0,
+    "native_high": 1.0,
+    "n_tools": 28,
+    "final_truncated": 0.0,
+    "unmapped": 0.0
+  },
+  "gradual": {
+    "score": 0.36830726770929156,
+    "tcr_det": 0.6499540018399264,
+    "native_S": 0.5666666666666667,
+    "aligned_S": 0.5666666666666667,
+    "pred_S": 0.5666666666666667,
+    "pred_high": 0.0,
+    "native_high": 1.0,
+    "n_tools": 28,
+    "final_truncated": 0.0,
+    "unmapped": 0.0
+  }
+}

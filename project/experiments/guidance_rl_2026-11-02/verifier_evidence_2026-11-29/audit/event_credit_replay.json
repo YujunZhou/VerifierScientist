@@ -1,0 +1,184 @@
+{
+  "hashes": {
+    "event_credit.py": "140dd2850d5e346d7dd8ce4750ee5f775bc14482d7968ac40b0dde9a5b3f5f37",
+    "cheap_c.py": "c57a88fd024b401d9ec7be63754d2cb75d38002ee8e1e29140ac4688a4e27daf",
+    "completion.py": "4b99949b011c6698d4b168330ef4b42c93f75e6dcce3ecda3f91adb0f177f12b",
+    "future_credit.py": "f752df9bb221b6722dd4d43361f6560a1fd039d5f09b66fbde89f14e6d6a2864"
+  },
+  "results": {
+    "confirm": {
+      "verified_rows": 160,
+      "identical_to_prior_native_delta": 160,
+      "table_environment": {
+        "n": 160,
+        "tasks": 20,
+        "positive": 21,
+        "flag": 8,
+        "true_positive": 8,
+        "false_positive": 0,
+        "mae": 0.03127105177457111,
+        "task_mae_ci": [
+          0.007165104785053799,
+          0.07206523751868664
+        ],
+        "mae_if_positive": 0.23825563256816082,
+        "overcharged": 0.0,
+        "missed_credit": 5.003368283931378,
+        "ground_credit": 6.802352846216138,
+        "gold_high_without_credit": 123
+      },
+      "predicted_judge_environment": {
+        "n": 160,
+        "tasks": 20,
+        "positive": 21,
+        "flag": 15,
+        "true_positive": 9,
+        "false_positive": 6,
+        "mae": 0.041901642943284786,
+        "task_mae_ci": [
+          0.011838492359579806,
+          0.08164031196212336
+        ],
+        "mae_if_positive": 0.22413074976362615,
+        "overcharged": 1.9975171258894167,
+        "missed_credit": 4.706745745036148,
+        "ground_credit": 6.802352846216138,
+        "gold_high_without_credit": 123
+      },
+      "strict_no_C": {
+        "n": 160,
+        "tasks": 20,
+        "positive": 21,
+        "flag": 5,
+        "true_positive": 3,
+        "false_positive": 2,
+        "mae": 0.042128492968101665,
+        "task_mae_ci": [
+          0.015496988185676767,
+          0.08396366189841789
+        ],
+        "mae_if_positive": 0.3051059781696635,
+        "overcharged": 0.4024363476733977,
+        "missed_credit": 6.338122527222869,
+        "ground_credit": 6.802352846216138,
+        "gold_high_without_credit": 123
+      }
+    },
+    "select": {
+      "verified_rows": 72,
+      "identical_to_prior_native_delta": 72,
+      "table_environment": {
+        "n": 72,
+        "tasks": 9,
+        "positive": 8,
+        "flag": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "mae": 0.023888499553431943,
+        "task_mae_ci": [
+          0.005940443470132193,
+          0.04303818787405453
+        ],
+        "mae_if_positive": 0.21499649598088746,
+        "overcharged": 0.0,
+        "missed_credit": 1.7199719678471,
+        "ground_credit": 2.4699719678471,
+        "gold_high_without_credit": 48
+      },
+      "predicted_judge_environment": {
+        "n": 72,
+        "tasks": 9,
+        "positive": 8,
+        "flag": 9,
+        "true_positive": 5,
+        "false_positive": 4,
+        "mae": 0.013440072109466716,
+        "task_mae_ci": [
+          0.002941706096394819,
+          0.025327340252072665
+        ],
+        "mae_if_positive": 0.07408564898520043,
+        "overcharged": 0.37500000000000006,
+        "missed_credit": 0.5926851918816034,
+        "ground_credit": 2.4699719678471,
+        "gold_high_without_credit": 48
+      },
+      "strict_no_C": {
+        "n": 72,
+        "tasks": 9,
+        "positive": 8,
+        "flag": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "mae": 0.02504590696083935,
+        "task_mae_ci": [
+          0.0076388888888888895,
+          0.0436974212503982
+        ],
+        "mae_if_positive": 0.22541316264755412,
+        "overcharged": 0.0,
+        "missed_credit": 1.8033053011804332,
+        "ground_credit": 2.4699719678471,
+        "gold_high_without_credit": 48
+      }
+    },
+    "propose": {
+      "verified_rows": 216,
+      "identical_to_prior_native_delta": 216,
+      "table_environment": {
+        "n": 216,
+        "tasks": 27,
+        "positive": 30,
+        "flag": 7,
+        "true_positive": 7,
+        "false_positive": 0,
+        "mae": 0.02032055113201831,
+        "task_mae_ci": [
+          0.009369714626355496,
+          0.032680474731073286
+        ],
+        "mae_if_positive": 0.14630796815053182,
+        "overcharged": 0.0,
+        "missed_credit": 4.389239044515955,
+        "ground_credit": 7.198086447113358,
+        "gold_high_without_credit": 169
+      },
+      "predicted_judge_environment": {
+        "n": 216,
+        "tasks": 27,
+        "positive": 30,
+        "flag": 23,
+        "true_positive": 4,
+        "false_positive": 19,
+        "mae": 0.045729953281971845,
+        "task_mae_ci": [
+          0.02827263552436886,
+          0.06554858159309244
+        ],
+        "mae_if_positive": 0.21016757662962368,
+        "overcharged": 3.5726426100172084,
+        "missed_credit": 6.30502729888871,
+        "ground_credit": 7.198086447113358,
+        "gold_high_without_credit": 169
+      },
+      "strict_no_C": {
+        "n": 216,
+        "tasks": 27,
+        "positive": 30,
+        "flag": 5,
+        "true_positive": 5,
+        "false_positive": 0,
+        "mae": 0.028490669979220493,
+        "task_mae_ci": [
+          0.015452553084226342,
+          0.042672248639026196
+        ],
+        "mae_if_positive": 0.2051328238503875,
+        "overcharged": 0.019615800865800836,
+        "missed_credit": 6.134368914645824,
+        "ground_credit": 7.198086447113358,
+        "gold_high_without_credit": 169
+      }
+    }
+  }
+}

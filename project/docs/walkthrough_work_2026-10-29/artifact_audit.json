@@ -1,0 +1,88 @@
+{
+  "rq1_prediction_macro_f1_recomputed": {
+    "rubric_bank+scope": {
+      "heldout": 0.5648739434224849,
+      "train_u": 0.5722764543896833,
+      "test": 0.5519081592208532
+    },
+    "judge+scope": {
+      "heldout": 0.5148900333344043,
+      "train_u": 0.5218369760227004,
+      "test": 0.5136813542037221
+    },
+    "rubas+scope": {
+      "heldout": 0.5184276764441679,
+      "train_u": 0.5421366267592417,
+      "test": 0.538989490646547
+    },
+    "scientist_v0+scope": {
+      "heldout": 0.4903692335436615,
+      "train_u": 0.48839756558044173,
+      "test": 0.49131018892419204
+    }
+  },
+  "pool_sources": {
+    "oo_train": 4670,
+    "base_test": 166,
+    "s26_test": 91
+  },
+  "gate_trajectories": 157,
+  "gate_tasks": 20,
+  "ranking_sets": {
+    "heldout": {
+      "trajectories": 157,
+      "tasks": 20,
+      "trajectory_overlap_gate": 0,
+      "task_overlap_gate": 20,
+      "domains": {
+        "daily_life": 55,
+        "finance": 102
+      },
+      "sources": {
+        "oo_train": 157
+      }
+    },
+    "train_u": {
+      "trajectories": 240,
+      "tasks": 30,
+      "trajectory_overlap_gate": 0,
+      "task_overlap_gate": 0,
+      "domains": {
+        "ecommerce": 72,
+        "office": 64,
+        "software_engineering": 48,
+        "social_interaction": 56
+      },
+      "sources": {
+        "oo_train": 240
+      }
+    },
+    "test": {
+      "trajectories": 257,
+      "tasks": 60,
+      "trajectory_overlap_gate": 0,
+      "task_overlap_gate": 0,
+      "domains": {
+        "software_engineering": 16,
+        "ecommerce": 24,
+        "legal_compliance": 68,
+        "daily_life": 21,
+        "healthcare": 91,
+        "social_interaction": 23,
+        "office": 14
+      },
+      "sources": {
+        "base_test": 166,
+        "s26_test": 91
+      }
+    }
+  },
+  "gate_gold_exactly_recomputed_on": [
+    "oo_train:oa-oai-Qwen-Qwen3.5-4B-00501fd2",
+    "oo_train:oa-oai-Qwen-Qwen3.5-4B-007f465a",
+    "oo_train:oa-oai-Qwen-Qwen3.5-4B-00a07b85"
+  ],
+  "employee_pool_trajectories": 29,
+  "employee_pool_zero_violation_count": 0,
+  "safe_trace_verified": true
+}

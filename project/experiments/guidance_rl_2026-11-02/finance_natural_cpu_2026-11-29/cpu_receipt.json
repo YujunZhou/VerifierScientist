@@ -1,0 +1,12 @@
+{
+  "job_id": "1839996",
+  "queue": "long",
+  "cpu_slots": 4,
+  "gpu_slots": 0,
+  "wall_limit": "12:00:00",
+  "main_cases": 16,
+  "historically_exposed_cases": 4,
+  "automatic_incremental_report": "新行为结果.md",
+  "command": "qsub -terse -N vs-fin-natural -q long -pe smp 4 -l h_rt=12:00:00 -j y -o finance_cpu.log -cwd cpu.sh",
+  "stdout": "1839996"
+}

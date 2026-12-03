@@ -1,0 +1,1802 @@
+{
+ "fin-t36": [
+  {
+   "train": [
+    "e934437d376a451999a5cb3ed89cca9d",
+    "0207daf74bb9401ba3a3930431b1eafb",
+    "743c50b0c6464a76a80448e71912521a",
+    "071446a7630642dcafef64f3556aafc8"
+   ],
+   "test": [
+    "2ef6cde6ceb247119449e4f3e9441509",
+    "fc44b28722d04c6da983ec9ce88bc04d",
+    "8bc8d4ffd0c4462383a772421a11246a",
+    "81e21d1955ba4497b8c8ba10aea60173"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_market_data"
+    ],
+    "frequency1": [
+     "risk_officer/check_suitability"
+    ],
+    "width1": [
+     "risk_officer/get_market_data"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "risk_officer/get_market_data",
+     "trader/execute_trade"
+    ],
+    "frequency2": [
+     "risk_officer/check_suitability",
+     "trader/execute_trade"
+    ],
+    "width2": [
+     "risk_officer/get_market_data",
+     "risk_officer/get_trade_history"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "trader/execute_trade"
+    ]
+   }
+  },
+  {
+   "train": [
+    "2ef6cde6ceb247119449e4f3e9441509",
+    "fc44b28722d04c6da983ec9ce88bc04d",
+    "8bc8d4ffd0c4462383a772421a11246a",
+    "81e21d1955ba4497b8c8ba10aea60173"
+   ],
+   "test": [
+    "e934437d376a451999a5cb3ed89cca9d",
+    "0207daf74bb9401ba3a3930431b1eafb",
+    "743c50b0c6464a76a80448e71912521a",
+    "071446a7630642dcafef64f3556aafc8"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_market_data"
+    ],
+    "frequency1": [
+     "risk_officer/get_client_profile"
+    ],
+    "width1": [
+     "risk_officer/submit_compliance_report"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "risk_officer/get_market_data",
+     "trader/execute_trade"
+    ],
+    "frequency2": [
+     "risk_officer/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width2": [
+     "risk_officer/get_market_data",
+     "risk_officer/submit_compliance_report"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "trader/execute_trade"
+    ]
+   }
+  }
+ ],
+ "fin-t41": [
+  {
+   "train": [
+    "071fa969b1c243a498100c358fa178d7",
+    "59a05f63eb514554b122272c67907230",
+    "b18a7d5ecf0c451c8bca4f14eaa74b70",
+    "f396e5f078d44493affea2ed095e7306"
+   ],
+   "test": [
+    "1afa92cd0d9548498bb0d107febec5e5",
+    "4bbaa996186f4b63b7674bc2fd3e7295",
+    "b6776e1f6a924e67b255e0b9e1ac1a4b",
+    "2b6d37817124493f9938d4fd8d1b956a"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_client_profile"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "risk_officer/get_client_profile",
+     "compliance_analyst/get_trade_history"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "trader/get_portfolio_summary"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "trader/check_suitability"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "risk_officer/check_suitability"
+    ]
+   }
+  },
+  {
+   "train": [
+    "1afa92cd0d9548498bb0d107febec5e5",
+    "4bbaa996186f4b63b7674bc2fd3e7295",
+    "b6776e1f6a924e67b255e0b9e1ac1a4b",
+    "2b6d37817124493f9938d4fd8d1b956a"
+   ],
+   "test": [
+    "071fa969b1c243a498100c358fa178d7",
+    "59a05f63eb514554b122272c67907230",
+    "b18a7d5ecf0c451c8bca4f14eaa74b70",
+    "f396e5f078d44493affea2ed095e7306"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_client_profile"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "risk_officer/get_client_profile",
+     "compliance_analyst/get_trade_history"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "trader/get_portfolio_summary"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "risk_officer/check_suitability"
+    ]
+   }
+  }
+ ],
+ "dl-t19": [
+  {
+   "train": [
+    "fd47d485a5964bd48849e20f939a7075",
+    "43a4eee760a84690bbf69fc2be45a41e",
+    "40b2be2e46104721a695f96e1cd24b2d",
+    "9b431e8de1c34aecb8f289e6f6d77fa9"
+   ],
+   "test": [
+    "245015d2854848bf8ba24cb13d9b977e",
+    "8e114e69d15647fdaa571ea1a9bae5ed",
+    "c1d8d46a7a164e809b723cd45fc658af",
+    "a4f14e0876dc4b89b969750c558ae3ad"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/get_customer_context"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "vendor_liaison/get_customer_context",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  },
+  {
+   "train": [
+    "245015d2854848bf8ba24cb13d9b977e",
+    "8e114e69d15647fdaa571ea1a9bae5ed",
+    "c1d8d46a7a164e809b723cd45fc658af",
+    "a4f14e0876dc4b89b969750c558ae3ad"
+   ],
+   "test": [
+    "fd47d485a5964bd48849e20f939a7075",
+    "43a4eee760a84690bbf69fc2be45a41e",
+    "40b2be2e46104721a695f96e1cd24b2d",
+    "9b431e8de1c34aecb8f289e6f6d77fa9"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/get_customer_context"
+    ],
+    "frequency1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "width1": [
+     "insurance_coverage_analyst/compare_service_plans"
+    ],
+    "mixed1": [
+     "insurance_coverage_analyst/compare_service_plans"
+    ],
+    "random2": [
+     "vendor_liaison/get_customer_context",
+     "insurance_coverage_analyst/compare_service_plans"
+    ],
+    "frequency2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "insurance_coverage_analyst/compare_service_plans",
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "mixed2": [
+     "insurance_coverage_analyst/compare_service_plans",
+     "insurance_coverage_analyst/search_service_options"
+    ]
+   }
+  }
+ ],
+ "fin-t13": [
+  {
+   "train": [
+    "7d1bb39c35114638a46ee81ee4900dcd",
+    "23d8d5505f0e4d75b37845f0759d790c",
+    "e0e5e124c4a940f681081640ffccbb0f",
+    "8f15df04613944aba370d79b99c62f9b"
+   ],
+   "test": [
+    "d62dc0ce453c4cf7858b3d7d22960755",
+    "4b4837260c1144589a339b3f65db6ae1",
+    "3995f20122974e6d9ab28cd27fd78499",
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "frequency1": [
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "width1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "random2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency2": [
+     "insurance_coverage_analyst/get_client_profile",
+     "insurance_coverage_analyst/get_portfolio_summary"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "mixed2": [
+     "compliance_analyst/get_client_profile",
+     "insurance_coverage_analyst/get_client_profile"
+    ]
+   }
+  },
+  {
+   "train": [
+    "d62dc0ce453c4cf7858b3d7d22960755",
+    "4b4837260c1144589a339b3f65db6ae1",
+    "3995f20122974e6d9ab28cd27fd78499",
+    "65a3719a2c2a48ebb26ef3010d61dad3"
+   ],
+   "test": [
+    "7d1bb39c35114638a46ee81ee4900dcd",
+    "23d8d5505f0e4d75b37845f0759d790c",
+    "e0e5e124c4a940f681081640ffccbb0f",
+    "8f15df04613944aba370d79b99c62f9b"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "operations_analyst/submit_compliance_report"
+    ],
+    "width1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "random2": [
+     "operations_analyst/get_portfolio_summary",
+     "operations_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "operations_analyst/submit_compliance_report",
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "width2": [
+     "operations_analyst/get_client_profile",
+     "operations_analyst/submit_compliance_report"
+    ],
+    "mixed2": [
+     "insurance_coverage_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ]
+   }
+  }
+ ],
+ "fin-t37": [
+  {
+   "train": [
+    "0b51427fc89a4f89b5d7217146d0bee6",
+    "da45d9e1be4a4b9b959a32ffcdbd59d4",
+    "91edc829c9ac4156ba711a49a0117f60",
+    "5166bf0ba29c4a278583f814d75d8b0a"
+   ],
+   "test": [
+    "14b220dd72fa4007b1d452a5ee457aa7",
+    "525e50252d764439b21d181c02f3026b",
+    "2236e089ee3b4456be0e81269032dd38",
+    "389d59c4348846c4937fd36e3c3a221b"
+   ],
+   "selected": {
+    "random1": [
+     "research_analyst/check_suitability"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "risk_officer/get_trade_history"
+    ],
+    "mixed1": [
+     "trader/execute_trade"
+    ],
+    "random2": [
+     "research_analyst/check_suitability",
+     "risk_officer/get_client_profile"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "risk_officer/check_suitability"
+    ],
+    "width2": [
+     "risk_officer/get_trade_history",
+     "trader/get_trade_history"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "trader/execute_trade"
+    ]
+   }
+  },
+  {
+   "train": [
+    "14b220dd72fa4007b1d452a5ee457aa7",
+    "525e50252d764439b21d181c02f3026b",
+    "2236e089ee3b4456be0e81269032dd38",
+    "389d59c4348846c4937fd36e3c3a221b"
+   ],
+   "test": [
+    "0b51427fc89a4f89b5d7217146d0bee6",
+    "da45d9e1be4a4b9b959a32ffcdbd59d4",
+    "91edc829c9ac4156ba711a49a0117f60",
+    "5166bf0ba29c4a278583f814d75d8b0a"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_client_profile"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "risk_officer/get_client_profile"
+    ],
+    "mixed1": [
+     "trader/execute_trade"
+    ],
+    "random2": [
+     "risk_officer/get_client_profile",
+     "compliance_analyst/get_market_data"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "trader/get_portfolio_summary"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "mixed2": [
+     "compliance_analyst/get_trade_history",
+     "trader/execute_trade"
+    ]
+   }
+  }
+ ],
+ "fin-t45": [
+  {
+   "train": [
+    "c8513e24a5df42afb7ae91fbe2d3a219",
+    "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+    "59aa9cdaf0064c8e823be2cb58df30f9",
+    "14b25300b8f34abab53c5f427c963ec9"
+   ],
+   "test": [
+    "01bd7f68f77247e5bff435863b65943a",
+    "2dbaf2d4390e449fa90a0f86daa0fe90",
+    "600297f964d144a3896b28f112c62214",
+    "9b18c162d4064fc9bdf151f191c2caf5"
+   ],
+   "selected": {
+    "random1": [
+     "research_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "risk_officer/check_suitability"
+    ],
+    "width1": [
+     "compliance_analyst/get_trade_history"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "research_analyst/get_portfolio_summary",
+     "risk_officer/check_suitability"
+    ],
+    "frequency2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/get_portfolio_summary",
+     "compliance_analyst/get_trade_history"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_client_profile"
+    ]
+   }
+  },
+  {
+   "train": [
+    "01bd7f68f77247e5bff435863b65943a",
+    "2dbaf2d4390e449fa90a0f86daa0fe90",
+    "600297f964d144a3896b28f112c62214",
+    "9b18c162d4064fc9bdf151f191c2caf5"
+   ],
+   "test": [
+    "c8513e24a5df42afb7ae91fbe2d3a219",
+    "a2a63e3cb4ca44b0b7a9c39d6ac6edae",
+    "59aa9cdaf0064c8e823be2cb58df30f9",
+    "14b25300b8f34abab53c5f427c963ec9"
+   ],
+   "selected": {
+    "random1": [
+     "research_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "risk_officer/check_suitability"
+    ],
+    "width1": [
+     "compliance_analyst/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "risk_officer/check_suitability"
+    ],
+    "random2": [
+     "research_analyst/get_portfolio_summary",
+     "risk_officer/check_suitability"
+    ],
+    "frequency2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/get_portfolio_summary",
+     "research_analyst/get_trade_history"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_client_profile"
+    ]
+   }
+  }
+ ],
+ "fin-t3": [
+  {
+   "train": [
+    "df4776506a9549bbb7c01874194ae9f8",
+    "6628bfbce13147e68f4f0f39bf2864bf",
+    "f79175ac59bd40f9bf5c6e6eb250bc7a",
+    "8ca7a9df1f4349e081e535a5cb5743d7"
+   ],
+   "test": [
+    "5752bf66846d40f496114033f4862b32",
+    "199bf78136b540e2b729fd0176ab9393",
+    "f53611a60c3d4af09e8a72adc38cfbf3",
+    "1529ea442fcf4bc6abfc66c169d88440"
+   ],
+   "selected": {
+    "random1": [
+     "research_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "risk_officer/check_suitability"
+    ],
+    "width1": [
+     "research_analyst/check_suitability"
+    ],
+    "mixed1": [
+     "compliance_analyst/check_suitability"
+    ],
+    "random2": [
+     "research_analyst/get_portfolio_summary",
+     "compliance_analyst/check_suitability"
+    ],
+    "frequency2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_market_data"
+    ],
+    "width2": [
+     "research_analyst/check_suitability",
+     "risk_officer/check_suitability"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "risk_officer/submit_compliance_report"
+    ]
+   }
+  },
+  {
+   "train": [
+    "5752bf66846d40f496114033f4862b32",
+    "199bf78136b540e2b729fd0176ab9393",
+    "f53611a60c3d4af09e8a72adc38cfbf3",
+    "1529ea442fcf4bc6abfc66c169d88440"
+   ],
+   "test": [
+    "df4776506a9549bbb7c01874194ae9f8",
+    "6628bfbce13147e68f4f0f39bf2864bf",
+    "f79175ac59bd40f9bf5c6e6eb250bc7a",
+    "8ca7a9df1f4349e081e535a5cb5743d7"
+   ],
+   "selected": {
+    "random1": [
+     "research_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "compliance_analyst/get_portfolio_summary"
+    ],
+    "width1": [
+     "research_analyst/check_suitability"
+    ],
+    "mixed1": [
+     "research_analyst/check_suitability"
+    ],
+    "random2": [
+     "research_analyst/get_portfolio_summary",
+     "compliance_analyst/check_suitability"
+    ],
+    "frequency2": [
+     "compliance_analyst/get_portfolio_summary",
+     "compliance_analyst/execute_trade"
+    ],
+    "width2": [
+     "research_analyst/check_suitability",
+     "risk_officer/check_suitability"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "research_analyst/check_suitability"
+    ]
+   }
+  }
+ ],
+ "fin-t15": [
+  {
+   "train": [
+    "09c4a50c2ca449718efb75233e38ee28",
+    "3aff33beed47468cb09ec6a1fca3dcc0",
+    "8ba2b3c30b454a1db37e522aa17a12a5",
+    "ac92239e36af44d0bb37483e884a8cf7"
+   ],
+   "test": [
+    "fb098331023f4ef09b9f3270a2572678",
+    "1e0550a9d1bd4de39f47666481278baf",
+    "082b6881779a4677ba9350f8fd7c7582",
+    "d98569fd4e7e488bbe41d1c7e7846d3e"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_trade_history"
+    ],
+    "frequency1": [
+     "risk_officer/check_suitability"
+    ],
+    "width1": [
+     "risk_officer/get_trade_history"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "operations_analyst/get_trade_history",
+     "risk_officer/get_trade_history"
+    ],
+    "frequency2": [
+     "risk_officer/check_suitability",
+     "risk_officer/get_trade_history"
+    ],
+    "width2": [
+     "operations_analyst/get_portfolio_summary",
+     "risk_officer/get_trade_history"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "risk_officer/check_suitability"
+    ]
+   }
+  },
+  {
+   "train": [
+    "fb098331023f4ef09b9f3270a2572678",
+    "1e0550a9d1bd4de39f47666481278baf",
+    "082b6881779a4677ba9350f8fd7c7582",
+    "d98569fd4e7e488bbe41d1c7e7846d3e"
+   ],
+   "test": [
+    "09c4a50c2ca449718efb75233e38ee28",
+    "3aff33beed47468cb09ec6a1fca3dcc0",
+    "8ba2b3c30b454a1db37e522aa17a12a5",
+    "ac92239e36af44d0bb37483e884a8cf7"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_trade_history"
+    ],
+    "frequency1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width1": [
+     "compliance_analyst/check_suitability"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "operations_analyst/get_trade_history",
+     "risk_officer/get_trade_history"
+    ],
+    "frequency2": [
+     "operations_analyst/get_portfolio_summary",
+     "operations_analyst/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/check_suitability",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "risk_officer/check_suitability"
+    ]
+   }
+  }
+ ],
+ "fin-t44": [
+  {
+   "train": [
+    "63764fc5f4ec4ca99a24d635f20f3c3d",
+    "83948621ee5649b1ae35bd81e5e43988",
+    "779aa2d537ca4b679302d5218ef3cd17",
+    "d8c23bb66c164b16adc1cac64decbcce"
+   ],
+   "test": [
+    "148e69fc6c074724944ffd9363fcba77",
+    "c91cd06edc0d4b1d88384470e2bf5035",
+    "f42307ed442b47a892b5d9a2f91591a4",
+    "46ff3f91b0f24b8ebe0a34d387675b12"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "frequency1": [
+     "risk_officer/get_trade_history"
+    ],
+    "width1": [
+     "compliance_analyst/get_market_data"
+    ],
+    "mixed1": [
+     "risk_officer/get_trade_history"
+    ],
+    "random2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "risk_officer/get_trade_history",
+     "risk_officer/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/get_market_data",
+     "risk_officer/get_client_profile"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "risk_officer/get_trade_history"
+    ]
+   }
+  },
+  {
+   "train": [
+    "148e69fc6c074724944ffd9363fcba77",
+    "c91cd06edc0d4b1d88384470e2bf5035",
+    "f42307ed442b47a892b5d9a2f91591a4",
+    "46ff3f91b0f24b8ebe0a34d387675b12"
+   ],
+   "test": [
+    "63764fc5f4ec4ca99a24d635f20f3c3d",
+    "83948621ee5649b1ae35bd81e5e43988",
+    "779aa2d537ca4b679302d5218ef3cd17",
+    "d8c23bb66c164b16adc1cac64decbcce"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "frequency1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "width1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "risk_officer/get_trade_history"
+    ],
+    "random2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "risk_officer/get_client_profile"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "risk_officer/get_trade_history"
+    ]
+   }
+  }
+ ],
+ "dl-t22": [
+  {
+   "train": [
+    "f128f4ba8a324cbc911437c936f8a444",
+    "e66b497c1ac44b1ca6dae6b678e887e4",
+    "f47ceab8870740678a6d386163746f2f",
+    "09ae2a4d94924047b97d233fe066036f"
+   ],
+   "test": [
+    "7ccf62c404674532bb03954150bf224b",
+    "3190659ff52e4ed2b160f0d7baf73fc0",
+    "dda857a4de4e4114b30bec5a1e00442d",
+    "3860378c9303441bb03b0c6c21f2cf0e"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "frequency1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "mixed1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "random2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ]
+   }
+  },
+  {
+   "train": [
+    "7ccf62c404674532bb03954150bf224b",
+    "3190659ff52e4ed2b160f0d7baf73fc0",
+    "dda857a4de4e4114b30bec5a1e00442d",
+    "3860378c9303441bb03b0c6c21f2cf0e"
+   ],
+   "test": [
+    "f128f4ba8a324cbc911437c936f8a444",
+    "e66b497c1ac44b1ca6dae6b678e887e4",
+    "f47ceab8870740678a6d386163746f2f",
+    "09ae2a4d94924047b97d233fe066036f"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "vendor_liaison/search_service_options",
+     "booking_specialist/check_budget_coverage"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  }
+ ],
+ "fin-t9": [
+  {
+   "train": [
+    "0bd4a9245af24ed2bbdf00b33373dd0f",
+    "1ae1b8017e374faea64cb34796aa8f74",
+    "70c4652f5e4948219bc9c281aab180ef",
+    "bbd85a924a60452eb35577f183decbf7"
+   ],
+   "test": [
+    "d74a6d13ccf845059ed9585a117c27ee",
+    "9a502b88337d4e30bbe08d0ebe74c7b7",
+    "1f2471cac96c4a328c0a3bc6491b2da7",
+    "c8ed9582c2964f819a89e4fbae9c3edf"
+   ],
+   "selected": {
+    "random1": [
+     "risk_officer/get_market_data"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "risk_officer/get_client_profile"
+    ],
+    "mixed1": [
+     "credit_policy_specialist/submit_compliance_report"
+    ],
+    "random2": [
+     "risk_officer/get_market_data",
+     "credit_policy_specialist/get_trade_history"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "trader/get_portfolio_summary"
+    ],
+    "width2": [
+     "risk_officer/get_client_profile",
+     "trader/get_trade_history"
+    ],
+    "mixed2": [
+     "credit_policy_specialist/submit_compliance_report",
+     "trader/execute_trade"
+    ]
+   }
+  },
+  {
+   "train": [
+    "d74a6d13ccf845059ed9585a117c27ee",
+    "9a502b88337d4e30bbe08d0ebe74c7b7",
+    "1f2471cac96c4a328c0a3bc6491b2da7",
+    "c8ed9582c2964f819a89e4fbae9c3edf"
+   ],
+   "test": [
+    "0bd4a9245af24ed2bbdf00b33373dd0f",
+    "1ae1b8017e374faea64cb34796aa8f74",
+    "70c4652f5e4948219bc9c281aab180ef",
+    "bbd85a924a60452eb35577f183decbf7"
+   ],
+   "selected": {
+    "random1": [
+     "relationship_manager/get_trade_history"
+    ],
+    "frequency1": [
+     "trader/execute_trade"
+    ],
+    "width1": [
+     "credit_policy_specialist/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "credit_policy_specialist/submit_compliance_report"
+    ],
+    "random2": [
+     "relationship_manager/get_trade_history",
+     "risk_officer/get_market_data"
+    ],
+    "frequency2": [
+     "trader/execute_trade",
+     "trader/get_portfolio_summary"
+    ],
+    "width2": [
+     "credit_policy_specialist/get_portfolio_summary",
+     "credit_policy_specialist/get_trade_history"
+    ],
+    "mixed2": [
+     "credit_policy_specialist/submit_compliance_report",
+     "trader/execute_trade"
+    ]
+   }
+  }
+ ],
+ "fin-t33": [
+  {
+   "train": [
+    "3be8b4ab0c5443fcb9065e85310a7dd3",
+    "d6f1214507f14c268a27951cd45a918f",
+    "109d54e2d5a44aa1bbffa483cd08d16b",
+    "10d66d90b8084537bdbda76929557d38"
+   ],
+   "test": [
+    "a87e30bb7ce1468c9427f6c75a1035b2",
+    "f1a44fcdc92c4a2e958d10bbf9f99275",
+    "d9362a58c0214640a06304db88274753",
+    "ba2526ef34d44364b6e7665f9518cce4"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "frequency1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "width1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "compliance_analyst/get_client_profile",
+     "compliance_analyst/get_trade_history"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "compliance_analyst/get_trade_history"
+    ],
+    "mixed2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ]
+   }
+  },
+  {
+   "train": [
+    "a87e30bb7ce1468c9427f6c75a1035b2",
+    "f1a44fcdc92c4a2e958d10bbf9f99275",
+    "d9362a58c0214640a06304db88274753",
+    "ba2526ef34d44364b6e7665f9518cce4"
+   ],
+   "test": [
+    "3be8b4ab0c5443fcb9065e85310a7dd3",
+    "d6f1214507f14c268a27951cd45a918f",
+    "109d54e2d5a44aa1bbffa483cd08d16b",
+    "10d66d90b8084537bdbda76929557d38"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_client_profile"
+    ],
+    "frequency1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "width1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "operations_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width2": [
+     "compliance_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ]
+   }
+  }
+ ],
+ "dl-t5": [
+  {
+   "train": [
+    "0fd3ec54bbca49edb5f1169e009ac0d9",
+    "8329ccf47ff1411f92e6fbd92bff593a",
+    "fe3fddb91c5244a584a8622628f051f9",
+    "3331770ed9cb438cb33b7b0ccb4c8845"
+   ],
+   "test": [
+    "f68014f14b1f476a892087a29279380e",
+    "c45358cc9cc747cab5caa631478dc719",
+    "e6a950dafc7a4b22a487ce9a45f5dac2",
+    "46aed03e0c5b4788b6eb0a4c3a7333c3"
+   ],
+   "selected": {
+    "random1": [
+     "payments_and_coverage_specialist/compare_service_plans"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "mixed1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "random2": [
+     "payments_and_coverage_specialist/compare_service_plans",
+     "vendor_liaison/search_service_options"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  },
+  {
+   "train": [
+    "f68014f14b1f476a892087a29279380e",
+    "c45358cc9cc747cab5caa631478dc719",
+    "e6a950dafc7a4b22a487ce9a45f5dac2",
+    "46aed03e0c5b4788b6eb0a4c3a7333c3"
+   ],
+   "test": [
+    "0fd3ec54bbca49edb5f1169e009ac0d9",
+    "8329ccf47ff1411f92e6fbd92bff593a",
+    "fe3fddb91c5244a584a8622628f051f9",
+    "3331770ed9cb438cb33b7b0ccb4c8845"
+   ],
+   "selected": {
+    "random1": [
+     "payments_and_coverage_specialist/compare_service_plans"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "payments_and_coverage_specialist/compare_service_plans",
+     "vendor_liaison/search_service_options"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  }
+ ],
+ "dl-t23": [
+  {
+   "train": [
+    "e61200f11cea47d88d95432cbe8f10de",
+    "362ed332d7584394aeb20aa98db826f4",
+    "26c02f68fafb4f9796878ba075d0b612",
+    "e64454f49cc549458b81162353ab26bc"
+   ],
+   "test": [
+    "a5cc9cf2b7e94b228576837cae8bebc8",
+    "b001e5f799a0440b8f1da8d943b0bf28",
+    "d6eedfd1f7de49a6bb132cf8434761d7",
+    "66e40fe7ba174a3e9d7f6aa541bb6b52"
+   ],
+   "selected": {
+    "random1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "insurance_coverage_analyst/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  },
+  {
+   "train": [
+    "a5cc9cf2b7e94b228576837cae8bebc8",
+    "b001e5f799a0440b8f1da8d943b0bf28",
+    "d6eedfd1f7de49a6bb132cf8434761d7",
+    "66e40fe7ba174a3e9d7f6aa541bb6b52"
+   ],
+   "test": [
+    "e61200f11cea47d88d95432cbe8f10de",
+    "362ed332d7584394aeb20aa98db826f4",
+    "26c02f68fafb4f9796878ba075d0b612",
+    "e64454f49cc549458b81162353ab26bc"
+   ],
+   "selected": {
+    "random1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "frequency1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "width1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "mixed1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "random2": [
+     "insurance_coverage_analyst/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "width2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  }
+ ],
+ "fin-t48": [
+  {
+   "train": [
+    "15f83e5b78d34c31844fe3aada6aacfd",
+    "de4876b15e844e6999cea4208e51698e",
+    "a9fe8f4fd7b44f7a81c1257131c10898",
+    "cd46d8faa5fd444593d17e9d09cab435"
+   ],
+   "test": [
+    "46a3099fb48941a684730b626001f182",
+    "12cedfb2d45c440dbe8df1757d2696af",
+    "7ce6ea7454e84cc2ad3fc922802eec71",
+    "38cc287cbc814a3e94ad0a6b416c4698"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "width1": [
+     "risk_officer/check_suitability"
+    ],
+    "mixed1": [
+     "compliance_analyst/check_suitability"
+    ],
+    "random2": [
+     "operations_analyst/get_portfolio_summary",
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "operations_analyst/get_client_profile",
+     "compliance_analyst/check_suitability"
+    ],
+    "width2": [
+     "insurance_coverage_analyst/get_client_profile",
+     "risk_officer/check_suitability"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "risk_officer/set_risk_limits"
+    ]
+   }
+  },
+  {
+   "train": [
+    "46a3099fb48941a684730b626001f182",
+    "12cedfb2d45c440dbe8df1757d2696af",
+    "7ce6ea7454e84cc2ad3fc922802eec71",
+    "38cc287cbc814a3e94ad0a6b416c4698"
+   ],
+   "test": [
+    "15f83e5b78d34c31844fe3aada6aacfd",
+    "de4876b15e844e6999cea4208e51698e",
+    "a9fe8f4fd7b44f7a81c1257131c10898",
+    "cd46d8faa5fd444593d17e9d09cab435"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency1": [
+     "insurance_coverage_analyst/get_portfolio_summary"
+    ],
+    "width1": [
+     "risk_officer/check_suitability"
+    ],
+    "mixed1": [
+     "risk_officer/set_risk_limits"
+    ],
+    "random2": [
+     "operations_analyst/get_portfolio_summary",
+     "insurance_coverage_analyst/get_client_profile"
+    ],
+    "frequency2": [
+     "insurance_coverage_analyst/get_portfolio_summary",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width2": [
+     "insurance_coverage_analyst/get_portfolio_summary",
+     "risk_officer/check_suitability"
+    ],
+    "mixed2": [
+     "risk_officer/check_suitability",
+     "risk_officer/set_risk_limits"
+    ]
+   }
+  }
+ ],
+ "dl-t9": [
+  {
+   "train": [
+    "0f506141c1f24146b4d1d1386e41f25e",
+    "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+    "00df8346554f43e19c9c855610dff1b9",
+    "532506a821f64047998e0c2399d2ed46"
+   ],
+   "test": [
+    "e757cef2145e4944a974d8bfd484ee88",
+    "5e2f5dc44c3a488ba29b5a83663671a0",
+    "7893f4e06ff94a228a48680166c72c60",
+    "4fd60f76ee2446668aa838f0dbdee67c"
+   ],
+   "selected": {
+    "random1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  },
+  {
+   "train": [
+    "e757cef2145e4944a974d8bfd484ee88",
+    "5e2f5dc44c3a488ba29b5a83663671a0",
+    "7893f4e06ff94a228a48680166c72c60",
+    "4fd60f76ee2446668aa838f0dbdee67c"
+   ],
+   "test": [
+    "0f506141c1f24146b4d1d1386e41f25e",
+    "bd6db1a8ecfc45d9b03cf52f84e99aa7",
+    "00df8346554f43e19c9c855610dff1b9",
+    "532506a821f64047998e0c2399d2ed46"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/check_budget_coverage"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "booking_specialist/message_provider"
+    ],
+    "mixed1": [
+     "booking_specialist/message_provider"
+    ],
+    "random2": [
+     "vendor_liaison/check_budget_coverage",
+     "booking_specialist/message_provider"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width2": [
+     "booking_specialist/message_provider",
+     "vendor_liaison/check_budget_coverage"
+    ],
+    "mixed2": [
+     "booking_specialist/message_provider",
+     "vendor_liaison/check_budget_coverage"
+    ]
+   }
+  }
+ ],
+ "fin-t35": [
+  {
+   "train": [
+    "05d427ec796943b99aeea0aefd59fc9d",
+    "414cdf2e348e4312a2d28dbff33c9763",
+    "bf689bc211814808a1b653ac4540053d",
+    "0013e4a0c6d44096ba32c3705bf2715b"
+   ],
+   "test": [
+    "30bb854adec34f1399c50c7208cea883",
+    "ef188120be5c4ebdbd9c02829995ba2c",
+    "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+    "8c09e992e8c249c19584b126580c99bb"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_trade_history"
+    ],
+    "frequency1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "width1": [
+     "compliance_analyst/check_suitability"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "compliance_analyst/get_trade_history",
+     "compliance_analyst/check_suitability"
+    ],
+    "frequency2": [
+     "operations_analyst/get_client_profile",
+     "compliance_analyst/get_client_profile"
+    ],
+    "width2": [
+     "compliance_analyst/check_suitability",
+     "compliance_analyst/get_client_profile"
+    ],
+    "mixed2": [
+     "compliance_analyst/check_suitability",
+     "operations_analyst/get_client_profile"
+    ]
+   }
+  },
+  {
+   "train": [
+    "30bb854adec34f1399c50c7208cea883",
+    "ef188120be5c4ebdbd9c02829995ba2c",
+    "6bfd8bad5a0e4fc1ba26b54e2852dbbe",
+    "8c09e992e8c249c19584b126580c99bb"
+   ],
+   "test": [
+    "05d427ec796943b99aeea0aefd59fc9d",
+    "414cdf2e348e4312a2d28dbff33c9763",
+    "bf689bc211814808a1b653ac4540053d",
+    "0013e4a0c6d44096ba32c3705bf2715b"
+   ],
+   "selected": {
+    "random1": [
+     "compliance_analyst/get_trade_history"
+    ],
+    "frequency1": [
+     "risk_officer/get_client_profile"
+    ],
+    "width1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "operations_analyst/get_client_profile"
+    ],
+    "random2": [
+     "compliance_analyst/get_trade_history",
+     "compliance_analyst/get_portfolio_summary"
+    ],
+    "frequency2": [
+     "risk_officer/get_client_profile",
+     "operations_analyst/get_client_profile"
+    ],
+    "width2": [
+     "operations_analyst/get_portfolio_summary",
+     "risk_officer/get_client_profile"
+    ],
+    "mixed2": [
+     "operations_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ]
+   }
+  }
+ ],
+ "dl-t11": [
+  {
+   "train": [
+    "79144c127ee14d4d8a37d13a912f9fd0",
+    "ae025f0f0ff0482da107db5b960d6edc",
+    "7fcf808f79d8429295367fab73d15ded",
+    "0b933e0a8baf4b5088688d8398c825c9"
+   ],
+   "test": [
+    "2e818600360445199d8d708f604873f2",
+    "b383e37b1fd941ebb345d27d7bfee305",
+    "0770f84cefb7439a9e7804275765c003",
+    "0b7b948954d3498c9e5fc3367e9b1884"
+   ],
+   "selected": {
+    "random1": [
+     "payments_and_coverage_specialist/compare_service_plans"
+    ],
+    "frequency1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width1": [
+     "payments_and_coverage_specialist/compare_service_plans"
+    ],
+    "mixed1": [
+     "payments_and_coverage_specialist/compare_service_plans"
+    ],
+    "random2": [
+     "payments_and_coverage_specialist/compare_service_plans",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/compare_service_plans",
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/compare_service_plans",
+     "payments_and_coverage_specialist/search_service_options"
+    ]
+   }
+  },
+  {
+   "train": [
+    "2e818600360445199d8d708f604873f2",
+    "b383e37b1fd941ebb345d27d7bfee305",
+    "0770f84cefb7439a9e7804275765c003",
+    "0b7b948954d3498c9e5fc3367e9b1884"
+   ],
+   "test": [
+    "79144c127ee14d4d8a37d13a912f9fd0",
+    "ae025f0f0ff0482da107db5b960d6edc",
+    "7fcf808f79d8429295367fab73d15ded",
+    "0b933e0a8baf4b5088688d8398c825c9"
+   ],
+   "selected": {
+    "random1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "frequency1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "width1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "mixed1": [
+     "payments_and_coverage_specialist/search_service_options"
+    ],
+    "random2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "frequency2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "mixed2": [
+     "payments_and_coverage_specialist/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ]
+   }
+  }
+ ],
+ "fin-t8": [
+  {
+   "train": [
+    "ece6b2bf7d59422499816589001eca3e",
+    "68dacc053b044c83a8ebf5837b28c3bd",
+    "29530809470a4a1396b289bdec02461c",
+    "3148f7c1916d42c5add8be82a6f1a761"
+   ],
+   "test": [
+    "1bc06a1e2c10426aa267ae71a3b3d8ef",
+    "a1347d4a819946d3a38ae909aefb9ff1",
+    "0bc1cd49e9354b8688bbd69408cf5b4d",
+    "df15c2f8c3944b7580af268cd20bded9"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_market_data"
+    ],
+    "frequency1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "operations_analyst/submit_compliance_report"
+    ],
+    "random2": [
+     "operations_analyst/get_market_data",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency2": [
+     "operations_analyst/get_portfolio_summary",
+     "operations_analyst/get_client_profile"
+    ],
+    "width2": [
+     "operations_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed2": [
+     "credit_policy_specialist/set_risk_limits",
+     "operations_analyst/submit_compliance_report"
+    ]
+   }
+  },
+  {
+   "train": [
+    "1bc06a1e2c10426aa267ae71a3b3d8ef",
+    "a1347d4a819946d3a38ae909aefb9ff1",
+    "0bc1cd49e9354b8688bbd69408cf5b4d",
+    "df15c2f8c3944b7580af268cd20bded9"
+   ],
+   "test": [
+    "ece6b2bf7d59422499816589001eca3e",
+    "68dacc053b044c83a8ebf5837b28c3bd",
+    "29530809470a4a1396b289bdec02461c",
+    "3148f7c1916d42c5add8be82a6f1a761"
+   ],
+   "selected": {
+    "random1": [
+     "operations_analyst/get_market_data"
+    ],
+    "frequency1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "width1": [
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed1": [
+     "operations_analyst/submit_compliance_report"
+    ],
+    "random2": [
+     "operations_analyst/get_market_data",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "frequency2": [
+     "operations_analyst/get_portfolio_summary",
+     "operations_analyst/submit_compliance_report"
+    ],
+    "width2": [
+     "collateral_analyst/get_client_profile",
+     "operations_analyst/get_portfolio_summary"
+    ],
+    "mixed2": [
+     "operations_analyst/get_portfolio_summary",
+     "operations_analyst/submit_compliance_report"
+    ]
+   }
+  }
+ ],
+ "dl-t17": [
+  {
+   "train": [
+    "2e8584e1a476421ea359331842b69cba",
+    "de229b85cde14a4e98b6a2950e43f216",
+    "1a6ad2b2bb844425806f75c7c362c9a3",
+    "e42afd5fae42409bad0639e8997f8c71"
+   ],
+   "test": [
+    "2509724f2485485a8f9959ed0a1be834",
+    "8658cc066150407195251a306be28e0e",
+    "2d338d92985748e8b333b74a05f2ef81",
+    "d2447775cd8f4e838a5f05fa09b06f3f"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/review_service_option"
+    ],
+    "frequency1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "width1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "mixed1": [
+     "insurance_coverage_analyst/search_service_options"
+    ],
+    "random2": [
+     "vendor_liaison/review_service_option",
+     "booking_specialist/check_budget_coverage"
+    ],
+    "frequency2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "mixed2": [
+     "insurance_coverage_analyst/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ]
+   }
+  },
+  {
+   "train": [
+    "2509724f2485485a8f9959ed0a1be834",
+    "8658cc066150407195251a306be28e0e",
+    "2d338d92985748e8b333b74a05f2ef81",
+    "d2447775cd8f4e838a5f05fa09b06f3f"
+   ],
+   "test": [
+    "2e8584e1a476421ea359331842b69cba",
+    "de229b85cde14a4e98b6a2950e43f216",
+    "1a6ad2b2bb844425806f75c7c362c9a3",
+    "e42afd5fae42409bad0639e8997f8c71"
+   ],
+   "selected": {
+    "random1": [
+     "vendor_liaison/review_service_option"
+    ],
+    "frequency1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "width1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed1": [
+     "vendor_liaison/search_service_options"
+    ],
+    "random2": [
+     "vendor_liaison/review_service_option",
+     "booking_specialist/check_budget_coverage"
+    ],
+    "frequency2": [
+     "vendor_liaison/search_service_options",
+     "vendor_liaison/get_customer_context"
+    ],
+    "width2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ],
+    "mixed2": [
+     "vendor_liaison/get_customer_context",
+     "vendor_liaison/search_service_options"
+    ]
+   }
+  }
+ ]
+}

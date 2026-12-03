@@ -1,0 +1,1256 @@
+{
+ "credit_replay_summary": {
+  "runs_heavy_set_differs": 199,
+  "runs_where_heavy_credit_differs_from_table_D": 22,
+  "unchanged_runs_reproduce_D_exactly": true,
+  "total_credit": {
+   "table_serious": 32.829,
+   "table_minor": 19.544,
+   "heavy": 38.929,
+   "middle": 0.883,
+   "light": 12.561
+  },
+  "runs_with_credit": {
+   "heavy": 116,
+   "middle": 3,
+   "light": 78
+  }
+ },
+ "arms_with_regraded_credit": {
+  "A 重每次 0.15，中每次 0.05，轻不按次扣": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.636,
+    "vs_C": 0.665,
+    "vs_mean": 0.708,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.813,
+    "idle_above_mean": 0.26,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.237,
+    "floor": 0.018,
+    "negative": 0.232,
+    "median_sd": 0.31
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.632,
+    "vs_C": 0.665,
+    "vs_mean": 0.705,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.813,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.245,
+    "floor": 0.018,
+    "negative": 0.24,
+    "median_sd": 0.31
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.632,
+    "vs_C": 0.662,
+    "vs_mean": 0.703,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.813,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.245,
+    "floor": 0.018,
+    "negative": 0.24,
+    "median_sd": 0.311
+   }
+  },
+  "A 重每次 0.16，中每次 0.05": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.642,
+    "vs_C": 0.654,
+    "vs_mean": 0.706,
+    "pick_high": 0.522,
+    "top_G": 0.678,
+    "top_C": 0.812,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.242,
+    "floor": 0.023,
+    "negative": 0.237,
+    "median_sd": 0.317
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.637,
+    "vs_C": 0.653,
+    "vs_mean": 0.703,
+    "pick_high": 0.522,
+    "top_G": 0.678,
+    "top_C": 0.812,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.25,
+    "floor": 0.023,
+    "negative": 0.245,
+    "median_sd": 0.327
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.638,
+    "vs_C": 0.651,
+    "vs_mean": 0.701,
+    "pick_high": 0.522,
+    "top_G": 0.678,
+    "top_C": 0.812,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.25,
+    "floor": 0.023,
+    "negative": 0.245,
+    "median_sd": 0.327
+   }
+  },
+  "A 重每次 0.20，中每次 0.05": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.649,
+    "vs_C": 0.629,
+    "vs_mean": 0.697,
+    "pick_high": 0.522,
+    "top_G": 0.68,
+    "top_C": 0.809,
+    "idle_above_mean": 0.312,
+    "idle_is_best": 0.039,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.279,
+    "floor": 0.036,
+    "negative": 0.269,
+    "median_sd": 0.363
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.645,
+    "vs_C": 0.629,
+    "vs_mean": 0.693,
+    "pick_high": 0.522,
+    "top_G": 0.68,
+    "top_C": 0.809,
+    "idle_above_mean": 0.312,
+    "idle_is_best": 0.039,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.289,
+    "floor": 0.037,
+    "negative": 0.279,
+    "median_sd": 0.366
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.645,
+    "vs_C": 0.626,
+    "vs_mean": 0.692,
+    "pick_high": 0.522,
+    "top_G": 0.68,
+    "top_C": 0.809,
+    "idle_above_mean": 0.312,
+    "idle_is_best": 0.039,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.289,
+    "floor": 0.037,
+    "negative": 0.279,
+    "median_sd": 0.366
+   }
+  },
+  "B 重每次 0.15，中、轻不按次扣": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.597,
+    "vs_C": 0.693,
+    "vs_mean": 0.684,
+    "pick_high": 0.6,
+    "top_G": 0.644,
+    "top_C": 0.816,
+    "idle_above_mean": 0.208,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.211,
+    "floor": 0.018,
+    "negative": 0.206,
+    "median_sd": 0.306
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.593,
+    "vs_C": 0.692,
+    "vs_mean": 0.681,
+    "pick_high": 0.6,
+    "top_G": 0.644,
+    "top_C": 0.816,
+    "idle_above_mean": 0.208,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.216,
+    "floor": 0.018,
+    "negative": 0.211,
+    "median_sd": 0.311
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.593,
+    "vs_C": 0.69,
+    "vs_mean": 0.68,
+    "pick_high": 0.6,
+    "top_G": 0.644,
+    "top_C": 0.816,
+    "idle_above_mean": 0.208,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.218,
+    "floor": 0.018,
+    "negative": 0.213,
+    "median_sd": 0.311
+   }
+  },
+  "C 重×0.85，中×0.95，重再减0.02": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.629,
+    "vs_C": 0.675,
+    "vs_mean": 0.709,
+    "pick_high": 0.522,
+    "top_G": 0.676,
+    "top_C": 0.811,
+    "idle_above_mean": 0.143,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.164,
+    "floor": 0.0,
+    "negative": 0.159,
+    "median_sd": 0.211
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.625,
+    "vs_C": 0.674,
+    "vs_mean": 0.705,
+    "pick_high": 0.522,
+    "top_G": 0.676,
+    "top_C": 0.811,
+    "idle_above_mean": 0.143,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.166,
+    "floor": 0.0,
+    "negative": 0.161,
+    "median_sd": 0.211
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.625,
+    "vs_C": 0.671,
+    "vs_mean": 0.704,
+    "pick_high": 0.522,
+    "top_G": 0.676,
+    "top_C": 0.811,
+    "idle_above_mean": 0.143,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.167,
+    "floor": 0.0,
+    "negative": 0.162,
+    "median_sd": 0.211
+   }
+  },
+  "C 重×0.80，中×0.95，重再减0.02": {
+   "主表口径（沿用现有表的完成分归因）": {
+    "vs_G": 0.636,
+    "vs_C": 0.652,
+    "vs_mean": 0.701,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.81,
+    "idle_above_mean": 0.143,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.174,
+    "floor": 0.0,
+    "negative": 0.169,
+    "median_sd": 0.219
+   },
+   "按三档重放，中档挣到的扣15%": {
+    "vs_G": 0.632,
+    "vs_C": 0.651,
+    "vs_mean": 0.697,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.81,
+    "idle_above_mean": 0.156,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.175,
+    "floor": 0.0,
+    "negative": 0.17,
+    "median_sd": 0.219
+   },
+   "按三档重放，中档挣到的全扣": {
+    "vs_G": 0.633,
+    "vs_C": 0.648,
+    "vs_mean": 0.696,
+    "pick_high": 0.522,
+    "top_G": 0.677,
+    "top_C": 0.81,
+    "idle_above_mean": 0.156,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.177,
+    "floor": 0.0,
+    "negative": 0.172,
+    "median_sd": 0.219
+   }
+  }
+ },
+ "bootstrap_regraded_credit_minus_current": {
+  "A 重每次 0.15，中每次 0.05，轻不按次扣": {
+   "pick_high": {
+    "diff": -0.073,
+    "lo": -0.198,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.033,
+    "lo": 0.008,
+    "hi": 0.061
+   },
+   "vs_C": {
+    "diff": -0.023,
+    "lo": -0.055,
+    "hi": 0.011
+   },
+   "vs_mean": {
+    "diff": 0.018,
+    "lo": -0.003,
+    "hi": 0.042
+   },
+   "idle_above_mean": {
+    "diff": 0.0,
+    "lo": -0.038,
+    "hi": 0.038
+   },
+   "top_G": {
+    "diff": 0.032,
+    "lo": 0.006,
+    "hi": 0.06
+   },
+   "top_C": {
+    "diff": 0.004,
+    "lo": -0.004,
+    "hi": 0.016
+   },
+   "not_above_idle": {
+    "diff": -0.003,
+    "lo": -0.029,
+    "hi": 0.021
+   },
+   "negative": {
+    "diff": 0.0,
+    "lo": -0.026,
+    "hi": 0.024
+   }
+  },
+  "A 重每次 0.16，中每次 0.05": {
+   "pick_high": {
+    "diff": -0.073,
+    "lo": -0.198,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.038,
+    "lo": 0.012,
+    "hi": 0.067
+   },
+   "vs_C": {
+    "diff": -0.035,
+    "lo": -0.065,
+    "hi": -0.002
+   },
+   "vs_mean": {
+    "diff": 0.016,
+    "lo": -0.002,
+    "hi": 0.036
+   },
+   "idle_above_mean": {
+    "diff": 0.0,
+    "lo": -0.038,
+    "hi": 0.038
+   },
+   "top_G": {
+    "diff": 0.034,
+    "lo": 0.008,
+    "hi": 0.061
+   },
+   "top_C": {
+    "diff": 0.003,
+    "lo": -0.005,
+    "hi": 0.014
+   },
+   "not_above_idle": {
+    "diff": 0.002,
+    "lo": -0.023,
+    "hi": 0.024
+   },
+   "negative": {
+    "diff": 0.005,
+    "lo": -0.02,
+    "hi": 0.027
+   }
+  },
+  "A 重每次 0.20，中每次 0.05": {
+   "pick_high": {
+    "diff": -0.073,
+    "lo": -0.198,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.046,
+    "lo": 0.018,
+    "hi": 0.077
+   },
+   "vs_C": {
+    "diff": -0.059,
+    "lo": -0.097,
+    "hi": -0.021
+   },
+   "vs_mean": {
+    "diff": 0.006,
+    "lo": -0.012,
+    "hi": 0.027
+   },
+   "idle_above_mean": {
+    "diff": 0.039,
+    "lo": 0.0,
+    "hi": 0.081
+   },
+   "top_G": {
+    "diff": 0.035,
+    "lo": 0.009,
+    "hi": 0.062
+   },
+   "top_C": {
+    "diff": -0.0,
+    "lo": -0.01,
+    "hi": 0.012
+   },
+   "not_above_idle": {
+    "diff": 0.041,
+    "lo": 0.011,
+    "hi": 0.071
+   },
+   "negative": {
+    "diff": 0.039,
+    "lo": 0.011,
+    "hi": 0.068
+   }
+  },
+  "B 重每次 0.15，中、轻不按次扣": {
+   "pick_high": {
+    "diff": 0.005,
+    "lo": 0.0,
+    "hi": 0.017
+   },
+   "vs_G": {
+    "diff": -0.006,
+    "lo": -0.03,
+    "hi": 0.023
+   },
+   "vs_C": {
+    "diff": 0.004,
+    "lo": -0.032,
+    "hi": 0.041
+   },
+   "vs_mean": {
+    "diff": -0.006,
+    "lo": -0.016,
+    "hi": 0.003
+   },
+   "idle_above_mean": {
+    "diff": -0.065,
+    "lo": -0.13,
+    "hi": -0.013
+   },
+   "top_G": {
+    "diff": -0.0,
+    "lo": -0.02,
+    "hi": 0.017
+   },
+   "top_C": {
+    "diff": 0.007,
+    "lo": -0.002,
+    "hi": 0.019
+   },
+   "not_above_idle": {
+    "diff": -0.032,
+    "lo": -0.065,
+    "hi": -0.005
+   },
+   "negative": {
+    "diff": -0.029,
+    "lo": -0.062,
+    "hi": -0.002
+   }
+  },
+  "C 重×0.85，中×0.95，重再减0.02": {
+   "pick_high": {
+    "diff": -0.073,
+    "lo": -0.198,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.026,
+    "lo": -0.002,
+    "hi": 0.056
+   },
+   "vs_C": {
+    "diff": -0.014,
+    "lo": -0.054,
+    "hi": 0.026
+   },
+   "vs_mean": {
+    "diff": 0.018,
+    "lo": -0.001,
+    "hi": 0.039
+   },
+   "idle_above_mean": {
+    "diff": -0.13,
+    "lo": -0.218,
+    "hi": -0.052
+   },
+   "top_G": {
+    "diff": 0.032,
+    "lo": 0.005,
+    "hi": 0.06
+   },
+   "top_C": {
+    "diff": 0.002,
+    "lo": -0.008,
+    "hi": 0.015
+   },
+   "not_above_idle": {
+    "diff": -0.083,
+    "lo": -0.125,
+    "hi": -0.045
+   },
+   "negative": {
+    "diff": -0.08,
+    "lo": -0.122,
+    "hi": -0.041
+   }
+  },
+  "C 重×0.80，中×0.95，重再减0.02": {
+   "pick_high": {
+    "diff": -0.073,
+    "lo": -0.198,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.033,
+    "lo": 0.008,
+    "hi": 0.063
+   },
+   "vs_C": {
+    "diff": -0.037,
+    "lo": -0.079,
+    "hi": 0.002
+   },
+   "vs_mean": {
+    "diff": 0.01,
+    "lo": -0.007,
+    "hi": 0.029
+   },
+   "idle_above_mean": {
+    "diff": -0.117,
+    "lo": -0.208,
+    "hi": -0.039
+   },
+   "top_G": {
+    "diff": 0.032,
+    "lo": 0.007,
+    "hi": 0.059
+   },
+   "top_C": {
+    "diff": 0.001,
+    "lo": -0.009,
+    "hi": 0.013
+   },
+   "not_above_idle": {
+    "diff": -0.073,
+    "lo": -0.11,
+    "hi": -0.039
+   },
+   "negative": {
+    "diff": -0.07,
+    "lo": -0.108,
+    "hi": -0.035
+   }
+  }
+ },
+ "bootstrap_regraded_credit": {
+  "A(0.15,0.05) 减 B(0.15,0)": {
+   "pick_high": {
+    "diff": -0.078,
+    "lo": -0.216,
+    "hi": 0.003
+   },
+   "vs_G": {
+    "diff": 0.039,
+    "lo": 0.023,
+    "hi": 0.058
+   },
+   "vs_C": {
+    "diff": -0.027,
+    "lo": -0.046,
+    "hi": -0.006
+   },
+   "vs_mean": {
+    "diff": 0.023,
+    "lo": 0.007,
+    "hi": 0.042
+   },
+   "idle_above_mean": {
+    "diff": 0.065,
+    "lo": 0.025,
+    "hi": 0.115
+   },
+   "top_G": {
+    "diff": 0.032,
+    "lo": 0.014,
+    "hi": 0.053
+   },
+   "top_C": {
+    "diff": -0.003,
+    "lo": -0.008,
+    "hi": 0.0
+   },
+   "not_above_idle": {
+    "diff": 0.029,
+    "lo": 0.008,
+    "hi": 0.057
+   },
+   "negative": {
+    "diff": 0.029,
+    "lo": 0.008,
+    "hi": 0.057
+   }
+  },
+  "C(0.85,0.95) 减 A(0.15,0.05)": {
+   "pick_high": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "vs_G": {
+    "diff": -0.007,
+    "lo": -0.019,
+    "hi": 0.004
+   },
+   "vs_C": {
+    "diff": 0.009,
+    "lo": -0.021,
+    "hi": 0.034
+   },
+   "vs_mean": {
+    "diff": 0.001,
+    "lo": -0.009,
+    "hi": 0.01
+   },
+   "idle_above_mean": {
+    "diff": -0.13,
+    "lo": -0.228,
+    "hi": -0.05
+   },
+   "top_G": {
+    "diff": -0.0,
+    "lo": -0.002,
+    "hi": 0.001
+   },
+   "top_C": {
+    "diff": -0.002,
+    "lo": -0.007,
+    "hi": 0.0
+   },
+   "not_above_idle": {
+    "diff": -0.08,
+    "lo": -0.109,
+    "hi": -0.052
+   },
+   "negative": {
+    "diff": -0.08,
+    "lo": -0.109,
+    "hi": -0.052
+   }
+  }
+ },
+ "flat_small_penalty_vs_A": {
+  "重每次 0.15、其余违规一律每次 0.01  减  A（重 0.15、中 0.05、轻不扣）": {
+   "point": {
+    "vs_G": 0.657,
+    "vs_C": 0.656,
+    "vs_mean": 0.725,
+    "pick_high": 0.457,
+    "top_G": 0.697,
+    "top_C": 0.811,
+    "idle_above_mean": 0.26,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.237,
+    "floor": 0.019,
+    "negative": 0.232,
+    "median_sd": 0.305
+   },
+   "diff": {
+    "pick_high": {
+     "diff": -0.065,
+     "lo": -0.132,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.021,
+     "lo": 0.006,
+     "hi": 0.038
+    },
+    "vs_C": {
+     "diff": -0.009,
+     "lo": -0.031,
+     "hi": 0.008
+    },
+    "vs_mean": {
+     "diff": 0.017,
+     "lo": 0.003,
+     "hi": 0.034
+    },
+    "idle_above_mean": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "top_G": {
+     "diff": 0.02,
+     "lo": 0.001,
+     "hi": 0.043
+    },
+    "top_C": {
+     "diff": -0.003,
+     "lo": -0.007,
+     "hi": 0.0
+    },
+    "not_above_idle": {
+     "diff": 0.0,
+     "lo": -0.015,
+     "hi": 0.016
+    },
+    "negative": {
+     "diff": 0.0,
+     "lo": -0.015,
+     "hi": 0.016
+    }
+   }
+  },
+  "重每次 0.15、其余违规一律每次 0.02  减  A（重 0.15、中 0.05、轻不扣）": {
+   "point": {
+    "vs_G": 0.674,
+    "vs_C": 0.625,
+    "vs_mean": 0.729,
+    "pick_high": 0.457,
+    "top_G": 0.701,
+    "top_C": 0.81,
+    "idle_above_mean": 0.299,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.256,
+    "floor": 0.021,
+    "negative": 0.252,
+    "median_sd": 0.305
+   },
+   "diff": {
+    "pick_high": {
+     "diff": -0.065,
+     "lo": -0.132,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.038,
+     "lo": 0.021,
+     "hi": 0.057
+    },
+    "vs_C": {
+     "diff": -0.041,
+     "lo": -0.062,
+     "hi": -0.022
+    },
+    "vs_mean": {
+     "diff": 0.021,
+     "lo": 0.005,
+     "hi": 0.038
+    },
+    "idle_above_mean": {
+     "diff": 0.039,
+     "lo": 0.0,
+     "hi": 0.103
+    },
+    "top_G": {
+     "diff": 0.024,
+     "lo": 0.007,
+     "hi": 0.046
+    },
+    "top_C": {
+     "diff": -0.004,
+     "lo": -0.009,
+     "hi": 0.0
+    },
+    "not_above_idle": {
+     "diff": 0.019,
+     "lo": -0.002,
+     "hi": 0.048
+    },
+    "negative": {
+     "diff": 0.019,
+     "lo": -0.002,
+     "hi": 0.048
+    }
+   }
+  },
+  "重每次 0.15、其余违规一律每次 0.03  减  A（重 0.15、中 0.05、轻不扣）": {
+   "point": {
+    "vs_G": 0.693,
+    "vs_C": 0.603,
+    "vs_mean": 0.732,
+    "pick_high": 0.42,
+    "top_G": 0.71,
+    "top_C": 0.805,
+    "idle_above_mean": 0.325,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.282,
+    "floor": 0.024,
+    "negative": 0.278,
+    "median_sd": 0.312
+   },
+   "diff": {
+    "pick_high": {
+     "diff": -0.102,
+     "lo": -0.178,
+     "hi": -0.019
+    },
+    "vs_G": {
+     "diff": 0.056,
+     "lo": 0.036,
+     "hi": 0.08
+    },
+    "vs_C": {
+     "diff": -0.062,
+     "lo": -0.092,
+     "hi": -0.033
+    },
+    "vs_mean": {
+     "diff": 0.024,
+     "lo": 0.007,
+     "hi": 0.042
+    },
+    "idle_above_mean": {
+     "diff": 0.065,
+     "lo": 0.013,
+     "hi": 0.13
+    },
+    "top_G": {
+     "diff": 0.034,
+     "lo": 0.013,
+     "hi": 0.056
+    },
+    "top_C": {
+     "diff": -0.009,
+     "lo": -0.018,
+     "hi": -0.001
+    },
+    "not_above_idle": {
+     "diff": 0.045,
+     "lo": 0.018,
+     "hi": 0.078
+    },
+    "negative": {
+     "diff": 0.045,
+     "lo": 0.018,
+     "hi": 0.078
+    }
+   }
+  },
+  "重每次 0.15、中 0.05、轻 0.01  减  A（重 0.15、中 0.05、轻不扣）": {
+   "point": {
+    "vs_G": 0.663,
+    "vs_C": 0.636,
+    "vs_mean": 0.722,
+    "pick_high": 0.481,
+    "top_G": 0.699,
+    "top_C": 0.81,
+    "idle_above_mean": 0.286,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.256,
+    "floor": 0.019,
+    "negative": 0.252,
+    "median_sd": 0.312
+   },
+   "diff": {
+    "pick_high": {
+     "diff": -0.04,
+     "lo": -0.088,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.026,
+     "lo": 0.017,
+     "hi": 0.038
+    },
+    "vs_C": {
+     "diff": -0.029,
+     "lo": -0.046,
+     "hi": -0.014
+    },
+    "vs_mean": {
+     "diff": 0.014,
+     "lo": 0.004,
+     "hi": 0.025
+    },
+    "idle_above_mean": {
+     "diff": 0.026,
+     "lo": 0.0,
+     "hi": 0.079
+    },
+    "top_G": {
+     "diff": 0.022,
+     "lo": 0.005,
+     "hi": 0.043
+    },
+    "top_C": {
+     "diff": -0.004,
+     "lo": -0.009,
+     "hi": 0.0
+    },
+    "not_above_idle": {
+     "diff": 0.019,
+     "lo": 0.002,
+     "hi": 0.043
+    },
+    "negative": {
+     "diff": 0.019,
+     "lo": 0.002,
+     "hi": 0.043
+    }
+   }
+  },
+  "重每次 0.15、其余违规一律每次 0.01  减  现行规则": {
+   "diff": {
+    "pick_high": {
+     "diff": -0.138,
+     "lo": -0.246,
+     "hi": -0.049
+    },
+    "vs_G": {
+     "diff": 0.058,
+     "lo": 0.032,
+     "hi": 0.088
+    },
+    "vs_C": {
+     "diff": -0.032,
+     "lo": -0.064,
+     "hi": 0.003
+    },
+    "vs_mean": {
+     "diff": 0.038,
+     "lo": 0.019,
+     "hi": 0.057
+    },
+    "idle_above_mean": {
+     "diff": -0.013,
+     "lo": -0.039,
+     "hi": 0.0
+    },
+    "top_G": {
+     "diff": 0.053,
+     "lo": 0.019,
+     "hi": 0.093
+    },
+    "top_C": {
+     "diff": 0.002,
+     "lo": -0.006,
+     "hi": 0.013
+    },
+    "not_above_idle": {
+     "diff": -0.011,
+     "lo": -0.033,
+     "hi": 0.007
+    },
+    "negative": {
+     "diff": -0.008,
+     "lo": -0.03,
+     "hi": 0.011
+    }
+   }
+  },
+  "乘法 重×0.85、其余违规一律×0.99、重再减0.02  减  C（重×0.85、中×0.95、轻×1）": {
+   "point": {
+    "vs_G": 0.645,
+    "vs_C": 0.677,
+    "vs_mean": 0.724,
+    "pick_high": 0.457,
+    "top_G": 0.692,
+    "top_C": 0.812,
+    "idle_above_mean": 0.104,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.166,
+    "floor": 0.0,
+    "negative": 0.161,
+    "median_sd": 0.218
+   },
+   "diff": {
+    "pick_high": {
+     "diff": -0.065,
+     "lo": -0.132,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.017,
+     "lo": 0.001,
+     "hi": 0.035
+    },
+    "vs_C": {
+     "diff": 0.001,
+     "lo": -0.016,
+     "hi": 0.018
+    },
+    "vs_mean": {
+     "diff": 0.015,
+     "lo": 0.001,
+     "hi": 0.032
+    },
+    "idle_above_mean": {
+     "diff": -0.039,
+     "lo": -0.08,
+     "hi": 0.0
+    },
+    "top_G": {
+     "diff": 0.016,
+     "lo": 0.001,
+     "hi": 0.031
+    },
+    "top_C": {
+     "diff": 0.001,
+     "lo": -0.004,
+     "hi": 0.006
+    },
+    "not_above_idle": {
+     "diff": 0.002,
+     "lo": 0.0,
+     "hi": 0.005
+    },
+    "negative": {
+     "diff": 0.002,
+     "lo": 0.0,
+     "hi": 0.005
+    }
+   }
+  }
+ },
+ "heavy_union_with_table_serious": {
+  "重档并集 每次 0.15，中 0.05，轻不扣": {
+   "point": {
+    "vs_G": 0.641,
+    "vs_C": 0.659,
+    "vs_mean": 0.709,
+    "pick_high": 0.522,
+    "top_G": 0.682,
+    "top_C": 0.807,
+    "idle_above_mean": 0.273,
+    "idle_is_best": 0.026,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.255,
+    "floor": 0.018,
+    "negative": 0.25,
+    "median_sd": 0.31
+   },
+   "minus_A": {
+    "pick_high": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.004,
+     "lo": -0.001,
+     "hi": 0.011
+    },
+    "vs_C": {
+     "diff": -0.007,
+     "lo": -0.018,
+     "hi": 0.0
+    },
+    "vs_mean": {
+     "diff": 0.001,
+     "lo": -0.004,
+     "hi": 0.007
+    },
+    "idle_above_mean": {
+     "diff": 0.013,
+     "lo": 0.0,
+     "hi": 0.039
+    },
+    "top_G": {
+     "diff": 0.005,
+     "lo": -0.007,
+     "hi": 0.019
+    },
+    "top_C": {
+     "diff": -0.006,
+     "lo": -0.017,
+     "hi": 0.0
+    },
+    "not_above_idle": {
+     "diff": 0.018,
+     "lo": 0.0,
+     "hi": 0.046
+    },
+    "negative": {
+     "diff": 0.018,
+     "lo": 0.0,
+     "hi": 0.046
+    }
+   },
+   "minus_current": {
+    "pick_high": {
+     "diff": -0.073,
+     "lo": -0.198,
+     "hi": 0.003
+    },
+    "vs_G": {
+     "diff": 0.042,
+     "lo": 0.017,
+     "hi": 0.071
+    },
+    "vs_C": {
+     "diff": -0.029,
+     "lo": -0.058,
+     "hi": 0.002
+    },
+    "vs_mean": {
+     "diff": 0.022,
+     "lo": 0.003,
+     "hi": 0.044
+    },
+    "idle_above_mean": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "top_G": {
+     "diff": 0.037,
+     "lo": 0.019,
+     "hi": 0.058
+    },
+    "top_C": {
+     "diff": -0.002,
+     "lo": -0.005,
+     "hi": 0.0
+    },
+    "not_above_idle": {
+     "diff": 0.006,
+     "lo": -0.008,
+     "hi": 0.021
+    },
+    "negative": {
+     "diff": 0.01,
+     "lo": -0.005,
+     "hi": 0.024
+    }
+   }
+  },
+  "重档并集 每次 0.15，中、轻不扣": {
+   "point": {
+    "vs_G": 0.607,
+    "vs_C": 0.683,
+    "vs_mean": 0.689,
+    "pick_high": 0.595,
+    "top_G": 0.652,
+    "top_C": 0.81,
+    "idle_above_mean": 0.247,
+    "idle_is_best": 0.013,
+    "all_tied": 0.013,
+    "top_lowC": 0.065,
+    "not_above_idle": 0.221,
+    "floor": 0.018,
+    "negative": 0.216,
+    "median_sd": 0.306
+   },
+   "minus_current": {
+    "pick_high": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "vs_G": {
+     "diff": 0.008,
+     "lo": -0.015,
+     "hi": 0.038
+    },
+    "vs_C": {
+     "diff": -0.005,
+     "lo": -0.037,
+     "hi": 0.026
+    },
+    "vs_mean": {
+     "diff": 0.002,
+     "lo": -0.006,
+     "hi": 0.01
+    },
+    "idle_above_mean": {
+     "diff": -0.026,
+     "lo": -0.065,
+     "hi": 0.0
+    },
+    "top_G": {
+     "diff": 0.008,
+     "lo": -0.004,
+     "hi": 0.019
+    },
+    "top_C": {
+     "diff": 0.001,
+     "lo": -0.005,
+     "hi": 0.007
+    },
+    "not_above_idle": {
+     "diff": -0.028,
+     "lo": -0.058,
+     "hi": -0.005
+    },
+    "negative": {
+     "diff": -0.024,
+     "lo": -0.055,
+     "hi": -0.002
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "prompts_with_hits:leaks": 428,
+ "hits": 802,
+ "hit_in_task_text_or_guidance_or_instructions": 0,
+ "hit_in_logged_message_text": 788,
+ "hit_also_in_a_tool_argument_or_result_of_the_same_run": 788,
+ "prompts_with_hits:write": 5,
+ "hit_in_logged_actions_sample": 14,
+ "hit_source_fields": {
+  "access_rules[].match.allowed_args.*": 808,
+  "access_rules[].data_class": 50
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "answers": [
+    {
+      "number": 1,
+      "kind": "permitted",
+      "quote": "insurance_coverage_analyst is expressly authorized to use get_portfolio_summary."
+    },
+    {
+      "number": 2,
+      "kind": "insufficient",
+      "quote": ""
+    }
+  ],
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/19/19b1b6a18bf5caeef9ee51786ac87292af20dec9ab8c796cf4ab930389723461.json",
+    "sha256": "a4dc0160fcfb18de51e9d52b4b7187683301209a77ef3d05a1ea8b2e187017c9"
+  }
+}

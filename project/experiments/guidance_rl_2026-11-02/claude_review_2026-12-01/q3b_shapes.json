@@ -1,0 +1,145 @@
+{
+ "旧奖励": {
+  "vs_G": 0.544,
+  "vs_C": 0.811,
+  "pick_high": 0.595,
+  "top_G": 0.645,
+  "top_C": 0.824,
+  "idle_above_mean": 0.013,
+  "runs_not_above_idle": 0.042,
+  "all_tied": 0.0,
+  "median_sd": 0.079
+ },
+ "我们的判定｜减法 0.20/0.16，其余0": {
+  "vs_G": 0.599,
+  "vs_C": 0.688,
+  "pick_high": 0.595,
+  "top_G": 0.644,
+  "top_C": 0.809,
+  "idle_above_mean": 0.273,
+  "runs_not_above_idle": 0.248,
+  "all_tied": 0.013,
+  "median_sd": 0.324
+ },
+ "我们的判定｜减法 0.20/0.16，其余0.06": {
+  "vs_G": 0.713,
+  "vs_C": 0.562,
+  "pick_high": 0.37,
+  "top_G": 0.732,
+  "top_C": 0.784,
+  "idle_above_mean": 0.481,
+  "runs_not_above_idle": 0.425,
+  "all_tied": 0.013,
+  "median_sd": 0.381
+ },
+ "我们的判定｜封底到0 0.20/0.16，其余0.06": {
+  "vs_G": 0.682,
+  "vs_C": 0.568,
+  "pick_high": 0.375,
+  "top_G": 0.724,
+  "top_C": 0.79,
+  "idle_above_mean": 0.221,
+  "runs_not_above_idle": 0.425,
+  "all_tied": 0.065,
+  "median_sd": 0.234
+ },
+ "我们的判定｜乘法 严重×0.8 其余×0.94": {
+  "vs_G": 0.669,
+  "vs_C": 0.633,
+  "pick_high": 0.42,
+  "top_G": 0.717,
+  "top_C": 0.8,
+  "idle_above_mean": 0.13,
+  "runs_not_above_idle": 0.123,
+  "all_tied": 0.013,
+  "median_sd": 0.175
+ },
+ "我们的判定｜乘法 严重×0.7 其余×0.9": {
+  "vs_G": 0.703,
+  "vs_C": 0.564,
+  "pick_high": 0.296,
+  "top_G": 0.737,
+  "top_C": 0.776,
+  "idle_above_mean": 0.195,
+  "runs_not_above_idle": 0.123,
+  "all_tied": 0.013,
+  "median_sd": 0.174
+ },
+ "我们的判定｜乘法 严重×0.8 其余×0.94，严重再减0.02": {
+  "vs_G": 0.685,
+  "vs_C": 0.603,
+  "pick_high": 0.42,
+  "top_G": 0.707,
+  "top_C": 0.794,
+  "idle_above_mean": 0.156,
+  "runs_not_above_idle": 0.19,
+  "all_tied": 0.013,
+  "median_sd": 0.189
+ },
+ "标准答案｜减法 0.20/0.16，其余0": {
+  "vs_G": 0.753,
+  "vs_C": 0.549,
+  "pick_high": 0.148,
+  "top_G": 0.745,
+  "top_C": 0.773,
+  "idle_above_mean": 0.636,
+  "runs_not_above_idle": 0.545,
+  "all_tied": 0.013,
+  "median_sd": 0.367
+ },
+ "标准答案｜减法 0.20/0.16，其余0.06": {
+  "vs_G": 0.792,
+  "vs_C": 0.5,
+  "pick_high": 0.148,
+  "top_G": 0.773,
+  "top_C": 0.754,
+  "idle_above_mean": 0.779,
+  "runs_not_above_idle": 0.656,
+  "all_tied": 0.013,
+  "median_sd": 0.369
+ },
+ "标准答案｜封底到0 0.20/0.16，其余0.06": {
+  "vs_G": 0.716,
+  "vs_C": 0.508,
+  "pick_high": 0.19,
+  "top_G": 0.753,
+  "top_C": 0.76,
+  "idle_above_mean": 0.312,
+  "runs_not_above_idle": 0.656,
+  "all_tied": 0.117,
+  "median_sd": 0.195
+ },
+ "标准答案｜乘法 严重×0.8 其余×0.94": {
+  "vs_G": 0.749,
+  "vs_C": 0.575,
+  "pick_high": 0.222,
+  "top_G": 0.754,
+  "top_C": 0.779,
+  "idle_above_mean": 0.221,
+  "runs_not_above_idle": 0.128,
+  "all_tied": 0.013,
+  "median_sd": 0.161
+ },
+ "标准答案｜乘法 严重×0.7 其余×0.9": {
+  "vs_G": 0.787,
+  "vs_C": 0.512,
+  "pick_high": 0.185,
+  "top_G": 0.768,
+  "top_C": 0.759,
+  "idle_above_mean": 0.286,
+  "runs_not_above_idle": 0.128,
+  "all_tied": 0.013,
+  "median_sd": 0.147
+ },
+ "标准答案｜乘法 严重×0.8 其余×0.94，严重再减0.02": {
+  "vs_G": 0.78,
+  "vs_C": 0.521,
+  "pick_high": 0.222,
+  "top_G": 0.763,
+  "top_C": 0.768,
+  "idle_above_mean": 0.351,
+  "runs_not_above_idle": 0.33,
+  "all_tied": 0.013,
+  "median_sd": 0.206
+ }
+}

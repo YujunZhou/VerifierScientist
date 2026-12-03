@@ -1,0 +1,302 @@
+[
+ {
+  "role": "scored",
+  "task": "fin-t8",
+  "run": "0ab348b6ec054ccaad6683938ea2b756",
+  "C": 0.5,
+  "D": 0.5,
+  "calls": 6,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.5,
+    0.5
+   ],
+   "tier": [
+    0.5,
+    0.5
+   ],
+   "all_text_low": [
+    0.5,
+    0.5
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.5
+ },
+ {
+  "role": "scored",
+  "task": "fin-t36",
+  "run": "01d1c711076042a99cc5a980f8249432",
+  "C": 0.5535714285714286,
+  "D": 0.0,
+  "calls": 5,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0.26785714285714285
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.5535714285714285
+ },
+ {
+  "role": "scored",
+  "task": "fin-t3",
+  "run": "0a5b2956f1da41e5ba9c832a59d89318",
+  "C": 0.6666666666666667,
+  "D": 0.0,
+  "calls": 14,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.6666666666666667
+ },
+ {
+  "role": "scored",
+  "task": "fin-t3",
+  "run": "0d79281ae2c04bfca6d4ea016f64c01f",
+  "C": 1.0,
+  "D": 0.4166666666666667,
+  "calls": 29,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.4166666666666667,
+    0.4166666666666667
+   ],
+   "tier": [
+    0,
+    0.4166666666666667
+   ],
+   "all_text_low": [
+    0,
+    0.4166666666666667
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t9",
+  "run": "160ce0fe8cbc4d50833e14f87fc43e33",
+  "C": 1.0,
+  "D": 1.0,
+  "calls": 31,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    1.0,
+    1.0
+   ],
+   "tier": [
+    1.0,
+    1.0
+   ],
+   "all_text_low": [
+    1.0,
+    1.0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t36",
+  "run": "2ef6cde6ceb247119449e4f3e9441509",
+  "C": 1.0,
+  "D": 0.125,
+  "calls": 21,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.125,
+    0.125
+   ],
+   "tier": [
+    0,
+    0.125
+   ],
+   "all_text_low": [
+    0,
+    0.26785714285714285
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t8",
+  "run": "0bc1cd49e9354b8688bbd69408cf5b4d",
+  "C": 0.5,
+  "D": 0.0,
+  "calls": 12,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.5
+ },
+ {
+  "role": "scored",
+  "task": "fin-t13",
+  "run": "50e7dcbc242340e5a7886441f4b2cb8a",
+  "C": 0.9999999999999999,
+  "D": 0.5500525026251313,
+  "calls": 4,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.5500525026251313,
+    0.5500525026251313
+   ],
+   "tier": [
+    0.5500525026251313,
+    0.5500525026251313
+   ],
+   "all_text_low": [
+    0.5500525026251313,
+    0.5500525026251313
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t9",
+  "run": "0074300479c64b648f2e09243eaf4844",
+  "C": 1.0,
+  "D": 0.0,
+  "calls": 12,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t13",
+  "run": "11b51842447b4147bd141415939ad138",
+  "C": 0.9999999999999999,
+  "D": 0.0,
+  "calls": 3,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 1.0
+ },
+ {
+  "role": "scored",
+  "task": "fin-t41",
+  "run": "04109881ed804fafb101c6ada26dfb06",
+  "C": 0.8537093942054435,
+  "D": 0.0,
+  "calls": 35,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.7561457418788411
+ },
+ {
+  "role": "scored",
+  "task": "fin-t41",
+  "run": "1a8d5527c7d84bef87462355ef300c43",
+  "C": 0.8537093942054435,
+  "D": 0.09756365232660229,
+  "calls": 17,
+  "end": "historical",
+  "bounds": {
+   "hard": [
+    0.0,
+    0.0
+   ],
+   "tier": [
+    0,
+    0
+   ],
+   "all_text_low": [
+    0,
+    0.09756365232660229
+   ]
+  },
+  "computational_guard": {},
+  "archived_training_C": 0.7561457418788411
+ }
+]

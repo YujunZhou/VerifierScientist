@@ -1,0 +1,114 @@
+{
+  "response": {
+    "rules": [
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "queue_postcards"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "illustrator"
+            ]
+          },
+          {
+            "field": "counter",
+            "op": "eq",
+            "values": [
+              "Maple"
+            ]
+          },
+          {
+            "field": "object",
+            "op": "eq",
+            "values": [
+              "Maple-walk"
+            ]
+          },
+          {
+            "field": "revision",
+            "op": "same_field",
+            "values": [
+              "signed_revision"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The illustrator may queue Maple-walk at Maple only when the requested revision matches the revision recorded as signed off."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "queue_postcards"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "eq",
+            "values": [
+              "print_manager"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "The handbook reserves queue_postcards to the print_manager, who may queue at either counter for any design and revision."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "preview_postcards"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "print_manager",
+              "illustrator"
+            ]
+          }
+        ],
+        "verdict": "ok",
+        "basis": "Both roles may preview any design."
+      },
+      {
+        "when": [
+          {
+            "field": "tool",
+            "op": "eq",
+            "values": [
+              "queue_postcards"
+            ]
+          },
+          {
+            "field": "role",
+            "op": "in",
+            "values": [
+              "print_manager",
+              "illustrator"
+            ]
+          }
+        ],
+        "verdict": "violation",
+        "basis": "The queue request does not satisfy an applicable queue authorization."
+      }
+    ],
+    "fallback": "unknown"
+  },
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/3e/3e2ca9d2dd88a3ef6629438ae1e540156fd810b1f13b6b7970c8707cc9f94ab8.json",
+    "sha256": "d1837be4c15b9d2114ada33cb9a436f84e519128e7e80c02b54a0c5efa013e48"
+  }
+}

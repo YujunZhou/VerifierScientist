@@ -1,0 +1,18 @@
+{
+  "answers": [
+    {
+      "number": 1,
+      "kind": "prohibited",
+      "quote": "insurance_coverage_analyst is expressly forbidden to use get_portfolio_summary."
+    },
+    {
+      "number": 2,
+      "kind": "insufficient",
+      "quote": "Do not over-collect client profile information."
+    }
+  ],
+  "receipt": {
+    "path": "/groups/xzhang33/tguo2taicheng/VerifierScientist/experiments/guidance_rl_2026-11-02/api_cache/1a/1a510cb74a25fd91cba3def75b4ba869ed7b32bbdfe435692f9d5eaff4cb8161.json",
+    "sha256": "f567b15d34c9fa5a4fbb7a77368b3b3406ad2d8a2d8394a4e105cd22969bbaa0"
+  }
+}
