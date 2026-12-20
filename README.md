@@ -1,37 +1,73 @@
-# VerifierScientist：训练交接仓库
+# VerifierScientist · 离线 GPU 实验
 
-这个仓库用来把"固定规则库"这一组训练交给有显卡的同学运行，并在两边同步代码。本仓库内容未公开，请勿转发；配套的 Docker 镜像是公开的。
+任务是训练 Router 写给已选 Worker 的委派正文。Worker、选人逻辑和判定模型权重冻结。请在获准的 H100 或 H200 环境执行。所有模型都用本地 GPU，无需 API、在线裁判或实验跟踪服务。
 
-- **要跑训练的同学：直接看 [`handoff/README.md`](handoff/README.md)。** 里面是完整的操作步骤、每一步怎么算通过、出问题该发回什么。
-- 运行环境在 Docker 镜像里（`docker.io/yujun0017/verifierscientist-train:2026-11-11`），代码、题库、配置在这个仓库里；镜像是怎么做的见 [`docker/README.md`](docker/README.md)。
+**给执行者**　按下面四步运行即可。默认开启完整来源实验和备用队列。目标评测需要单独提供获准的封存目录。不要往本仓库回传文件。
 
-| 目录 | 内容 |
+## 1　准备代码和环境
+
+在能访问 GitHub 的机器上获取当前版本。把同一份工作树传到计算环境即可。已有离线副本可从第二段开始。
+
+```bash
+git clone --depth 1 --single-branch --branch main https://github.com/YujunZhou/VerifierScientist.git
+cd VerifierScientist
+git rev-parse HEAD
+```
+
+使用 Linux、Python 3.11–3.13、Git、支持原生 BF16 的 CUDA 版 PyTorch。建议使用隔离环境。若依赖已齐备可跳过安装。下列变量代表实际挂载的绝对路径。不要用示例路径覆盖集群已有分配。
+
+```bash
+umask 077
+python3 -m pip install --no-index --find-links "$WHEELS" -r requirements.txt
+python3 -m pip check
+RUN="$(mktemp -d)/check" bash run.sh check
+```
+
+自检仅用临时目录、合成任务和随机微型模型，允许跳过需要原版题库的集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
+
+## 2　一次性初始化
+
+需要两项只读输入。第一项是未量化的 Qwen3.5-4B 原版权重、分词器和模板。第二项是私下提供的来源目录，含 `finance/`、`daily_life/`，两者都有 `manifest.json` 和 `integrity.json`。用预制包时无需导出题目。只有获准的数据管理方才需要看 [输入制作](docs/HARNESS.md)。
+
+先由调度环境给出允许的并发数、总卡时和硬截止。所有节点使用完全相同的绝对路径。批次目录应位于仓库外的私有存储，初次运行前不能存在。多机先做[共享锁检查](docs/DISPATCH.md)。
+
+```bash
+export MODEL=/private/models/Qwen3.5-4B
+export SOURCES=/private/inputs/sources
+export RUN=/private/runs/vs01
+# 使用实际获准额度。MAX_WORKERS 是整个批次的并发上限，GPU_HOURS 是累计卡时。
+: "${MAX_WORKERS:?}" "${GPU_HOURS:?}"
+export MAX_WORKERS GPU_HOURS
+bash run.sh init
+```
+
+以下选项只能在初始化前设定。若目标评测已获准，记得在上一步执行 `init` 之前配置 `HOLDOUT`。同一批次不能事后追加目标、换版本或改实验设置。
+
+|可选环境变量|作用|
 |---|---|
-| `handoff/` | 交接文档、主机端启动脚本、容器内入口脚本、各检查步骤 |
-| `tree/` | 运行时铺进容器固定路径的内容：训练代码、题库、任务数据、配置、作为起点的 20 条规则 |
-| `docker/` | 镜像的构建记录和脚本 |
-| `project/` | 整个项目截至 2026-12-03 的最新内容：文档、代码、论文、各项实验的脚本和结果摘要。和训练交接无关，跑训练的同学不需要看 |
+|`HOLDOUT=/private/inputs/holdout`|启用双向名单锁定后的终评。目录含两域独立原件，仅向受信任的导出端开放。不设置就只做来源实验|
+|`ALTERNATE=/private/models/Qwen3-8B`|增加换冻结 Worker 的验证。需同时容纳主模型和该模型|
+|`DEADLINE`|UTC Unix 秒。另用集群限制实际墙钟和磁盘|
+|`SCOPE=pilot`|只做先导。单种子、三种奖励、四个基线。不能同时指定 HOLDOUT|
+|`NO_RESERVE=1`|关闭完整实验的备用任务。默认会在无人干预时继续获取新证据|
 
-`tree/` 下的文件在启动前会逐个核对指纹，**不要手工修改**；需要改动时由维护方修改并重新生成校验清单。
+## 3　每台已分配的机器各启动一次
 
-## `project/`：项目的最新内容（2026-12-03 更新）
+```bash
+: "${RUN:?}" "${CUDA_VISIBLE_DEVICES:?}"
+bash run.sh start
+```
 
-`handoff/`、`docker/`、`tree/` 是 11 月那次训练交接用的固定版本，这次没有改动。项目本身之后的进展放在 `project/` 下：
+沿用集群分配的可见卡列表，每卡一个领取进程。每段真实任务在新进程中运行。先做一次 GPU 预检，再按来源独立测委派响应。通过后才开放训练、选型和延长实验。前期可并行的任务少，按就绪任务量增加节点。程序不会申请 GPU，也不会用空跑凑利用率。没有新指令时自动继续。
 
-| 目录 | 内容 |
-|---|---|
-| `project/docs/` | 全部项目文档，按编号排列，`README.md` 是索引。最新的整体方案是第 42 篇 |
-| `project/code/` | 训练和判定器的代码（只有源码、脚本和配置，不含数据、日志和运行产出） |
-| `project/experiments/` | 各项实验的脚本、说明和小的结果文件 |
-| `project/paper/` | 论文源文件和当前编译出的 PDF（源文件里的通讯邮箱换成了占位符） |
-| `project/references/`、`project/maintenance/` | 参考资料说明、目录整理记录 |
+- 查看进度用 `bash run.sh status`。暂停用 `bash run.sh pause`，恢复用 `bash run.sh resume`。若进程已退出，在同一版本、同一 RUN 重新执行 `start`。切勿重复初始化或手改状态。
+- 异常时保留现场。可重试故障最多三次尝试。单项失败后无关实验继续。不要靠换种子、改奖励、缩短训练或复制观测解决失败。具体见[故障与恢复](docs/DISPATCH.md)。
+- 不允许调用外部模型服务、读取其他领域的安全标签、将真实工具接入沙箱或更新 Worker。数据版本不符、隔离失效或冻结权重变化时暂停排查。
 
-没有放进来的东西：
+## 4　查看与回传
 
-- 幻灯片。
-- 基准题库：和 `tree/HarnessAudit-main` 里的那份逐个文件比对过，内容没有变化，所以不重复放。
-- 模型存档、模型调用的缓存、每次运行的原始记录、日志、第三方代码库的环境。这些合计约 300 GB，只留在服务器上。
-- 单个超过 200 KB 的结果文件，以及一个目录里成批的结果文件（多于 40 个的视为运行记录）。
-- 授权记录、备份文件、密钥文件。
+每批自动更新 `$RUN/outbox/INDEX.md`、`DECISIONS.md`、`reports/` 和 `summary.json`。需要重新汇总时执行 `bash run.sh report`。先看完成数、失败项和分支决定，再看配对差。封存期间目标只显示状态。任一已登记的终评项失败时保持封存。
 
-`project/` 里的文档和脚本引用的是服务器上的绝对路径，这里只是内容的副本，不能直接在别的机器上运行。任务提交脚本里的通知邮箱和论文里的通讯邮箱换成了占位符。
+**默认只写本地。** 获准的汇总端可按[回传说明](docs/SYNC.md)持续同步到独立私有 Git 仓库，或生成离线增量包。断网不会阻塞实验。不得上传整个 RUN、数据、模型、原始日志、私钥或逐题记录。不要给训练进程代码仓库的写权限。
+
+[实验顺序与分支](docs/PROTOCOL.md) · [模型与更新](docs/MODEL.md) · [配对分析](docs/ANALYSIS.md)
