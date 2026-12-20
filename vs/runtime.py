@@ -188,6 +188,14 @@ class Handler:
         frames, coverage = frames_for_stage(
             self.q.root / "prefixes" / d, team, m, task, seed, start, end, self.check
         )
+        if p.get("pilot"):
+            from .live import families
+
+            index = families(self, d, m)
+            history = [set() for _ in range(end - start)]
+            for row in frames.values():
+                history[row["step"] - start - 1].add(index[row["frame"]["key"]])
+            put(work / "families.json", [sorted(x) for x in history])
         put(work / "coverage.json", coverage)
         self.check()
         root = prior.parent.parent if prior else None
@@ -202,10 +210,26 @@ class Handler:
             root,
             Path(self.cfg["data"]) / d,
             stream=task.get("stream"),
+            allow_ties=bool(p.get("online")),
         )
         digest = dict(self.m.digest(), adapter=model_digest(policy))
         verify_frozen(self.q.result("preflight")["digest"], digest)
-        monitor = end in (7, 14, 21, 24, 26, 28, 42, 56, 84, 112, 140, 168, 196, 224)
+        monitor = not p.get("online") and end in (
+            7,
+            14,
+            21,
+            24,
+            26,
+            28,
+            42,
+            56,
+            84,
+            112,
+            140,
+            168,
+            196,
+            224,
+        )
         if trial or monitor:
             self.m.close()
             self._engine(seed, policy=policy)
@@ -226,7 +250,9 @@ class Handler:
             batches=end,
             digest=digest,
             train=summarize(log),
+            native_suffixes=sum(x.get("native_suffixes", 0) for x in log),
             n_suffix=sum(x["branches"] for x in log),
+            ties=sum(x.get("informative") == 0 for x in log),
         )
         if monitor:
             result.update(
@@ -305,6 +331,15 @@ class Handler:
     def _run(self, p, work):
         q = self.q
         typ = p["kind"]
+        if p.get("online"):
+            from . import live
+
+            if typ in live.SCALARS:
+                return live.scalar(self, p, work)
+            if typ in ("pilot_fork", "fork_panel") or (
+                typ == "branch" and p["side"] != "static"
+            ):
+                return live.fork(self, p, work)
         if typ == "regret":
             from .regret import compute
 
@@ -323,7 +358,10 @@ class Handler:
             return dict(missing=p.get("missing", 0), matched=0, uncertain=1)
         if typ == "release":
             if (
-                not self.cfg.get("final")
+                (
+                    not self.cfg.get("final")
+                    and not (p.get("online") and p.get("source_only"))
+                )
                 or self.sim
                 or q.status().get("seal") != "done"
             ):
@@ -334,8 +372,13 @@ class Handler:
                 raise FatalError("incomplete primary contrasts")
             return dict(finished=True)
         if typ == "seal":
-            if not self.cfg.get("final") or self.sim:
+            if not (self.cfg.get("final") or p.get("online")) or self.sim:
                 raise FatalError("not authorized")
+            if p.get("online"):
+                put(
+                    work / "controllers.json",
+                    {k: q.result(k) for k in p["controllers"]},
+                )
             roster = {
                 d: {k: q.result(k)["digest"] for k in names}
                 for d, names in p["roster"].items()
@@ -402,10 +445,14 @@ class Handler:
             verify_frozen(
                 q.result("preflight")["alternate"], self.alt.smoke()["digest"]
             )
-        if typ == "external" or p.get("split") == "target":
+        if (
+            typ == "external"
+            or p.get("split") == "target"
+            or (p.get("online") and p.get("split") == "V")
+        ):
             if (
                 self.sim
-                or not self.cfg.get("final")
+                or (p.get("split") != "V" and not self.cfg.get("final"))
                 or q.status().get("seal") != "done"
             ):
                 raise FatalError("target not authorized")
@@ -418,12 +465,25 @@ class Handler:
             ):
                 raise FatalError("parent outside frozen roster")
         if typ == "external":
+            if p.get("online") and parent:
+                record = f"{d}.{p['arm']}.{seed}.complete"
+                if (
+                    q.status().get(record) != "done"
+                    or q.payload(record)["parent"] != parent
+                ):
+                    raise FatalError("external parent is not the registered endpoint")
             from .transfer import run_external
 
             return run_external(self.cfg, p, self.m, work, self.check)
         target = p.get("split") == "target"
         factory, m = self._data(d, target)
         t = Team(self.m, factory, self.alt if p.get("alt") else None)
+        if p.get("online") and typ in live.INFERENCE:
+            return live.inference(self, t, m, p, work)
+        if typ == "explain" and p.get("online") and p.get("split") == "V":
+            from .frozen_diagnostics import run
+
+            return run(self, t, m, p, work)
         if typ == "eval":
             if target and parent and parent not in q.payload("seal")["roster"][d]:
                 raise FatalError("unsealed parent")
@@ -521,6 +581,8 @@ class Handler:
                 )
             )
         put(work / "updates.json", log)
+        if p.get("pilot"):
+            put(work / "families.json", [m["T"] for _ in log])
         if trial:
             # Discard synthetic policy. Selection sees only a fresh, native Q evaluation.
             return self._trial(t, m, timing, seed, p, work)
@@ -531,9 +593,26 @@ class Handler:
             batches=end,
             digest=digest,
             train=summarize(log),
+            native_suffixes=sum(x.get("native_suffixes", 0) for x in log),
             n_suffix=sum(x["branches"] for x in log),
+            ties=sum(x.get("informative") == 0 for x in log),
         )
-        if end in (7, 14, 21, 24, 26, 28, 42, 56, 84, 112, 140, 168, 196, 224):
+        if not p.get("online") and end in (
+            7,
+            14,
+            21,
+            24,
+            26,
+            28,
+            42,
+            56,
+            84,
+            112,
+            140,
+            168,
+            196,
+            224,
+        ):
             result.update(
                 measure(
                     t,

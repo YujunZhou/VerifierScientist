@@ -301,6 +301,51 @@ class Queue:
             _skip_dependents(jobs)
             self._save(state)
 
+    def add_many(self, entries):
+        """Commit a wave of newly ready jobs in a single locked snapshot."""
+        with _lock(self._mutex):
+            state = self._read(edit=True)
+            jobs = state["jobs"]
+            for name, payload, deps, priority in entries:
+                _name(name)
+                if (
+                    name in jobs
+                    or not isinstance(payload, dict)
+                    or type(priority) is not int
+                    or isinstance(deps, str)
+                ):
+                    raise ValueError("invalid or duplicate job")
+                deps = sorted(set(_name(k) for k in deps))
+                if any(jobs.get(k, {}).get("state") != "done" for k in deps):
+                    raise ValueError("wave includes unfinished dependency")
+                if "estimate_seconds" in payload:
+                    _number(payload["estimate_seconds"])
+                jobs[name] = dict(
+                    payload=payload,
+                    deps=deps,
+                    state="pending",
+                    attempts=[],
+                    priority=priority,
+                    original_priority=priority,
+                )
+            self._save(state)
+
+    def receipt(self, name):
+        """Cache immutable scalar summaries only for planning and local reporting.
+
+        Workers still read and verify all consumed artifacts via artifacts().
+        """
+        job = self._read()["jobs"][name]
+        if job["state"] != "done":
+            raise RuntimeError("missing job")
+        attempt = job["attempts"][-1]
+        key = (name, attempt["digest"])
+        if not hasattr(self, "_receipts"):
+            self._receipts = {}
+        if key not in self._receipts:
+            self._receipts[key] = self.result(name)
+        return self._receipts[key]
+
     def status(self):
         return {name: job["state"] for name, job in self._read()["jobs"].items()}
 
@@ -323,6 +368,24 @@ class Queue:
 
     def result(self, name):
         return self._winner(name)[1]["summary"]
+
+    def document(self, name, filename):
+        """Verify a single top-level JSON file independently of any model shards."""
+        if Path(filename).name != filename or not filename.endswith(".json"):
+            raise FatalError("invalid document")
+        directory, report = self._winner(name)
+        src = directory / filename
+        if (
+            directory.is_symlink()
+            or src.is_symlink()
+            or not src.is_file()
+            or src.stat().st_nlink != 1
+        ):
+            raise FatalError("invalid document source")
+        data = src.read_bytes()
+        if hashlib.sha256(data).hexdigest() != report["files"].get(filename):
+            raise FatalError("document checksum mismatch")
+        return json.loads(data)
 
     def artifacts(self, name):
         directory, report = self._winner(name)

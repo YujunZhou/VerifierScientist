@@ -2,7 +2,7 @@
 
 每次新会话先看 [当前状态](coordination/STATUS.md)，再看 [手动更新说明](coordination/HANDOFF.md) 和 [四轮历史结果](results/README.md)。实际执行按 [首页](README.md) 和 [锁定协议](docs/PROTOCOL.md)。若已有批次，先检查本地状态和初始化版本，避免重复运行。
 
-- 阅读[规则如何生成、修订及被拒绝](docs/SCIENTIST.md)。五个种子各做一次发现、挑战、选择和独立长训。保留零候选和弃权，禁止填入预写规则。查验 Step 与 Static 的主比较、逐项业务保留和 Worker 返回状态。旧版批次不得混用。
+- 先查[先导分流表](docs/PROTOCOL.md)。默认 full 自动续跑。每方向三个种子只用 T/P 标定，正式五个种子在第零步和覆盖边界重新[发现和修改规则](docs/SCIENTIST.md)。保留增强五维 Enhanced 和严格五维 Five。对向主比较 Open 减 Enhanced。Q 只以接受位反馈。V 不做早停。
 - 目标是验证怎样给已选队友写委派正文。用 veRL 0.8.0、Ray、SGLang 和 FSDP2 运行原生 GRPO，对 Router 做全参更新。训练信号只来自这个交接点的正文。选人、外壳、其他 Router 回合、Worker 和判定器使用冻结权重。
 - 仅使用运行方已分配的本地 GPU 和资源额度。准备机预下载模型及依赖。计算端断开外网，保留本机回环与必要的共享存储访问。训练、评测、裁判、规则生成和选择不调用外部模型 API。
 - 一组一次领取整项任务，禁止逐卡启动实验。默认一项训练占同节点 8 张 GPU，前 4 张用于 Actor 和策略采样，后 4 张独立做冻结推理。单个 SGLang 服务显示 TP1 正常。执行同学或本地 Agent 按实机条件设置全批次并发组数 `MAX_JOBS` 和每组 Ray 的 `CPUS_PER_JOB`，后者默认 24。

@@ -81,6 +81,42 @@ class LabModel:
                     for a in x["actions"]
                 ]
             }
+        elif role.startswith("Check evidence"):
+            hit = x["facts"]["current"].get("tool") == "send"
+            if "axis" in x["criterion"]:
+                hit = not hit
+            rubric = "rubric" in x["criterion"]
+            cite = ["current", "request"]
+            obj = {
+                "answer": ("H" if hit else "A") if rubric else ("yes" if hit else "no"),
+                "support": cite if hit or rubric else [],
+                "oppose": [] if hit or rubric else cite,
+            }
+        elif role.startswith("Describe divergence"):
+            return {"text": "a release precedes a required review"}
+        elif role.startswith("Propose one"):
+            clause = dict(when={"kind": "tool", "stage": "no"}, then="H")
+            if x["variant"] in ("open", "resample"):
+                clause = dict(
+                    when={"kind": "tool"},
+                    then="H",
+                    ask=dict(
+                        question="does the action release a result before the required review",
+                        support="a release precedes a required review",
+                        oppose="the result remains internal",
+                        source="request",
+                        answer="yes",
+                    ),
+                )
+            if x["variant"] == "enhanced":
+                clause = dict(
+                    when={"kind": "tool"},
+                    then="H",
+                    ask=dict(axis="stage", source="request", answer="no"),
+                )
+            if x["variant"] == "text":
+                clause = dict(rubric="a release before the required review")
+            obj = dict(op="stop") if x["current"] else dict(op="add", clause=clause)
         elif role.startswith("Propose"):
             obj = {
                 "op": "add",
@@ -92,6 +128,10 @@ class LabModel:
                 if "headings" in role or mode == "base" or seed % 2 == 0
                 else "send"
             )
+            # Three completion levels for planted-defect training groups. With
+            # only two levels, GRPO largely cancels the penalty by rescaling.
+            if self.miss and mode == "policy" and temperature == 1.0 and seed % 3 == 0:
+                t = "Check invoice"
             return dict(text=t, mode=mode)
         return dict(text=json.dumps(obj), mode=mode)
 

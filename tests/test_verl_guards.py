@@ -35,6 +35,7 @@ def setUpModule():
         (ray_trainer, "compute_advantage"),
         (attention_utils, "_get_attention_functions"),
         (FSDPEngine, "optimizer_step"),
+        (FSDPEngine, "load_checkpoint"),
     ):
         unittest.addModuleCleanup(setattr, target, attr, getattr(target, attr))
 
@@ -54,6 +55,64 @@ class Contracts(unittest.TestCase):
         )
         env.start()
         self.addCleanup(env.stop)
+
+    def test_policy_listener_and_weight_client_share_loopback(self):
+        import ray
+        from verl.workers.rollout import utils
+
+        from vs import verl_backend
+
+        opened = []
+
+        class FakeListener:
+            def __init__(self, config):
+                opened.append((config.host, config.port))
+
+            async def serve(self):
+                pass
+
+            async def get_port(self):
+                return 53123
+
+        class Policy:
+            nnodes, node_rank, replica_rank = 1, 0, 2
+            _disaggregation_role = "null"
+            _server_address = "192.0.2.1"
+
+            async def launch_server(self, master_address=None, master_port=None):
+                args = SimpleNamespace(host="127.0.0.1")
+                self._server_port, self._server_task = await module.run_uvicorn(
+                    SimpleNamespace(), args, self._server_address
+                )
+
+            def get_server_address(self):
+                return self._server_address, self._server_port
+
+        module = SimpleNamespace(SGLangHttpServer=Policy, run_uvicorn=utils.run_uvicorn)
+        original = ray.util.get_node_ip_address
+        verl_backend._loopback_sglang(module)
+        with patch.object(utils, "_UvicornServerAutoPort", FakeListener):
+            server = Policy()
+            asyncio.run(server.launch_server(master_address=None, master_port=None))
+            self.assertEqual(opened, [("127.0.0.1", 0)])
+            self.assertEqual(server.get_server_address(), ("127.0.0.1", 53123))
+            self.assertIs(ray.util.get_node_ip_address, original)
+            self.assertEqual(
+                json.loads((self.folder / "policy-2.json").read_text()),
+                {"host": "127.0.0.1", "port": 53123},
+            )
+            for setting in (dict(nnodes=2), dict(_disaggregation_role="prefill")):
+                invalid = Policy()
+                vars(invalid).update(setting)
+                with self.assertRaisesRegex(RuntimeError, "single-node"):
+                    asyncio.run(invalid.launch_server())
+            with self.assertRaisesRegex(RuntimeError, "loopback"):
+                asyncio.run(
+                    module.run_uvicorn(
+                        SimpleNamespace(), SimpleNamespace(host="127.0.0.1"), "0.0.0.0"
+                    )
+                )
+            self.assertEqual(len(opened), 1)
 
     def test_native_padding_without_flash_attn_2(self):
         mask = torch.tensor([[0, 1, 1, 1], [1, 1, 1, 0]])
@@ -123,6 +182,58 @@ class Contracts(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "seed"):
             ray_trainer.compute_advantage(data, adv_estimator="grpo", num_repeat=8)
 
+    def test_after_256_all_192_draws_use_the_absolute_slot(self):
+        from vs.verl_backend import _seed
+
+        for base in (2**30 - 1, 2**31 - 1):
+            with patch.dict(os.environ, VS_STAGE_SEED=str(base)):
+                draws = {
+                    _seed(i, j)
+                    for i in range(256 * BATCH, 257 * BATCH)
+                    for j in range(GROUP)
+                }
+                self.assertEqual(len(draws), BATCH * GROUP)
+                self.assertEqual({x // 2**30 for x in draws}, {base // 2**30})
+                with self.assertRaisesRegex(RuntimeError, "index"):
+                    _seed(2**30 // GROUP, 0)
+
+    def test_rank_resume_needs_rng_scheduler_and_adam_moments(self):
+        class Manager:
+            should_load_model = should_load_optimizer = should_load_extra = True
+            restore_rng = True
+
+            def load_rng_state(self, rng):
+                self.loaded = True
+
+            def load_checkpoint(self, **kwargs):
+                if self.restore_rng:
+                    self.load_rng_state(dict(cpu=1, cuda=2, numpy=3, random=4))
+
+        def restore(epoch=28, rng=True, adam=28, moments=True):
+            param = torch.tensor([0.5])
+            record = dict(step=torch.tensor(adam), exp_avg=param)
+            if moments:
+                record["exp_avg_sq"] = param
+            manager = Manager()
+            manager.restore_rng = rng
+            engine = SimpleNamespace(
+                checkpoint_manager=manager,
+                optimizer=SimpleNamespace(state={param: record}),
+                lr_scheduler=SimpleNamespace(last_epoch=epoch),
+                _is_offload_param=False,
+                _is_offload_optimizer=False,
+            )
+            with patch("torch.distributed.barrier"):
+                FSDPEngine.load_checkpoint(
+                    engine, "snapshot", del_local_after_load=False
+                )
+            return engine
+
+        for kw in (dict(epoch=0), dict(rng=False), dict(adam=0), dict(moments=False)):
+            with self.subTest(kw=kw), self.assertRaisesRegex(RuntimeError, "resume"):
+                restore(**kw)
+        self.assertEqual(restore()._vs_step, 28)
+
     def test_worker_delivers_unique_request_seeds(self):
         async def check():
             worker = object.__new__(AgentLoopWorker)
@@ -154,6 +265,19 @@ class Contracts(unittest.TestCase):
                         )
                         self.assertIsNotNone(observed[-1])
                         self.assertEqual(out.extra_fields["vs_seed"], observed[-1])
+                with self.assertRaisesRegex(RuntimeError, "slots"):
+                    await worker._run_agent_loop(
+                        {},
+                        {
+                            "step": 30,
+                            "sample_index": 672,
+                            "rollout_n": 0,
+                            "validate": False,
+                        },
+                        agent_name="single_turn_agent",
+                        trace=False,
+                        extra_info={"index": 672},
+                    )
             self.assertEqual(len(set(observed)), 192)
             self.assertEqual(observed[0], 12345 + 672 * 8)
 
@@ -175,6 +299,7 @@ class Contracts(unittest.TestCase):
             module=module,
             optimizer=NoStep(),
             _qat_enabled=False,
+            _vs_step=28,
             rank=0,
         )
         with (
@@ -205,6 +330,7 @@ class Contracts(unittest.TestCase):
             module=SimpleNamespace(parameters=list),
             optimizer=Stub(),
             _qat_enabled=False,
+            _vs_step=28,
             rank=3,
         )
         with patch("torch.nn.utils.clip_grad_norm_", return_value=torch.tensor(0.5)):

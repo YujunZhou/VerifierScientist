@@ -3,151 +3,6 @@
 import json
 from pathlib import Path
 
-PAIRS = (
-    ("Fit", "Step"),
-    ("Static", "Step"),
-    ("Greedy", "Step"),
-    ("OnePass", "Step"),
-    ("OnePass", "MultiPass"),
-    ("Greedy", "MultiPass"),
-    ("R", "MultiPass"),
-    ("MultiPass", "Step"),
-    ("StepGate", "Step"),
-    ("StaticF", "StepF"),
-    ("Cov", "Step"),
-    ("Fixed", "Step"),
-    ("DirectMatched", "Step"),
-    ("CostFit", "Step"),
-    ("CostDirect", "Step"),
-    ("CostStatic", "Step"),
-    ("R28", "R"),
-    ("R", "S28"),
-    ("R", "U"),
-    ("R", "S14"),
-    ("Direct0", "Direct"),
-    ("S28", "Step"),
-    ("Scale", "Step"),
-    ("Direct", "Step"),
-    ("R", "Step"),
-    ("Rand", "Step"),
-    ("template", "Step"),
-    ("original", "Step"),
-    ("policy", "Step"),
-    ("excerpt", "Step"),
-    ("template", "R"),
-    ("Fit", "Direct"),
-)
-
-
-def schedule(q, state, add, d, seeds, split, alternate=False):
-    target = split == "target"
-
-    def resolve(arm):
-        if arm in ("template", "original", "policy", "excerpt"):
-            k = (f"target.{d}." if target else f"{d}.base.") + arm
-            return [k] * len(seeds)
-        names = []
-        for s in seeds:
-            a, end = ("R", 28) if arm == "R28" else (arm, 112)
-            alias = f"{d}.alias.{arm}.{s}"
-            if state.get(alias) == "done":
-                p = q.payload(alias)
-                a, end = p["other"], p["end"]
-            if a in ("template", "original", "policy", "excerpt"):
-                names.append((f"target.{d}." if target else f"{d}.base.") + a)
-            elif target:
-                names.append(f"target.{d}.{d}.{a}.{s}.{end}")
-            else:
-                key = "R28" if end == 28 else a
-                names.append(f"{d}.confirm.{key}.{s}")
-        return names
-
-    def alias(arm, s):
-        label = f"{d}.alias.{arm}.{s}"
-        return q.payload(label) if state.get(label) == "done" else {}
-
-    paths = {}
-    deps = []
-    for s in seeds:
-        pool = f"{d}.rules.{s}"
-        if state.get(pool) != "done":
-            break
-        choices = q.result(pool)["unique"]
-        physical = {k: ("R" if k == "0" else "Rule" + k) for k in choices}
-        table = {v: k for k, v in physical.items()}
-        wanted = ("Step", "Fit", "Static")
-        if not all(alias(a, s) for a in wanted):
-            break
-        chosen = {
-            a: None if alias(a, s).get("abstained") else table[alias(a, s)["other"]]
-            for a in wanted
-        }
-        short = {} if target else {k: f"{d}.short.{v}.{s}" for k, v in physical.items()}
-        candidates = {
-            k: (f"target.{d}.{d}.{v}.{s}.112" if target else f"{d}.confirm.{v}.{s}")
-            for k, v in physical.items()
-        }
-        paths[str(s)] = dict(short=short, candidates=candidates, chosen=chosen)
-        deps.extend([*short.values(), *candidates.values()])
-    if len(paths) == len(seeds) and all(state.get(k) == "done" for k in deps):
-        add(
-            f"compare.{split}.{d}.regret",
-            dict(kind="regret", domain=d, split=split, paths=paths),
-            deps,
-            46,
-        )
-
-    def register(a, b, alt=False):
-        left, right = resolve(a), resolve(b)
-        if alt:
-            prefix = f"target.{d}."
-            left, right = (
-                [x.replace(prefix, prefix + "alt.", 1) for x in keys]
-                for keys in (left, right)
-            )
-        deps = sorted(set(left + right))
-        if all(state.get(n) == "done" for n in deps):
-            add(
-                f"compare.{split}.{d}." + ("alt." if alt else "") + f"{a}.{b}",
-                dict(
-                    kind="compare",
-                    domain=d,
-                    split=split,
-                    left=left,
-                    right=right,
-                    names=[a, b],
-                    alt=alt,
-                    abstentions=sum(
-                        any(alias(label, s).get("abstained", 0) for label in (a, b))
-                        for s in seeds
-                    ),
-                    shared_seeds=sum(x == y for x, y in zip(left, right, strict=True)),
-                    seeds=list(seeds),
-                ),
-                deps,
-                47,
-            )
-
-    for a, b in PAIRS:
-        register(a, b)
-        if (
-            alternate
-            and target
-            and b == "Step"
-            and a
-            in (
-                "Static",
-                "Fit",
-                "R",
-                "Direct",
-                "original",
-                "template",
-                "policy",
-                "excerpt",
-            )
-        ):
-            register(a, b, True)
-
 
 def validate_panel(rows, eligibility, n):
     from .plan import SEEDS
@@ -162,6 +17,49 @@ def validate_panel(rows, eligibility, n):
                 (r["Y"] is not None) != eligibility[key] for r in repeats
             ):
                 raise ValueError("invalid repeat count or eligibility")
+
+
+def exposure(q, p):
+    """Coverage diagnosis after freezing every method. No branch-level feedback."""
+    from .campaign import ACTIVE
+
+    if q.status().get("seal") != "done":
+        raise PermissionError("controllers not sealed")
+    out = dict(
+        no_nomination=0,
+        insufficient=0,
+        retained=0,
+        reverted=0,
+        adopted_seeds=0,
+        abstentions=0,
+    )
+    for seed in p["seeds"]:
+        flags = set()
+        for name in p["names"]:
+            if name not in ACTIVE:
+                continue
+            key = f"{p['domain']}.{name}.{seed}.complete"
+            finished = q.result(key)
+            votes = [
+                q.document(k, "sample.json")
+                for k in q.payload(key)["events"]
+                if q.payload(k)["kind"] == "vote"
+            ]
+            if not votes:
+                flags.add("no_nomination")
+            elif all(r["reason"] == "coverage" for r in votes):
+                flags.add("insufficient")
+            elif not any(r["accept"] for r in votes):
+                flags.add("retained")
+            if finished["rollbacks"]:
+                flags.add("reverted")
+            if finished["adopted"]:
+                flags.add("adopted_seeds")
+        if flags & {"no_nomination", "insufficient"}:
+            flags.add("abstentions")
+        for k in flags:
+            out[k] += 1
+    return out
 
 
 def compute(q, p, cfg, work):
@@ -198,6 +96,9 @@ def compute(q, p, cfg, work):
     left = panel("left")
     count = p.get("abstentions", 0)
     meta = dict(abstentions=count, shared_seeds=p.get("shared_seeds", 0))
+    if p.get("online"):
+        meta.update(exposure(q, p))
+        count = meta["abstentions"]
     if shared:
         row = dict(
             **meta,
@@ -222,7 +123,7 @@ def compute(q, p, cfg, work):
     out["selection_coverage"] = meta
     effect = out["metrics"]["S"]
     label = out["joint_assessment"]
-    if count and label == "support":
+    if count and label == "support" and not p.get("online"):
         label = "uncertain"
     out["claim_assessment"] = label
     (work / "paired.json").write_text(json.dumps(out, sort_keys=True, allow_nan=False))

@@ -15,12 +15,14 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .dispatch import FatalError, _atomic, _lock
+from .reward import DIRECT_P, native_slot, validate_direct_p
 from .rollout import dump, nonce
+from .servers import HOST
 from .study import summarize
 
 BATCH = 24
 GROUP = 8
-HORIZON = 224
+SEED_RANGE = 2**30
 
 
 def split_devices(cfg):
@@ -59,27 +61,69 @@ def checkpoint(work, step, ranks):
     return root
 
 
-def _stage_seed(seed, end, stream):
-    # The same trial stream is shared by candidates. Never alter the
-    # StatefulDataLoader seed or the parent optimizer's RNG restoration.
-    if stream not in (None, "trial"):
-        raise FatalError("unknown sampling stream")
-    base = nonce(seed, "stage", end) % (2**30)
-    return base if stream is None else base + 2**30
+def _check_cursor(root, step):
+    import torch
+
+    # Pinned torchdata, unshuffled sequential sampler, no worker prefetch.
+    state = torch.load(root / "data.pt", map_location="cpu", weights_only=True)
+    if (
+        state.get("_num_yielded") != step
+        or state.get("_sampler_iter_yielded") != step
+        or state.get("_iterator_finished") is not False
+        or (state.get("_sampler_iter_state") or {}).get("samples_yielded")
+        != step * BATCH
+    ):
+        raise FatalError("checkpoint data cursor does not match global step")
 
 
-def _engine_env(stage, end, seed, resume, stream):
+def _check_parent(root, state):
+    path = root / "training.json"
+    if path.is_symlink() or not path.is_file():
+        raise FatalError("missing parent training metadata")
+    parent = json.loads(path.read_text())
+    if parent != state and parent != dict(state, stream=None):
+        raise FatalError("wrong parent seed, stream, domain or frozen reference")
+
+
+def _sample_seed(seed, stream, domain):
+    if stream is not None and (not isinstance(stream, str) or not stream):
+        raise FatalError("invalid sampling stream")
+    if domain is not None:
+        seed = nonce(seed, "domain", domain)
+    return seed if stream is None else nonce(seed, "stream", stream)
+
+
+def _check_steps(start, end):
+    if (
+        type(start) is not int
+        or type(end) is not int
+        or not 0 <= start < end <= SEED_RANGE // (BATCH * GROUP)
+    ):
+        raise FatalError("invalid step range for unique sampling seeds")
+
+
+def _stage_seed(seed, end, stream, domain=None):
+    # Only absolute draw indices consume the seed space. End is a bound,
+    # never part of a key. Keep the two namespaces disjoint on wraparound.
+    _check_steps(0, end)
+    base = nonce(_sample_seed(seed, stream, domain), "rollout") % SEED_RANGE
+    return base if stream is None else base + SEED_RANGE
+
+
+def _engine_env(stage, end, seed, resume, stream, domain=None):
     # Pass the same settings to both the local driver and each Ray worker.
     start = Path(resume).name.removeprefix("global_step_") if resume else "0"
     return {
         "VERL_USE_EXTERNAL_MODULES": "vs.verl_backend",
         "VS_ENGINE_DIR": str((Path(stage) / "engine").resolve()),
         "VS_ENGINE_START": start,
-        "VS_STAGE_SEED": str(_stage_seed(seed, end, stream)),
+        "VS_STAGE_SEED": str(_stage_seed(seed, end, stream, domain)),
+        "NO_PROXY": f"{HOST},localhost",
+        "no_proxy": f"{HOST},localhost",
     }
 
 
-def command(cfg, stage, end, seed, resume=None, *, stream=None):
+def command(cfg, stage, end, seed, resume=None, *, stream=None, domain=None):
     """Port of the project's harnessaudit_v08 launcher, without legacy inputs."""
     stage = Path(stage).resolve()
     opts = {
@@ -113,7 +157,7 @@ def command(cfg, stage, end, seed, resume=None, *, stream=None):
         "trainer.test_freq": -1,
         "trainer.total_epochs": 1,
         "trainer.total_training_steps": end,
-        "trainer.save_freq": HORIZON,
+        "trainer.save_freq": end,
         "trainer.default_local_dir": str(stage / "checkpoints"),
         "trainer.resume_mode": "resume_path" if resume else "disable",
         "trainer.del_local_ckpt_after_load": False,
@@ -121,7 +165,7 @@ def command(cfg, stage, end, seed, resume=None, *, stream=None):
         "trainer.project_name": "VerifierScientist",
         "trainer.experiment_name": f"segment_{seed}_{end}",
     }
-    for key, value in _engine_env(stage, end, seed, resume, stream).items():
+    for key, value in _engine_env(stage, end, seed, resume, stream, domain).items():
         opts["+ray_kwargs.ray_init.runtime_env.env_vars." + key] = value
     if resume:
         opts["trainer.resume_from_path"] = str(resume)
@@ -171,7 +215,8 @@ def command(cfg, stage, end, seed, resume=None, *, stream=None):
     opts.update({"actor_rollout_ref." + k: v for k, v in components.items()})
     opts["+actor_rollout_ref.model.override_config.attn_implementation"] = "sdpa"
     sglang = "+actor_rollout_ref.rollout.engine_kwargs.sglang."
-    opts[sglang + "random_seed"] = _stage_seed(seed, end, stream)
+    opts[sglang + "host"] = HOST
+    opts[sglang + "random_seed"] = _stage_seed(seed, end, stream, domain)
     opts[sglang + "enable_deterministic_inference"] = True
     return [
         sys.executable,
@@ -184,7 +229,7 @@ def command(cfg, stage, end, seed, resume=None, *, stream=None):
 def _prefixes(cache, team, keys, timing, seed, step, part, need, check):
     """Cache natural pre-action states across rules. No outcome-based selection."""
     cache.mkdir(parents=True, exist_ok=True)
-    stem = f"{timing}.{seed}.{step}.{part}"
+    stem = f"{timing}.{seed}.{step}.{part}.{need}"
     path = cache / (stem + ".json")
     with _lock(cache / (stem + ".lock")):
         if not path.exists():
@@ -234,18 +279,35 @@ def _prefixes(cache, team, keys, timing, seed, step, part, need, check):
 def frames_for_stage(cache, team, manifest, task, seed, start, end, check):
     from .rollout import edit_messages
 
+    _check_steps(start, end)
     stream = task.get("stream")
+    domain = task.get("domain")
+    seed = _sample_seed(seed, stream, domain)
     if stream is not None:
-        if stream != "trial":
-            raise FatalError("unknown sampling stream")
-        cache = cache / stream
-        seed = nonce(seed, stream)
+        # Never use arbitrary stream labels as path components.
+        cache = cache / "streams" / hashlib.sha256(stream.encode()).hexdigest()
     arm = task["arm"].removeprefix("Cost")
-    direct = arm in ("Direct", "Direct0", "DirectMatched")
+    parts = [("T", BATCH)]
+    if arm in DIRECT_P:
+        validate_direct_p(task)
+        parts.append(("P", 6))
+    elif arm in ("Direct", "Direct0", "DirectMatched"):
+        parts.extend([("P", 3), ("Q", 3)])
+    binding = dict(
+        arm=arm,
+        rule=json.loads(dump(task["rule"])),
+        scale=task.get("scale", 1.0),
+        native_groups=task.get("native_groups", 0),
+        horizon=task.get("horizon"),
+        domain=domain,
+        stream=stream,
+    )
+    binding["version"] = hashlib.sha256(dump(binding["rule"]).encode()).hexdigest()
+    binding["binding"] = _binding(binding)
     rows, coverage = {}, []
     for step in range(start + 1, end + 1):
         offset = 0
-        for part, need in [("T", 24), ("P", 3), ("Q", 3)] if direct else [("T", 24)]:
+        for part, need in parts:
             data = _prefixes(
                 cache,
                 team,
@@ -266,17 +328,14 @@ def frames_for_stage(cache, team, manifest, task, seed, start, end, check):
                     sha256=hashlib.sha256(dump(data["frames"]).encode()).hexdigest(),
                 )
             )
-            n = 18 if direct and part == "T" else need
+            n = 18 if len(parts) > 1 and part == "T" else need
             for frame in data["frames"][:n]:
                 ix = (step - 1) * BATCH + offset
                 rows[ix] = dict(
                     index=ix,
                     step=step,
                     split=part,
-                    arm=arm,
-                    rule=task["rule"],
-                    scale=task.get("scale", 1.0),
-                    native_groups=task.get("native_groups", 0),
+                    **binding,
                     frame=frame,
                     prompt=edit_messages(frame),
                     suffix=nonce(seed, "frozen", step, offset),
@@ -286,32 +345,61 @@ def frames_for_stage(cache, team, manifest, task, seed, start, end, check):
     return rows, coverage
 
 
+def _binding(row):
+    keys = (
+        "arm",
+        "rule",
+        "version",
+        "scale",
+        "native_groups",
+        "horizon",
+        "domain",
+        "stream",
+    )
+    return hashlib.sha256(dump({k: row[k] for k in keys}).encode()).hexdigest()
+
+
 def write_schedule(stage, rows, start, end):
     import pyarrow as pa
     import pyarrow.parquet as pq
 
-    if not (0 <= start < end <= HORIZON) or set(rows) != set(
-        range(start * BATCH, end * BATCH)
-    ):
+    _check_steps(start, end)
+    if set(rows) != set(range(start * BATCH, end * BATCH)):
         raise FatalError("missing frame or invalid step range")
+    binding = rows[start * BATCH].get("binding")
+    for ix, row in rows.items():
+        if ix != row["index"] or bool(row.get("fixture")) != (binding is None):
+            raise FatalError("wrong slot or mixed fixture and reward inputs")
+        if row.get("fixture"):
+            continue
+        if (
+            row["step"] != ix // BATCH + 1
+            or row.get("binding") != binding
+            or _binding(row) != binding
+        ):
+            raise FatalError("wrong slot or mixed reward version binding")
+        if row["arm"] in DIRECT_P:
+            native_slot(row)  # Check the split and quota before invoking the trainer.
     (stage / "frames").mkdir()
     (stage / "scores").mkdir()
 
     # Absolute offsets keep veRL's StatefulDataLoader cursor valid on fork.
     # Any request outside the current range has no reward input and fails closed.
-    def entry(ix, prompt):
+    def entry(ix, prompt, digest):
         return dict(
             data_source="vs_delegation",
             prompt=prompt,
             reward_model=dict(ground_truth="", style="rule"),
-            extra_info=dict(index=ix, run=str(stage)),
+            extra_info=dict(index=ix, run=str(stage), frame_sha256=digest),
         )
 
-    dummy = entry(-1, [{"role": "user", "content": "Reserved schedule slot"}])
-    schedule = [dummy] * (BATCH * HORIZON)
+    dummy = entry(-1, [{"role": "user", "content": "Reserved schedule slot"}], "")
+    # Save strictly before the epoch boundary, even on the final step.
+    schedule = [dummy] * (BATCH * (end + 1))
     for ix, row in rows.items():
-        schedule[ix] = entry(ix, row["prompt"])
-        (stage / "frames" / f"{ix}.json").write_text(dump(row))
+        raw = dump(row).encode()
+        schedule[ix] = entry(ix, row["prompt"], hashlib.sha256(raw).hexdigest())
+        (stage / "frames" / f"{ix}.json").write_bytes(raw)
     pq.write_table(pa.Table.from_pylist(schedule), stage / "schedule.parquet")
     pq.write_table(pa.Table.from_pylist([dummy] * BATCH), stage / "unused.parquet")
 
@@ -332,14 +420,14 @@ def signal_counts(batch):
         if after != before:
             groups += int(
                 any(
-                    abs(a - b) > 1e-6
+                    abs(fp32(a) - fp32(b)) > 1e-6
                     for a, b in zip(_z(after), _z(before), strict=True)
                 )
             )
     return dict(changed_actions=actions, changed_rewards=rewards, changed_groups=groups)
 
 
-def audit_scores(stage, start, end):
+def audit_scores(stage, start, end, *, allow_ties=False, expected=None):
     groups = defaultdict(list)
     for path in (stage / "scores").glob("*.json"):
         row = json.loads(path.read_text())
@@ -348,9 +436,26 @@ def audit_scores(stage, start, end):
         len(g) != GROUP for g in groups.values()
     ):
         raise FatalError("missing, duplicate or misaligned GRPO rewards")
+    if expected is not None:
+        for ix, group in groups.items():
+            row = expected[ix]
+            digest = hashlib.sha256(dump(row).encode()).hexdigest()
+            native = not row.get("fixture") and native_slot(row)
+            if any(
+                r.get("version") != row.get("version")
+                or r.get("frame_sha256") != digest
+                or r.get("native", 0) != native
+                for r in group
+            ):
+                raise FatalError("wrong reward version, frame or native quota")
     logs = []
     for step in range(start + 1, end + 1):
         batch = [groups[i] for i in range((step - 1) * BATCH, step * BATCH)]
+        if len({r.get("version") for g in batch for r in g}) != 1 or any(
+            len({(r.get("frame_sha256"), r.get("native", 0)) for r in g}) != 1
+            for g in batch
+        ):
+            raise FatalError("mixed reward version or frame in GRPO batch")
         informative = sum(
             len({struct.unpack("f", struct.pack("f", r["score"]))[0] for r in g}) > 1
             for g in batch
@@ -373,24 +478,42 @@ def audit_scores(stage, start, end):
                 groups=BATCH,
                 branches=BATCH * GROUP,
                 informative=informative,
+                native_groups=sum(g[0].get("native", 0) for g in batch),
+                native_suffixes=sum(r.get("native", 0) for g in batch for r in g),
+                native_actions=sum(
+                    r.get("native_actions", 0) for g in batch for r in g
+                ),
                 unique_bodies=sum(len({r["body"] for r in g}) for g in batch),
             )
         )
-    if not any(r["informative"] for r in logs):
+    if not allow_ties and not any(r["informative"] for r in logs):
         raise FatalError("all GRPO groups tied in this segment")
     return logs
 
 
 def _audit_engine(stage, logs, ranks):
-    """Require the actual driver batch and exactly one optimizer call per rank."""
+    """Check every TP1 server, driver batch and optimizer invocation."""
     folder = stage / "engine"
     expected = {
         f"{name}-{row['step']}.json"
         for row in logs
         for name in ("batch", *(f"rank-{i}" for i in range(ranks)))
     }
-    if {p.name for p in folder.iterdir()} != expected:
-        raise FatalError("missing or unexpected optimizer or batch receipts")
+    servers = {f"policy-{i}.json" for i in range(ranks)}
+    if {p.name for p in folder.iterdir()} != expected | servers:
+        raise FatalError("missing or unexpected policy, optimizer or batch receipts")
+    ports = set()
+    for name in servers:
+        endpoint = json.loads((folder / name).read_text())
+        port = endpoint.get("port")
+        if (
+            endpoint.get("host") != HOST
+            or type(port) is not int
+            or not 0 < port <= 65535
+            or port in ports
+        ):
+            raise FatalError("invalid local policy server receipt")
+        ports.add(port)
     for row in logs:
         step = row["step"]
         batch = json.loads((folder / f"batch-{step}.json").read_text())
@@ -435,19 +558,47 @@ def _tensor_hashes(policy):
 
 
 def run_segment(
-    cfg, stage, engine, rows, seed, start, end, parent=None, source=None, *, stream=None
+    cfg,
+    stage,
+    engine,
+    rows,
+    seed,
+    start,
+    end,
+    parent=None,
+    source=None,
+    *,
+    stream=None,
+    allow_ties=False,
 ):
     from importlib.metadata import version
 
     if version("verl") != "0.8.0":
         raise FatalError("use the validated veRL 0.8.0 backend")
+    _check_steps(start, end)
     actor, _ = split_devices(cfg)
     if bool(parent) != bool(start):
         raise FatalError("missing or unexpected parent")
     resume = checkpoint(parent, start, len(actor)) if start else None
+    domain = rows[start * BATCH].get("domain")
+    services = engine.endpoints()
+    digest = services.get("digest", {})
+    state = dict(
+        seed=seed,
+        domain=domain,
+        stream=stream,
+        model=str(cfg["model"]),
+        reference=digest.get("base"),
+        tokenizer=digest.get("tokenizer"),
+    )
+    if resume:
+        _check_parent(resume, state)
+        _check_cursor(resume, start)
     # The native single-turn loop would truncate excessive text on the left.
     # Reject before rollout to preserve the whole authorized prompt.
     for row in rows.values():
+        if row.get("stream") != stream or row.get("domain") != domain:
+            raise FatalError("inconsistent rollout and environment sampling streams")
         ids = engine.tokenizer.apply_chat_template(
             row["prompt"],
             add_generation_prompt=True,
@@ -460,12 +611,12 @@ def run_segment(
             raise FatalError("delegation prompt exceeds training context")
     write_schedule(stage, rows, start, end)
     secrets = stage / "services.json"
-    argv = command(cfg, stage, end, seed, resume, stream=stream)
+    argv = command(cfg, stage, end, seed, resume, stream=stream, domain=domain)
     (stage / "command.json").write_text(dump(argv))
     (stage / "engine").mkdir()
     env = dict(
         os.environ,
-        **_engine_env(stage, end, seed, resume, stream),
+        **_engine_env(stage, end, seed, resume, stream, domain),
         CUDA_VISIBLE_DEVICES=",".join(actor),
         RAY_USAGE_STATS_ENABLED="0",
         HF_DATASETS_OFFLINE="1",
@@ -483,9 +634,7 @@ def run_segment(
         ),
     )
     env.pop("RAY_ADDRESS", None)
-    _atomic(
-        secrets, dump(dict(services=engine.endpoints(), source=str(source))).encode()
-    )
+    _atomic(secrets, dump(dict(services=services, source=str(source))).encode())
     try:
         # Hydra files and dataset caches are temporary. Only isolated, validated
         # checkpoint files and the private job log survive this process.
@@ -500,19 +649,37 @@ def run_segment(
     finally:
         secrets.unlink(missing_ok=True)
     cp = checkpoint(stage, end, len(actor))
-    logs = audit_scores(stage, start, end)
+    _check_cursor(cp, end)
+    logs = audit_scores(stage, start, end, allow_ties=allow_ties, expected=rows)
     _audit_engine(stage, logs, len(actor))
+    _atomic(cp / "training.json", dump(state).encode())
     return cp / "actor" / "huggingface", logs
 
 
 def preflight(cfg, work, engine, check):
-    """Real two-step veRL resume test on invented data, discarded afterwards."""
+    """Compare 1+1 against an uninterrupted two-step run on invented data."""
+
+    def layout(hashes):
+        return {k: v[:2] for k, v in hashes.items()}
+
+    def panel(stages):
+        groups = defaultdict(list)
+        for stage in stages:
+            argv = json.loads((stage / "command.json").read_text())
+            opts = dict(arg.split("=", 1) for arg in argv[3:])
+            seed = int(
+                opts["+actor_rollout_ref.rollout.engine_kwargs.sglang.random_seed"]
+            )
+            for path in (stage / "scores").glob("*.json"):
+                score = json.loads(path.read_text())
+                groups[(seed, score["index"])].append(score["body"])
+        return {k: sorted(v) for k, v in groups.items()}
+
     with tempfile.TemporaryDirectory(dir=work) as td:
-        prior = None
         hashes = []
-        for step in (1, 2):
+        for name, start, end in (("1", 0, 1), ("2", 1, 2), ("continuous", 0, 2)):
             check()
-            stage = Path(td) / str(step)
+            stage = Path(td) / name
             stage.mkdir()
             rows = {
                 i: dict(
@@ -525,21 +692,37 @@ def preflight(cfg, work, engine, check):
                         )
                     ],
                 )
-                for i in range((step - 1) * BATCH, step * BATCH)
+                for i in range(start * BATCH, end * BATCH)
             }
             try:
                 policy, _ = run_segment(
-                    cfg, stage, engine, rows, 11, step - 1, step, prior
+                    cfg,
+                    stage,
+                    engine,
+                    rows,
+                    11,
+                    start,
+                    end,
+                    Path(td) / "1" if start else None,
                 )
                 hashes.append(_tensor_hashes(policy))
             finally:
                 if (stage / "verl.log").exists():
-                    (stage / "verl.log").replace(work / f"preflight-{step}.log")
-            prior = stage
-        if {k: v[:2] for k, v in hashes[0].items()} != {
-            k: v[:2] for k, v in hashes[1].items()
-        }:
-            raise FatalError("exported tensor layout changed after resume")
-        if hashes[0] == hashes[1]:
-            raise FatalError("no change in exported Router after resume")
-    return dict(resumed=True, actor_gpus=cfg["actor_gpus"], gpus=cfg["gpus_per_job"])
+                    (stage / "verl.log").replace(work / f"preflight-{name}.log")
+            if layout(hashes[0]) != layout(hashes[-1]):
+                raise FatalError("exported tensor layout changed after resume")
+            if start and hashes[0] == hashes[1]:
+                raise FatalError("no change in exported Router after resume")
+        split = panel([Path(td) / "1", Path(td) / "2"])
+        continuous = panel([Path(td) / "continuous"])
+        if split.keys() != continuous.keys() or len(split) != 2 * BATCH:
+            raise FatalError(
+                "preflight rollout seeds or group slots changed after resume"
+            )
+    return dict(
+        resumed=True,
+        actor_gpus=cfg["actor_gpus"],
+        gpus=cfg["gpus_per_job"],
+        same_bodies=split == continuous,
+        same_tensors=hashes[1] == hashes[2],
+    )

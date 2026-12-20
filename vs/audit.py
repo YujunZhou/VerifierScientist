@@ -99,8 +99,8 @@ def _read(directory, name):
     with os.fdopen(fd, "rb") as stream:
         info = os.fstat(fd)
         _require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1)
-        data = stream.read(16 * 1024 * 1024 + 1)
-        _require(len(data) == info.st_size <= 16 * 1024 * 1024)
+        data = stream.read(64 * 1024 * 1024 + 1)
+        _require(len(data) == info.st_size <= 64 * 1024 * 1024)
         return data
 
 
@@ -111,7 +111,8 @@ def _snapshot(root):
         try:
             names = set(os.listdir(folder))
             _require(
-                {"INDEX.md", "DECISIONS.md", "summary.json"} == names - {"reports"}
+                {"INDEX.md", "DECISIONS.md", "summary.json"}
+                == names - {"reports", "PILOT.md"}
             )
             files = {k: _read(folder, k) for k in names - {"reports"}}
             if "reports" in names:

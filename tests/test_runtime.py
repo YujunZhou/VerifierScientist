@@ -1,7 +1,7 @@
 import tempfile, unittest
 from pathlib import Path
 from vs.runtime import Handler
-from vs.plan import expand
+from tests.legacy_plan import expand
 from vs.dispatch import Queue
 
 

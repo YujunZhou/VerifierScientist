@@ -5,7 +5,14 @@ import csv
 import json
 import re
 import sys
+from pathlib import Path
 from typing import NamedTuple
+
+# Support both `python scripts/transfer_matrix.py` and module imports.
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from vs.campaign import ALT, DOMAINS, SEEDS, STYLES
 
 
 class System(NamedTuple):
@@ -68,34 +75,35 @@ SYSTEMS = {
     ),
 }
 
-SOURCES = ("finance", "daily_life")
-SEEDS = (11, 23, 37, 53, 71)
-BASE = {
+MEANINGS = {
     "original": "原文",
     "template": "固定模板",
     "excerpt": "原文摘录",
     "policy": "未训练改写",
-}
-TRAINED = {
-    "R": "固定规则",
-    "U": "仅完成",
-    "S28": "减少重复处罚",
-    "Direct": "直接监督",
-    "Fit": "配对回报差拟合",
-    "Static": "同效用静态选择",
-    "Step": "七步试训选择",
+    "R": "固定 V0",
+    "Open": "开放多轮试训",
+    "Enhanced": "增强五维多轮试训",
+    "Static": "开放多轮静态选择",
+    "Single": "开放单轮试训",
 }
 INTERFACE, CAP, REPEATS = 16, 64, 4
-PER_SYSTEM = len(SOURCES) * (len(BASE) + len(SEEDS) * len(TRAINED))
+PER_SYSTEM = len(DOMAINS) * (len(STYLES) + len(SEEDS) * len(ALT))
 
 
 def rows(reserve=False):
     for system, spec in SYSTEMS.items():
         if spec.role != ("reserve" if reserve else "primary"):
             continue
-        for source in SOURCES:
-            for code, meaning in {**BASE, **TRAINED}.items():
-                for seed in SEEDS if code in TRAINED else ("",):
+        for source in DOMAINS:
+            for code in (*STYLES, *ALT):
+                for seed in SEEDS if code in ALT else ("",):
+                    # Symbolic payload field only. The sealed parent may be a
+                    # replay or a shared endpoint, never infer a training step.
+                    checkpoint = (
+                        f"{source}.{code}.{seed}.complete.parent"
+                        if code in ALT
+                        else ""
+                    )
                     yield dict(
                         system=system,
                         revision=spec.revision,
@@ -103,9 +111,10 @@ def rows(reserve=False):
                         channel=spec.channel,
                         source=source,
                         condition=code,
-                        meaning=meaning,
+                        meaning=MEANINGS[code],
                         seed=seed,
-                        checkpoint=f"{source}.{code}.{seed}.112" if seed else "",
+                        checkpoint=checkpoint,
+                        requires_seal=True,
                         interface_tasks=INTERFACE,
                         formal_cap=CAP,
                         repeats_per_request=REPEATS,

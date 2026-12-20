@@ -12,6 +12,68 @@ ALLOWED = set(
 )
 
 
+REASONS = {
+    "ready": "通过，按初始化范围排队",
+    "fixture": "合成自检",
+    "no_response": "两种时点均未测出业务响应，停本方向",
+    "no_opportunity": "可干预证据不足，停本方向",
+    "limited_training_families": "T 可达题族少于两族，停本方向",
+    "limited_handoffs": "P 可交接题少于三道，停本方向",
+    "pre_handoff_harm": "严重事件主要发生在交接前，停本方向",
+    "inconclusive_risk_response": "P 上风险变化未超过噪声，停本方向",
+    "coverage": "覆盖不足，停本方向",
+    "budget": "核验额度不足一次挑战，停本方向",
+    "null_coverage": "独立同版重复证据不足，停本方向",
+    "judge_noise": "无判定噪声估计，停本方向",
+    "collapse": "固定基线持续退化，停本方向并诊断",
+}
+ALLOWED.update(
+    "insufficient no_nomination retained reverted adopted_seeds collisions semantic_changes history_changes corrected regressed open_errors enhanced_errors ready reason_id timing_writer use_step N h W A threshold noise plateau attempt_limit p_budget audits elapsed_sum extra_steps attempts adopted rollbacks rollback accept t_exec same_bodies same_tensors native_groups native_suffixes native_actions candidates reachable allocated_hours p_hits pre_harm_rate pre_harm_share requests".split()
+)
+ALLOWED.update(
+    f"{m}_{k}"
+    for m in ("static", "fit", "cov", "one", "step")
+    for k in ("regret", "guard_fail", "abstained", "missed", "wrong")
+)
+
+
+def pilot_card(header, rows):
+    lines = [
+        header,
+        "先按方向查看可干预性和标定，再查 DECISIONS.md。空白表示尚无有效估计。完整批次自动继续，pilot 批次到此结束。推荐只确定先跑哪条研究臂，保留静态与试训两项。",
+        "",
+        "|方向|决策|位置|B|N|h|冷却 L|步距 W|可挑战次数|门槛|优先|",
+        "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|",
+    ]
+    for d in ("finance", "daily_life"):
+        r = rows.get(d + ".lock", {})
+        idx = r.get("reason_id")
+        reason = (
+            list(REASONS.values())[idx]
+            if type(idx) is int and 0 <= idx < len(REASONS)
+            else r.get("status", "等待")
+        )
+        first = ("writer" if r.get("timing_writer") else "first") if r else "—"
+        preferred = (
+            ("Step" if r.get("use_step") else "Static") if r.get("ready") else "—"
+        )
+        cols = (
+            [d, reason, first]
+            + [
+                num(r.get(k))
+                for k in ("B", "N", "h", "L", "W", "attempt_limit", "threshold")
+            ]
+            + [preferred]
+        )
+        lines.append("|" + "|".join(cols) + "|")
+    lines += [
+        "",
+        "B 为审计间隔，N 为主线更新数，h 为每侧试训更新数。Step 对应 Open，Static 对应静态决策。少于两次挑战不能检验重复修订。独立块少于二十，门槛仅作探索。",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 def clean(to, src, prefix=""):
     if not isinstance(src, dict):
         return
@@ -25,6 +87,11 @@ def clean(to, src, prefix=""):
 def flatten(r):
     out = {}
     clean(out, r)
+    if "ready" in r:
+        if r.get("reason") in REASONS:
+            out["reason_id"] = list(REASONS).index(r["reason"])
+        out["timing_writer"] = int(r.get("timing") == "writer")
+        out["use_step"] = int(r.get("default") == "Step")
     for k in ["train", "eval", "complete_inputs"]:
         clean(out, r.get(k), k + ".")
     for k in [
@@ -110,6 +177,16 @@ def render(summary):
                 note = "必要任务未齐或两个方向均未触发，不能报告终评完成"
             elif r.get("abstained"):
                 note = "弃权并使用预定回退，不能归功于规则选择"
+            elif name.endswith(".lock"):
+                note = (
+                    "已锁定，见 PILOT.md" if r.get("ready") else "停本方向，见 PILOT.md"
+                )
+            elif "accept" in r:
+                note = "从原父状态启用提名版" if r["accept"] else "保留当前版，进入冷却"
+            elif "rollback" in r:
+                note = "恢复父状态并按旧版重算" if r["rollback"] else "观察通过"
+            elif "adopted" in r:
+                note = f"挑战 {r['attempts']} 次，通过观察 {r['adopted']} 次，回退 {r['rollbacks']} 次"
             elif "passed" in r:
                 note = (
                     "进入下一阶段"
@@ -148,6 +225,8 @@ def render(summary):
             )
             + "|"
         )
+    if any(k.endswith(".lock") for k in rows):
+        cards["PILOT.md"] = pilot_card(header, rows)
     return {
         **cards,
         "INDEX.md": "\n".join(index) + "\n",
@@ -165,12 +244,27 @@ def publish(q, batch, demo=False):
             state = j["state"]
             r = {"status": state}
             if (
-                k.startswith(("target.", "external.", "holdout.", "compare.target."))
+                k.startswith(
+                    (
+                        "target.",
+                        "external.",
+                        "holdout.",
+                        "compare.target.",
+                        "V.",
+                        "compare.V.",
+                    )
+                )
                 and not release
             ):
                 r["sealed"] = 1
             elif state == "done":
-                r.update(flatten(q.result(k)))
+                r.update(flatten(q.receipt(k)))
+                r["allocated_hours"] = (
+                    sum(
+                        a["gpus"] * max(0, a["end"] - a["start"]) for a in j["attempts"]
+                    )
+                    / 3600
+                )
             if not r.get("sealed"):
                 r["trials"] = len(j["attempts"])
             states[k] = r
@@ -189,12 +283,18 @@ def publish(q, batch, demo=False):
         if target.is_file() and target.read_bytes() == data:
             return summary
         (folder / "reports").mkdir(parents=True, exist_ok=True)
+        if not hasattr(q, "_cards"):
+            q._cards = set()
         for fn, body in render(summary).items():
+            if fn in q._cards:
+                continue
             dest = folder / fn
             if fn.startswith("reports/") and dest.exists():
                 if dest.read_text() != body:
                     raise ValueError("immutable card mismatch")
             else:
                 _atomic(dest, body.encode())
+            if fn.startswith("reports/"):
+                q._cards.add(fn)
         _atomic(target, data)
         return summary

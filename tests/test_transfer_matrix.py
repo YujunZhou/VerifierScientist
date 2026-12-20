@@ -1,4 +1,4 @@
-"""Only synthetic counts and audit declarations, no environment or task files."""
+"""Synthetic queue, counts and declarations only. No environment or tasks."""
 
 import csv
 import io
@@ -8,10 +8,13 @@ import subprocess
 import sys
 import unittest
 
+from tests.test_plan import Q
+from vs.campaign import expand
+
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "transfer_matrix.py"
 PRIMARY = ["MS-Eval", "TeamBench", "MasDrift"]
-TRAINED = {"R", "U", "S28", "Direct", "Fit", "Static", "Step"}
+TRAINED = {"R", "Open", "Enhanced", "Static", "Single"}
 BASE = {"original", "policy", "template", "excerpt"}
 SEEDS = {"11", "23", "37", "53", "71"}
 
@@ -30,8 +33,8 @@ class MatrixTests(unittest.TestCase):
         out = json.loads(self.command())
         self.assertEqual(out["mode"], "preflight")
         self.assertEqual(out["launches"], 0)
-        self.assertEqual(out["planned_rows"], 234)
-        self.assertEqual(out["max_episodes"], 59904)
+        self.assertEqual(out["planned_rows"], 174)
+        self.assertEqual(out["max_episodes"], 44544)
         self.assertEqual(list(out["systems"])[:3], PRIMARY)
         self.assertEqual(
             set(out["systems"]),
@@ -44,7 +47,7 @@ class MatrixTests(unittest.TestCase):
 
     def test_full_unapproved_schedule_is_frozen_and_balanced(self):
         rows = list(csv.DictReader(io.StringIO(self.command("--matrix"))))
-        self.assertEqual(len(rows), 234)
+        self.assertEqual(len(rows), 174)
         self.assertEqual({r["system"] for r in rows}, set(PRIMARY))
         expected = {(a, "") for a in BASE} | {(a, s) for a in TRAINED for s in SEEDS}
         for system in PRIMARY:
@@ -52,7 +55,7 @@ class MatrixTests(unittest.TestCase):
                 cells = [
                     r for r in rows if r["system"] == system and r["source"] == source
                 ]
-                self.assertEqual(len(cells), 39)
+                self.assertEqual(len(cells), 29)
                 self.assertEqual({(r["condition"], r["seed"]) for r in cells}, expected)
         for row in rows:
             self.assertEqual(row["status"], "planned_only")
@@ -61,18 +64,75 @@ class MatrixTests(unittest.TestCase):
             self.assertEqual(row["formal_cap"], "64")
             self.assertEqual(row["repeats_per_request"], "4")
             self.assertEqual(row["external_updates"], "0")
+            self.assertEqual(row["requires_seal"], "True")
             checkpoint = ""
             if row["seed"]:
-                checkpoint = "{source}.{condition}.{seed}.112".format(**row)
+                checkpoint = "{source}.{condition}.{seed}.complete.parent".format(**row)
             self.assertEqual(row["checkpoint"], checkpoint)
+
+    def test_csv_points_to_the_sealed_campaign_parent_after_rollback(self):
+        q = Q()
+        for _ in range(100):
+            expand(q, reserve=False, final=True, external=("mseval",), cap=32)
+            pending = set(q.jobs) - q.done.keys()
+            if not pending:
+                break
+            previous = set(q.done)
+            for key in pending:
+                p = q.payload(key)
+                if p["kind"] == "external":
+                    self.assertIn("seal", previous)
+                    self.assertIn("holdout." + p["domain"], previous)
+                q.done[key] = dict(
+                    passed=True,
+                    reached=8,
+                    ready=True,
+                    seconds=1,
+                    digest={"id": key},
+                    N=32,
+                    B=32,
+                    h=4,
+                    threshold=0.03,
+                    noise=0.00001,
+                    default="Static",
+                    # Without a proposal Single can share Open's entire path.
+                    candidate=None if p.get("seed") == 23 else "change",
+                    accept=True,
+                    rollback=True,
+                )
+        self.assertIn("release", q.done)
+        jobs = {key for key in q.jobs if q.payload(key)["kind"] == "external"}
+        rows = csv.DictReader(io.StringIO(self.command("--matrix")))
+        for r in rows:
+            if r["system"] != "MS-Eval":
+                continue
+            name = "external.mseval.{source}.{condition}".format(**r)
+            if r["seed"]:
+                name += "." + r["seed"]
+            jobs.remove(name)
+            p = q.payload(name)
+            if not r["checkpoint"]:
+                self.assertEqual((p["style"], p["parent"]), (r["condition"], None))
+                continue
+            record, field = r["checkpoint"].rsplit(".", 1)
+            endpoint = q.payload(record)[field]
+            self.assertEqual(p["parent"], endpoint)
+            self.assertEqual(p["arm"], r["condition"])
+            self.assertIn(endpoint, q.payload("seal")["roster"][r["source"]])
+            replay = r["condition"] != "R" and r["seed"] != "23"
+            self.assertEqual(q.payload(endpoint)["replay"], replay)
+            if r["condition"] == "Single" and r["seed"] == "23":
+                shared = q.payload(r["source"] + ".Open.23.complete")[field]
+                self.assertEqual(endpoint, shared)
+        self.assertFalse(jobs)
 
     def test_reserve_is_separate(self):
         rows = list(csv.DictReader(io.StringIO(self.command("--reserve"))))
-        self.assertEqual(len(rows), 78)
+        self.assertEqual(len(rows), 58)
         self.assertEqual({r["system"] for r in rows}, {"MAC-Bench"})
         self.assertEqual({r["status"] for r in rows}, {"reserve_only"})
 
-    def audit(self, system="MasDrift", *, checks=None, tested=16, n=75, budget=19968):
+    def audit(self, system="MasDrift", *, checks=None, tested=16, n=75, budget=14848):
         if checks is None:
             checks = [
                 "licensed",
@@ -114,14 +174,15 @@ class MatrixTests(unittest.TestCase):
             self.assertTrue(report["declarations_complete"])
             self.assertEqual(report["formal_selected"], 64)
             self.assertEqual(report["not_selected"], 11)
-            self.assertEqual(report["episodes_required"], 19968)
-        self.assertEqual(self.audit(n=3, budget=936)["episodes_required"], 936)
+            self.assertEqual(report["episodes_required"], 14848)
+        self.assertEqual(self.audit(n=3, budget=696)["episodes_required"], 696)
 
     def test_fails_closed_missing_isolation_heldout_count_or_budget(self):
         report = self.audit(checks=["licensed"])
         self.assertIn("pure_input", report["blockers"])
         self.assertIn("no_judge", report["blockers"])
-        for bad in (dict(tested=15), dict(tested=17), dict(n=0), dict(budget=19967)):
+        self.assertIn("models_locked", report["blockers"])
+        for bad in (dict(tested=15), dict(tested=17), dict(n=0), dict(budget=14847)):
             report = self.audit(**bad)
             self.assertFalse(report["declarations_complete"])
             self.assertTrue(report["blockers"])

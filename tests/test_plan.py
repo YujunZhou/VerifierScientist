@@ -1,6 +1,6 @@
 import unittest
 
-from vs.plan import checkpoints, expand
+from tests.legacy_plan import checkpoints, expand
 
 
 class Q:

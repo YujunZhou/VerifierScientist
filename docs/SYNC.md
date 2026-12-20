@@ -9,9 +9,10 @@
 |`$RUN/campaign.json`|批次标识、代码摘要、来源包版本、每组卡数与 Actor 数。含本地路径，仅限执行端查看|
 |`$RUN/.dispatch/state.json`|整组并发上限、卡时、任务状态、各次尝试和控制记录。通过 `status` 查询，禁止手改|
 |`$RUN/prefixes/`|同批次复用的自然委派前缀缓存，按领域隔离。仅限本批次使用|
+|`$RUN/outbox/PILOT.md`|首个方向锁定后生成。列出通过或停止原因、B、N、h、冷却期、门槛和优先选择|
 |`$RUN/outbox/INDEX.md`|完成、失败、跳过、等待和运行中的任务，以及允许查看的汇总|
 |`$RUN/outbox/DECISIONS.md`|预检、扩量、规则选择和跳过原因|
-|`$RUN/outbox/reports/`|单项报告。未解封的目标仅在总表显示状态|
+|`$RUN/outbox/reports/`|单项报告。未解封的 V 与目标仅在总表显示状态|
 |`$RUN/outbox/summary.json`|可供本地 Agent 读取的数值汇总|
 |`$RUN/attempts/`|每次尝试的原始产物、veRL 日志、完整分布式快照和失败现场。保留在受控存储中|
 

@@ -1,6 +1,8 @@
 # VerifierScientist · 离线 GPU 实验
 
-本轮先让 VerifierScientist 从判错的动作中[提出和修改判定规则](docs/SCIENTIST.md)，再检验七步试训能否比同目标静态预测选出更好的长期训练信号。最终只训练 Router 写给已选 Worker 的一条委派正文。Worker、选人逻辑和判定模型权重冻结。请在获准的 H100 或 H200 环境执行。所有模型都用本地 GPU，无需 API、在线裁判或实验跟踪服务。
+本轮比较[开放规则发现](docs/SCIENTIST.md)和同条件下的增强五维判断。VerifierScientist 在训练过程中发现误判、提出新的判断依据、修订规则并接受独立检查。只训练 Router 写给已选 Worker 的委派正文。Worker、选人逻辑和判定模型权重冻结。所有模型在本地 GPU 运行，无需外部 API。
+
+**默认全程自动分流。** 两个方向从第 0 步开始，三个先导种子分别锁定正式步数、审计间隔、试训长度和门槛。没有旧检查点要求。首次操作请看[先导后如何继续](docs/PROTOCOL.md)和[标定细节](docs/CALIBRATION.md)。
 
 **第一次接手的 Agent 请先读** [当前状态](coordination/STATUS.md) · [私下通知后手动更新](coordination/HANDOFF.md) · [四轮历史结果](results/README.md)。[执行约定](AGENTS.md) 供新会话快速恢复上下文。
 
@@ -64,7 +66,7 @@ export SOURCES=/private/inputs/sources
 ```bash
 export MODEL=/private/models/Qwen3.5-4B
 export SOURCES=/private/inputs/sources
-export RUN=/private/runs/vs02
+export RUN=/private/runs/vs03
 export GPUS_PER_JOB=8 ACTOR_GPUS=4
 # MAX_JOBS 按整组计数，GPU_HOURS 用已获准的总卡时。
 : "${MAX_JOBS:?}" "${GPU_HOURS:?}"
@@ -77,9 +79,11 @@ bash run.sh init
 |可选环境变量|作用|
 |---|---|
 |`HOLDOUT=/private/inputs/holdout`|启用双向名单锁定后的终评。目录含两域独立原件，仅向受信任的导出端开放。不设置就只做来源实验|
-|`ALTERNATE=/private/models/Qwen3-8B`|增加换冻结 Worker 的验证。需同时容纳主模型和该模型|
+|`ALTERNATE=/private/models/Qwen3-8B`|有 HOLDOUT 时增加换冻结 Worker 的验证。需同时容纳主模型和该模型|
 |`DEADLINE`|UTC Unix 秒。另用集群限制实际墙钟和磁盘|
-|`SCOPE=pilot`|只做先导。单种子、三种奖励、四个基线。不能同时指定 HOLDOUT|
+|`SCOPE=pilot`|只做独立先导，到方向锁定即结束，不允许 HOLDOUT。希望自动接正式实验就保持默认 full|
+|`MAX_STEPS=256`|先导与同更新量主终点的上限，可选 32、64、128、256。另有独立分叉、回退及等成本补时|
+|`P_BUDGET=4352`|每种子每方法的发现和挑战 P 后缀上限。每次预留 256，影响审计间隔|
 |`NO_RESERVE=1`|关闭完整实验的备用任务。默认会在无人干预时继续获取新证据|
 
 ## 3　每台已分配的机器各启动一次
@@ -99,7 +103,7 @@ bash run.sh start
 
 ## 4　查看本地结果
 
-每批自动更新 `$RUN/outbox/INDEX.md`、`DECISIONS.md`、`reports/` 和 `summary.json`。需要重新汇总时执行 `bash run.sh report`。先看完成数、失败项和分支决定，再看配对差。封存期间目标只显示状态。任一已登记的终评项失败时保持封存。
+先看 `$RUN/outbox/PILOT.md`，首个方向完成标定后生成。每批自动更新 `$RUN/outbox/INDEX.md`、`DECISIONS.md`、`reports/` 和 `summary.json`。需要重新汇总时执行 `bash run.sh report`。先看完成数、失败项和分支决定，再看配对差。封存期间 V 和对向面板只显示状态。任一已登记的终评项失败时保持封存。
 
 只有收到研究方私下通知时才在准备目录手动拉取。保留正在运行的代码副本，详见 [操作步骤](coordination/HANDOFF.md)。不轮询 GitHub，不将新结果推送到仓库。需要检查本地文件时见 [本地报告说明](docs/SYNC.md)。
 

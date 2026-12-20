@@ -28,7 +28,8 @@ PYTHON
     done
     flags=(--model "$MODEL" --data "$SOURCES" --max-jobs "$MAX_JOBS"
            --gpus-per-job "${GPUS_PER_JOB:-8}" --actor-gpus "${ACTOR_GPUS:-4}"
-           --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}")
+           --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}"
+           --max-steps "${MAX_STEPS:-256}" --p-budget "${P_BUDGET:-4352}")
     if [[ -n "${DEADLINE:-}" ]]; then flags+=(--deadline "$DEADLINE"); fi
     if [[ -n "${HOLDOUT:-}" ]]; then flags+=(--holdout "$HOLDOUT"); fi
     if [[ -n "${ALTERNATE:-}" ]]; then flags+=(--alternate "$ALTERNATE"); fi

@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import stat
 
+from .campaign import ALT, DOMAINS, SEEDS, STYLES
 from .rollout import Team, nonce
 
 _SYSTEMS = ("mseval", "teambench")
@@ -226,15 +227,28 @@ class _Meter:
 def run_external(cfg, p, model, work: Path, check):
     """Run a frozen, local diagnostic only. All results are aggregate and in memory."""
     system, style, timing = p["system"], p["style"], p["timing"]
+    parent = p["parent"]
     if (
         system not in _SYSTEMS
-        or p["domain"] not in ("finance", "daily_life")
-        or style not in ("original", "template", "policy", "excerpt")
+        or p["domain"] not in DOMAINS
+        or style not in STYLES
         or timing not in ("first", "writer")
         or p.get("native")
-        or (p["parent"] is not None and style != "policy")
+        or p.get("alt")
     ):
         raise ValueError("unsupported transfer condition")
+    if parent is None:
+        if "arm" in p or "seed" in p:
+            raise ValueError("untrained style cannot stand in for a missing endpoint")
+    elif (
+        not isinstance(parent, str)
+        or not parent
+        or p.get("online") is not True
+        or style != "policy"
+        or p.get("arm") not in ALT
+        or p.get("seed") not in SEEDS
+    ):
+        raise ValueError("expected a registered campaign endpoint")
     path = cfg.get("external", {}).get(system)
     status = dict(native_status="skipped", native_reason="no_audited_offline_adapter")
     if path is None:
@@ -242,15 +256,18 @@ def run_external(cfg, p, model, work: Path, check):
             status="skipped",
             reason="no_approved_public_export",
             system=system,
+            native=False,
             **status,
         )
-    check()
-    frozen = cfg.get("external_manifest", {})
-    if "external_manifest" in cfg and (
-        not isinstance(frozen, dict) or not isinstance(frozen.get(system), dict)
-    ):
+    # The runtime checks the sealed model roster. Independently require the
+    # approved input manifest from init, even for untrained comparison styles.
+    if cfg.get("scope") != "full" or cfg.get("final") is not True:
+        raise ValueError("external replay requires a full final campaign")
+    frozen = cfg.get("external_manifest")
+    if not isinstance(frozen, dict) or not isinstance(frozen.get(system), dict):
         raise ValueError("missing frozen external manifest")
-    manifest, requests = _load(system, path, frozen.get(system))
+    check()
+    manifest, requests = _load(system, path, frozen[system])
     selected = _select(system, requests)
     meter = _Meter(model, check)
 

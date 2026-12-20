@@ -49,6 +49,9 @@ def data_pin(folder):
 
 def load_run(root):
     cfg = read(root / "campaign.json")
+    expected = hashlib.sha256((root / "campaign.json").read_bytes()).hexdigest()
+    if (root / ".dispatch" / "campaign.sha256").read_text() != expected:
+        raise ValueError("campaign parameters changed")
     if cfg["revision"] != version():
         raise ValueError("source changed, use original code or a fresh campaign")
     if cfg["scope"] != "demo":
@@ -105,7 +108,11 @@ def init(args):
             not math.isfinite(args.deadline) or args.deadline <= time.time()
         ):
             raise ValueError("deadline invalid or expired")
+        if args.p_budget < 0:
+            raise ValueError("invalid P allowance")
         cfg.update(
+            max_steps=args.max_steps,
+            p_budget=args.p_budget,
             scope=args.scope,
             gpus_per_job=args.gpus_per_job,
             actor_gpus=args.actor_gpus,
@@ -143,7 +150,12 @@ def init(args):
             gpu_hours=args.gpu_hours,
             deadline=args.deadline,
         )
-    _atomic(root / "campaign.json", json.dumps(cfg, sort_keys=True).encode())
+    data = json.dumps(cfg, sort_keys=True).encode()
+    _atomic(
+        root / ".dispatch" / "campaign.sha256",
+        hashlib.sha256(data).hexdigest().encode(),
+    )
+    _atomic(root / "campaign.json", data)
     print("campaign", cfg["batch"], cfg["scope"], flush=True)
     return cfg
 
@@ -151,6 +163,11 @@ def init(args):
 def _visible_devices(cfg):
     if not re.fullmatch(r"[1-9][0-9]*", os.environ.get("CPUS_PER_JOB", "24")):
         raise ValueError("CPUS_PER_JOB must be a positive integer")
+    minimum = 3 * cfg["actor_gpus"] + 2
+    if int(os.environ.get("CPUS_PER_JOB", "24")) < minimum:
+        raise ValueError(
+            f"CPUS_PER_JOB must be at least {minimum} to schedule the local Ray actors"
+        )
     for key in ("gpus_per_job", "actor_gpus"):
         if int(os.environ.get(key.upper(), cfg[key])) != cfg[key]:
             raise ValueError(f"{key.upper()} differs from fixed campaign allocation")
@@ -254,6 +271,8 @@ def _work(root, cfg, once, idle):
             extra_worker=bool(cfg.get("alternate")),
             final=cfg["final"],
             external=tuple(cfg["external"]),
+            cap=cfg.get("max_steps", 256),
+            p_budget=cfg.get("p_budget", 4352),
         )
         prev = state
         try:
@@ -285,7 +304,7 @@ def _work(root, cfg, once, idle):
     if not once and (
         any(v == "pending" for v in state.values())
         or (
-            cfg.get("final")
+            cfg.get("scope") == "full"
             and state.get("release") != "done"
             and "running" not in state.values()
         )
@@ -358,6 +377,10 @@ def main(argv=None):
             a.add_argument("--actor-gpus", type=int, default=4)
             a.add_argument("--gpu-hours", type=float, required=True)
             a.add_argument("--deadline", type=float, help="Unix UTC seconds")
+            a.add_argument(
+                "--max-steps", type=int, choices=(32, 64, 128, 256), default=256
+            )
+            a.add_argument("--p-budget", type=int, default=4352)
             a.add_argument("--scope", choices=("pilot", "full"), default="full")
             a.add_argument("--no-reserve", action="store_true")
             a.add_argument(

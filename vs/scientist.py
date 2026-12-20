@@ -106,7 +106,7 @@ def apply(program, facts):
     return facts["base"]
 
 
-def observe(model, public, events, codes):
+def observe(model, public, events, codes, *, memo=None):
     if len(codes) != len(events):
         raise ValueError("misaligned codes")
     rows = []
@@ -121,6 +121,12 @@ def observe(model, public, events, codes):
 
     def features(actions, context, seed):
         data = dict(general, actions=actions, context=context)
+        encoded = dump(data)
+        if len(encoded.encode()) > 28000:
+            return ["?" * len(AXES)] * len(actions)
+        key = ("observe", seed, encoded)
+        if memo is not None and key in memo:
+            return memo[key]
         text = chat(model, OBSERVE, data, seed, temp=0.0, limit=192)["text"]
         try:
             parsed = read_object(text)
@@ -129,15 +135,18 @@ def observe(model, public, events, codes):
             result = None
         if not isinstance(result, list) or len(result) != len(actions):
             result = [None] * len(actions)
-        return [
+        values = [
             v
             if isinstance(v, str) and len(v) == len(AXES) and not set(v) - set("+-?")
             else "?" * len(AXES)
             for v in result
         ]
+        if memo is not None:
+            memo[key] = values
+        return values
 
-    for offset in range(0, len(events), 8):
-        block = events[offset : offset + 8]
+    for offset in range(len(events)):
+        block = events[offset : offset + 1]
         values = features(
             canon_events(block),
             canon_events(events[max(0, offset - 2) : offset]),

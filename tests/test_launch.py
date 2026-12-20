@@ -86,6 +86,7 @@ class GroupLaunch(unittest.TestCase):
         ):
             for key, value in (
                 ("CPUS_PER_JOB", "0"),
+                ("CPUS_PER_JOB", "13"),
                 ("GPUS_PER_JOB", "4"),
                 ("ACTOR_GPUS", "2"),
             ):

@@ -2,7 +2,7 @@ import unittest
 
 from tests.test_plan import Q
 from vs import reward, study
-from vs.plan import expand
+from tests.legacy_plan import expand
 from vs.rollout import Team
 from vs.sim import Lab, LabModel
 

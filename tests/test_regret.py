@@ -164,7 +164,7 @@ class Regret(unittest.TestCase):
 
     def test_scheduler_and_runtime_use_aggregate_only_path(self):
         from tests.test_plan import Q
-        from vs.comparison import schedule
+        from tests.legacy_plan import schedule
         from vs.report import flatten
         from vs.runtime import Handler
 
