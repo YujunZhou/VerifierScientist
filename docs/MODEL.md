@@ -2,6 +2,22 @@
 
 生产入口 `vs.model.Engine(path, seed=11, device="cuda:0")` 使用本地未量化 Qwen3.5-4B 原版权重、分词器和聊天模板，目标设备 H100/H200。程序检查 CUDA 原生 BF16 支持、模型类型、参数量范围和加载缺项。路径须为本地目录，权重用 safetensors，禁止附带适配器。只加载 Transformers 自带架构，禁用远程代码。启动时使用离线环境，建议设 `HF_HUB_OFFLINE=1`。不调用模型 API。迁移检查可另建 `AlternateWorker(path, device="cuda:0")`，它只读加载 Qwen3-8B，只有基础生成路径。
 
+## 与旧版 veRL 训练的关系
+
+旧项目用 veRL 0.8.0、GRPO、FSDP2，采样设置为每步 24 道请求、每题 8 条完整轨迹。旧 Router 可以委派、直接调用工具或回复。Worker 当时也冻结。这个仓库实现的是专用的配对正文更新，直接调用 PyTorch 和 Transformers，未引入 veRL、Ray、vLLM、FSDP 或多卡梯度同步。
+
+|环节|对应实现|
+|---|---|
+|固定委派前缀、接收者、重放工具状态|[rollout.py](../vs/rollout.py)|
+|两条消息各续跑两次、计算成对优势|[study.py](../vs/study.py)|
+|正文 LoRA、逐 token 损失、KL、优化器和恢复|[model.py](../vs/model.py)|
+|训练段、检查点、评测和规则试训|[runtime.py](../vs/runtime.py)|
+|每卡领取任务、依赖和分支|[cli.py](../vs/cli.py) · [dispatch.py](../vs/dispatch.py) · [plan.py](../vs/plan.py)|
+
+单卡依次生成 token 和处理样本。一个训练段独占一张 GPU，单一策略的连续更新存在前后依赖。多张卡可以同时处理已就绪的方向、种子、方法或评测，不能靠增加卡数加速同一条串行路径。尚无 H100/H200 上的真实吞吐实测。启动时先量第一段的有效更新数、耗时、显存和完整请求数，再按就绪任务扩并发。若吞吐不足，优先验证批量推理和并行采样能否保持配对与损失口径。
+
+时长、奖励对照只在本实现内部解释。比较新旧历史绝对值会同时混入工具权限、训练目标、采样数量、更新范围与优化器等差异。要声称更换优化方法本身有效，还需要同一环境和数据下的匹配对照。
+
 ## 调用边界
 
 - 一个进程内串行使用。普通 Router、Worker、判定器、规则提案走 `generate(messages, seed=..., mode="base", temperature=0.7, max_new_tokens=2048)`。判定和提案温度设为 0，执行贪心解码。消息列表只装可见角色与文本。默认生成上限 256，普通回合需要显式传入 2048。

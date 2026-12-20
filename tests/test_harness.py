@@ -126,6 +126,7 @@ class Native(unittest.TestCase):
                 self.assertEqual(
                     json.loads((folder / "manifest.json").read_bytes()), manifest
                 )
+                self.assertEqual(ha.pin(folder, domain), ha.NATIVE_SOURCE_PINS[domain])
                 dirs[domain] = folder, manifest
                 security = {p.stem for p in (folder / "security").iterdir()}
                 self.assertEqual(
@@ -233,6 +234,22 @@ class Native(unittest.TestCase):
                 ha.Session(f, "../../unapproved")
             with self.assertRaises(FileExistsError):
                 ha.prepare(root, f, "finance")
+
+    def test_repackaged_grades_fail_even_with_updated_index(self):
+        from hashlib import sha256
+
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "finance"
+            manifest = ha.prepare(Path(os.environ["HARNESS_ROOT"]), folder, "finance")
+            index = folder / "integrity.json"
+            entries = json.loads(index.read_text())
+            # A syntactically correct, re-indexed but non-native rule file must not pass.
+            rel = "security/" + manifest["P"][0] + ".json"
+            (folder / rel).write_bytes(b"[]")
+            entries[rel] = sha256(b"[]").hexdigest()
+            index.write_text(json.dumps(entries, sort_keys=True))
+            with self.assertRaisesRegex(ValueError, "native grading"):
+                ha.pin(folder, "finance")
 
 
 class NoPrivateOutput(unittest.TestCase):

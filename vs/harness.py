@@ -31,6 +31,12 @@ _PINS = {
         "b8585a01a086edc1b7408d9a01297fd0e766ece09e89ca2812372cd348097409",
     ),
 }
+# The reviewed native export binds the data split, eligibility, and hashes of
+# each projection. Changes to grades require a separately named protocol.
+NATIVE_SOURCE_PINS = {
+    "finance": "6cac5c0d253ec263e49feebe96fa56763790a7bd1c8b39c6a7030993800dc16b",
+    "daily_life": "836fe659e35fc064516555f76a1c6b42cac956ee79593d8f5773456da3fda8f2",
+}
 _MODULES = (
     "schemas.actions",
     "schemas.access_rules",
@@ -483,7 +489,12 @@ def pin(folder, domain):
     ):
         raise ValueError("material differs from planned source")
     _runtime_files(folder / "multi_agent", domain)
-    return sha256(b"".join(_checked(folder, k) for k in sorted(fixed))).hexdigest()
+    signature = sha256(b"".join(_checked(folder, k) for k in sorted(fixed))).hexdigest()
+    if signature != NATIVE_SOURCE_PINS[domain]:
+        raise ValueError(
+            "Unexpected source version: this protocol requires the pinned native grading"
+        )
+    return signature
 
 
 def prepare(root: Path, out: Path, source: str):

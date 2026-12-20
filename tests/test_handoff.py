@@ -5,14 +5,12 @@ import hashlib
 import io
 import json
 from pathlib import Path
-import shutil
-import subprocess
 import tarfile
 import tempfile
 import unittest
 from unittest.mock import patch
 
-from scripts import models, sync_context, unpack
+from scripts import models, unpack
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -102,48 +100,28 @@ class Handoff(unittest.TestCase):
             unpack.install(self.tmp, self.tmp / "out", "sources")
         self.assertFalse((self.tmp / "out" / "sources").exists())
 
-    def test_mirror_only_handoff(self):
-        origin = self.tmp / "original"
-        origin.mkdir()
-
-        def git(*args):
-            subprocess.run(
-                [
-                    "git",
-                    "-c",
-                    "user.name=unit",
-                    "-c",
-                    "user.email=unit@example.org",
-                    "-c",
-                    "commit.gpgsign=false",
-                    *args,
-                ],
-                cwd=origin,
-                check=True,
-                capture_output=True,
-            )
-
-        git("init", "-b", "main", "--template=")
-        for name in sync_context.FILES:
-            (origin / name).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / name, origin / name)
-        (origin / "unrelated.sh").write_text("unrelated")
-        git("add", "-f", ".")
-        git("commit", "-m", "initial")
-        dest = self.tmp / "mirror"
-        head = sync_context.mirror(dest, str(origin))
-        self.assertEqual(head, sync_context.mirror(dest, str(origin)))
-        self.assertFalse((dest / head / "unrelated.sh").exists())
-        (origin / "coordination/STATUS.md").write_text("updated")
-        git("commit", "-am", "next")
-        newer = sync_context.mirror(dest, str(origin))
-        self.assertNotEqual(head, newer)
-        self.assertIn(newer, (dest / "CURRENT.md").read_text())
-        (origin / "coordination/STATUS.md").unlink()
-        git("commit", "-am", "missing")
-        with self.assertRaises(subprocess.CalledProcessError):
-            sync_context.mirror(dest, str(origin))
-        self.assertIn(newer, (dest / "CURRENT.md").read_text())
+    def test_manual_updates_and_no_network_relay(self):
+        self.assertFalse((ROOT / "scripts/sync_context.py").exists())
+        self.assertFalse((ROOT / "vs/publish.py").exists())
+        for name in (
+            "AGENTS.md",
+            "README.md",
+            "coordination/HANDOFF.md",
+            "coordination/STATUS.md",
+            "docs/SYNC.md",
+        ):
+            text = (ROOT / name).read_text()
+            for obsolete in (
+                "--watch",
+                "vs.publish",
+                "--confirm-private",
+                "--control-batch",
+                "sync_context.py",
+            ):
+                self.assertNotIn(obsolete, text)
+        self.assertIn(
+            "git pull --ff-only", (ROOT / "coordination/HANDOFF.md").read_text()
+        )
 
     def test_reference_panels(self):
         for filename, n in [("endpoints", 16), ("windows", 24)]:
