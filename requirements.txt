@@ -1,8 +1,22 @@
-torch==2.10.0
-transformers==5.3.0
+# Python 3.11, Linux x86-64. Match the original veRL environment.
+# Install plain verl. Its optional sglang extra pins an older incompatible stack.
+setuptools<82
+verl==0.8.0
+sglang==0.5.12
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0
+torchdata==0.11.0
+tensordict==0.10.0
+ray[default]==2.56.1
+transformers==5.6.0
+peft==0.20.0
+datasets==5.0.1
+pyarrow==25.0.0
 tokenizers==0.22.2
-safetensors==0.7.0
-numpy==2.3.2
-PyYAML==6.0.2
-pydantic==2.12.5
-huggingface-hub==1.6.0
+safetensors==0.8.0
+numpy==1.26.4
+PyYAML==6.0.3
+pydantic==2.13.4
+huggingface-hub==1.27.0
+flash-attn-4==4.0.0b15

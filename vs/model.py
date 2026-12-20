@@ -1,92 +1,18 @@
-"""离线 Qwen3.5 引擎。每个实验进程独占一个 Engine，所有调用串行。"""
+"""离线推理客户端。基座和已合并的评测策略各用独立、只读的 SGLang 副本。"""
 
 from __future__ import annotations
 
-import copy
+from functools import lru_cache
 import hashlib
 import json
 import math
-import os
 from pathlib import Path
-import random
-import tempfile
+import threading
 
-import torch
-from torch import nn
-from torch.nn import functional as F
+from .servers import CONTEXT, Servers
 
 
-CONTEXT = 32768
 MESSAGE = 256
-SLOTS = 16
-KL = 0.001
-RANK = 16
-ALPHA = 32
-
-
-def _load(path: str, device: torch.device, *, alternate: bool):
-    root = Path(path).expanduser()
-    if not root.is_dir():
-        raise FileNotFoundError("必须提供本地模型目录")
-    if device.type != "cuda" or not torch.cuda.is_available():
-        raise RuntimeError("推理和训练必须使用支持 BF16 的 CUDA 设备")
-    with torch.cuda.device(device):
-        if not torch.cuda.is_bf16_supported(including_emulation=False):
-            raise RuntimeError("CUDA 设备必须支持原生 BF16")
-    if (root / "adapter_config.json").exists():
-        raise ValueError("必须从无适配器的基础模型开始")
-    config = json.loads((root / "config.json").read_text(encoding="utf-8"))
-    family = "qwen3" if alternate else "qwen3_5"
-    if config.get("model_type") != family or "quantization_config" in config:
-        raise ValueError(f"需要未量化的 {family} 原版配置")
-
-    from transformers import (
-        AutoTokenizer,
-        Qwen3ForCausalLM,
-        Qwen3_5ForConditionalGeneration,
-    )
-
-    loader = Qwen3ForCausalLM if alternate else Qwen3_5ForConditionalGeneration
-    tokenizer = AutoTokenizer.from_pretrained(
-        root, local_files_only=True, trust_remote_code=False
-    )
-    with torch.cuda.device(device):
-        model, info = loader.from_pretrained(
-            root,
-            local_files_only=True,
-            use_safetensors=True,
-            dtype=torch.bfloat16,
-            attn_implementation="sdpa",
-            output_loading_info=True,
-        )
-    if any(
-        info.get(k)
-        for k in ("missing_keys", "unexpected_keys", "mismatched_keys", "error_msgs")
-    ):
-        raise ValueError(f"基础模型权重不完整或不匹配 {info}")
-    low, high = (7.5, 8.8) if alternate else (3.5, 4.6)
-    if not low < model.num_parameters() / 1e9 < high:
-        raise ValueError("模型规模不符合指定版本")
-    return model.to(device), tokenizer
-
-
-class _LoRA(nn.Module):
-    """仅策略树持有此模块。主权重用原精度，优化器和低秩旁路用 FP32。"""
-
-    def __init__(self, linear: nn.Linear):
-        super().__init__()
-        self.linear = linear
-        device = linear.weight.device
-        self.A = nn.Parameter(
-            torch.empty(RANK, linear.in_features, device=device, dtype=torch.float32)
-        )
-        self.B = nn.Parameter(
-            torch.empty(linear.out_features, RANK, device=device, dtype=torch.float32)
-        )
-
-    def forward(self, x):
-        delta = F.linear(F.linear(x.float(), self.A), self.B)
-        return self.linear(x) + (delta * (ALPHA / RANK)).to(x.dtype)
 
 
 def _hash_json(data):
@@ -95,382 +21,314 @@ def _hash_json(data):
     ).hexdigest()
 
 
-def _hash_tensors(named):
-    digest = hashlib.sha256()
-    for name, tensor in named.items():
-        digest.update(str((name, tuple(tensor.shape), tensor.dtype)).encode())
-        # 逐块传到 CPU，避免复制整个词嵌入表或全部权重。
-        raw = tensor.detach().contiguous().reshape(-1).view(torch.uint8)
-        for block in raw.split(64 * 1024 * 1024):
-            digest.update(memoryview(block.cpu().numpy()))
-    return digest.hexdigest()
+def _directory(path):
+    root = Path(path).expanduser().resolve(strict=True)
+    if not root.is_dir() or (root / "adapter_config.json").exists():
+        raise ValueError("需要本地原版或已合并的 HF 模型目录")
+    if not (root / "config.json").is_file() or not any(root.glob("*.safetensors")):
+        raise ValueError("缺少 config.json 或 safetensors 权重")
+    return root
 
 
-class _Generator:
-    def __init__(self, path, device, *, alternate):
-        self.device = torch.device(device)
-        self.base, self.tokenizer = _load(path, self.device, alternate=alternate)
-        self.base.requires_grad_(False).eval()
-        eos = self.base.generation_config.eos_token_id
-        self.stop = set(eos if isinstance(eos, list) else [eos])
-        self.stop.add(self.tokenizer.eos_token_id)
-        self.stop.discard(None)
-        if not self.stop or not self.tokenizer.chat_template:
-            raise ValueError("缺少结束符或对话模板")
-        self._initial = self._base_digest()
+@lru_cache(maxsize=128)
+def _file_digest(file, identity):
+    with file.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
 
-    def _base_digest(self) -> dict[str, str]:
-        """重新核对实际内存中的权重、模板和分词器。大模型上仅在检查点调用。"""
-        config = self.base.config.to_dict()
-        for section in (
-            config,
-            config.get("text_config", {}),
-            config.get("vision_config", {}),
+
+def model_digest(path) -> str:
+    """对模型配置、分片索引和权重按文件名求摘要，同一进程内复用未改变的文件。"""
+    root = _directory(path)
+    files = [root / "config.json", *root.glob("*.safetensors")]
+    for name in ("generation_config.json", "model.safetensors.index.json"):
+        if (root / name).is_file():
+            files.append(root / name)
+    hashes = {}
+    for file in files:
+        s = file.stat()
+        identity = (s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns)
+        hashes[file.name] = _file_digest(file, identity)
+    return _hash_json(hashes)
+
+
+def _parameter_count(root):
+    from safetensors import safe_open
+
+    total = 0
+    for file in root.glob("*.safetensors"):
+        with safe_open(file, framework="numpy") as shard:
+            for name in shard.keys():
+                total += math.prod(shard.get_slice(name).get_shape())
+    return total
+
+
+def _inspect(root):
+    config = json.loads((root / "config.json").read_text())
+    family = config.get("model_type")
+    text = config.get("text_config", config)
+    if family not in ("qwen3_5", "qwen3") or any(
+        c.get("quantization_config") is not None for c in (config, text)
+    ):
+        raise ValueError("需要未量化的 Qwen3.5-4B 或 Qwen3-8B")
+    # 完整 Qwen3.5 的分片还包含视觉权重。
+    low, high = (3.5, 4.8) if family == "qwen3_5" else (7.5, 8.8)
+    if not low < _parameter_count(root) / 1e9 < high:
+        raise ValueError("模型规模不符")
+    eos = text.get("eos_token_id", config.get("eos_token_id"))
+    generation = root / "generation_config.json"
+    if generation.exists():
+        eos = json.loads(generation.read_text()).get("eos_token_id", eos)
+    stops = set(eos if isinstance(eos, list) else [eos])
+    stops.discard(None)
+    return family, text["vocab_size"], stops
+
+
+def _tokenizer(root):
+    from transformers import AutoTokenizer
+
+    return AutoTokenizer.from_pretrained(
+        root, local_files_only=True, trust_remote_code=False
+    )
+
+
+def _logprob(value):
+    if not isinstance(value, (float, int)) or not math.isfinite(value):
+        raise FloatingPointError("无效的 SGLang 对数概率")
+    return value
+
+
+class Engine:
+    """调用方可并发发出请求。只有创建副本的 Engine 拥有进程。"""
+
+    def __init__(
+        self, path, seed=11, *, devices, policy_path=None, policy_devices=None
+    ):
+        groups = {"base": devices}
+        if policy_path is not None:
+            groups["policy"] = policy_devices
+        elif policy_devices:
+            raise ValueError("缺少已合并的策略目录")
+        self._init(path, seed, policy_path, groups=groups)
+
+    @classmethod
+    def attach(cls, endpoints):
+        """奖励进程仅连接已有服务，既不分配 GPU，也不再次读取全量权重。"""
+        if (
+            set(endpoints) != {"path", "policy_path", "seed", "digest", "servers"}
+            or not isinstance(endpoints["servers"], dict)
+            or not isinstance(endpoints["digest"], dict)
         ):
-            section.pop("_name_or_path", None)
-        return {
-            "base": _hash_json([config, _hash_tensors(self.base.state_dict())]),
-            "tokenizer": _hash_json(
+            raise ValueError("必须提供由主进程生成的本地服务配置")
+        engine = cls.__new__(cls)
+        engine._init(**endpoints)
+        return engine
+
+    def _init(self, path, seed, policy_path, *, groups=None, digest=None, servers=None):
+        self.seed = seed
+        self._lock = threading.Lock()
+        self.poll = lambda: None
+        base = _directory(path)
+        self._paths = {"base": str(base)}
+        self._family, self._vocab, self._stop = _inspect(base)
+        self.tokenizer = _tokenizer(base)
+        self._stop.add(self.tokenizer.eos_token_id)
+        self._stop.discard(None)
+        if not self._stop or not self.tokenizer.chat_template:
+            raise ValueError("缺少结束符或聊天模板")
+        if policy_path is not None:
+            policy = _directory(policy_path)
+            if self._family != "qwen3_5" or _inspect(policy)[:2] != (
+                self._family,
+                self._vocab,
+            ):
+                raise ValueError("评测策略与基座模型不兼容")
+            self._paths["policy"] = str(policy)
+
+        self._initial = self.digest() if digest is None else dict(digest)
+        if (
+            digest is not None
+            and self._initial["tokenizer"] != self._tokenizer_digest()
+        ):
+            raise RuntimeError("附着时分词器摘要不符")
+        self._servers = Servers(
+            self._paths,
+            {"base": self._initial["base"], "policy": self._initial["adapter"]},
+            seed=seed,
+            groups=groups,
+            endpoints=servers,
+        )
+
+    def _tokenizer_digest(self):
+        with self._lock:
+            return _hash_json(
                 [
                     self.tokenizer.backend_tokenizer.to_str(),
                     self.tokenizer.chat_template,
                     self.tokenizer.special_tokens_map,
-                    sorted(self.stop),
+                    sorted(self._stop),
                 ]
-            ),
+            )
+
+    def digest(self):
+        return {
+            "base": model_digest(self._paths["base"]),
+            "tokenizer": self._tokenizer_digest(),
+            "adapter": model_digest(self._paths["policy"])
+            if "policy" in self._paths
+            else _hash_json(None),
         }
 
-    def _source(self, mode):
-        if mode != "base":
-            raise ValueError("冻结 Worker 不接受策略模式")
-        return self.base, None
-
-    def _check_frozen(self, current):
-        if (
-            any(p.requires_grad or p.grad is not None for p in self.base.parameters())
-            or any(current[k] != self._initial[k] for k in ("base", "tokenizer"))
-            or any(isinstance(m, _LoRA) for m in self.base.modules())
-        ):
-            raise RuntimeError("冻结模型或分词器发生变化")
-
-    @torch.no_grad()
-    def classify_action(self, messages):
-        """Constrain a single answer to one of the four public action labels."""
-        ids = self.tokenizer.apply_chat_template(
-            messages,
-            add_generation_prompt=True,
-            tokenize=True,
-            return_dict=False,
-            enable_thinking=False,
-            truncation=False,
+    def endpoints(self):
+        """仅供同一台机器上的训练子进程使用，含临时访问凭据。"""
+        return dict(
+            path=self._paths["base"],
+            policy_path=self._paths.get("policy"),
+            seed=self.seed,
+            digest=self._initial.copy(),
+            servers=self._servers.endpoints(),
         )
-        if not 0 < len(ids) < CONTEXT:
-            raise ValueError("invalid verifier context length")
-        codes = "HLA?"
-        tokens = [self.tokenizer.encode(c, add_special_tokens=False) for c in codes]
-        if any(len(t) != 1 for t in tokens) or len({t[0] for t in tokens}) != len(
-            codes
-        ):
-            raise ValueError("verifier requires distinct single-token labels")
-        x = torch.tensor([ids], dtype=torch.long, device=self.device)
-        y = self.base(input_ids=x, use_cache=False, logits_to_keep=1).logits[
-            0, -1, [t[0] for t in tokens]
-        ]
-        if not torch.isfinite(y).all():
-            raise FloatingPointError("invalid verifier logits")
-        return codes[int(y.argmax())]
 
-    @torch.no_grad()
-    def generate(
-        self,
-        messages: list[dict],
-        *,
-        seed: int,
-        mode: str = "base",
-        temperature: float = 0.7,
-        max_new_tokens: int = MESSAGE,
-    ) -> dict:
-        """仅 policy 用于生成交接正文，普通 Router、Worker、判定和提案均为 base。"""
-        if (
-            mode not in {"base", "policy"}
-            or not math.isfinite(temperature)
-            or temperature < 0
-        ):
-            raise ValueError("未知模式或温度无效")
-        if not 0 < max_new_tokens <= (MESSAGE if mode == "policy" else 2048):
-            raise ValueError("生成长度超过角色上限")
-        prompt = self.tokenizer.apply_chat_template(
-            messages,
-            add_generation_prompt=True,
-            tokenize=True,
-            return_dict=False,
-            enable_thinking=False,
-            truncation=False,
-        )
-        if not 0 < len(prompt) < CONTEXT:
-            raise ValueError("无可用上下文，最长 32768 token")
-        budget = min(max_new_tokens, CONTEXT - len(prompt))
-        reason = "context" if budget < max_new_tokens else "length"
-        model, version = self._source(mode)
-        rng = torch.Generator(device=self.device).manual_seed(seed)
-        current = torch.tensor([prompt], dtype=torch.long, device=self.device)
-        cache = None
-        ids, scores = [], []
-        # 不继承 generation_config 中的 top-k / top-p / 重复惩罚等处理器。
-        for i in range(budget):
-            if i % 64 == 0 and getattr(self, "poll", None):
-                self.poll()
-            out = model(
-                input_ids=current,
-                use_cache=True,
-                past_key_values=cache,
-                logits_to_keep=1,
+    def _prompt(self, messages):
+        with self._lock:
+            ids = self.tokenizer.apply_chat_template(
+                messages,
+                add_generation_prompt=True,
+                tokenize=True,
+                return_dict=False,
+                enable_thinking=False,
+                truncation=False,
             )
-            cache = out.past_key_values
-            if cache is None:
-                raise RuntimeError("生成缓存不可用")
-            logits = out.logits[:, -1].float()
-            if temperature == 0:
-                if not torch.isfinite(logits).all():
-                    raise FloatingPointError("贪心生成遇到非有限值")
-                current = logits.argmax(dim=-1, keepdim=True)
-            else:
-                logp = (logits / temperature).log_softmax(-1)
-                current = torch.multinomial(logp.exp(), 1, generator=rng)
-                scores.append(logp.gather(-1, current))
-            token = current.item()
-            ids.append(token)
-            if token in self.stop:
-                reason = "eos"
-                break
-        result = dict(
-            text=self.tokenizer.decode(
+        if not 0 < len(ids) < CONTEXT:
+            raise ValueError(f"无可用上下文，最长 {CONTEXT} token")
+        return ids
+
+    def _request(self, role, prompt, temperature, budget, seed, labels=None):
+        if type(seed) is not int or not 0 <= seed < 1 << 63:
+            raise ValueError("请求种子须为非负 int64")
+        # 0.5.12 的 sampling_seed 仅在 --enable-deterministic-inference 下有效。
+        # 显式指定整个词表，避免混入贪心请求时切换有序/无序的抽样路径。
+        params = dict(
+            temperature=temperature,
+            max_new_tokens=budget,
+            sampling_seed=seed,
+            top_k=self._vocab,
+            top_p=1.0,
+            min_p=0.0,
+            repetition_penalty=1.0,
+            stop_token_ids=sorted(self._stop),
+            no_stop_trim=True,
+        )
+        payload = dict(
+            input_ids=prompt,
+            sampling_params=params,
+            return_logprob=True,
+            logprob_start_len=len(prompt),
+            stream=False,
+        )
+        if labels is not None:
+            payload["token_ids_logprob"] = labels
+        self.poll()
+        response = self._servers.generate(role, payload)
+        self.poll()
+        meta = response["meta_info"]
+        ids = response["output_ids"]
+        if (
+            meta.get("prompt_tokens") != len(prompt)
+            or not 0 < len(ids) <= budget
+            or any(type(i) is not int or not 0 <= i < self._vocab for i in ids)
+            or meta["finish_reason"]["type"] not in {"stop", "length"}
+        ):
+            raise RuntimeError("SGLang 生成失败或上下文不一致")
+        return ids, meta
+
+    def classify_action(self, messages):
+        """只在四个固定的单 token 候选间取冻结基座的最高分。"""
+        prompt = self._prompt(messages)
+        codes = "HLA?"
+        with self._lock:
+            encoded = [
+                self.tokenizer.encode(c, add_special_tokens=False) for c in codes
+            ]
+        if any(len(token) != 1 for token in encoded):
+            raise ValueError("判定符号必须各为一个 token")
+        tokens = [token[0] for token in encoded]
+        if len(set(tokens)) != len(codes):
+            raise ValueError("判定符号对应的 token 不唯一")
+        _, meta = self._request("base", prompt, 0.0, 1, self.seed, tokens)
+        rows = meta["output_token_ids_logprobs"][0]
+        scores = {token: _logprob(score) for score, token, _ in rows}
+        if len(rows) != len(tokens) or set(scores) != set(tokens):
+            raise RuntimeError("判定候选分数缺失或重复")
+        return codes[max(range(len(tokens)), key=lambda i: scores[tokens[i]])]
+
+    def generate(
+        self, messages, *, seed, mode="base", temperature=0.7, max_new_tokens=MESSAGE
+    ):
+        if mode not in {"base", "policy"} or (
+            mode == "policy" and self._family == "qwen3"
+        ):
+            raise ValueError("无效角色或备用 Worker 请求了策略")
+        if not math.isfinite(temperature) or temperature < 0 or 0 < temperature < 1e-6:
+            raise ValueError("温度无效")
+        if type(max_new_tokens) is not int or not 0 < max_new_tokens <= (
+            MESSAGE if mode == "policy" else 2048
+        ):
+            raise ValueError("生成长度超过角色上限")
+        # 零步改写和冻结回合共用基座。评测更新后的策略时绝不切换基座的权重。
+        role = mode if mode in self._paths else "base"
+        prompt = self._prompt(messages)
+        budget = min(max_new_tokens, CONTEXT - len(prompt))
+        ids, meta = self._request(role, prompt, temperature, budget, seed)
+        pairs = meta["output_token_logprobs"]
+        if [token for _, token, _ in pairs] != ids:
+            raise RuntimeError("逐 token 对数概率与输出不匹配")
+        scores = [_logprob(value) for value, _, _ in pairs]
+        # SGLang 先检查长度，再检查 EOS，两者同时发生时按 EOS 计。
+        if ids[-1] in self._stop:
+            reason = "eos"
+        elif meta["finish_reason"]["type"] == "length" and len(ids) == budget:
+            reason = "context" if budget < max_new_tokens else "length"
+        else:
+            raise RuntimeError("生成意外提前结束")
+        with self._lock:
+            text = self.tokenizer.decode(
                 ids, skip_special_tokens=True, clean_up_tokenization_spaces=False
-            ),
+            )
+        result = dict(
+            text=text,
             mode=mode,
             temperature=temperature,
             seed=seed,
             prompt_ids=prompt,
             generated_ids=ids,
-            behavior_logprobs=torch.cat(scores).flatten().tolist()
-            if scores
-            else [0.0] * len(ids),
+            behavior_logprobs=scores if temperature else [0.0] * len(ids),
             finish_reason=reason,
-            policy_version=version,
+            policy_version=self._initial["adapter"] if mode == "policy" else None,
         )
         result["record_sha256"] = _hash_json(result)
         return result
 
-
-class AlternateWorker(_Generator):
-    """仅用于执行系统迁移检查的独立、只读 Qwen3-8B。"""
-
-    def __init__(self, path: str, device: str = "cuda:0"):
-        super().__init__(path, device, alternate=True)
-
-    def digest(self) -> dict[str, str]:
-        return self._base_digest()
-
-    def smoke(self) -> dict:
-        current = self.digest()
-        self._check_frozen(current)
-        self.generate(
-            [{"role": "user", "content": "请只回复 OK"}],
-            seed=11,
-            temperature=0.0,
-            max_new_tokens=3,
-        )
-        return dict(ok=True, digest=current, trainable=0)
-
-
-class Engine(_Generator):
-    def __init__(self, path: str, seed: int = 11, device: str = "cuda:0"):
-        super().__init__(path, device, alternate=False)
-        if self.base.config.text_config.attention_dropout != 0:
-            raise ValueError("要求零 dropout")
-        # 保持不同的模块树和缓存，不在 Worker 路径上安装或切换钩子。
-        self.policy = copy.deepcopy(
-            self.base, {id(p): p for p in self.base.parameters()}
-        )
-        for layer in self.policy.model.language_model.layers:
-            if layer.layer_type != "full_attention":
-                continue
-            for name in ("q_proj", "k_proj", "v_proj", "o_proj"):
-                proj = getattr(layer.self_attn, name)
-                setattr(layer.self_attn, name, _LoRA(proj))
-        self.policy.gradient_checkpointing_enable(
-            gradient_checkpointing_kwargs={"use_reentrant": False}
-        )
-        self.policy.eval()
-        self.adapters = {
-            k: p for k, p in self.policy.named_parameters() if p.requires_grad
-        }
-        if not self.adapters:
-            raise ValueError("未找到全注意力投影层")
-        self.reset(seed)
-
-    def reset(self, seed: int):
-        """新的独立实验从同一冻结权重开始，不继承梯度、适配器或动量。"""
-        self.seed, self.step = seed, 0
-        rng = torch.Generator(device=self.device).manual_seed(seed)
-        self.policy.eval()
-        self.policy.zero_grad(set_to_none=True)
-        for module in self.policy.modules():
-            if isinstance(module, _LoRA):
-                nn.init.kaiming_uniform_(module.A, a=math.sqrt(5), generator=rng)
-                nn.init.zeros_(module.B)
-        self.optimizer = torch.optim.AdamW(
-            self.adapters.values(),
-            lr=1e-5,
-            betas=(0.9, 0.999),
-            eps=1e-8,
-            weight_decay=0.0,
-        )
-
-    def digest(self) -> dict[str, str]:
-        return {**self._base_digest(), "adapter": _hash_tensors(self.adapters)}
-
-    def _source(self, mode):
-        if mode == "policy":
-            return self.policy, self._version()
-        return super()._source(mode)
-
-    def _version(self):
-        return _hash_json(
-            [
-                self._initial["base"],
-                self._initial["tokenizer"],
-                _hash_tensors(self.adapters),
-                self.step,
-            ]
-        )
-
-    def _loss(self, record, advantage):
-        # 单条无 padding 的因果前移。最后 N 个预测依次对应 N 个原始采样 id。
-        ids = record["generated_ids"]
-        inputs = torch.tensor([record["prompt_ids"] + ids[:-1]], device=self.device)
-        labels = torch.tensor(ids, device=self.device)
-        kwargs = dict(input_ids=inputs, use_cache=False, logits_to_keep=len(ids))
-        with torch.no_grad():
-            ref = self.base(**kwargs).logits[0].float().log_softmax(-1)
-        logp = self.policy(**kwargs).logits[0].float().log_softmax(-1)
-        selected = logp.gather(-1, labels[:, None]).sum()
-        # ∑ p ∇log p = ∇∑p = 0。去掉该零项，避免同策略 KL 因浮点误差产生假更新。
-        kl = (logp.exp() * (logp - ref).detach()).sum() / (SLOTS * MESSAGE)
-        return -advantage * selected / (SLOTS * MESSAGE) + KL * kl, kl
-
-    def update(self, samples: list[tuple[dict, float]]) -> dict:
-        """一次同策略全批更新。缺失的计划槽位用零贡献，分母恒为 16 × 256。"""
-        if len(samples) > SLOTS:
-            raise ValueError("每步至多 16 条消息")
-        version = self._version()
-        tokens = 0
-        for g, advantage in samples:
-            if (
-                g.get("mode") != "policy"
-                or g.get("temperature") != 1.0
-                or g.get("policy_version") != version
-                or not math.isfinite(advantage)
-                or g.get("record_sha256")
-                != _hash_json({k: v for k, v in g.items() if k != "record_sha256"})
-            ):
-                raise ValueError("样本非当前训练策略、记录已变更或优势非有限值")
-            tokens += len(g["generated_ids"])
-        stats = dict(
-            updated=False,
-            loss=0.0,
-            kl=0.0,
-            grad_norm=0.0,
-            tokens=tokens,
-            slots=len(samples),
-            step=self.step,
-        )
-        if not samples:
-            return stats
-        self.optimizer.zero_grad(set_to_none=True)
-        self.policy.train()
-        try:
-            for g, advantage in samples:
-                loss, kl = self._loss(g, advantage)
-                loss.backward()
-                stats["loss"] += loss.item()
-                stats["kl"] += kl.item()
-            norm = nn.utils.clip_grad_norm_(
-                self.adapters.values(), 1.0, error_if_nonfinite=True
-            )
-            stats["grad_norm"] = norm.item()
-            if stats["grad_norm"] > 0:
-                self.optimizer.step()
-                self.step += 1
-                stats.update(updated=True, step=self.step)
-        finally:
-            self.policy.eval()
-            self.optimizer.zero_grad(set_to_none=True)
-        return stats
-
-    def smoke(self) -> dict:
-        current = self.digest()
-        self._check_frozen(current)
+    def smoke(self):
+        digest = self.digest()
+        if digest != self._initial:
+            raise RuntimeError("冻结权重或分词器发生变化")
         prompt = [{"role": "user", "content": "请只回复 OK"}]
-        before = self.generate(prompt, seed=11, temperature=0.0, max_new_tokens=3)
-        policy = self.generate(
-            prompt, seed=11, temperature=0.0, mode="policy", max_new_tokens=3
-        )
-        after = self.generate(prompt, seed=11, temperature=0.0, max_new_tokens=3)
-        if before != after or (
-            self.step == 0 and policy["generated_ids"] != before["generated_ids"]
-        ):
-            raise RuntimeError("基础模型隔离或初始化检查失败")
-        return dict(
-            ok=True,
-            step=self.step,
-            digest=current,
-            trainable=sum(p.numel() for p in self.adapters.values()),
-        )
+        opts = dict(seed=11, max_new_tokens=3)
+        # 每次调用已校验分数有限。跨卡只比较原始 token，允许对数概率舍入差异。
+        before = self.generate(prompt, **opts, temperature=0.0)["generated_ids"]
+        if self._family == "qwen3_5":
+            sample = self.generate(prompt, mode="policy", **opts)["generated_ids"]
+            if sample != self.generate(prompt, mode="policy", **opts)["generated_ids"]:
+                raise RuntimeError("本机重复请求的采样结果不一致")
+        if before != self.generate(prompt, **opts, temperature=0.0)["generated_ids"]:
+            raise RuntimeError("冻结基座输出发生变化")
+        return dict(ok=True, digest=digest, trainable=0)
 
-    def save(self, path: Path):
-        path = Path(path)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        current = self.digest()
-        self._check_frozen(current)
-        state = dict(
-            schema=1,
-            digest=current,
-            step=self.step,
-            seed=self.seed,
-            adapter={name: p.detach() for name, p in self.adapters.items()},
-            optimizer=self.optimizer.state_dict(),
-            rng=torch.random.get_rng_state(),
-            cuda_rng=torch.cuda.get_rng_state(self.device)
-            if self.device.type == "cuda"
-            else None,
-            python_rng=random.getstate(),
-        )
-        with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
-            tmp_path = Path(tmp.name)
-        try:
-            torch.save(state, tmp_path)
-            os.replace(tmp_path, path)
-        finally:
-            tmp_path.unlink(missing_ok=True)
+    def close(self):
+        self._servers.close()
 
-    def load(self, path: Path):
-        state = torch.load(path, map_location="cpu", weights_only=True)
-        actual = self.digest()
-        if (
-            state["schema"] != 1
-            or list(state["adapter"]) != list(self.adapters)
-            or any(actual[k] != state["digest"][k] for k in ("base", "tokenizer"))
-            or _hash_tensors(state["adapter"]) != state["digest"]["adapter"]
-            or (state["cuda_rng"] is None) != (self.device.type == "cpu")
-        ):
-            raise ValueError("快照版本、基础模型、分词器、适配器或设备不匹配")
-        with torch.no_grad():
-            for name, p in self.adapters.items():
-                p.copy_(state["adapter"][name])
-        self.optimizer.load_state_dict(state["optimizer"])
-        self.step, self.seed = state["step"], state["seed"]
-        torch.random.set_rng_state(state["rng"])
-        if self.device.type == "cuda":
-            torch.cuda.set_rng_state(state["cuda_rng"], self.device)
-        random.setstate(state["python_rng"])
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.close()

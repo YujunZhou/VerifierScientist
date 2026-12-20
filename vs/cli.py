@@ -1,16 +1,20 @@
-"""Explicit campaign initialization. No default GPU allocation, scheduler calls or internet."""
+"""One worker per complete, explicitly allocated GPU group. No scheduler calls."""
 
 import argparse
+from contextlib import contextmanager, ExitStack
+import errno
 from pathlib import Path
 import hashlib
 import json
+import math
 import os
 import re
+import socket
 import subprocess
 import sys
 import time
 import uuid
-from .dispatch import Queue, _atomic, _lock
+from .dispatch import Queue, _atomic, _lock, validate_group
 from .runtime import Handler, read, isolated_job
 from .plan import DOMAINS, expand
 from .report import publish
@@ -47,10 +51,26 @@ def load_run(root):
     if cfg["revision"] != version():
         raise ValueError("source changed, use original code or a fresh campaign")
     if cfg["scope"] != "demo":
+        validate_group(cfg.get("gpus_per_job"), cfg.get("actor_gpus"))
+        if not (root / ".dispatch/state.json").is_file():
+            raise ValueError("missing campaign queue")
+        limits = Queue(root).info()["limits"]
+        if any(cfg[k] != limits.get(k) for k in ("gpus_per_job", "actor_gpus")):
+            raise ValueError("GPU allocation differs from campaign initialization")
         for d in DOMAINS:
             if cfg["pins"][d] != data_pin(Path(cfg["data"]) / d):
                 raise ValueError("prepared material changed")
     return cfg
+
+
+def _model_family(path, expected, name):
+    config = path / "config.json"
+    if (
+        not config.is_file()
+        or read(config).get("model_type") != expected
+        or not any(p.is_file() for p in path.glob("*.safetensors"))
+    ):
+        raise ValueError(f"local {name} config and safetensors weights required")
 
 
 def init(args):
@@ -66,24 +86,28 @@ def init(args):
         external={},
     )
     if args.action != "demo":
-        if not (args.model / "config.json").is_file() or not any(
-            args.model.glob("*.safetensors")
-        ):
-            raise ValueError("local safetensors weights and config required")
+        validate_group(args.gpus_per_job, args.actor_gpus)
+        _model_family(args.model, "qwen3_5", "Qwen3.5-4B")
+        if args.alternate:
+            _model_family(args.alternate, "qwen3", "Qwen3-8B")
         if (
-            args.max_workers < 1
+            args.max_jobs < 1
             or not args.gpu_hours > 0
-            or args.gpu_hours == float("inf")
+            or not math.isfinite(args.gpu_hours)
         ):
             raise ValueError("budget")
         if args.holdout and args.scope != "full":
             raise ValueError("target only available for full study")
         if args.external and not args.holdout:
             raise ValueError("direct transfer requires final lock")
-        if args.deadline is not None and args.deadline <= time.time():
-            raise ValueError("deadline expired")
+        if args.deadline is not None and (
+            not math.isfinite(args.deadline) or args.deadline <= time.time()
+        ):
+            raise ValueError("deadline invalid or expired")
         cfg.update(
             scope=args.scope,
+            gpus_per_job=args.gpus_per_job,
+            actor_gpus=args.actor_gpus,
             data=str(args.data.resolve()),
             model=str(args.model.resolve()),
             reserve=not args.no_reserve and args.scope == "full",
@@ -112,7 +136,9 @@ def init(args):
     q = Queue(root)
     if cfg["scope"] != "demo":
         q.limit(
-            max_workers=args.max_workers,
+            max_workers=args.max_jobs,
+            gpus_per_job=args.gpus_per_job,
+            actor_gpus=args.actor_gpus,
             gpu_hours=args.gpu_hours,
             deadline=args.deadline,
         )
@@ -121,16 +147,95 @@ def init(args):
     return cfg
 
 
+def _visible_devices(cfg):
+    if not re.fullmatch(r"[1-9][0-9]*", os.environ.get("CPUS_PER_JOB", "24")):
+        raise ValueError("CPUS_PER_JOB must be a positive integer")
+    for key in ("gpus_per_job", "actor_gpus"):
+        if int(os.environ.get(key.upper(), cfg[key])) != cfg[key]:
+            raise ValueError(f"{key.upper()} differs from fixed campaign allocation")
+    devices = os.environ.get("CUDA_VISIBLE_DEVICES", "").split(",")
+    if (
+        len({d.lower() for d in devices}) != len(devices)
+        or not all(
+            re.fullmatch(r"(?:0|[1-9][0-9]*|GPU-[0-9a-fA-F]+(?:-[0-9a-fA-F]+)*)", d)
+            for d in devices
+        )
+    ):
+        raise ValueError("Set CUDA_VISIBLE_DEVICES to distinct assigned IDs only")
+    if len(devices) < cfg["gpus_per_job"]:
+        raise ValueError(f"No complete group of {cfg['gpus_per_job']} GPUs available")
+    return devices
+
+
+def _probe_cuda():
+    """Resolve local ordinals to physical UUIDs without creating CUDA contexts."""
+    import ctypes as ct
+
+    driver = ct.CDLL("libcuda.so.1")
+
+    def call(fn, *args):
+        status = fn(*args)
+        if status:
+            raise RuntimeError(f"{fn.__name__} failed with CUDA status {status}")
+
+    call(driver.cuInit, 0)
+    count = ct.c_int()
+    call(driver.cuDeviceGetCount, ct.byref(count))
+    ids = []
+    for ordinal in range(count.value):
+        device, major, minor = ct.c_int(), ct.c_int(), ct.c_int()
+        identity = (ct.c_ubyte * 16)()
+        call(driver.cuDeviceGet, ct.byref(device), ordinal)
+        call(driver.cuDeviceGetUuid, ct.byref(identity), device)
+        call(driver.cuDeviceComputeCapability, ct.byref(major), ct.byref(minor), device)
+        if major.value < 8:
+            raise RuntimeError(f"GPU {ordinal} lacks native BF16")
+        ids.append(bytes(identity).hex())
+    return ids
+
+
+def _device_uuids():
+    # Keep CUDA entirely out of the long-lived queue process.
+    code = "import json\nfrom vs.cli import _probe_cuda\nprint(json.dumps(_probe_cuda()))"
+    return json.loads(subprocess.check_output([sys.executable, "-c", code], timeout=60))
+
+
+@contextmanager
+def _exclusive_gpus(root, ids):
+    """Lock each UUID across local launches and across containers sharing RUN."""
+    with ExitStack() as locks:
+        for identity in sorted(ids):
+            path = root / ".dispatch" / f"gpu-{identity}.lock"
+            if not locks.enter_context(_lock(path, blocking=False)):
+                raise RuntimeError(f"GPU {identity} already in use by this campaign")
+            lock = locks.enter_context(socket.socket(socket.AF_UNIX, socket.SOCK_DGRAM))
+            try:
+                lock.bind("\0VerifierScientist.gpu." + identity)
+            except OSError as exc:
+                if exc.errno != errno.EADDRINUSE:
+                    raise
+                raise RuntimeError(
+                    f"GPU {identity} already in use by another worker"
+                ) from exc
+        yield
+
+
 def run(root, once=False, idle=5):
     cfg = load_run(root)
-    demo = cfg["scope"] == "demo"
-    if not demo:
-        import torch
+    if cfg["scope"] == "demo":
+        return _work(root, cfg, once, idle)
+    devices = _visible_devices(cfg)
+    if len(devices) != cfg["gpus_per_job"]:
+        raise ValueError("Expose exactly one complete GPU group per worker")
+    ids = _device_uuids()
+    if len(ids) != len(devices) or len(set(ids)) != len(devices):
+        raise RuntimeError("CUDA did not expose the entire group as distinct GPUs")
+    with _exclusive_gpus(root, ids):
+        return _work(root, cfg, once, idle)
 
-        if torch.cuda.device_count() != 1 or not torch.cuda.is_bf16_supported(
-            including_emulation=False
-        ):
-            raise RuntimeError("Expose exactly one assigned native BF16 GPU per worker")
+
+def _work(root, cfg, once, idle):
+    demo = cfg["scope"] == "demo"
     q = Queue(root)
     prev = None
 
@@ -181,20 +286,25 @@ def run(root, once=False, idle=5):
 
 def launch(args):
     root = args.root.resolve()
-    if load_run(root)["scope"] == "demo":
+    cfg = load_run(root)
+    if cfg["scope"] == "demo":
         raise ValueError("use demo directly")
-    gpu = os.environ.get("CUDA_VISIBLE_DEVICES", "")
-    devices = gpu.split(",")
-    if (
-        not gpu
-        or len(set(devices)) != len(devices)
-        or not all(re.fullmatch(r"(?:[0-9]+|GPU-[0-9a-fA-F-]+)", d) for d in devices)
-    ):
-        raise ValueError("Set CUDA_VISIBLE_DEVICES to assigned IDs only")
-    count = int(Queue(root).info()["limits"]["max_workers"])
+    devices = _visible_devices(cfg)
+    width = cfg["gpus_per_job"]
+    cap = Queue(root).info()["limits"]["max_workers"]
+    count = min(len(devices) // width, cap)
+    unused = devices[count * width :]
+    if unused:
+        print(
+            f"{len(unused)} GPUs unused (group size {width}, MAX_JOBS={cap}): "
+            + ",".join(unused),
+            file=sys.stderr,
+            flush=True,
+        )
     procs = []
     try:
-        for gpu in devices[:count]:
+        for start in range(0, count * width, width):
+            group = ",".join(devices[start : start + width])
             procs.append(
                 subprocess.Popen(
                     [
@@ -207,7 +317,7 @@ def launch(args):
                         "--idle",
                         str(args.idle),
                     ],
-                    env=dict(os.environ, CUDA_VISIBLE_DEVICES=gpu),
+                    env=dict(os.environ, CUDA_VISIBLE_DEVICES=group),
                 )
             )
         return max([0] + [abs(p.wait()) for p in procs])
@@ -231,7 +341,11 @@ def main(argv=None):
         if action == "init":
             for opt in ("model", "data"):
                 a.add_argument("--" + opt, type=Path, required=True)
-            a.add_argument("--max-workers", type=int, required=True)
+            a.add_argument(
+                "--max-jobs", type=int, required=True, help="concurrent groups"
+            )
+            a.add_argument("--gpus-per-job", type=int, default=8)
+            a.add_argument("--actor-gpus", type=int, default=4)
             a.add_argument("--gpu-hours", type=float, required=True)
             a.add_argument("--deadline", type=float, help="Unix UTC seconds")
             a.add_argument("--scope", choices=("pilot", "full"), default="full")

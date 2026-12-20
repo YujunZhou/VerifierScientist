@@ -82,12 +82,5 @@ class LabModel:
     def load(self, path):
         self.n = int(Path(path).read_text())
 
-    def update(self, samples):
-        if samples:
-            self.n += 1
-        return dict(
-            updated=bool(samples), loss=0.0, kl=0.0, tokens=len(samples), step=self.n
-        )
-
     def digest(self):
         return dict(base="fixture", adapter=str(self.n), tokenizer="none")

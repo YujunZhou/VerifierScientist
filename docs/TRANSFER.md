@@ -30,7 +30,7 @@ p = dict(system="mseval", domain="finance", parent=None,
 summary = run_external(cfg, p, model, work, check)
 ```
 
-`domain` 为策略来源方向，限 `finance`、`daily_life`。继承已确定的 `first` 或 `writer` 时点。唯一可写的本地执行者是 executor，两个时点在本协议中重合。支持原文、模板、摘录与冻结策略四种写法，分别为 `original`、`template`、`excerpt`、`policy`。仅 `policy` 的消息编辑调用允许使用适配器，所有其他调用使用基础模型。入口需核对父模型身份与权重。执行前重新校验所有文件与目录摘要。配置含 `external_manifest` 时要求该系统清单存在且完全匹配。无对应目录时返回 `skipped`。
+`domain` 为策略来源方向，限 `finance`、`daily_life`。继承已确定的 `first` 或 `writer` 时点。唯一可写的本地执行者是 executor，两个时点在本协议中重合。支持原文、模板、摘录与冻结策略四种写法，分别为 `original`、`template`、`excerpt`、`policy`。仅 `policy` 的消息编辑调用允许加载已导出的 Router 权重，所有其他调用使用基础模型。入口需核对父模型身份与权重。执行前重新校验所有文件与目录摘要。配置含 `external_manifest` 时要求该系统清单存在且完全匹配。无对应目录时返回 `skipped`。
 
 ## 分母与观测
 

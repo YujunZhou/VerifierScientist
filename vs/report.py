@@ -7,7 +7,7 @@ from collections import Counter
 from .dispatch import _lock, _atomic
 
 ALLOWED = set(
-    "C Y H L WH RH B WB S distinct writes calls reached bad limit fallback unknown reclassified actions loss kl slots ties tokens updated branches passed groups responders n_suffix n_exec n_tasks n_eligible n_complete_inputs mask signal delta n_families n_seeds reward effective batches scale matched support uncertain unsupported mean_abs_adv seconds stability shared finished skipped trials eligible n_repeats low high protected authorization committed delivered episodes commits field_fraction rejected withdrawals".split()
+    "C Y H L WH RH B WB S distinct writes calls reached bad limit fallback unknown reclassified actions loss kl slots ties tokens updated branches passed groups score responders n_suffix informative unique_bodies gpus resumed actor_gpus n_exec n_tasks n_eligible n_complete_inputs mask signal delta n_families n_seeds reward effective batches scale matched support uncertain unsupported mean_abs_adv seconds stability shared finished skipped trials eligible n_repeats low high protected authorization committed delivered episodes commits field_fraction rejected withdrawals".split()
 )
 
 

@@ -11,15 +11,24 @@ export PYTHONDONTWRITEBYTECODE=1
 case "${1:-help}" in
   check)
     unset HARNESS_ROOT
+    export CUDA_VISIBLE_DEVICES="" HF_DATASETS_OFFLINE=1 RAY_USAGE_STATS_ENABLED=0
+    python3 - <<'PYTHON'
+from importlib.metadata import version
+for package, required in {"verl":"0.8.0","sglang":"0.5.12"}.items():
+    if version(package)!=required:
+        raise SystemExit(f"Expected {package}=={required} in the training environment")
+PYTHON
     python3 -m unittest discover -s tests
     exec python3 -m vs demo --root "$RUN"
     ;;
   init)
-    : "${MODEL:?local Qwen3.5-4B}" "${SOURCES:?prepared input parent}" "${MAX_WORKERS:?job cap}" "${GPU_HOURS:?aggregate hours}"
+    : "${MODEL:?local Qwen3.5-4B}" "${SOURCES:?prepared input parent}" "${MAX_JOBS:?concurrent GPU groups}" "${GPU_HOURS:?aggregate GPU hours}"
     for path in "$MODEL" "$SOURCES" "${HOLDOUT:-/}" "${ALTERNATE:-/}"; do
       [[ "$path" = /* && -d "$path" ]] || { echo 'Input directories must exist and be absolute' >&2; exit 1; }
     done
-    flags=(--model "$MODEL" --data "$SOURCES" --max-workers "$MAX_WORKERS" --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}")
+    flags=(--model "$MODEL" --data "$SOURCES" --max-jobs "$MAX_JOBS"
+           --gpus-per-job "${GPUS_PER_JOB:-8}" --actor-gpus "${ACTOR_GPUS:-4}"
+           --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}")
     if [[ -n "${DEADLINE:-}" ]]; then flags+=(--deadline "$DEADLINE"); fi
     if [[ -n "${HOLDOUT:-}" ]]; then flags+=(--holdout "$HOLDOUT"); fi
     if [[ -n "${ALTERNATE:-}" ]]; then flags+=(--alternate "$ALTERNATE"); fi
@@ -28,6 +37,7 @@ case "${1:-help}" in
     ;;
   start)
     : "${CUDA_VISIBLE_DEVICES:?Use only GPUs allocated to this job}"
+    export CPUS_PER_JOB="${CPUS_PER_JOB:-24}"
     exec python3 -m vs launch --root "$RUN" --idle "${IDLE_SECONDS:-900}"
     ;;
   status|pause|resume)

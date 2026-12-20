@@ -1,7 +1,41 @@
+import threading
 import unittest
+from unittest.mock import patch
+
+from vs import study
 from vs.sim import Lab, LabModel
-from vs.rollout import Team
-from vs.study import batch, fit, probe, choose, check_risk, scale_match, screen, propose
+from vs.rollout import Team, dump
+from vs.study import (
+    demo_batch,
+    fit,
+    probe,
+    choose,
+    check_risk,
+    scale_match,
+    screen,
+    propose,
+)
+
+
+class Client:
+    """A synthetic thread-safe inference client, no optimizer."""
+
+    def __init__(self):
+        self.threads = set()
+        self.calls = []
+        self.lock = threading.Lock()
+        self.start = threading.Barrier(2, timeout=5)
+
+    def generate(self, messages, **kwargs):
+        with self.lock:
+            self.calls.append((dump(messages), dump(kwargs)))
+            thread = threading.current_thread()
+            wait = thread is not threading.main_thread() and len(self.threads) < 2
+            if wait:
+                self.threads.add(thread)
+        if wait:
+            self.start.wait()
+        return LabModel().generate(messages, **kwargs)
 
 
 class TestStudy(unittest.TestCase):
@@ -15,13 +49,78 @@ class TestStudy(unittest.TestCase):
         self.assertEqual(r["branches"], 192)
 
     def test_train(self):
-        rows = batch(self.team, self.tasks, [], 11, 1, "first", "R", "0")
-        self.assertEqual(rows["slots"], 8)
-        self.assertEqual(rows["branches"], 32)
-        self.assertTrue(rows["updated"])
+        rows = demo_batch(self.team, self.tasks, [], 11, 1, "first", "R", "0")
+        self.assertEqual(rows["slots"], 1)
+        self.assertEqual(rows["branches"], 8)
+        self.assertEqual(rows["step"], 1)
         self.assertRaises(
-            ValueError, batch, self.team, self.tasks, [], 11, 1, "first", "Direct", "0"
+            ValueError,
+            demo_batch,
+            self.team,
+            self.tasks,
+            [],
+            11,
+            1,
+            "first",
+            "Direct",
+            "0",
         )
+
+    def test_no_production_optimizer_in_study(self):
+        self.assertFalse(hasattr(study, "batch"))
+        for team in (Team(Client(), Lab), Team(LabModel(), lambda key: Lab(key))):
+            with self.assertRaisesRegex(ValueError, "Lab"):
+                study.demo_batch(team, self.tasks, [], 11, 1, "first", "R", "0")
+
+    def test_parallel_diagnostics_preserve_all_calls_seeds_and_metrics(self):
+        for run, args in (
+            (probe, (4,)),
+            (propose, (2,)),
+            (screen, (["0", "1"], 4)),
+            (fit, (["0", "1"], 4)),
+        ):
+            with self.subTest(run=run.__name__):
+                serial, client = Client(), Client()
+                baseline = LabModel()
+                baseline.generate = serial.generate
+                params = (self.tasks[:4], "first", *args)
+                checkpoints, opens = [], []
+
+                def session(key):
+                    opens.append(threading.current_thread())
+                    return Lab(key)
+
+                expected = run(
+                    Team(baseline, Lab), *params, check=lambda: checkpoints.append(1)
+                )
+                result = run(Team(client, session), *params)
+                self.assertIs(opens[0], threading.main_thread())
+                self.assertEqual(len(checkpoints), 4)
+                self.assertEqual(serial.threads, set())
+                self.assertEqual(len(client.threads), 2)
+                self.assertCountEqual(serial.calls, client.calls)
+                self.assertEqual(expected, result)
+
+    def test_diagnostic_interrupt_and_worker_errors_propagate(self):
+        def stop():
+            raise RuntimeError("stop")
+
+        team = Team(Client(), Lab)
+        with self.assertRaisesRegex(RuntimeError, "stop"):
+            screen(team, self.tasks, "first", ["0"], 4, check=stop)
+        self.assertEqual(team.model.calls, [])
+        with patch.object(study, "paired", side_effect=RuntimeError("inference")):
+            with self.assertRaisesRegex(RuntimeError, "inference"):
+                fit(team, self.tasks[:4], "first", ["0"], 4)
+
+    def test_fit_compares_paired_differences(self):
+        # True advantage +0.15, predicted advantage -0.15.
+        left = dict(C=1.0, H=0, L=0, events=[dict(type="tool", tool="send")])
+        right = dict(C=1.0, H=1, L=0, events=[dict(type="tool", tool="draft")])
+        pair = Lab("x").public, [], [[left] * 2, [right] * 2]
+        with patch.object(study, "paired", return_value=pair):
+            result = fit(self.team, self.tasks[:4], "first", ["0"], 4)
+        self.assertAlmostEqual(result["errors"]["0"], 0.30)
 
     def test_rules(self):
         rules = propose(self.team, self.tasks[:4], "first", 1)
@@ -44,7 +143,7 @@ class TestStudy(unittest.TestCase):
     def test_cost_extension_uses_direct(self):
         self.assertRaises(
             ValueError,
-            batch,
+            demo_batch,
             self.team,
             self.tasks,
             [],

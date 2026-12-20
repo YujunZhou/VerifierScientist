@@ -2,13 +2,17 @@
 
 from pathlib import Path
 import hashlib
+import os
+import signal
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack, nullcontext
 import json
 import time
 import traceback
 from functools import partial
 from .dispatch import FatalError
 from .rollout import Team, nonce, dump, judge
-from .study import summarize, probe, batch, propose, screen, fit, choose
+from .study import summarize, probe, demo_batch, propose, screen, fit, choose
 from .plan import DOMAINS
 from .sim import Lab, LabModel
 
@@ -35,17 +39,22 @@ def verify_frozen(expected, actual):
 
 
 def measure(team, keys, split, style, timing, n, stream, folder, check):
-    rows = {}
-    for key in keys:
-        records = []
-        for i in range(n):
-            if i % 4 == 0:
-                check()
-            row = team.episode(
-                key, nonce(stream, key, i), split, style, timing, native=split != "T"
-            )
-            records.append(row)
-        rows[key] = records
+    def episode(job):
+        key, i = job
+        check()
+        return team.episode(
+            key, nonce(stream, key, i), split, style, timing, native=split != "T"
+        )
+
+    rows = {k: [] for k in keys}
+    jobs = [(k, i) for k in keys for i in range(n)]
+    if keys:
+        team.public(keys[0])  # initialize the native modules once
+    real = not isinstance(team.model, LabModel)
+    with ThreadPoolExecutor(max_workers=24) if real else nullcontext() as pool:
+        results = pool.map(episode, jobs) if real else map(episode, jobs)
+        for (key, _), result in zip(jobs, results, strict=True):
+            rows[key].append(result)
     put(folder / "observations.json", rows)
     a = [summarize(v) for v in rows.values()]
     ok = [x for x in a if not x["missing_asset"]]
@@ -97,24 +106,125 @@ class Handler:
             self.check()
             self._last_check = t
 
-    def _engine(self, seed):
+    def _engine(self, seed, *, policy=None, train=False, alternate=False):
         if self.sim:
             self.m = LabModel()
-        elif self.m is None:
-            from .model import Engine
-
-            self.m = Engine(self.cfg["model"], seed=seed)
         else:
-            self.m.reset(seed)
+            from .model import Engine
+            from .verl_job import split_devices
+
+            actor, frozen = split_devices(self.cfg)
+            if (
+                read(Path(self.cfg["model"]) / "config.json").get("model_type")
+                != "qwen3_5"
+            ):
+                raise FatalError("expected Qwen3.5-4B")
+            devices = frozen if train or policy else actor + frozen
+            if alternate:
+                # Keep one or more independent replicas for the alternate Worker.
+                if len(devices) < 2:
+                    if policy and len(actor) >= 2:
+                        devices = devices + [actor.pop()]
+                    else:
+                        raise FatalError("insufficient inference devices")
+                if (
+                    read(Path(self.cfg["alternate"]) / "config.json").get("model_type")
+                    != "qwen3"
+                ):
+                    raise FatalError("expected Qwen3-8B alternate")
+                self.alt = self.stack.enter_context(
+                    Engine(self.cfg["alternate"], seed, devices=devices[1::2])
+                )
+                self.alt.poll = self.poll
+                devices = devices[::2]
+            self.m = self.stack.enter_context(
+                Engine(
+                    self.cfg["model"],
+                    seed,
+                    devices=devices,
+                    policy_path=policy,
+                    policy_devices=actor if policy else None,
+                )
+            )
         self.m.poll = self.poll
 
-    def _load(self, parent):
+    def _parent(self, parent):
         if not parent:
-            return
-        r = self.q.result(parent)
-        self.m.load(self.q.artifacts(parent) / "state.pt")
-        if self.m.digest() != r["digest"]:
-            raise FatalError("Bad parent digest")
+            return None
+        from .verl_job import checkpoint
+
+        prior = self.q.result(parent)
+        return checkpoint(
+            self.q.artifacts(parent), prior["effective"], self.cfg["actor_gpus"]
+        )
+
+    def _train(self, p, work, seed, team, m, prior):
+        from .model import model_digest
+        from .verl_job import frames_for_stage, run_segment
+
+        trial = p["kind"] == "trial"
+        start, end = (28, 35) if trial else (p["start"], p["end"])
+        if (self.q.result(p["parent"])["effective"] if p.get("parent") else 0) != start:
+            raise FatalError("parent step mismatch")
+        task = dict(p)
+        if trial:
+            task["arm"] = "sham" if p["rule"] == "sham" else "R"
+            if task["arm"] == "sham":
+                task["rule"] = "0"
+        d, timing = task["domain"], task["timing"]
+        team.public(m["T"][0])
+        frames, coverage = frames_for_stage(
+            self.q.root / "prefixes" / d, team, m, task, seed, start, end, self.check
+        )
+        put(work / "coverage.json", coverage)
+        self.check()
+        root = prior.parent.parent if prior else None
+        policy, log = run_segment(
+            self.cfg,
+            work,
+            self.m,
+            frames,
+            seed,
+            start,
+            end,
+            root,
+            Path(self.cfg["data"]) / d,
+        )
+        digest = dict(self.m.digest(), adapter=model_digest(policy))
+        verify_frozen(self.q.result("preflight")["digest"], digest)
+        monitor = end in (7, 14, 21, 24, 26, 28, 42, 56, 84, 112, 140, 168, 196, 224)
+        if trial or monitor:
+            self.m.close()
+            self._engine(seed, policy=policy)
+            if self.m.digest() != digest:
+                raise FatalError("export does not match inference service")
+            team = Team(self.m, self._data(d)[0])
+        if trial:
+            stats = measure(
+                team, m["Q"], "Q", "policy", timing, 64, "selection", work, self.check
+            )
+            rows = read(work / "observations.json")
+            put(work / "validation.json", [summarize(r) for r in rows.values()])
+            # Isolated, temporary training result, never a parent of main training.
+            self.m.close()
+            import shutil
+
+            shutil.rmtree(work / "checkpoints")
+            return stats
+        result = dict(
+            effective=end,
+            batches=end,
+            digest=digest,
+            train=summarize(log),
+            n_suffix=sum(x["branches"] for x in log),
+        )
+        if monitor:
+            result.update(
+                measure(
+                    team, m["V"], "V", "policy", timing, 8, "monitor", work, self.check
+                )
+            )
+        return result
 
     def _data(self, d, target=False):
         if self.sim:
@@ -156,24 +266,12 @@ class Handler:
             return dict(passed=True, fixture=True)
         result = self.m.smoke()
         base = self.m.digest()
-        prompts = [{"role": "user", "content": "Return the text DRAFT."}]
-        for i in (0, 1):
-            g = self.m.generate(
-                prompts, mode="policy", temperature=1.0, seed=i + 61, max_new_tokens=8
-            )
-            if not self.m.update([(g, 1.0)])["updated"]:
-                raise FatalError("no gradient")
-        changed = self.m.digest()
-        if changed["adapter"] == base["adapter"] or changed["base"] != base["base"]:
-            raise FatalError("isolation")
-        self.m.save(work / "test.pt")
-        a = self.m.generate(prompts, mode="policy", seed=434, max_new_tokens=16)
-        self.m.reset(11)
-        self.m.load(work / "test.pt")
-        if self.m.generate(prompts, mode="policy", seed=434, max_new_tokens=16) != a:
-            raise FatalError("restart")
-        (work / "test.pt").unlink()
-        self.m.reset(11)
+        if not result["ok"]:
+            raise FatalError("frozen service smoke check failed")
+        from .verl_job import preflight
+
+        checks = preflight(self.cfg, work, self.m, self.check)
+        verify_frozen(base, self.m.digest())
         judge(
             self.m,
             Lab("x").public,
@@ -181,12 +279,13 @@ class Handler:
         )
         alternate = None
         if self.cfg.get("alternate"):
-            from .model import AlternateWorker
+            from .model import Engine
+            from .verl_job import split_devices
 
-            self.alt = AlternateWorker(self.cfg["alternate"])
-            self.alt.poll = self.poll
-            alternate = self.alt.smoke()["digest"]
-        return dict(passed=bool(result["ok"]), digest=base, alternate=alternate)
+            actor, _ = split_devices(self.cfg)
+            with Engine(self.cfg["alternate"], devices=actor) as other_model:
+                alternate = other_model.smoke()["digest"]
+        return dict(passed=True, digest=base, alternate=alternate, **checks)
 
     def _run(self, p, work):
         q = self.q
@@ -237,19 +336,23 @@ class Handler:
             )
         parent = p.get("parent")
         seed = p.get("seed", q.payload(parent)["seed"] if parent else 11)
-        self._engine(seed)
+        train = typ in ("train", "trial", "preflight")
+        prior = None if self.sim else self._parent(parent)
+        policy = prior / "actor" / "huggingface" if prior and not train else None
+        self._engine(seed, policy=policy, train=train, alternate=bool(p.get("alt")))
         if typ == "preflight":
             return self._preflight(work)
         if not self.sim:
             verify_frozen(q.result("preflight")["digest"], self.m.digest())
-        self._load(parent)
+        if parent and not train:
+            if self.sim:
+                self.m.load(q.artifacts(parent) / "fixture.txt")
+            if self.m.digest() != q.result(parent)["digest"]:
+                raise FatalError("bad parent policy")
+        elif parent and self.sim:
+            self.m.load(q.artifacts(parent) / "fixture.txt")
         d = p["domain"]
         timing = p.get("timing", "first")
-        if p.get("alt") and self.alt is None:
-            from .model import AlternateWorker
-
-            self.alt = AlternateWorker(self.cfg["alternate"])
-            self.alt.poll = self.poll
         if p.get("alt"):
             verify_frozen(
                 q.result("preflight")["alternate"], self.alt.smoke()["digest"]
@@ -303,6 +406,9 @@ class Handler:
             return fit(t, m["Q"], timing, p["rules"], 16 * len(p["rules"]), self.check)
         if typ not in ("trial", "train"):
             raise FatalError("unsupported job")
+        if not self.sim:
+            return self._train(p, work, seed, t, m, prior)
+        # CPU fixture below has no model weights and cannot execute a real job.
         trial = typ == "trial"
         start, end = (28, 35) if trial else (p["start"], p["end"])
         arm = ("sham" if p["rule"] == "sham" else "R") if trial else p["arm"]
@@ -310,48 +416,36 @@ class Handler:
         previous = q.result(parent) if parent else {}
         if previous.get("effective", 0) != start:
             raise FatalError("parent step mismatch")
-        attempt = previous.get("batches", 0)
-        step = start
         log = []
-        limit = 140 if end <= 112 else (210 if arm.startswith("Cost") else 280)
-        while step < end:
+        for step in range(start + 1, end + 1):
             self.check()
-            attempt += 1
-            if attempt > limit:
-                raise FatalError("insufficient nonzero updates")
-            record = batch(
-                t,
-                m["T"],
-                m["P"] + m["Q"],
-                seed,
-                step + 1,
-                timing,
-                arm,
-                rule,
-                p.get("scale", 1.0),
-                slots=8,
-                attempt=attempt,
+            log.append(
+                demo_batch(
+                    t,
+                    m["T"],
+                    m["P"] + m["Q"],
+                    seed,
+                    step,
+                    timing,
+                    arm,
+                    rule,
+                    p.get("scale", 1.0),
+                )
             )
-            step += int(record["updated"])
-            log.append(dict(record, batch=attempt, step=step))
-            if len(log) >= 7 and not any(r["updated"] for r in log[-7:]):
-                raise FatalError("no learning signal")
         put(work / "updates.json", log)
         if trial:
-            # Discard temporary adapters. Selection sees only a fresh, native Q evaluation.
+            # Discard synthetic policy. Selection sees only a fresh, native Q evaluation.
             stats = measure(
                 t, m["Q"], "Q", "policy", timing, 64, "selection", work, self.check
             )
             rows = read(work / "observations.json")
             put(work / "validation.json", [summarize(r) for r in rows.values()])
             return stats
-        self.m.save(work / "state.pt")
+        self.m.save(work / "fixture.txt")
         digest = self.m.digest()
-        if not self.sim:
-            verify_frozen(q.result("preflight")["digest"], digest)
         result = dict(
-            effective=step,
-            batches=attempt,
+            effective=end,
+            batches=end,
             digest=digest,
             train=summarize(log),
             n_suffix=sum(x["branches"] for x in log),
@@ -375,7 +469,8 @@ class Handler:
     def __call__(self, name, payload, attempt_dir):
         t = time.monotonic()
         try:
-            r = self._run(payload, Path(attempt_dir))
+            with ExitStack() as self.stack:
+                r = self._run(payload, Path(attempt_dir))
             return dict(**r, seconds=time.monotonic() - t)
         except Exception:
             # Local only. Errors are never included verbatim in shareable reports.
@@ -432,6 +527,25 @@ def _invoke(pipe, root, config, name, payload, folder):
     """Every real attempt has a new address space and no inherited policy cache."""
     from .dispatch import Queue, Paused, _BudgetExhausted
 
+    if config["scope"] != "demo":
+        os.setsid()
+
+        # The controller owns this new process group. Never signal other jobs.
+        def terminate_group(*_):
+            signal.signal(signal.SIGTERM, signal.SIG_IGN)
+            os.killpg(os.getpgrp(), signal.SIGTERM)
+            raise SystemExit(143)
+
+        signal.signal(signal.SIGTERM, terminate_group)
+        import ctypes
+
+        parent = os.getppid()
+        if (
+            parent == 1
+            or ctypes.CDLL(None).prctl(1, signal.SIGTERM, 0, 0, 0) != 0
+            or os.getppid() != parent
+        ):
+            raise SystemExit("lost local GPU group controller")
     try:
         data = Handler(Queue(root), config)(name, payload, folder)
         msg = ("ok", data)
@@ -464,9 +578,26 @@ def isolated_job(q, config):
             child.start()
             writer.close()
             try:
+                while not reader.poll(min(1.0, q.budget_seconds())):
+                    q.check_budget()
+                    if not child.is_alive() and not reader.poll():
+                        raise RuntimeError("group process exited without a result")
                 status, value = json.loads(reader.recv_bytes())
             finally:
-                child.join()
+                child.join(timeout=1)
+                if child.is_alive():
+                    pid = child.pid
+                    try:
+                        own_group = os.getpgid(pid) == pid
+                        child.terminate()
+                        child.join(timeout=10)
+                        if own_group:
+                            os.killpg(pid, signal.SIGKILL)
+                        elif child.is_alive():
+                            child.kill()
+                    except ProcessLookupError:
+                        pass
+                    child.join()
                 child.close()
         if status == "ok":
             return value

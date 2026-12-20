@@ -9,6 +9,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 from vs.dispatch import FatalError, Queue
 
@@ -206,6 +207,77 @@ class DispatchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.q.limit(**bad)
 
+    def test_group_billing_reservations_and_concurrent_timeout(self):
+        self.q.limit(gpus_per_job=8, actor_gpus=4, max_workers=2, gpu_hours=1)
+        self.q.add("primary", {"estimate_seconds": 350})
+        self.q.add("cannot_fit", {"estimate_seconds": 101})
+        self.q.add("backup", {"estimate_seconds": 100})
+        observations = []
+
+        with patch("vs.dispatch.time.time", return_value=1000) as clock:
+            def second(name, *_):
+                clock.return_value = 1040
+                info = self.q.info()
+                observations.append((
+                    name, info["active_jobs"], info["active_gpus"],
+                    info["gpu_hours"], self.q.budget_seconds()
+                ))
+                return {}
+
+            def first(name, *_):
+                clock.return_value = 1020
+                Queue(self.root).run(second, once=True)
+                clock.return_value = 1050
+                return {}
+
+            self.q.run(first, once=True)
+            self.assertEqual(observations, [("backup", 2, 16, 480 / 3600, 195)])
+            info = Queue(self.root).info()
+            self.assertEqual(info["active_gpus"], 0)
+            self.assertEqual(info["gpu_hours"], 560 / 3600)
+            self.assertEqual(info["jobs"]["primary"]["attempts"][0]["gpus"], 8)
+            self.assertEqual(self.q.status()["cannot_fit"], "pending")
+            self.assertEqual(self.q.budget_seconds(), 380)
+
+    def test_group_deadline_is_wall_time_not_gpu_time(self):
+        with patch("vs.dispatch.time.time", return_value=1000):
+            self.q.limit(gpus_per_job=4, actor_gpus=2, deadline=1010, gpu_hours=2)
+            self.q.add("over", {"estimate_seconds": 11})
+            self.q.add("fits", {"estimate_seconds": 10})
+            self.assertEqual(self.q.budget_seconds(), 10)
+            self.assertEqual(self.q.run(_ok), 1)
+            self.assertEqual(self.q.status(), {"over": "pending", "fits": "done"})
+            self.q.pause()
+            self.q.check_budget()
+            with patch("vs.dispatch.time.time", return_value=1010):
+                with self.assertRaises(FatalError):
+                    self.q.check_budget()
+
+    def test_cannot_publish_unchecked_overrun_or_start_another_group(self):
+        self.q.limit(gpus_per_job=8, actor_gpus=4, gpu_hours=1)
+        self.q.add("over", {"estimate_seconds": 450})
+        self.q.add("later", {})
+        with patch("vs.dispatch.time.time", return_value=1000) as clock:
+            def overrun(*_):
+                clock.return_value = 1451
+                return {}
+
+            self.assertEqual(self.q.run(overrun, idle_seconds=900), 1)
+            self.assertEqual(self.q.status(), {"over": "skipped", "later": "pending"})
+            self.assertEqual(self.q.info()["gpu_hours"], 451 * 8 / 3600)
+            self.assertEqual(self.q.budget_seconds(), 0)
+
+    def test_topology_immutable_and_legacy_queue_rejected(self):
+        self.q.limit(gpus_per_job=8, actor_gpus=4, max_workers=2)
+        with self.assertRaises(ValueError):
+            self.q.limit(gpus_per_job=4, actor_gpus=2)
+        self.q.limit(max_workers=1)
+        self.assertEqual(self.q.info()["limits"]["gpus_per_job"], 8)
+        path = self.root / ".dispatch" / "state.json"
+        path.write_text(json.dumps({"format": 1}))
+        with self.assertRaisesRegex(RuntimeError, "queue format"):
+            Queue(self.root).info()
+
     def test_duplicate_launches_and_cluster_concurrency_cap(self):
         self.q.limit(max_workers=2)
         for i in range(10):
@@ -360,7 +432,7 @@ class DispatchTests(unittest.TestCase):
         self.q.add("job", {"private": "secret"})
         cli("pause")
         self.assertTrue(cli("status")["paused"])
-        cli("limit", "--max-workers", "1", "--gpu-hours", "2")
+        cli("limit", "--max-jobs", "1", "--gpu-hours", "2")
         cli("reorder", "job", "10")
         cli("resume")
         cli("cancel", "job")

@@ -6,7 +6,7 @@
 
 **给执行者**　按下面四步运行即可。默认开启完整来源实验和备用队列。目标评测需要单独提供获准的封存目录。本仓库只公布经整理的历史参考。新批次的结果只保留在执行端，传递方式由双方另行商定。
 
-当前使用专门的 PyTorch 与 Transformers 训练循环。单个实验分段由一张 GPU 独立执行，多卡并行不同任务。未使用旧版 veRL 的 GRPO、FSDP2 或分布式推理。实际吞吐仍需 GPU 预检和首段测量。详见 [训练实现](docs/MODEL.md)。
+**默认同一节点 8 张 GPU 共同执行一项训练。** 前 4 张用 veRL 0.8.0、Ray、FSDP2、原生 GRPO 和 SGLang 更新 Router，后 4 张提供本地冻结推理，执行普通 Router 回合、Worker 和判定。执行端 Agent 按显存、CPU、存储和实际吞吐决定并发组数及组内分工。先读 [分组指南](docs/DISPATCH.md) 和 [模型与更新](docs/MODEL.md)。当前版尚待 H100/H200 实机验收，旧版运行目录和检查点不可混用。
 
 ## 1　准备代码和环境
 
@@ -18,7 +18,16 @@ cd VerifierScientist
 git rev-parse HEAD
 ```
 
-使用 Linux、Python 3.11–3.13、Git、支持原生 BF16 的 CUDA 版 PyTorch。建议使用隔离环境。若依赖已齐备可跳过安装。下列变量代表实际挂载的绝对路径。不要用示例路径覆盖集群已有分配。
+参考环境为 Linux x86-64、Python 3.11、支持 BF16 的 H100/H200、PyTorch 2.11.0 和 SGLang 0.5.12。使用独立环境，按实机驱动准备兼容的 CUDA 库及内核缓存。依赖已备齐的执行端可直接校验。请把示例路径换成实际挂载位置。
+
+在相同平台的联网准备机制作 wheel 目录。程序使用独立版本的 veRL 和 SGLang，避免额外安装会锁定旧版依赖的 `verl[sglang]`。
+
+```bash
+export WHEELS=/private/wheels
+python3 -m pip wheel -r requirements.txt --wheel-dir "$WHEELS"
+```
+
+在离线计算环境执行
 
 ```bash
 umask 077
@@ -27,7 +36,7 @@ python3 -m pip check
 RUN="$(mktemp -d)/check" bash run.sh check
 ```
 
-自检仅用临时目录、合成任务和随机微型模型，允许跳过需要原版题库的集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
+自检使用临时目录、合成任务和模拟服务。确认 veRL 原生接口测试通过。默认跳过需要原版题库的两项集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
 
 ## 2　准备输入并一次性初始化
 
@@ -35,7 +44,7 @@ RUN="$(mktemp -d)/check" bash run.sh check
 
 ```bash
 export MODEL_ROOT=/private/models
-python3 -m pip install 'huggingface-hub==1.6.0'
+python3 -m pip install 'huggingface-hub==1.27.0'
 python3 scripts/models.py fetch --root "$MODEL_ROOT"
 export MODEL="$MODEL_ROOT/Qwen3.5-4B"
 ```
@@ -55,10 +64,11 @@ export SOURCES=/private/inputs/sources
 ```bash
 export MODEL=/private/models/Qwen3.5-4B
 export SOURCES=/private/inputs/sources
-export RUN=/private/runs/vs01
-# 使用实际获准额度。MAX_WORKERS 是整个批次的并发上限，GPU_HOURS 是累计卡时。
-: "${MAX_WORKERS:?}" "${GPU_HOURS:?}"
-export MAX_WORKERS GPU_HOURS
+export RUN=/private/runs/vs02
+export GPUS_PER_JOB=8 ACTOR_GPUS=4
+# MAX_JOBS 按整组计数，GPU_HOURS 用已获准的总卡时。
+: "${MAX_JOBS:?}" "${GPU_HOURS:?}"
+export MAX_JOBS GPU_HOURS
 bash run.sh init
 ```
 
@@ -79,7 +89,9 @@ bash run.sh init
 bash run.sh start
 ```
 
-沿用集群分配的可见卡列表，每卡一个领取进程。每段真实任务在新进程中运行。先做一次 GPU 预检，再按来源独立测委派响应。通过后才开放训练、选型和延长实验。前期可并行的任务少，按就绪任务量增加节点。程序不会申请 GPU，也不会用空跑凑利用率。没有新指令时自动继续。
+沿用调度器给出的可见卡列表。每个完整组启动一个领取进程，组内共享同一项任务。单节点 8 卡运行一组，16 卡最多两组。若分配了 12 个完整的 8 卡节点，且 CPU、显存、磁盘和额度均允许，可设 `MAX_JOBS=12`，在每台机器运行一次 `start`，合计最多 96 张卡。不可把不同节点的设备编号拼接在一起。若给一台机器的卡凑不齐一组，程序会拒绝启动。
+
+先做一次含真实 veRL 保存与恢复的 GPU 预检，再测两个来源的委派响应。通过后才开放训练、选型和延长实验。扩组时检查显存、后缀等待、保存开销和每 GPU 小时完成的团队请求。资源和就绪任务都充足时再增加节点。调度器分配机器，程序只消费已获准额度。
 
 - 查看进度用 `bash run.sh status`。暂停用 `bash run.sh pause`，恢复用 `bash run.sh resume`。若进程已退出，在同一版本、同一 RUN 重新执行 `start`。切勿重复初始化或手改状态。
 - 异常时保留现场。可重试故障最多三次尝试。单项失败后无关实验继续。不要靠换种子、改奖励、缩短训练或复制观测解决失败。具体见[故障与恢复](docs/DISPATCH.md)。

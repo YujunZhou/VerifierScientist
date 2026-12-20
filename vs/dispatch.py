@@ -1,4 +1,4 @@
-"""单卡进程共享的离线任务队列。部署和文件系统要求见 docs/DISPATCH.md。"""
+"""整组 GPU 共享的离线任务队列。部署和文件系统要求见 docs/DISPATCH.md。"""
 
 import argparse
 from contextlib import contextmanager, ExitStack
@@ -128,6 +128,19 @@ def _number(value, *, zero=False):
     return value
 
 
+def validate_group(gpus_per_job, actor_gpus):
+    if (
+        type(gpus_per_job) is not int
+        or type(actor_gpus) is not int
+        or not 2 <= actor_gpus < gpus_per_job
+        or 192 % actor_gpus
+    ):
+        raise ValueError(
+            "ACTOR_GPUS must be >=2, divide 192 and leave at least one "
+            "GPU in GPUS_PER_JOB for frozen inference"
+        )
+
+
 def _skip_dependents(jobs):
     # 允许先登记子项，缺少依赖时保留 pending。
     changed = True
@@ -149,25 +162,31 @@ def _active(jobs):
 
 
 def _usage(state, now):
+    """Cumulative GPU seconds, including every currently held attempt."""
     return state["spent"] + sum(
-        max(0, now - a["start"]) for _, a in _active(state["jobs"])
+        a["gpus"] * max(0, now - a["start"]) for _, a in _active(state["jobs"])
     )
 
 
 def _remaining(state, now, reserve=False):
+    """Wall seconds for admission of one group or for all active groups."""
     limits = state["limits"]
+    # Standalone synthetic budget tests may use one abstract accounting unit.
+    width = limits.get("gpus_per_job", 1)
     gpu = limits.get("gpu_hours", math.inf) * 3600 - _usage(state, now)
     if reserve:
         for name, a in _active(state["jobs"]):
             estimate = state["jobs"][name]["payload"].get("estimate_seconds", 0)
-            gpu -= max(0, estimate - max(0, now - a["start"]))
-    return min(gpu, limits.get("deadline", math.inf) - now)
+            gpu -= a["gpus"] * max(0, estimate - max(0, now - a["start"]))
+    else:
+        width = sum(a["gpus"] for _, a in _active(state["jobs"])) or width
+    return max(0, min(gpu / width, limits.get("deadline", math.inf) - now))
 
 
 def _settle(state, job, now, *, digest=None, error=None, fatal=False):
     attempt = job["attempts"][-1]
     attempt["end"] = now
-    state["spent"] += max(0, now - attempt["start"])
+    state["spent"] += attempt["gpus"] * max(0, now - attempt["start"])
     if digest is not None:
         attempt["digest"] = digest
         job["state"] = "done"
@@ -201,7 +220,7 @@ class Queue:
                 if not self._state.exists():
                     self._save(
                         {
-                            "format": 1,
+                            "format": 2,
                             "jobs": {},
                             "limits": {},
                             "spent": 0.0,
@@ -219,8 +238,8 @@ class Queue:
             if not edit and key == cached:
                 return snapshot
             state = json.load(stream)
-        if state["format"] != 1:
-            raise RuntimeError("unsupported queue format")
+        if state["format"] != 2:
+            raise RuntimeError("unsupported queue format, use the original checkout")
         if not edit:
             self._cache = (key, state)
         return state
@@ -315,7 +334,13 @@ class Queue:
         state = self._read()
         if state["paused"]:
             raise Paused("operator pause")
-        if _remaining(state, time.time()) <= 0:
+        self.check_budget()
+
+    def budget_seconds(self):
+        return _remaining(self._read(), time.time())
+
+    def check_budget(self):
+        if self.budget_seconds() <= 0:
             raise _BudgetExhausted("queue budget exhausted")
 
     def info(self):
@@ -325,13 +350,18 @@ class Queue:
             name: {k: v for k, v in job.items() if k != "payload"}
             for name, job in state["jobs"].items()
         }
+        active = list(_active(jobs))
+        remaining = _remaining(state, now)
         report = dict(
             paused=state["paused"],
             limits=state["limits"],
+            active_jobs=len(active),
+            active_gpus=sum(a["gpus"] for _, a in active),
             gpu_hours=_usage(state, now) / 3600,
+            budget_seconds=remaining if math.isfinite(remaining) else None,
             jobs=jobs,
             controls=state["controls"],
-            stale=[n for n, a in _active(jobs) if self._stale(a, now)],
+            stale=[n for n, a in active if self._stale(a, now)],
         )
         return json.loads(_encode(report))
 
@@ -342,9 +372,18 @@ class Queue:
                 state["paused"] = action == "pause"
             elif action == "limit":
                 limits = state["limits"]
+                if "gpus_per_job" in params and (
+                    "gpus_per_job" in limits or state["jobs"]
+                ):
+                    raise ValueError("campaign GPU allocation is immutable")
+                if params.get("max_workers", math.inf) < sum(
+                    1 for _ in _active(state["jobs"])
+                ):
+                    raise ValueError("max_jobs below active groups, pause first")
                 for k, v in params.items():
                     if v > limits.get(k, math.inf):
-                        raise ValueError("cannot increase " + k)
+                        field = "max_jobs" if k == "max_workers" else k
+                        raise ValueError("cannot increase " + field)
                 limits.update(params)
             else:
                 job = state["jobs"][params["name"]]
@@ -375,13 +414,27 @@ class Queue:
             raise ValueError("priority must be an integer")
         self._control("reorder", name=name, priority=priority)
 
-    def limit(self, *, max_workers=None, gpu_hours=None, deadline=None):
+    def limit(
+        self,
+        *,
+        max_workers=None,
+        gpu_hours=None,
+        deadline=None,
+        gpus_per_job=None,
+        actor_gpus=None,
+    ):
         if max_workers is not None and type(max_workers) is not int:
-            raise ValueError("max_workers must be an integer")
+            raise ValueError("max_jobs must be an integer")
+        if gpus_per_job is not None or actor_gpus is not None:
+            validate_group(gpus_per_job, actor_gpus)
         limits = {
             k: _number(v)
             for k, v in dict(
-                max_workers=max_workers, gpu_hours=gpu_hours, deadline=deadline
+                max_workers=max_workers,
+                gpu_hours=gpu_hours,
+                deadline=deadline,
+                gpus_per_job=gpus_per_job,
+                actor_gpus=actor_gpus,
             ).items()
             if v is not None
         }
@@ -441,7 +494,9 @@ class Queue:
             _sync_dir(folder)
             _sync_dir(self._attempts)
             job = jobs[name]
-            job["attempts"].append(dict(id=token, start=now, lease=lease))
+            limits = state["limits"]
+            gpus = limits.get("gpus_per_job", int("gpu_hours" in limits))
+            job["attempts"].append(dict(id=token, start=now, lease=lease, gpus=gpus))
             job["state"] = "running"
             self._save(state)
             return (name, job["payload"], token), True
@@ -460,6 +515,7 @@ class Queue:
         thread.start()
         try:
             try:
+                self.check_budget()
                 summary = handler(name, payload, work)
                 if not isinstance(summary, dict):
                     raise FatalError("handler must return a dict")
@@ -486,7 +542,10 @@ class Queue:
                 job = state["jobs"][name]
                 if job["state"] != "running" or job["attempts"][-1]["id"] != token:
                     raise RuntimeError("expired attempt cannot publish")
-                _settle(state, job, time.time(), **outcome)
+                now = time.time()
+                if "digest" in outcome and _remaining(state, now) <= 0:
+                    outcome = dict(error="budget")
+                _settle(state, job, now, **outcome)
                 self._save(state)
         finally:
             stop.set()
@@ -534,7 +593,11 @@ class Queue:
                 if left <= 0:
                     return count
             if not claim:
-                time.sleep(poll_seconds if live else min(poll_seconds, left))
+                budget = self.budget_seconds()
+                if budget <= 0:
+                    return count
+                wait = poll_seconds if live else min(poll_seconds, left)
+                time.sleep(min(budget, wait))
 
 
 def main():
@@ -548,7 +611,7 @@ def main():
     reorder.add_argument("name")
     reorder.add_argument("priority", type=int)
     limit = commands.add_parser("limit")
-    limit.add_argument("--max-workers", type=int)
+    limit.add_argument("--max-jobs", type=int, dest="max_workers")
     limit.add_argument("--gpu-hours", type=float)
     limit.add_argument("--deadline", type=float, help="Unix UTC 秒")
     args = vars(parser.parse_args())

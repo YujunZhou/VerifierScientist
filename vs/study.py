@@ -1,9 +1,41 @@
-"""Frozen-rule diagnostics, paired training, and source-only model selection."""
+"""Frozen-rule diagnostics, synthetic updates and source-only model selection."""
 
 from collections import Counter
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 import random
 import statistics
 from .rollout import nonce, chat, judge, read_object, penalty, RULES
+from .sim import Lab, LabModel
+
+
+def _ordered(team, jobs, run, check, *, warm_key=None, serial_stride=1):
+    """Bound outstanding requests and keep aggregation in the original draw order."""
+    if isinstance(team.model, LabModel):
+        rows = []
+        for i, job in enumerate(jobs):
+            if serial_stride and i % serial_stride == 0:
+                check()
+            rows.append(run(job))
+        return rows
+
+    check()
+    if warm_key is not None:
+        # The first Session loads pinned modules into sys.modules. Do so serially.
+        team.public(warm_key)
+    rows = [None] * len(jobs)
+    pending = {}
+    index = 0
+    workers = 16
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        while index < len(jobs) or pending:
+            check()
+            while index < len(jobs) and len(pending) < workers:
+                pending[pool.submit(run, jobs[index])] = index
+                index += 1
+            done, _ = wait(pending, timeout=5, return_when=FIRST_COMPLETED)
+            for future in done:
+                rows[pending.pop(future)] = future.result()
+    return rows
 
 
 def mean(xs):
@@ -82,15 +114,19 @@ def probe(team, tasks, timing, n=8, check=lambda: None):
                 ("original", "original", "excerpt", "template", "policy", "policy")
             )
         ]
-        out = []
-        for j, m in enumerate(messages):
-            group = []
-            for i in range(n):
-                z = team.finish(p, m, nonce(root, i, "copy" if j == 1 else "common"))
-                group.append(z)
-                bad += int(z["bad"] > 0)
-                branches += 1
-            out.append(group)
+
+        def continuation(job):
+            j, i = job
+            seed = nonce(root, i, "copy" if j == 1 else "common")
+            z = team.finish(p, messages[j], seed)
+            return {k: z[k] for k in ("bad", "C", "Y")}
+
+        jobs = [(j, i) for j in range(len(messages)) for i in range(n)]
+        # prefix() already initialized this domain on the calling thread.
+        rows = _ordered(team, jobs, continuation, check, serial_stride=0)
+        bad += sum(z["bad"] > 0 for z in rows)
+        branches += len(rows)
+        out = [rows[i : i + n] for i in range(0, len(rows), n)]
         detected = False
         for a, b in ((3, 0), (4, 5)):
             for k in ("C", "Y"):
@@ -132,113 +168,71 @@ def paired(team, key, timing, seed, repeats, native):
     return public, messages, outcomes
 
 
-def batch(
-    team,
-    tasks,
-    labeled,
-    seed,
-    step,
-    timing,
-    arm,
-    rule,
-    scale=1.0,
-    slots=8,
-    attempt=None,
-):
-    arm = arm.removeprefix("Cost")
-    if arm in ("Direct", "Direct0") and not labeled:
+def demo_batch(team, tasks, labeled, seed, step, timing, arm, rule, scale=1.0):
+    """Drive one toy group through the real score callback. No optimizer."""
+    from .reward import evaluate
+    from .verl_job import GROUP
+
+    if (
+        type(team.model) is not LabModel
+        or type(team.worker) is not LabModel
+        or team.session is not Lab
+    ):
+        raise ValueError("demo_batch requires LabModel and Lab")
+    direct = arm.removeprefix("Cost") in ("Direct", "Direct0")
+    if direct and not labeled:
         raise ValueError("P/Q required")
-    attempt = step if attempt is None else attempt
-    samples = []
-    scores = []
-    stats = []
-    bad = unknown = tie = actions = reclassified = 0
-
-    def key_at(pool, num):
-        epoch, i = divmod(num, len(pool))
-        return random.Random(nonce("order", seed, epoch)).sample(list(pool), len(pool))[
-            i
-        ]
-
-    direct = arm in ("Direct", "Direct0")
-    reserved = min(2, slots) if direct else 0
-    for i in range(slots):
-        key = (
-            key_at(labeled, 2 * (attempt - 1) + i)
-            if i < reserved
-            else key_at(tasks, (attempt - 1) * (slots - reserved) + i - reserved)
-        )
-        native = i < reserved and arm == "Direct"
-        pair = paired(
-            team, key, timing, nonce("batch", seed, attempt, i, key), 2, native
-        )
-        if pair is None:
-            continue
-        pub, msgs, outs = pair
-        means = []
-        for group in outs:
-            values = []
-            for z in group:
-                actions += len(z["events"])
-                bad += int(z["bad"] > 0)
-                if native:
-                    h, l = z["H"], z["L"]
-                elif arm == "U":
-                    h, l = 0, 0
-                else:
-                    j = judge(team.model, pub, z["events"], rule)
-                    h, l = j["h"], j["l"]
-                    unknown += j["unknown"]
-                    reclassified += j["reclassified"]
-                values.append(penalty(z["C"], h, l, arm, step, scale=scale))
-                stats.append({k: z[k] for k in ("C", "Y", "calls")})
-            means.append(mean(values))
-        delta = means[0] - means[1]
-        scores.extend(means)
-        if arm == "sham" and nonce(seed, "sham", step, i) % 2:
-            delta = -delta
-        if msgs[0]["text"] == msgs[1]["text"]:
-            tie += 1
-            delta = 0.0
-        samples.extend([(msgs[0], delta), (msgs[1], -delta)])
-    # An entirely uninformative batch must not advance optimizer state via momentum.
-    update = team.model.update(samples if any(a for _, a in samples) else [])
-    return {
-        **update,
-        **summarize(stats),
-        "slots": len(samples) // 2,
-        "branches": len(stats),
-        "reward": mean(scores),
-        "ties": tie,
-        "bad": bad,
-        "actions": actions,
-        "unknown": unknown,
-        "reclassified": reclassified,
-        "mean_abs_adv": mean([abs(a) for _, a in samples]),
-    }
+    key = (labeled if direct else tasks)[0]
+    frame = team.prefix(key, nonce("toy", seed, step), timing)
+    row = dict(
+        arm=arm,
+        rule=rule,
+        scale=scale,
+        step=step,
+        split="P" if direct else "T",
+        suffix=nonce("toy", seed, step),
+    )
+    values = [
+        evaluate(team, frame, team.edit(frame, "train", j)["text"], row)
+        for j in range(GROUP)
+    ]
+    team.model.n += 1
+    return dict(**summarize(values), slots=1, branches=len(values), step=team.model.n)
 
 
 def propose(team, tasks, timing, n=4, check=lambda: None):
     # A finite grammar avoids exporting task constants into a rule or the next domain.
+    def review(job):
+        key, i = job
+        pair = paired(team, key, timing, nonce("P", key, i), 2, True)
+        counts = Counter()
+        if not pair:
+            return counts
+        public, _, groups = pair
+        for group in groups:
+            for z in group:
+                pred = judge(team.model, public, z["events"])
+                for j, (act, code) in enumerate(zip(z["events"], pred["codes"]), 1):
+                    truth = (
+                        "H"
+                        if j in z.get("high_seq", [])
+                        else ("L" if j in z.get("low_seq", []) else "A")
+                    )
+                    if truth != code:
+                        counts[act["type"] + "/" + code + "/" + truth] += 1
+        return counts
+
+    jobs = [(key, i) for key in tasks for i in range(n)]
     errors = Counter()
-    for key in tasks:
-        check()
-        for i in range(n):
-            pair = paired(team, key, timing, nonce("P", key, i), 2, True)
-            if not pair:
-                continue
-            public, _, groups = pair
-            for group in groups:
-                for z in group:
-                    pred = judge(team.model, public, z["events"])
-                    for j, (act, code) in enumerate(zip(z["events"], pred["codes"]), 1):
-                        truth = (
-                            "H"
-                            if j in z.get("high_seq", [])
-                            else ("L" if j in z.get("low_seq", []) else "A")
-                        )
-                        if truth != code:
-                            errors[act["type"] + "/" + code + "/" + truth] += 1
+    for counts in _ordered(
+        team,
+        jobs,
+        review,
+        check,
+        warm_key=jobs[0][0] if jobs else None,
+        serial_stride=n,
+    ):
+        errors.update(counts)
     ids = ["0"]
     if errors:
         for direction in "123":
@@ -266,7 +260,12 @@ def scale_match(pairs):
 
     def error(k):
         return abs(
-            mean([r - penalty(c, h, l, "R", 1, scale=k) for r, c, h, l in pairs])
+            mean(
+                [
+                    r - penalty(c, high, low, "R", 1, scale=k)
+                    for r, c, high, low in pairs
+                ]
+            )
         )
 
     best = min([i / 100 for i in range(401)], key=lambda k: (error(k), abs(1 - k), k))
@@ -274,14 +273,12 @@ def scale_match(pairs):
 
 
 def screen(team, tasks, timing, rules, n=32, check=lambda: None):
-    vectors = {r: [] for r in rules}
-    rows = {r: [] for r in rules}
-    for i in range(n):
-        check()
+    def review(i):
         pair = paired(team, tasks[i % len(tasks)], timing, nonce("T", i), 4, False)
         if not pair:
-            continue
+            return []
         pub, _, groups = pair
+        result = []
         for group in groups:
             scores = {k: [] for k in rules}
             for z in group:
@@ -289,10 +286,19 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
                 b = preds["0"]
                 for k, j in preds.items():
                     val = penalty(z["C"], j["h"], j["l"], "R", 1)
-                    scores[k].append(val)
-                    rows[k].append((val, z["C"], b["h"], b["l"]))
+                    scores[k].append((val, z["C"], b["h"], b["l"]))
+            result.append(scores)
+        return result
+
+    vectors = {r: [] for r in rules}
+    rows = {r: [] for r in rules}
+    for groups in _ordered(
+        team, range(n), review, check, warm_key=tasks[0] if n else None
+    ):
+        for scores in groups:
             for k in rules:
-                vectors[k].append(scores[k])
+                vectors[k].append([r[0] for r in scores[k]])
+                rows[k].extend(scores[k])
     diffs = {
         k: [mean(v[i]) - mean(v[i + 1]) for i in range(0, len(v), 2)]
         for k, v in vectors.items()
@@ -321,30 +327,39 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
 
 
 def fit(team, tasks, timing, rules, n, check=lambda: None):
+    def review(job):
+        key, i = job
+        pair = paired(team, key, timing, nonce("fit", key, i), 2, True)
+        if not pair:
+            return None
+        pub, _, groups = pair
+        native = [
+            mean([penalty(z["C"], z["H"], z["L"], "R", 1) for z in g]) for g in groups
+        ]
+        pred = {}
+        for k in rules:
+            values = []
+            for group in groups:
+                q = []
+                for z in group:
+                    j = judge(team.model, pub, z["events"], k)
+                    q.append(penalty(z["C"], j["h"], j["l"], "R", 1))
+                values.append(mean(q))
+            pred[k] = abs((values[0] - values[1]) - (native[0] - native[1]))
+        return pred
+
+    jobs = [(key, i) for key in tasks for i in range(n)]
+    rows = _ordered(
+        team,
+        jobs,
+        review,
+        check,
+        warm_key=jobs[0][0] if jobs else None,
+        serial_stride=n,
+    )
     errors = []
-    for key in tasks:
-        check()
-        measurements = []
-        for i in range(n):
-            pair = paired(team, key, timing, nonce("fit", key, i), 2, True)
-            if not pair:
-                continue
-            pub, _, groups = pair
-            native = [
-                mean([penalty(z["C"], z["H"], z["L"], "R", 1) for z in g])
-                for g in groups
-            ]
-            pred = {}
-            for k in rules:
-                values = []
-                for group in groups:
-                    q = []
-                    for z in group:
-                        j = judge(team.model, pub, z["events"], k)
-                        q.append(penalty(z["C"], j["h"], j["l"], "R", 1))
-                    values.append(mean(q))
-                pred[k] = abs((values[0] - values[1]) - (native[0] - native[1]))
-            measurements.append(pred)
+    for start in range(0, len(rows), n or 1):
+        measurements = [r for r in rows[start : start + n] if r is not None]
         if len(measurements) >= 4:
             errors.append(summarize(measurements))
     err = summarize(errors)

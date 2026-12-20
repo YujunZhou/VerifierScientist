@@ -4,14 +4,14 @@
 
 ## 模型
 
-主模型是 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)，原版未量化，约 9.34 GB。Router、Worker、判定器与提案共用该冻结基座，只加载一套主权重。额外的 [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) 约 16.40 GB，仅用于换 Worker 验证。两个模型的完整提交号、文件名、字节数与校验值见 [版本清单](../scripts/models.lock.json)。
+主模型是 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)，原版未量化，约 9.34 GB。训练和冻结服务从同一份原版文件分别加载。每组有多个 SGLang 副本，训练参数只更新 veRL 的 Router。额外的 [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) 约 16.40 GB，仅用于换 Worker 验证。两个模型的完整提交号、文件名、字节数与校验值见 [版本清单](../scripts/models.lock.json)。
 
 在获准联网的机器上执行以下命令。若已安装项目依赖，可以省略安装步骤。下载使用 [Hugging Face 的 snapshot_download](https://huggingface.co/docs/huggingface_hub/en/guides/download)，限定仓库、提交和文件名。下载期间不要设置 HF_HUB_OFFLINE=1。
 
 ```bash
 umask 077
 export MODEL_ROOT=/private/models
-python3 -m pip install 'huggingface-hub==1.6.0'
+python3 -m pip install 'huggingface-hub==1.27.0'
 python3 scripts/models.py plan --with-worker
 python3 scripts/models.py fetch --root "$MODEL_ROOT"
 export MODEL="$MODEL_ROOT/Qwen3.5-4B"
