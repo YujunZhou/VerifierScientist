@@ -2,7 +2,9 @@
 
 任务是训练 Router 写给已选 Worker 的委派正文。Worker、选人逻辑和判定模型权重冻结。请在获准的 H100 或 H200 环境执行。所有模型都用本地 GPU，无需 API、在线裁判或实验跟踪服务。
 
-**给执行者**　按下面四步运行即可。默认开启完整来源实验和备用队列。目标评测需要单独提供获准的封存目录。不要往本仓库回传文件。
+**第一次接手的 Agent 请先读** [当前状态](coordination/STATUS.md) · [两端交接与同步](coordination/HANDOFF.md) · [四轮历史结果](results/README.md)。[执行约定](AGENTS.md) 供新会话快速恢复上下文。
+
+**给执行者**　按下面四步运行即可。默认开启完整来源实验和备用队列。目标评测需要单独提供获准的封存目录。本仓库只公布经整理的历史参考。新批次自动汇总到本地，回传需另配私有渠道。
 
 ## 1　准备代码和环境
 
@@ -25,7 +27,24 @@ RUN="$(mktemp -d)/check" bash run.sh check
 
 自检仅用临时目录、合成任务和随机微型模型，允许跳过需要原版题库的集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
 
-## 2　一次性初始化
+## 2　准备输入并一次性初始化
+
+在联网准备机执行以下命令。可选第二个 Worker 时，给 fetch 加 `--with-worker`，并设置下表中的 ALTERNATE。对应模型的下载和离线校验、题包结构、已有授权原件时的制作方式见 [输入准备](docs/PREPARATION.md)。
+
+```bash
+export MODEL_ROOT=/private/models
+python3 -m pip install 'huggingface-hub==1.6.0'
+python3 scripts/models.py fetch --root "$MODEL_ROOT"
+export MODEL="$MODEL_ROOT/Qwen3.5-4B"
+```
+
+执行端收到独立来源包与校验清单后，按下面的命令在仓库外安装。已有解包目录时跳过。权重和输入分别就位后，启动阶段完全离线。
+
+```bash
+python3 scripts/unpack.py sources --from-dir /private/incoming --dest /private/inputs
+export SOURCES=/private/inputs/sources
+```
+
 
 需要两项只读输入。第一项是未量化的 Qwen3.5-4B 原版权重、分词器和模板。第二项是私下提供的来源目录，含 `finance/`、`daily_life/`，两者都有 `manifest.json` 和 `integrity.json`。用预制包时无需导出题目。只有获准的数据管理方才需要看 [输入制作](docs/HARNESS.md)。
 
@@ -68,6 +87,8 @@ bash run.sh start
 
 每批自动更新 `$RUN/outbox/INDEX.md`、`DECISIONS.md`、`reports/` 和 `summary.json`。需要重新汇总时执行 `bash run.sh report`。先看完成数、失败项和分支决定，再看配对差。封存期间目标只显示状态。任一已登记的终评项失败时保持封存。
 
-**默认只写本地。** 获准的汇总端可按[回传说明](docs/SYNC.md)持续同步到独立私有 Git 仓库，或生成离线增量包。断网不会阻塞实验。不得上传整个 RUN、数据、模型、原始日志、私钥或逐题记录。不要给训练进程代码仓库的写权限。
+**研究端有新说明时**，联网中转机可运行 `python3 scripts/sync_context.py --dest /private/vs-context --watch 300`。新文档入口为 `/private/vs-context/CURRENT.md`。同步器不改运行中的代码。见 [双向交接](coordination/HANDOFF.md)。
+
+**实验输出默认只写本地。** 获准的汇总端可按[回传说明](docs/SYNC.md)持续同步到独立私有 Git 仓库，或生成离线增量包。断网不会阻塞实验。不得上传整个 RUN、数据、模型、原始日志、私钥或逐题记录。不要给训练进程代码仓库的写权限。
 
 [实验顺序与分支](docs/PROTOCOL.md) · [模型与更新](docs/MODEL.md) · [配对分析](docs/ANALYSIS.md)

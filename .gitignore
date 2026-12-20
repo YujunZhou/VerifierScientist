@@ -29,3 +29,9 @@ sources/
 holdout/
 outbox/
 attempts/
+models/
+*.gguf
+*.ckpt
+!scripts/models.lock.json
+!results/historical_endpoints.csv
+!results/historical_windows.csv
