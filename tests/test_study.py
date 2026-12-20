@@ -3,17 +3,17 @@ import unittest
 from unittest.mock import patch
 
 from vs import study
-from vs.sim import Lab, LabModel
 from vs.rollout import Team, dump
+from vs.sim import Lab, LabModel
 from vs.study import (
+    check_risk,
+    choose,
     demo_batch,
     fit,
     probe,
-    choose,
-    check_risk,
+    propose,
     scale_match,
     screen,
-    propose,
 )
 
 
@@ -76,8 +76,8 @@ class TestStudy(unittest.TestCase):
         for run, args in (
             (probe, (4,)),
             (propose, (2,)),
-            (screen, (["0", "1"], 4)),
-            (fit, (["0", "1"], 4)),
+            (screen, ({"0": "0", "1": '[{"then":"H","when":{"stage":"no"}}]'}, 4)),
+            (fit, ({"0": "0", "1": '[{"then":"H","when":{"stage":"no"}}]'}, 4)),
         ):
             with self.subTest(run=run.__name__):
                 serial, client = Client(), Client()

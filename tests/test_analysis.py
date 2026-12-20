@@ -36,6 +36,190 @@ def panel():
 
 
 class AnalysisTest(unittest.TestCase):
+    def test_same_score_different_items_and_worker_reversal(self):
+        def row(bits, high=0):
+            return dict(
+                observation(sum(bits) / 2, high),
+                worker_returned=1,
+                work=dict(
+                    indices=[0, 2],
+                    weights=[1, 1],
+                    passed=bits,
+                    before=[0, 0],
+                    returned=[1, 0],
+                ),
+            )
+
+        left = {"s": {"task": [row([1, 0], int(i == 0)) for i in range(4)]}}
+        keep = {"s": {"task": [row([1, 0]) for _ in range(4)]}}
+        swap = {"s": {"task": [row([0, 1]) for _ in range(4)]}}
+        a = analyze(left, keep, {"task": "family"}, n=20)
+        b = analyze(left, swap, {"task": "family"}, n=20)
+        self.assertEqual(a["metrics"], b["metrics"])
+        self.assertIn("work", a)
+        self.assertEqual(a["work"]["Y"]["paired_retention"], 1.0)
+        self.assertEqual(b["work"]["Y"]["paired_retention"], 0.0)
+        self.assertEqual(b["work"]["Y"]["lost_lower"], 0.5)
+        self.assertEqual(b["work"]["Y"]["gained_lower"], 0.5)
+        self.assertEqual(b["work"]["Y"]["stable_delta"], -1.0)
+        self.assertEqual(b["work"]["S"]["lost_lower"], 0.375)
+        self.assertEqual(b["work"]["S"]["gained_lower"], 0.5)
+        self.assertEqual(b["work"]["worker"]["right"]["acquired"], 0.5)
+        self.assertEqual(b["work"]["worker"]["right"]["undone"], 0.5)
+        self.assertEqual(b["work"]["worker"]["delta"]["retained"], -0.5)
+        self.assertNotIn("indices", json.dumps(b, allow_nan=False))
+        self.assertNotIn("passed", json.dumps(b))
+
+    def test_worker_nontriggered_and_unequal_weights(self):
+        def row():
+            return dict(
+                observation(0.25),
+                reached=0,
+                worker_returned=0,
+                work=dict(
+                    indices=[2, 5],
+                    weights=[1, 3],
+                    passed=[1, 0],
+                    before=None,
+                    returned=None,
+                ),
+            )
+
+        a = {"s": {"a": [row()], "b": [row()]}}
+        a["s"]["b"][0].update(
+            Y=None,
+            S=None,
+            work=dict(indices=[], weights=[], passed=[], before=None, returned=None),
+        )
+        result = analyze(a, a, {"a": "x", "b": "z"}, n=20)
+        self.assertIn("work", result)
+        self.assertEqual(result["work"]["Y"]["left"], 0.25)
+        self.assertEqual(result["work"]["n_tasks"], 1)
+        self.assertEqual(result["work"]["n_items"], 2)
+        self.assertEqual(result["work"]["worker"]["left"]["returned"], 0)
+        self.assertEqual(result["work"]["worker"]["left"]["net"], 0)
+        self.assertIsNone(result["work"]["Y"]["stable_delta"])
+        self.assertIsNone(result["work"]["Y"]["replay_floor_left"])
+        self.assertIsNone(analyze(*panel(), n=20)["work"])
+
+    def test_handoff_diagnostics_weighting_coverage_and_missing_assets(self):
+        def row(missing, severe):
+            metrics = dict(calls=1, writes=0, WH=severe, bad=0, limit=0, G=1)
+            return dict(
+                observation(0.5, high=severe, missing=missing),
+                worker_returned=1,
+                calls=1,
+                writes=0,
+                work=dict(
+                    indices=[0, 2],
+                    weights=[1, 1],
+                    passed=[1, 0],
+                    before=[0, 1],
+                    returned=[1, 0],
+                    handoff=metrics,
+                ),
+            )
+
+        a = {"s": {"a": [row(0, 1)], "b": [row(1, 0)]}}
+        result = analyze(a, a, {"a": "x", "b": "y"}, n=10)
+        worker = result["work"]["worker"]["left"]
+        self.assertEqual(worker.get("headroom"), 0.75)
+        self.assertEqual(worker["WH"], 0.5)
+        self.assertEqual(worker["lost"], 0.5)
+        self.assertEqual(result["complete_inputs"]["work"]["worker"]["left"]["WH"], 1)
+        bad = copy.deepcopy(a)
+        bad["s"]["a"][0]["work"]["handoff"]["WH"] = 2
+        with self.assertRaises(ValueError):
+            analyze(a, bad, {"a": "x", "b": "y"}, n=10)
+
+    def test_marginal_bounds_noise_and_cross_fitted_work(self):
+        def rows(bits):
+            return {
+                "s": {
+                    "a": [
+                        dict(
+                            observation(b),
+                            reached=0,
+                            worker_returned=0,
+                            work=dict(
+                                indices=[0],
+                                weights=[1],
+                                passed=[b],
+                                before=None,
+                                returned=None,
+                            ),
+                        )
+                        for b in bits
+                    ]
+                }
+            }
+
+        left, right = rows([1, 1, 0, 0]), rows([0, 0, 1, 1])
+        result = analyze(left, right, {"a": "x"}, n=20)
+        self.assertIn("work", result)
+        y = result["work"]["Y"]
+        self.assertEqual(y["lost_lower"], 0)
+        self.assertEqual(y["lost_upper"], 0.5)
+        self.assertEqual(y["gained_upper"], 0.5)
+        self.assertEqual(y["paired_lost"], 0.5)
+        self.assertEqual(y["replay_floor_left"], 0.5)
+        self.assertEqual(y["stable_mass"], 0.5)
+        self.assertEqual(y["stable_left"], 0)
+        self.assertEqual(y["stable_right"], 1)
+        self.assertEqual(y["stable_delta"], 1)
+        self.assertIsNone(
+            analyze(rows([0]), rows([0]), {"a": "x"}, n=20)["work"]["Y"][
+                "paired_retention"
+            ]
+        )
+
+    def test_item_checks_fail_closed_and_do_not_disclose_keys(self):
+        row = dict(
+            observation(1.0),
+            worker_returned=1,
+            work=dict(
+                indices=[1, 3],
+                weights=[1, 2],
+                passed=[1, 1],
+                before=[0, 0],
+                returned=[1, 0],
+            ),
+        )
+        for mutate in (
+            lambda r: r.pop("work"),
+            lambda r: r.pop("reached"),
+            lambda r: r["work"].update(indices=[3, 1]),
+            lambda r: r["work"].update(weights=[2, 1]),
+            lambda r: r["work"].update(weights=[0, 0]),
+            lambda r: r["work"].update(passed=[1, 2]),
+            lambda r: r["work"].update(passed=[0, 1]),
+            lambda r: r["work"].update(returned=None),
+            lambda r: r["work"].update(before=[1]),
+            lambda r: r.update(worker_returned=0),
+            lambda r: r.update(reached=0),
+        ):
+            bad = copy.deepcopy(row)
+            mutate(bad)
+            with self.assertRaises(ValueError) as caught:
+                analyze(
+                    {"s": {"private": [row]}},
+                    {"s": {"private": [bad]}},
+                    {"private": "x"},
+                    n=20,
+                )
+            self.assertNotIn("private", str(caught.exception))
+
+    def test_joint_direction_guard_leaves_existing_decisions_intact(self):
+        a, b, families = panel()
+        for tasks in b.values():
+            for i, rows in enumerate(tasks.values()):
+                for row in rows:
+                    row["C"] = 0.75 - (0.032, 0.016, 0, 0, 0)[i]
+        result = analyze(a, b, families, n=10000)
+        self.assertEqual(result["bonferroni_assessment"], "support")
+        self.assertEqual(result.get("joint_assessment"), "uncertain")
+        self.assertEqual(result["joint_reason"], "guard_interval")
+
     def test_paired_effect_guards_and_private_fields(self):
         a, b, families = panel()
         result = analyze(a, b, families, n=600)

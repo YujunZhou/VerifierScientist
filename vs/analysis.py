@@ -4,6 +4,8 @@ import math
 
 import numpy as np
 
+from .work import work_summary
+
 
 _REQUIRED = (
     "S",
@@ -196,7 +198,7 @@ def _summaries(values, names, labels, n, seed):
     return result
 
 
-def _assess(metrics, n_seeds, interval):
+def _assess(metrics, n_seeds, interval, guard_interval="one_sided95"):
     effect = metrics["S"]
     if effect is None:
         return "uncertain", "no_utility"
@@ -205,7 +207,7 @@ def _assess(metrics, n_seeds, interval):
     guard_pass = True
     degenerate_risk = False
     for key, (sign, tolerance) in _GUARDS.items():
-        low, high = sorted(sign * x for x in metrics[key]["one_sided95"])
+        low, high = sorted(sign * x for x in metrics[key][guard_interval])
         if low > tolerance + _EPS:
             return "unsupported", "guard_harm"
         if sign == 1 and high - low <= _EPS:
@@ -239,6 +241,7 @@ def _report(values, names, labels, eligible, n, seed):
         )
     assessment, reason = _assess(metrics, seeds, "ci95")
     simultaneous, adjusted_reason = _assess(metrics, seeds, "ci975")
+    joint, joint_reason = _assess(metrics, seeds, "ci975", "ci95")
     return dict(
         n_seeds=seeds,
         n_tasks=tasks,
@@ -250,6 +253,8 @@ def _report(values, names, labels, eligible, n, seed):
         reason=reason,
         bonferroni_assessment=simultaneous,
         bonferroni_reason=adjusted_reason,
+        joint_assessment=joint,
+        joint_reason=joint_reason,
         veto_available=False,
         deployment_claim=False,
     )
@@ -261,6 +266,7 @@ def analyze(left: dict, right: dict, families: dict, n=10000, seed=20261220) -> 
         raise ValueError("Invalid bootstrap settings")
     values, names, labels, eligible, missing = _panel(left, right, families)
     main = _report(values, names, labels, eligible, n, seed)
+    main["work"] = work_summary(left, right, families)
     complete = None
     if not missing.any():
         complete = main.copy()
@@ -268,5 +274,8 @@ def analyze(left: dict, right: dict, families: dict, n=10000, seed=20261220) -> 
         keep = ~missing
         complete = _report(
             values[:, :, keep], names, labels[keep], eligible[keep], n, seed
+        )
+        complete["work"] = work_summary(
+            left, right, [k for k, ok in zip(sorted(families), keep) if ok]
         )
     return dict(main, complete_inputs=complete)

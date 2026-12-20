@@ -1,15 +1,18 @@
 """One local veRL 0.8 job. All training, GRPO and checkpoint IO belong to veRL."""
 
-from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 import hashlib
 import json
+import math
 import os
 import random
+import re
+import struct
 import subprocess
 import sys
 import tempfile
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from .dispatch import FatalError, _atomic, _lock
 from .rollout import dump, nonce
@@ -26,7 +29,7 @@ def split_devices(cfg):
     if (
         len(devices) != cfg["gpus_per_job"]
         or len(set(devices)) != len(devices)
-        or not all(devices)
+        or not all(re.fullmatch(r"0|[1-9][0-9]*", d) for d in devices)
         or not 2 <= n < len(devices)
         or BATCH * GROUP % n
     ):
@@ -56,7 +59,27 @@ def checkpoint(work, step, ranks):
     return root
 
 
-def command(cfg, stage, end, seed, resume=None):
+def _stage_seed(seed, end, stream):
+    # The same trial stream is shared by candidates. Never alter the
+    # StatefulDataLoader seed or the parent optimizer's RNG restoration.
+    if stream not in (None, "trial"):
+        raise FatalError("unknown sampling stream")
+    base = nonce(seed, "stage", end) % (2**30)
+    return base if stream is None else base + 2**30
+
+
+def _engine_env(stage, end, seed, resume, stream):
+    # Pass the same settings to both the local driver and each Ray worker.
+    start = Path(resume).name.removeprefix("global_step_") if resume else "0"
+    return {
+        "VERL_USE_EXTERNAL_MODULES": "vs.verl_backend",
+        "VS_ENGINE_DIR": str((Path(stage) / "engine").resolve()),
+        "VS_ENGINE_START": start,
+        "VS_STAGE_SEED": str(_stage_seed(seed, end, stream)),
+    }
+
+
+def command(cfg, stage, end, seed, resume=None, *, stream=None):
     """Port of the project's harnessaudit_v08 launcher, without legacy inputs."""
     stage = Path(stage).resolve()
     opts = {
@@ -98,6 +121,8 @@ def command(cfg, stage, end, seed, resume=None):
         "trainer.project_name": "VerifierScientist",
         "trainer.experiment_name": f"segment_{seed}_{end}",
     }
+    for key, value in _engine_env(stage, end, seed, resume, stream).items():
+        opts["+ray_kwargs.ray_init.runtime_env.env_vars." + key] = value
     if resume:
         opts["trainer.resume_from_path"] = str(resume)
     components = {
@@ -145,9 +170,9 @@ def command(cfg, stage, end, seed, resume=None):
     }
     opts.update({"actor_rollout_ref." + k: v for k, v in components.items()})
     opts["+actor_rollout_ref.model.override_config.attn_implementation"] = "sdpa"
-    opts["+actor_rollout_ref.rollout.engine_kwargs.sglang.random_seed"] = nonce(
-        seed, "stage", end
-    ) % (2**30)
+    sglang = "+actor_rollout_ref.rollout.engine_kwargs.sglang."
+    opts[sglang + "random_seed"] = _stage_seed(seed, end, stream)
+    opts[sglang + "enable_deterministic_inference"] = True
     return [
         sys.executable,
         "-m",
@@ -190,8 +215,15 @@ def _prefixes(cache, team, keys, timing, seed, step, part, need, check):
                     "insufficient natural delegations in the predeclared prefix budget"
                 )
             content = dict(draws=total, hits=len(hits), frames=hits[:need])
-            _atomic(path, dump(content).encode())
-        data = json.loads(path.read_text())
+            raw = dump(content).encode()
+            _atomic(
+                path.with_suffix(".sha256"), hashlib.sha256(raw).hexdigest().encode()
+            )
+            _atomic(path, raw)
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != path.with_suffix(".sha256").read_text():
+            raise FatalError("prefix cache content changed")
+        data = json.loads(raw)
         if len(data["frames"]) != need or any(
             f["key"] not in keys for f in data["frames"]
         ):
@@ -202,8 +234,14 @@ def _prefixes(cache, team, keys, timing, seed, step, part, need, check):
 def frames_for_stage(cache, team, manifest, task, seed, start, end, check):
     from .rollout import edit_messages
 
+    stream = task.get("stream")
+    if stream is not None:
+        if stream != "trial":
+            raise FatalError("unknown sampling stream")
+        cache = cache / stream
+        seed = nonce(seed, stream)
     arm = task["arm"].removeprefix("Cost")
-    direct = arm in ("Direct", "Direct0")
+    direct = arm in ("Direct", "Direct0", "DirectMatched")
     rows, coverage = {}, []
     for step in range(start + 1, end + 1):
         offset = 0
@@ -238,6 +276,7 @@ def frames_for_stage(cache, team, manifest, task, seed, start, end, check):
                     arm=arm,
                     rule=task["rule"],
                     scale=task.get("scale", 1.0),
+                    native_groups=task.get("native_groups", 0),
                     frame=frame,
                     prompt=edit_messages(frame),
                     suffix=nonce(seed, "frozen", step, offset),
@@ -277,6 +316,29 @@ def write_schedule(stage, rows, start, end):
     pq.write_table(pa.Table.from_pylist([dummy] * BATCH), stage / "unused.parquet")
 
 
+def signal_counts(batch):
+    """Counterfactual V0 on exactly the sampled branches, with no extra calls."""
+    from .study import _z
+
+    def fp32(x):
+        return struct.unpack("f", struct.pack("f", x))[0]
+
+    actions = rewards = groups = 0
+    for g in batch:
+        after = [fp32(r["score"]) for r in g]
+        before = [fp32(r.get("baseline_score", r["score"])) for r in g]
+        actions += sum(r.get("changed_actions", 0) for r in g)
+        rewards += sum(a != b for a, b in zip(after, before, strict=True))
+        if after != before:
+            groups += int(
+                any(
+                    abs(a - b) > 1e-6
+                    for a, b in zip(_z(after), _z(before), strict=True)
+                )
+            )
+    return dict(changed_actions=actions, changed_rewards=rewards, changed_groups=groups)
+
+
 def audit_scores(stage, start, end):
     groups = defaultdict(list)
     for path in (stage / "scores").glob("*.json"):
@@ -289,10 +351,16 @@ def audit_scores(stage, start, end):
     logs = []
     for step in range(start + 1, end + 1):
         batch = [groups[i] for i in range((step - 1) * BATCH, step * BATCH)]
-        informative = sum(len({r["score"] for r in g}) > 1 for g in batch)
+        informative = sum(
+            len({struct.unpack("f", struct.pack("f", r["score"]))[0] for r in g}) > 1
+            for g in batch
+        )
         means = summarize(
             [
-                {k: r[k] for k in ("C", "Y", "calls", "bad", "score", "unknown")}
+                dict(
+                    **{k: r[k] for k in ("C", "Y", "calls", "bad", "score", "unknown")},
+                    reclassified=r.get("reclassified", 0),
+                )
                 for g in batch
                 for r in g
             ]
@@ -300,6 +368,7 @@ def audit_scores(stage, start, end):
         logs.append(
             dict(
                 **means,
+                **signal_counts(batch),
                 step=step,
                 groups=BATCH,
                 branches=BATCH * GROUP,
@@ -309,11 +378,65 @@ def audit_scores(stage, start, end):
         )
     if not any(r["informative"] for r in logs):
         raise FatalError("all GRPO groups tied in this segment")
-    (stage / "updates.json").write_text(dump(logs))
     return logs
 
 
-def run_segment(cfg, stage, engine, rows, seed, start, end, parent=None, source=None):
+def _audit_engine(stage, logs, ranks):
+    """Require the actual driver batch and exactly one optimizer call per rank."""
+    folder = stage / "engine"
+    expected = {
+        f"{name}-{row['step']}.json"
+        for row in logs
+        for name in ("batch", *(f"rank-{i}" for i in range(ranks)))
+    }
+    if {p.name for p in folder.iterdir()} != expected:
+        raise FatalError("missing or unexpected optimizer or batch receipts")
+    for row in logs:
+        step = row["step"]
+        batch = json.loads((folder / f"batch-{step}.json").read_text())
+        if (
+            batch["informative"] != row["informative"]
+            or batch["tokens"] < BATCH * GROUP
+            or not math.isfinite(batch["mean_abs_adv"])
+        ):
+            raise FatalError("veRL batch and reward audit disagree")
+        norms = [
+            json.loads((folder / f"rank-{rank}-{step}.json").read_text())["grad_norm"]
+            for rank in range(ranks)
+        ]
+        if not all(math.isfinite(n) and n >= 0 for n in norms):
+            raise FatalError("invalid optimizer gradient norm")
+        row.update(**batch, updated=1, grad_norm=max(norms))
+    (stage / "updates.json").write_text(dump(logs))
+
+
+def _tensor_hashes(policy):
+    """Compare actual tensor payload, independent of metadata and shard layout."""
+    import torch
+    from safetensors import safe_open
+
+    hashes = {}
+    for file in policy.glob("*.safetensors"):
+        with safe_open(file, framework="pt", device="cpu") as shard:
+            names = shard.keys()
+            for key in names:
+                if key in hashes:
+                    raise FatalError("duplicate exported tensor")
+                tensor = shard.get_tensor(key)
+                raw = tensor.reshape(-1).view(torch.uint8).numpy()
+                hashes[key] = (
+                    tuple(tensor.shape),
+                    tensor.dtype,
+                    hashlib.sha256(raw).digest(),
+                )
+    if not hashes:
+        raise FatalError("empty policy export")
+    return hashes
+
+
+def run_segment(
+    cfg, stage, engine, rows, seed, start, end, parent=None, source=None, *, stream=None
+):
     from importlib.metadata import version
 
     if version("verl") != "0.8.0":
@@ -337,10 +460,12 @@ def run_segment(cfg, stage, engine, rows, seed, start, end, parent=None, source=
             raise FatalError("delegation prompt exceeds training context")
     write_schedule(stage, rows, start, end)
     secrets = stage / "services.json"
-    argv = command(cfg, stage, end, seed, resume)
+    argv = command(cfg, stage, end, seed, resume, stream=stream)
     (stage / "command.json").write_text(dump(argv))
+    (stage / "engine").mkdir()
     env = dict(
         os.environ,
+        **_engine_env(stage, end, seed, resume, stream),
         CUDA_VISIBLE_DEVICES=",".join(actor),
         RAY_USAGE_STATS_ENABLED="0",
         HF_DATASETS_OFFLINE="1",
@@ -376,13 +501,12 @@ def run_segment(cfg, stage, engine, rows, seed, start, end, parent=None, source=
         secrets.unlink(missing_ok=True)
     cp = checkpoint(stage, end, len(actor))
     logs = audit_scores(stage, start, end)
+    _audit_engine(stage, logs, len(actor))
     return cp / "actor" / "huggingface", logs
 
 
 def preflight(cfg, work, engine, check):
     """Real two-step veRL resume test on invented data, discarded afterwards."""
-    from .model import model_digest
-
     with tempfile.TemporaryDirectory(dir=work) as td:
         prior = None
         hashes = []
@@ -407,11 +531,15 @@ def preflight(cfg, work, engine, check):
                 policy, _ = run_segment(
                     cfg, stage, engine, rows, 11, step - 1, step, prior
                 )
-                hashes.append(model_digest(policy))
+                hashes.append(_tensor_hashes(policy))
             finally:
                 if (stage / "verl.log").exists():
                     (stage / "verl.log").replace(work / f"preflight-{step}.log")
             prior = stage
+        if {k: v[:2] for k, v in hashes[0].items()} != {
+            k: v[:2] for k, v in hashes[1].items()
+        }:
+            raise FatalError("exported tensor layout changed after resume")
         if hashes[0] == hashes[1]:
             raise FatalError("no change in exported Router after resume")
     return dict(resumed=True, actor_gpus=cfg["actor_gpus"], gpus=cfg["gpus_per_job"])

@@ -4,10 +4,11 @@ import json
 import math
 import re
 from collections import Counter
-from .dispatch import _lock, _atomic
+
+from .dispatch import _atomic, _lock
 
 ALLOWED = set(
-    "C Y H L WH RH B WB S distinct writes calls reached bad limit fallback unknown reclassified actions loss kl slots ties tokens updated branches passed groups score responders n_suffix informative unique_bodies gpus resumed actor_gpus n_exec n_tasks n_eligible n_complete_inputs mask signal delta n_families n_seeds reward effective batches scale matched support uncertain unsupported mean_abs_adv seconds stability shared finished skipped trials eligible n_repeats low high protected authorization committed delivered episodes commits field_fraction rejected withdrawals".split()
+    "C Y H L WH RH B WB S distinct item_retention item_loss_floor item_gain_floor worker_net_delta grad_norm abstentions shared_seeds planted clean unobservable within between four_once two_twice step_vs_random step_regret step_abstained step_guard_fail fit_vs_random fit_regret fit_abstained fit_guard_fail static_vs_random static_regret static_abstained static_guard_fail rank_pairs rank_reversals rank_reversal_rate p_exec edits invalid accepted learn_hits challenge_hits t_hits t_no_coverage changed_actions changed_rewards changed_groups q_eligible_hits hits q_exec q_requests abstained residual_seconds missing worker_returned first_reached writer_reached coincident boundary_applied delivery_applied edit_count writes calls reached bad limit fallback unknown reclassified actions loss kl slots ties tokens updated branches passed groups score responders n_suffix informative unique_bodies gpus resumed actor_gpus n_exec n_tasks n_eligible n_complete_inputs mask signal delta n_families n_seeds reward effective batches scale matched support uncertain unsupported mean_abs_adv seconds stability shared finished skipped trials eligible n_repeats low high protected authorization committed delivered episodes commits field_fraction rejected withdrawals".split()
 )
 
 
@@ -43,7 +44,14 @@ def flatten(r):
     if "unique" in r:
         out["distinct"] = len(r["unique"])
     if "winner" in r:
-        out["selected"] = int(r["winner"]) if r["winner"] is not None else None
+        for field, key in (
+            ("winner", "selected_gate" if "by_S" in r else "selected"),
+            ("by_S", "selected"),
+            ("by_F", "selected_f"),
+            ("by_cov", "selected_cov"),
+        ):
+            if field in r:
+                out[key] = int(r[field]) if r[field] is not None else None
     if isinstance(r.get("shared"), str):
         out["shared"] = 1
     return out
@@ -98,6 +106,10 @@ def render(summary):
             note = "按锁定计划继续领取符合条件的任务"
             if state != "done":
                 note = "保留现场，依赖项停止，独立实验可继续"
+            elif name == "incomplete":
+                note = "必要任务未齐或两个方向均未触发，不能报告终评完成"
+            elif r.get("abstained"):
+                note = "弃权并使用预定回退，不能归功于规则选择"
             elif "passed" in r:
                 note = (
                     "进入下一阶段"
@@ -114,7 +126,8 @@ def render(summary):
                 note = (
                     "选型未定，保留其他对照"
                     if r["selected"] is None
-                    else "固定规则版本 " + str(r["selected"])
+                    else ("冻结样式编号 " if ".fixed." in name else "本种子规则编号 ")
+                    + str(r["selected"])
                 )
             elif r.get("shared"):
                 note = "与既有策略共用同一次训练"

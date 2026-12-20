@@ -1,20 +1,32 @@
 """Workers only compute predeclared jobs. Secrets and benchmark data stay in private storage."""
 
-from pathlib import Path
 import hashlib
+import json
 import os
 import signal
-from concurrent.futures import ThreadPoolExecutor
-from contextlib import ExitStack, nullcontext
-import json
 import time
 import traceback
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack, nullcontext
 from functools import partial
+from pathlib import Path
+
 from .dispatch import FatalError
-from .rollout import Team, nonce, dump, judge
-from .study import summarize, probe, demo_batch, propose, screen, fit, choose
 from .plan import DOMAINS
+from .rollout import Team, dump, judge, nonce
 from .sim import Lab, LabModel
+from .study import (
+    choose,
+    demo_batch,
+    discover,
+    estimate,
+    fit,
+    probe,
+    rank_panel,
+    screen,
+    selection_panel,
+    summarize,
+)
 
 
 def read(p):
@@ -108,7 +120,7 @@ class Handler:
 
     def _engine(self, seed, *, policy=None, train=False, alternate=False):
         if self.sim:
-            self.m = LabModel()
+            self.m = LabModel(miss=True)
         else:
             from .model import Engine
             from .verl_job import split_devices
@@ -189,6 +201,7 @@ class Handler:
             end,
             root,
             Path(self.cfg["data"]) / d,
+            stream=task.get("stream"),
         )
         digest = dict(self.m.digest(), adapter=model_digest(policy))
         verify_frozen(self.q.result("preflight")["digest"], digest)
@@ -200,11 +213,8 @@ class Handler:
                 raise FatalError("export does not match inference service")
             team = Team(self.m, self._data(d)[0])
         if trial:
-            stats = measure(
-                team, m["Q"], "Q", "policy", timing, 64, "selection", work, self.check
-            )
-            rows = read(work / "observations.json")
-            put(work / "validation.json", [summarize(r) for r in rows.values()])
+            stats = self._trial(team, m, timing, seed, p, work)
+            stats["train"] = summarize(log)
             # Isolated, temporary training result, never a parent of main training.
             self.m.close()
             import shutil
@@ -287,15 +297,30 @@ class Handler:
                 alternate = other_model.smoke()["digest"]
         return dict(passed=True, digest=base, alternate=alternate, **checks)
 
+    def _trial(self, team, m, timing, seed, p, work):
+        result = selection_panel(team, m["Q"], timing, seed, p["count"], self.check)
+        put(work / "validation.json", result.pop("validation"))
+        return result
+
     def _run(self, p, work):
         q = self.q
         typ = p["kind"]
+        if typ == "regret":
+            from .regret import compute
+
+            return compute(q, p, work)
         if typ == "compare":
             from .comparison import compute
 
             return compute(q, p, self.cfg, work)
         if typ == "alias":
-            return {"arm": p["arm"], "shared": p["other"]}
+            return {
+                k: p[k]
+                for k in ("arm", "abstained", "residual_seconds", "matched", "end")
+                if k in p
+            } | {"shared": p["other"]}
+        if typ == "gap":
+            return dict(missing=p.get("missing", 0), matched=0, uncertain=1)
         if typ == "release":
             if (
                 not self.cfg.get("final")
@@ -303,6 +328,10 @@ class Handler:
                 or q.status().get("seal") != "done"
             ):
                 raise FatalError("not authorized")
+            if not p.get("required") or not all(
+                q.status().get(k) == "done" for k in p["required"]
+            ):
+                raise FatalError("incomplete primary contrasts")
             return dict(finished=True)
         if typ == "seal":
             if not self.cfg.get("final") or self.sim:
@@ -328,12 +357,28 @@ class Handler:
             m = prepare_target(target, work / "data", domain)
             return {"count": len(m["target"])}
         if typ == "choose":
-            return choose(
-                {
-                    q.payload(k)["rule"]: read(q.artifacts(k) / "validation.json")
-                    for k in p["trials"]
-                }
+            keys = q.result(p["static"])["prefixes"]
+            if any(q.result(k)["prefixes"] != keys for k in p["trials"]):
+                raise FatalError("unpaired Q prefixes")
+            data = {
+                q.payload(k)["candidate"]: read(q.artifacts(k) / "validation.json")
+                for k in p["trials"]
+            }
+            result = choose(data)
+            matched = {k: v for k, v in data.items() if k != "sham"}
+            result.update(
+                by_F=rank_panel(matched, "F")["winner"],
+                by_S=rank_panel(matched, "S")["winner"],
             )
+            eligible = q.result(p["static"])["q_eligible_hits"]
+            result["q_eligible_hits"] = eligible
+            if eligible < 3:
+                result.update(
+                    winner=None, by_S=None, by_F=None, reason="limited_opportunities"
+                )
+            if not q.result(p["static"])["hits"]:
+                result.update(winner=None, by_S=None, by_F=None, reason="no_handoff")
+            return result
         parent = p.get("parent")
         seed = p.get("seed", q.payload(parent)["seed"] if parent else 11)
         train = typ in ("train", "trial", "preflight")
@@ -396,14 +441,57 @@ class Handler:
         if typ == "probe":
             return probe(t, m["T"], timing, p["n"], self.check)
         if typ == "diagnose":
-            return diagnostic(t, m["T"], p["mode"], self.check)
+            result = diagnostic(t, m["T"], p["mode"], self.check)
+            if p["mode"] == "noise":
+                from .study import noise_panel
+
+                result.update(noise_panel(t, m["T"], timing, self.check))
+            return result
+        if typ == "fixed":
+            from .study import fixed_baseline
+
+            return fixed_baseline(t, m["Q"], timing, seed, self.check)
+        if typ == "controls":
+            from .scientist import controls
+
+            return controls(self.m, seed, self.check)
         if typ == "simcheck":
             return simulator(self.m, self.check)
         if typ == "rules":
-            pool = propose(t, m["P"], timing, 1 if self.sim else 4, self.check)
-            return screen(t, m["T"], timing, pool, 4 if self.sim else 32, self.check)
+            found = discover(t, m["P"], timing, 4, self.check, seed)
+            put(work / "discovery.json", found)
+            stats = screen(
+                t,
+                m["T"],
+                timing,
+                found["programs"],
+                4 if self.sim else 32,
+                self.check,
+                seed=seed,
+            )
+            return dict(
+                stats,
+                **{
+                    k: found[k]
+                    for k in (
+                        "p_exec",
+                        "edits",
+                        "invalid",
+                        "accepted",
+                        "learn_hits",
+                        "challenge_hits",
+                        "first_program",
+                        "top_program",
+                        "greedy_program",
+                    )
+                },
+            )
+        if typ == "static":
+            return estimate(t, m["Q"], timing, p["rules"], seed, self.check)
         if typ == "fit":
-            return fit(t, m["Q"], timing, p["rules"], 16 * len(p["rules"]), self.check)
+            return fit(
+                t, m["Q"], timing, p["rules"], 16 * len(p["rules"]), self.check, seed
+            )
         if typ not in ("trial", "train"):
             raise FatalError("unsupported job")
         if not self.sim:
@@ -435,12 +523,7 @@ class Handler:
         put(work / "updates.json", log)
         if trial:
             # Discard synthetic policy. Selection sees only a fresh, native Q evaluation.
-            stats = measure(
-                t, m["Q"], "Q", "policy", timing, 64, "selection", work, self.check
-            )
-            rows = read(work / "observations.json")
-            put(work / "validation.json", [summarize(r) for r in rows.values()])
-            return stats
+            return self._trial(t, m, timing, seed, p, work)
         self.m.save(work / "fixture.txt")
         digest = self.m.digest()
         result = dict(
@@ -525,7 +608,7 @@ def simulator(model, check):
 
 def _invoke(pipe, root, config, name, payload, folder):
     """Every real attempt has a new address space and no inherited policy cache."""
-    from .dispatch import Queue, Paused, _BudgetExhausted
+    from .dispatch import Paused, Queue, _BudgetExhausted
 
     if config["scope"] != "demo":
         os.setsid()
@@ -565,6 +648,7 @@ def _invoke(pipe, root, config, name, payload, folder):
 
 def isolated_job(q, config):
     import multiprocessing
+
     from .dispatch import Paused, _BudgetExhausted
 
     ctx = multiprocessing.get_context("spawn")

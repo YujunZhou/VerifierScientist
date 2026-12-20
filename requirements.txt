@@ -20,3 +20,6 @@ PyYAML==6.0.3
 pydantic==2.13.4
 huggingface-hub==1.27.0
 flash-attn-4==4.0.0b15
+# veRL worker extensions and its pure-Torch padding implementation.
+wrapt==2.3.0
+einops==0.8.2

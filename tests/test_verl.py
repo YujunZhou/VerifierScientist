@@ -3,13 +3,13 @@
 import importlib.util
 import json
 import os
-from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch, Mock
+from pathlib import Path
+from unittest.mock import Mock, patch
 
 from vs.dispatch import FatalError
-from vs.reward import evaluate, compute_score
+from vs.reward import compute_score, evaluate
 from vs.rollout import Team
 from vs.sim import Lab, LabModel
 from vs.verl_job import (
@@ -62,6 +62,88 @@ class Training(unittest.TestCase):
         }.items():
             self.assertEqual(opts[key], val)
         self.assertNotIn("lora", str(argv).lower())
+        prefix = "+ray_kwargs.ray_init.runtime_env.env_vars."
+        self.assertEqual(
+            opts.get(prefix + "VERL_USE_EXTERNAL_MODULES"), "vs.verl_backend"
+        )
+        self.assertEqual(opts[prefix + "VS_ENGINE_START"], "28")
+        self.assertEqual(opts[prefix + "VS_ENGINE_DIR"], str(self.root / "engine"))
+
+    def test_mask_requires_numeric_actor_ids(self):
+        with (
+            patch.dict(os.environ, CUDA_VISIBLE_DEVICES="GPU-abc,7,1,4,9,11,10,8"),
+            self.assertRaises(FatalError),
+        ):
+            split_devices(self.cfg)
+
+    def test_trial_stream_is_separate_and_reusable(self):
+        from vs.rollout import nonce
+
+        def rows(stream=None):
+            return frames_for_stage(
+                self.root,
+                self.team,
+                self.manifest,
+                {"arm": "R", "rule": "0", "timing": "first", "stream": stream},
+                11,
+                28,
+                29,
+                lambda: None,
+            )[0]
+
+        main = rows()
+        with patch.object(self.team, "prefix", wraps=self.team.prefix) as prefix:
+            trial = rows("trial")
+            self.assertGreater(prefix.call_count, 0)
+            prefix.reset_mock()
+            self.assertEqual(trial, rows("trial"))
+            self.assertEqual(main, rows())
+            prefix.assert_not_called()
+        self.assertEqual(set(main), set(trial))
+        self.assertEqual(main[672]["suffix"], nonce(11, "frozen", 29, 0))
+        self.assertNotEqual(main[672]["suffix"], trial[672]["suffix"])
+
+    def test_sampling_config(self):
+        from vs.rollout import nonce
+
+        def params(**kwargs):
+            return {
+                k: json.loads(v)
+                for k, v in (
+                    arg.split("=", 1)
+                    for arg in command(self.cfg, self.root, 35, 11, **kwargs)[3:]
+                )
+            }
+
+        normal = params()
+        k = "+actor_rollout_ref.rollout.engine_kwargs.sglang."
+        self.assertTrue(normal.get(k + "enable_deterministic_inference"))
+        self.assertEqual(normal[k + "random_seed"], nonce(11, "stage", 35) % 2**30)
+        trial = params(stream="trial")
+        self.assertNotEqual(normal[k + "random_seed"], trial[k + "random_seed"])
+        self.assertEqual(normal["data.seed"], trial["data.seed"])
+        self.assertEqual(
+            normal["actor_rollout_ref.actor.fsdp_config.seed"],
+            trial["actor_rollout_ref.actor.fsdp_config.seed"],
+        )
+
+    def test_float_precision_ties_are_not_informative(self):
+        scores = self.root / "scores"
+        scores.mkdir()
+        for i in range(BATCH * GROUP):
+            r = {
+                "index": i // GROUP,
+                "score": 0.85 + 1e-10 * (i % 2),
+                "body": str(i),
+                "C": 1.0,
+                "Y": None,
+                "unknown": 0,
+                "calls": 0,
+                "bad": 0,
+            }
+            (scores / f"{i}.json").write_text(json.dumps(r))
+        with self.assertRaisesRegex(FatalError, "tied"):
+            audit_scores(self.root, 0, 1)
 
     def test_production_controller_keeps_frozen_gpus_out_of_verl(self):
         from vs.verl_job import run_segment
@@ -75,6 +157,7 @@ class Training(unittest.TestCase):
             self.assertIn("trainer.n_gpus_per_node=4", argv)
             self.assertIn('+ray_kwargs.ray_init.address="local"', argv)
             self.assertNotIn("RAY_ADDRESS", env)
+            self.assertEqual(env.get("VERL_USE_EXTERNAL_MODULES"), "vs.verl_backend")
             self.assertTrue((self.root / "services.json").is_file())
             raise RuntimeError("offline stub")
 
@@ -89,6 +172,45 @@ class Training(unittest.TestCase):
         ):
             run_segment(self.cfg, self.root, engine, {0: {"prompt": []}}, 11, 0, 1)
         self.assertFalse((self.root / "services.json").exists())
+
+    def test_engine_receipts_are_required_for_every_rank(self):
+        from vs.verl_job import run_segment
+
+        engine = Mock()
+        engine.tokenizer.apply_chat_template.return_value = [7]
+        engine.endpoints.return_value = {}
+        rows = {0: {"prompt": []}}
+
+        def run(name, missing=False):
+            stage = self.root / name
+            stage.mkdir()
+
+            def fake_launch(argv, *, env, **kwargs):
+                audit = Path(env["VS_ENGINE_DIR"])
+                (audit / "batch-1.json").write_text(
+                    json.dumps({"informative": 21, "tokens": 384, "mean_abs_adv": 0.42})
+                )
+                for rank in range(3 if missing else 4):
+                    (audit / f"rank-{rank}-1.json").write_text('{"grad_norm": 1.2}')
+
+            with (
+                patch.dict(os.environ, CUDA_VISIBLE_DEVICES="0,1,2,3,4,5,6,7"),
+                patch("importlib.metadata.version", return_value="0.8.0"),
+                patch("vs.verl_job.write_schedule"),
+                patch("vs.verl_job.checkpoint", return_value=stage),
+                patch(
+                    "vs.verl_job.audit_scores",
+                    return_value=[{"step": 1, "informative": 21}],
+                ),
+                patch("vs.verl_job.subprocess.run", side_effect=fake_launch),
+            ):
+                return run_segment(self.cfg, stage, engine, rows, 11, 0, 1)[1][0]
+
+        with self.assertRaisesRegex(FatalError, "optimizer"):
+            run("missing", missing=True)
+        result = run("ok")
+        self.assertEqual(result["updated"], 1)
+        self.assertEqual(result["grad_norm"], 1.2)
 
     def test_checkpoint_requires_all_ranks(self):
         cp = self.root / "checkpoints/global_step_28"
@@ -144,6 +266,21 @@ class Training(unittest.TestCase):
         with self.assertRaises(ValueError):
             evaluate(self.team, {}, "", dict(arm="R", split="V"))
 
+    def test_direct_matched_schedule(self):
+        task = {
+            "arm": "DirectMatched",
+            "timing": "first",
+            "rule": "0",
+            "native_groups": 3,
+        }
+        rows, _ = frames_for_stage(
+            self.root, self.team, self.manifest, task, 11, 28, 29, lambda: None
+        )
+        self.assertEqual(
+            [r["split"] for r in rows.values()], ["T"] * 18 + ["P"] * 3 + ["Q"] * 3
+        )
+        self.assertEqual({r["native_groups"] for r in rows.values()}, {3})
+
     def test_no_fabricated_handoff(self):
         with patch.object(self.team, "prefix", return_value={"Y": 0}):
             with self.assertRaises(FatalError):
@@ -170,15 +307,39 @@ class Training(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("verl"), "requires veRL 0.8")
 class Native(unittest.TestCase):
+    def test_preflight_rejects_metadata_only_change(self):
+        import torch
+        from safetensors.torch import save_file
+
+        from vs.verl_job import preflight
+
+        def export(cfg, stage, engine, rows, seed, start, end, prior):
+            (stage / "config.json").write_text(json.dumps({"step": end}))
+            save_file(
+                {"x": torch.tensor([1.0])},
+                stage / "model.safetensors",
+                metadata={"step": str(end)},
+            )
+            return stage, []
+
+        with (
+            tempfile.TemporaryDirectory() as td,
+            patch("vs.verl_job.run_segment", side_effect=export),
+            self.assertRaisesRegex(FatalError, "no change"),
+        ):
+            preflight(
+                {"actor_gpus": 4, "gpus_per_job": 8}, Path(td), Mock(), lambda: None
+            )
+
     def test_native_recipe_resume_and_rewards(self):
-        from hydra import initialize_config_module, compose
+        import ray
+        from hydra import compose, initialize_config_module
         from torchdata.stateful_dataloader import StatefulDataLoader
+        from verl.experimental.reward_loop.reward_loop import migrate_legacy_reward_impl
         from verl.trainer.main_ppo import create_rl_dataset, create_rl_sampler
         from verl.trainer.ppo.reward import get_custom_reward_fn
-        from verl.experimental.reward_loop.reward_loop import migrate_legacy_reward_impl
         from verl.utils.config import validate_config
         from verl.utils.dataset.rl_dataset import collate_fn
-        import ray
 
         # Use separate schedules, the second begins exactly at the saved cursor.
         with (
@@ -205,12 +366,16 @@ class Native(unittest.TestCase):
                     step,
                     11,
                     None if prior is None else "/offline/global_step_28",
+                    stream="trial" if segment == 2 else None,
                 )
                 c = migrate_legacy_reward_impl(
                     compose("ppo_trainer", overrides=argv[3:])
                 )
                 validate_config(c, use_reference_policy=True, use_critic=False)
                 self.assertEqual(c.actor_rollout_ref.actor.rollout_n, 8)
+                env = c.ray_kwargs.ray_init.runtime_env.env_vars
+                self.assertEqual(env.VERL_USE_EXTERNAL_MODULES, "vs.verl_backend")
+                self.assertTrue(all(isinstance(value, str) for value in env.values()))
                 ds = create_rl_dataset(c.data.train_files, c.data, None, None)
                 loader = StatefulDataLoader(
                     ds,

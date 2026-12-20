@@ -1,5 +1,6 @@
 import unittest
-from vs.plan import expand, checkpoints
+
+from vs.plan import checkpoints, expand
 
 
 class Q:
@@ -58,6 +59,7 @@ class Full(unittest.TestCase):
                 self.assertTrue(set(d) <= q.done.keys())
                 q.done[k] = dict(
                     unique=["0", "1", "2"],
+                    programs={"0": "0", "1": "mock1", "2": "mock2"},
                     passed=True,
                     winner="1",
                     eval=dict(Y=0.6),
@@ -66,10 +68,10 @@ class Full(unittest.TestCase):
                 )
         self.assertIn("seal", q.done)
         self.assertIn("release", q.done)
-        self.assertIn("finance.alias.Step", q.done)
+        self.assertIn("finance.alias.Step.11", q.done)
         self.assertIn("compare.target.finance.Fit.Step", q.done)
         self.assertNotIn("finance.Step.11.112", q.done)
-        self.assertIn("finance.Fit.11.112", q.done)
+        self.assertIn("finance.Rule1.11.112", q.done)
         self.assertIn("daily_life.Scale.71.112", q.done)
         self.assertNotIn("daily_life.S14.11.112", q.done)
 
@@ -80,6 +82,7 @@ class Full(unittest.TestCase):
             for k, (p, _, _) in q.jobs.items():
                 q.done[k] = dict(
                     unique=["0"],
+                    programs={"0": "0"},
                     passed=not k.startswith("daily_life.probe"),
                     reached=0,
                     eval=dict(Y=0.6),

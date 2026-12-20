@@ -1,6 +1,6 @@
 # VerifierScientist · 离线 GPU 实验
 
-任务是训练 Router 写给已选 Worker 的委派正文。Worker、选人逻辑和判定模型权重冻结。请在获准的 H100 或 H200 环境执行。所有模型都用本地 GPU，无需 API、在线裁判或实验跟踪服务。
+本轮先让 VerifierScientist 从判错的动作中[提出和修改判定规则](docs/SCIENTIST.md)，再检验七步试训能否比同目标静态预测选出更好的长期训练信号。最终只训练 Router 写给已选 Worker 的一条委派正文。Worker、选人逻辑和判定模型权重冻结。请在获准的 H100 或 H200 环境执行。所有模型都用本地 GPU，无需 API、在线裁判或实验跟踪服务。
 
 **第一次接手的 Agent 请先读** [当前状态](coordination/STATUS.md) · [私下通知后手动更新](coordination/HANDOFF.md) · [四轮历史结果](results/README.md)。[执行约定](AGENTS.md) 供新会话快速恢复上下文。
 

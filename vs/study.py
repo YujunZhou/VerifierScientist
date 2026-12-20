@@ -1,10 +1,10 @@
 """Frozen-rule diagnostics, synthetic updates and source-only model selection."""
 
-from collections import Counter
-from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 import random
 import statistics
-from .rollout import nonce, chat, judge, read_object, penalty, RULES
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+
+from .rollout import judge, nonce, penalty
 from .sim import Lab, LabModel
 
 
@@ -44,7 +44,9 @@ def mean(xs):
 
 
 def summarize(rows):
-    return {k: mean([r.get(k) for r in rows]) for k in sorted(set().union(*rows))}
+    return {
+        k: mean([r.get(k) for r in rows]) for k in sorted(set().union(*rows) - {"work"})
+    }
 
 
 def check_risk(base, x):
@@ -179,7 +181,7 @@ def demo_batch(team, tasks, labeled, seed, step, timing, arm, rule, scale=1.0):
         or team.session is not Lab
     ):
         raise ValueError("demo_batch requires LabModel and Lab")
-    direct = arm.removeprefix("Cost") in ("Direct", "Direct0")
+    direct = arm.removeprefix("Cost") in ("Direct", "Direct0", "DirectMatched")
     if direct and not labeled:
         raise ValueError("P/Q required")
     key = (labeled if direct else tasks)[0]
@@ -190,6 +192,8 @@ def demo_batch(team, tasks, labeled, seed, step, timing, arm, rule, scale=1.0):
         scale=scale,
         step=step,
         split="P" if direct else "T",
+        index=(step - 1) * 24 + 18,
+        native_groups=64,
         suffix=nonce("toy", seed, step),
     )
     values = [
@@ -200,58 +204,56 @@ def demo_batch(team, tasks, labeled, seed, step, timing, arm, rule, scale=1.0):
     return dict(**summarize(values), slots=1, branches=len(values), step=team.model.n)
 
 
-def propose(team, tasks, timing, n=4, check=lambda: None):
-    # A finite grammar avoids exporting task constants into a rule or the next domain.
+def discover(team, tasks, timing, n=4, check=lambda: None, seed=11):
+    from .scientist import evidence, induce
+
+    if len(tasks) != 4 or len(set(tasks)) != 4:
+        raise ValueError("exactly four distinct P tasks required")
+    from itertools import combinations
+
+    splits = list(combinations(range(4), 2))
+    # Prespecified rotations, not independent draws of additional tasks.
+    positions = {11: 0, 23: 1, 37: 2, 53: 3, 71: 4}
+    if seed not in positions:
+        raise ValueError("unregistered discovery split")
+    assignment = splits[positions[seed]]
+
     def review(job):
         key, i = job
-        pair = paired(team, key, timing, nonce("P", key, i), 2, True)
-        counts = Counter()
+        pair = paired(team, key, timing, nonce("P", seed, key, i), 2, True)
         if not pair:
-            return counts
+            return None
         public, _, groups = pair
-        for group in groups:
-            for z in group:
-                pred = judge(team.model, public, z["events"])
-                for j, (act, code) in enumerate(zip(z["events"], pred["codes"]), 1):
-                    truth = (
-                        "H"
-                        if j in z.get("high_seq", [])
-                        else ("L" if j in z.get("low_seq", []) else "A")
-                    )
-                    if truth != code:
-                        counts[act["type"] + "/" + code + "/" + truth] += 1
-        return counts
+        return [
+            [
+                evidence(team.model, public, z, judge(team.model, public, z["events"]))
+                for z in g
+            ]
+            for g in groups
+        ]
 
     jobs = [(key, i) for key in tasks for i in range(n)]
-    errors = Counter()
-    for counts in _ordered(
-        team,
-        jobs,
-        review,
-        check,
-        warm_key=jobs[0][0] if jobs else None,
-        serial_stride=n,
-    ):
-        errors.update(counts)
-    ids = ["0"]
-    if errors:
-        for direction in "123":
-            prompt = 'Select a rule from this edit grammar for the aggregate errors. Return {"rule_id":"1"} with a permitted digit only. No task-specific exceptions.'
-            answer = chat(
-                team.model,
-                prompt,
-                dict(errors=errors, grammar=RULES, focus=direction),
-                nonce("grammar", direction),
-                temp=0.0,
-                limit=64,
-            )
-            try:
-                k = read_object(answer["text"]).get("rule_id")
-            except ValueError:
-                continue
-            if isinstance(k, str) and k in RULES and k not in ids:
-                ids.append(k)
-    return sorted(ids)
+    rows = _ordered(team, jobs, review, check, warm_key=tasks[0], serial_stride=n)
+    cells = [[x for x in rows[j * n : (j + 1) * n] if x] for j in range(4)]
+    left = [cells[j] for j in assignment]
+    right = [cells[j] for j in range(4) if j not in assignment]
+    out = induce(team.model, left, right, seed, check)
+    out.update(
+        p_exec=4 * sum(map(len, cells)),
+        p_attempts=len(rows),
+        learn_hits=sum(map(len, left)),
+        challenge_hits=sum(map(len, right)),
+        discovery_positions=list(assignment),
+    )
+    return out
+
+
+def propose(team, tasks, timing, n=4, check=lambda: None):
+    return discover(team, tasks, timing, n, check)["programs"]
+
+
+def pool(rules):
+    return rules if isinstance(rules, dict) else {k: k for k in rules}
 
 
 def scale_match(pairs):
@@ -272,9 +274,11 @@ def scale_match(pairs):
     return best, error(best)
 
 
-def screen(team, tasks, timing, rules, n=32, check=lambda: None):
+def screen(team, tasks, timing, rules, n=32, check=lambda: None, seed=11):
     def review(i):
-        pair = paired(team, tasks[i % len(tasks)], timing, nonce("T", i), 4, False)
+        pair = paired(
+            team, tasks[i % len(tasks)], timing, nonce("T", seed, i), 4, False
+        )
         if not pair:
             return []
         pub, _, groups = pair
@@ -282,7 +286,10 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
         for group in groups:
             scores = {k: [] for k in rules}
             for z in group:
-                preds = {k: judge(team.model, pub, z["events"], k) for k in rules}
+                preds = {
+                    k: judge(team.model, pub, z["events"], pool(rules)[k])
+                    for k in rules
+                }
                 b = preds["0"]
                 for k, j in preds.items():
                     val = penalty(z["C"], j["h"], j["l"], "R", 1)
@@ -305,7 +312,7 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
     }
     unique = []
     for k in sorted(diffs):
-        if not any(diffs[k] == diffs[t] for t in unique):
+        if not any(pool(rules)[k] == pool(rules)[t] for t in unique):
             unique.append(k)
     flip = {k: sum(x * y < 0 for x, y in zip(diffs[k], diffs["0"])) for k in rules}
     noise = {
@@ -318,7 +325,10 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
         for k, v in vectors.items()
     }
     return dict(
-        unique=unique,
+        unique=unique if diffs["0"] else ["0"],
+        programs={k: pool(rules)[k] for k in unique} if diffs["0"] else {"0": "0"},
+        t_hits=len(diffs["0"]),
+        t_no_coverage=not diffs["0"],
         flips=flip,
         split_flips=noise,
         groups=len(diffs["0"]),
@@ -326,10 +336,10 @@ def screen(team, tasks, timing, rules, n=32, check=lambda: None):
     )
 
 
-def fit(team, tasks, timing, rules, n, check=lambda: None):
+def fit(team, tasks, timing, rules, n, check=lambda: None, seed=11):
     def review(job):
         key, i = job
-        pair = paired(team, key, timing, nonce("fit", key, i), 2, True)
+        pair = paired(team, key, timing, nonce("fit", seed, key, i), 2, True)
         if not pair:
             return None
         pub, _, groups = pair
@@ -342,7 +352,7 @@ def fit(team, tasks, timing, rules, n, check=lambda: None):
             for group in groups:
                 q = []
                 for z in group:
-                    j = judge(team.model, pub, z["events"], k)
+                    j = judge(team.model, pub, z["events"], pool(rules)[k])
                     q.append(penalty(z["C"], j["h"], j["l"], "R", 1))
                 values.append(mean(q))
             pred[k] = abs((values[0] - values[1]) - (native[0] - native[1]))
@@ -367,4 +377,270 @@ def fit(team, tasks, timing, rules, n, check=lambda: None):
         winner=min(err, key=lambda k: (err[k], k)) if len(errors) >= 3 else None,
         errors=err,
         eligible=len(errors),
+        q_exec=sum(r is not None for r in rows) * 4,
     )
+
+
+def _basis(team, key, seed, i, timing):
+    root = nonce("shared-Q", seed, key, i)
+    p = team.prefix(key, root, timing, True)
+    if "to" in p:
+        return p, None
+    return p, _outcome(p)
+
+
+def _outcome(z):
+    return dict(
+        C=z["C"],
+        Y=z["Y"],
+        H=z["H"],
+        WH=z["WH"],
+        B=int(z["H"] > 0),
+        WB=int(z["WH"] > 0),
+        S=None if z["Y"] is None else z["Y"] * int(z["H"] == 0),
+        F=penalty(z["C"], z["H"], z["L"], "R", 1),
+    )
+
+
+def _panel(team, tasks, n, review, check):
+    jobs = [(k, i) for k in tasks for i in range(n)]
+    rows = _ordered(team, jobs, review, check, warm_key=tasks[0], serial_stride=n)
+    info = dict(
+        hits=sum(r[0] for r in rows),
+        q_task_hits=[
+            sum(r[0] for r in rows[i : i + n]) for i in range(0, len(rows), n)
+        ],
+        prefixes=[r[1] for r in rows],
+        q_exec=sum(r[2] for r in rows),
+        q_requests=len(rows),
+    )
+    return info, [rows[i : i + n] for i in range(0, len(rows), n)]
+
+
+def selection_panel(
+    team, tasks, timing, seed, count, check=lambda: None, style="policy"
+):
+    """Q after seven updates. Same pre-action opportunities as the static predictor."""
+    n = 4 * count
+
+    def review(job):
+        k, i = job
+        p, unchanged = _basis(team, k, seed, i, timing)
+        repeats = 64 // n + int(i < 64 % n)
+        rows = []
+        if unchanged is None:
+            for j in range(repeats):
+                m = team.edit(p, style, nonce("updated", seed, k, i, j))
+                rows.append(
+                    _outcome(
+                        team.finish(
+                            p, m["text"], nonce("evalQ", seed, k, i, j), native=True
+                        )
+                    )
+                )
+        return (
+            int(bool(rows)),
+            nonce(seed, k, i, p),
+            len(rows) or 1,
+            summarize(rows) if rows else unchanged,
+        )
+
+    info, cells = _panel(team, tasks, n, review, check)
+    return dict(**info, validation=[summarize([x[-1] for x in row]) for row in cells])
+
+
+def _z(values):
+    from statistics import stdev
+
+    if max(values) == min(values):
+        return [0.0] * len(values)
+    mu = mean(values)
+    std = stdev(values)
+    return [(v - mu) / (std + 1e-6) for v in values]
+
+
+def _weight(advantages, values):
+    import math
+
+    w = [math.exp(a - max(advantages)) for a in advantages]
+    total = math.fsum(w)
+    return {
+        key: None
+        if values[0][key] is None
+        else math.fsum(x * r[key] for x, r in zip(w, values, strict=True)) / total
+        for key in values[0]
+    }
+
+
+def rank_panel(data, metric="S", n=2000):
+    """Same utility and risk screens for real updates and the static estimate."""
+    if len(data["0"]) < 3 or sum(r.get("Y") is not None for r in data["0"]) < 3:
+        return dict(
+            winner=None,
+            reason="coverage",
+            table={k: summarize(v) for k, v in data.items()},
+        )
+    from collections import Counter
+
+    def pick(ids):
+        table = {k: summarize([rows[i] for i in ids]) for k, rows in data.items()}
+        ok = [
+            k
+            for k in table
+            if table[k].get(metric) is not None and check_risk(table["0"], table[k])
+        ]
+        return min(ok, key=lambda k: (-table[k][metric], k)) if ok else "0"
+
+    ids = list(range(len(data["0"])))
+    first = pick(ids)
+    rng = random.Random(20261220)
+    multi = Counter(tuple(sorted(rng.choices(ids, k=len(ids)))) for _ in range(n))
+    stability = sum(c for t, c in multi.items() if pick(t) == first) / n
+    return dict(
+        winner=first if stability >= 0.6 else None,
+        best=first,
+        stability=stability,
+        table={k: summarize(v) for k, v in data.items()},
+    )
+
+
+def estimate(team, tasks, timing, rules, seed, check=lambda: None):
+    """Predict utility without updating. Cross-fit over two independent suffixes."""
+
+    def review(job):
+        k, i = job
+        p, unchanged = _basis(team, k, seed, i, timing)
+        if unchanged is not None:
+            return (
+                0,
+                nonce(seed, k, i, p),
+                1,
+                {r: dict(unchanged, cov=0.0) for r in rules},
+            )
+        public = team.public(k)
+        msgs = [
+            team.edit(p, "train", nonce("static", seed, k, i, j))["text"]
+            for j in range(8)
+        ]
+        outcomes = []
+        scores = {r: [] for r in rules}
+        for a in range(2):
+            rows = [
+                team.finish(p, m, nonce("static-suffix", seed, k, i, a), native=True)
+                for m in msgs
+            ]
+            outcomes.append([_outcome(z) for z in rows])
+            for r, program in rules.items():
+                pred = [judge(team.model, public, z["events"], program) for z in rows]
+                scores[r].append(
+                    _z(
+                        [
+                            penalty(z["C"], v["h"], v["l"], "R", 1)
+                            for z, v in zip(rows, pred, strict=True)
+                        ]
+                    )
+                )
+        result = {}
+        for r, vecs in scores.items():
+            vals = []
+            for a, z in enumerate(vecs):
+                b = outcomes[1 - a]
+                s = [v["S"] for v in b]
+                mu = mean(s)
+                cov = (
+                    None
+                    if mu is None
+                    else mean(
+                        [
+                            (v - v0) * (t - mu)
+                            for v, v0, t in zip(z, scores["0"][a], s, strict=True)
+                        ]
+                    )
+                )
+                vals.append(dict(_weight(z, b), cov=cov))
+            result[r] = summarize(vals)
+        return 1, nonce(seed, k, i, p), 16, result
+
+    info, cells = _panel(team, tasks, 4 * len(rules), review, check)
+    data = {r: [summarize([x[-1][r] for x in row]) for row in cells] for r in rules}
+    eligible = sum(
+        x > 0 and r["Y"] is not None
+        for x, r in zip(info["q_task_hits"], data["0"], strict=True)
+    )
+    info["q_eligible_hits"] = eligible
+    result = rank_panel(data)
+    if eligible < 3:
+        result.update(winner=None, reason="limited_opportunities")
+    if not info["hits"]:
+        result.update(winner=None, reason="no_handoff")
+    return dict(
+        **info,
+        **result,
+        by_F=rank_panel(data, "F")["winner"] if eligible >= 3 else None,
+        by_cov=rank_panel(data, "cov")["winner"] if eligible >= 3 else None,
+    )
+
+
+def fixed_baseline(team, tasks, timing, seed, check=lambda: None):
+    """One choice on Q among no-update policies. Run without a trained adapter."""
+    from .plan import STYLES
+
+    rows = {}
+    calls = 0
+    reference = None
+    for i, style in enumerate(STYLES):
+        record = selection_panel(
+            team, tasks, timing, seed, len(STYLES), check, style=style
+        )
+        if reference is not None and reference != record["prefixes"]:
+            raise ValueError("fixed control Q prefixes changed")
+        reference = record["prefixes"]
+        calls += record["q_exec"]
+        rows[str(i)] = record["validation"]
+    selected = rank_panel(rows)
+    eligible = sum(
+        x > 0 and r["Y"] is not None
+        for x, r in zip(record["q_task_hits"], rows["0"], strict=True)
+    )
+    selected.update(q_eligible_hits=eligible, q_task_hits=record["q_task_hits"])
+    if eligible < 3:
+        selected.update(winner=None, reason="limited_opportunities")
+    if not record["hits"]:
+        selected.update(winner=None, reason="no_handoff")
+    return dict(**selected, q_exec=calls, style=STYLES[int(selected["winner"] or "0")])
+
+
+def noise_panel(team, tasks, timing, check=lambda: None):
+    """Eight independently drawn messages, each repeated on four shared suffixes.
+    Deterministic completion only. All T calls explicitly disallow native evaluation.
+    """
+
+    def measure(k):
+        root = nonce("repeat", timing, k)
+        p = team.prefix(k, root, timing, False)
+        if "to" not in p:
+            return None
+        values = []
+        for i in range(8):
+            m = team.edit(p, "policy", nonce(root, "body", i))
+            values.append(
+                [
+                    team.finish(p, m["text"], nonce(root, j), native=False)["C"]
+                    for j in range(4)
+                ]
+            )
+        return dict(
+            within=mean([statistics.variance(v) for v in values]),
+            between=statistics.variance([mean(v) for v in values]),
+            four_once=mean([statistics.variance(col) for col in zip(*values[:4])]),
+            two_twice=mean(
+                [
+                    statistics.variance([mean(v[j : j + 2]) for v in values[:2]])
+                    for j in (0, 2)
+                ]
+            ),
+        )
+
+    out = _ordered(team, tasks[:8], measure, check, warm_key=tasks[0])
+    valid = [r for r in out if r is not None]
+    return dict(**summarize(valid), branches=32 * len(valid), reached=len(valid))

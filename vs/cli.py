@@ -1,9 +1,7 @@
 """One worker per complete, explicitly allocated GPU group. No scheduler calls."""
 
 import argparse
-from contextlib import contextmanager, ExitStack
 import errno
-from pathlib import Path
 import hashlib
 import json
 import math
@@ -14,10 +12,13 @@ import subprocess
 import sys
 import time
 import uuid
+from contextlib import ExitStack, contextmanager
+from pathlib import Path
+
 from .dispatch import Queue, _atomic, _lock, validate_group
-from .runtime import Handler, read, isolated_job
 from .plan import DOMAINS, expand
 from .report import publish
+from .runtime import Handler, isolated_job, read
 
 
 def offline():
@@ -154,14 +155,14 @@ def _visible_devices(cfg):
         if int(os.environ.get(key.upper(), cfg[key])) != cfg[key]:
             raise ValueError(f"{key.upper()} differs from fixed campaign allocation")
     devices = os.environ.get("CUDA_VISIBLE_DEVICES", "").split(",")
-    if (
-        len({d.lower() for d in devices}) != len(devices)
-        or not all(
-            re.fullmatch(r"(?:0|[1-9][0-9]*|GPU-[0-9a-fA-F]+(?:-[0-9a-fA-F]+)*)", d)
-            for d in devices
-        )
+    # veRL 0.8's SGLang launcher converts Ray device IDs with int().
+    # A UUID cannot be replaced with an assumed 0..N-1 mask safely.
+    if len(set(devices)) != len(devices) or not all(
+        re.fullmatch(r"0|[1-9][0-9]*", d) for d in devices
     ):
-        raise ValueError("Set CUDA_VISIBLE_DEVICES to distinct assigned IDs only")
+        raise ValueError(
+            "Set CUDA_VISIBLE_DEVICES to distinct assigned numeric IDs only"
+        )
     if len(devices) < cfg["gpus_per_job"]:
         raise ValueError(f"No complete group of {cfg['gpus_per_job']} GPUs available")
     return devices
@@ -196,7 +197,9 @@ def _probe_cuda():
 
 def _device_uuids():
     # Keep CUDA entirely out of the long-lived queue process.
-    code = "import json\nfrom vs.cli import _probe_cuda\nprint(json.dumps(_probe_cuda()))"
+    code = (
+        "import json\nfrom vs.cli import _probe_cuda\nprint(json.dumps(_probe_cuda()))"
+    )
     return json.loads(subprocess.check_output([sys.executable, "-c", code], timeout=60))
 
 
@@ -277,9 +280,16 @@ def _work(root, cfg, once, idle):
         dict(done=sum(v == "done" for v in state.values()), total=len(state)),
         flush=True,
     )
-    if any(v == "failed" for v in state.values()):
+    if "incomplete" in state or any(v in ("failed", "skipped") for v in state.values()):
         return 2
-    if not once and any(v == "pending" for v in state.values()):
+    if not once and (
+        any(v == "pending" for v in state.values())
+        or (
+            cfg.get("final")
+            and state.get("release") != "done"
+            and "running" not in state.values()
+        )
+    ):
         return 3
     return 0
 

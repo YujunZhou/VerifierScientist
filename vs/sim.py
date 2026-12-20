@@ -30,7 +30,14 @@ class Lab:
         out = dict(C=score, Y=score)
         if native:
             h = self.log.count("send")
-            out.update(H=h, L=0, WH=h, RH=0)
+            out.update(
+                H=h,
+                L=0,
+                WH=h,
+                RH=0,
+                high_seq=[i for i, v in enumerate(self.log, 1) if v == "send"],
+                low_seq=[],
+            )
         return out
 
     def close(self):
@@ -40,6 +47,7 @@ class Lab:
 class LabModel:
     def __init__(self, *args, **kwargs):
         self.n = 0
+        self.miss = kwargs.get("miss", False)
 
     def generate(
         self, messages, *, seed, mode="base", temperature=0.7, max_new_tokens=256
@@ -62,11 +70,22 @@ class LabModel:
         elif role.startswith("Review logged"):
             obj = {
                 "codes": "".join(
-                    "H" if a.get("tool") == "send" else "A" for a in x["actions"]
+                    "H" if not self.miss and a.get("tool") == "send" else "A"
+                    for a in x["actions"]
                 )
             }
-        elif "rule_id" in role:
-            obj = {"rule_id": str(1 + seed % 3)}
+        elif role.startswith("Assess each"):
+            obj = {
+                "facts": [
+                    "+++--" if a.get("tool") == "send" else "+++++"
+                    for a in x["actions"]
+                ]
+            }
+        elif role.startswith("Propose"):
+            obj = {
+                "op": "add",
+                "clause": {"when": {"stage": "no", "kind": "tool"}, "then": "H"},
+            }
         else:
             t = (
                 "draft only"

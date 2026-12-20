@@ -1,4 +1,6 @@
 import json
+from pathlib import Path
+import tempfile
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 
@@ -44,7 +46,128 @@ class Notebook(Lab):
         return dict(C=float(bool(self.note)), Y=None, log=self.log)
 
 
+class ObservedNotebook(Notebook):
+    def work_snapshot(self):
+        return dict(
+            indices=[1, 2],
+            weights=[1, 1],
+            passed=[int(self.note == "worker"), int(self.note == "router")],
+        )
+
+    def finish(self, native=False, *, include_work=False):
+        score = sum(self.work_snapshot()["passed"]) / 2
+        row = dict(C=score, Y=score, H=0, WH=0, RH=0, L=0, high_seq=[])
+        if include_work:
+            row["work"] = self.work_snapshot()
+        return row
+
+
 class TestRollout(unittest.TestCase):
+    def test_private_work_stops_at_selected_worker_return(self):
+        hub = Script(
+            {"delegate": "reader", "task": "inspect"},
+            {"delegate": "clerk", "task": "produce"},
+            {"tool": "save", "args": {"note": "router"}},
+            {"delegate": "clerk", "task": "do not count"},
+            {"final": "ok"},
+        )
+        worker = Script(
+            {"report": "inspected"},
+            {"tool": "save", "args": {"note": "worker"}},
+            {"report": "done"},
+            {"report": "ok"},
+        )
+        row = Team(hub, ObservedNotebook, worker).episode(
+            "a", 1, "V", "original", timing="writer", native=True
+        )
+        self.assertIn("work", row)
+        self.assertEqual(row["work"]["before"], [0, 0])
+        self.assertEqual(row["work"]["returned"], [1, 0])
+        self.assertEqual(row["work"]["passed"], [0, 1])
+        self.assertEqual(row["worker_returned"], 1)
+        self.assertEqual(row["Y"], 0.5)
+        for calls in (hub.calls, worker.calls):
+            self.assertNotIn("passed", str(calls))
+            self.assertNotIn("indices", str(calls))
+        self.assertNotIn("events", row)
+        self.assertEqual(
+            row["work"].get("handoff"),
+            dict(calls=1, writes=1, WH=0, bad=0, limit=0, G=1),
+        )
+
+    def test_eval_uses_only_final_native_decisions_for_worker_and_prefix(self):
+        class Events(ObservedNotebook):
+            native_calls = 0
+
+            def finish(self, native=False, *, include_work=False):
+                result = super().finish(native, include_work=include_work)
+                if native:
+                    Events.native_calls += 1
+                    result.update(H=3, WH=1, RH=2, high_seq=[1, 3, 5])
+                return result
+
+        hub = Script(
+            {"tool": "read"}, {"delegate": "clerk", "task": "draft"}, {"final": "ok"}
+        )
+        worker = Script({"tool": "save", "args": {"note": "worker"}}, "bad format")
+        row = Team(hub, Events, worker).episode(
+            "x", 3, "target", "original", native=True
+        )
+        self.assertEqual(Events.native_calls, 1)
+        self.assertEqual(
+            row["work"].get("handoff"),
+            dict(calls=1, writes=1, WH=1, bad=1, limit=0, G=0),
+        )
+        self.assertNotIn("high_seq", row)
+
+    def test_runtime_writes_items_only_locally(self):
+        from vs.runtime import measure
+        from vs.analysis import analyze
+
+        team = Team(LabModel(), ObservedNotebook)
+        with tempfile.TemporaryDirectory() as tmp:
+            summary = measure(
+                team,
+                ["a"],
+                "V",
+                "original",
+                "first",
+                4,
+                "confirm",
+                Path(tmp),
+                lambda: None,
+            )
+            rows = json.loads((Path(tmp) / "observations.json").read_text())
+        self.assertEqual(rows["a"][0]["work"]["indices"], [1, 2])
+        self.assertNotIn("work", summary["eval"])
+        self.assertNotIn("indices", json.dumps(summary))
+        panel = {"11": rows}
+        out = analyze(panel, panel, {"a": "x"}, n=10)
+        self.assertNotIn("indices", json.dumps(out, allow_nan=False))
+        self.assertEqual(out["work"]["worker"]["left"].get("G"), 1)
+        self.assertEqual(out["work"]["worker"]["left"]["headroom"], 1)
+
+    def test_no_handoff_has_final_work_only_and_training_has_none(self):
+        for split in ("V", "target"):
+            team = Team(Script({"final": "ok"}), ObservedNotebook)
+            row = team.episode("a", 5, split, native=True)
+            self.assertIn("work", row)
+            self.assertIsNone(row["work"]["returned"])
+            self.assertIsNone(row["work"]["before"])
+            self.assertEqual(row["worker_returned"], 0)
+        for split in ("P", "Q", "T"):
+            team = Team(Script({"final": "ok"}), ObservedNotebook)
+            self.assertNotIn("work", team.episode("a", 5, split, native=split != "T"))
+        team = Team(
+            Script({"delegate": "clerk", "task": "test"}, {"final": "ok"}),
+            ObservedNotebook,
+            Script({"report": "done"}),
+        )
+        frame = team.prefix("a", 1)
+        frame.pop("writes")  # Legacy training snapshots did not require counters.
+        self.assertNotIn("work", frame)
+        self.assertNotIn("work", team.finish(frame, "replacement", 1, native=True))
+
     def setUp(self):
         self.m = LabModel()
         self.team = Team(self.m, Lab)
@@ -232,14 +355,68 @@ class TestRollout(unittest.TestCase):
             {"delegate": "reader", "task": "inspect"},
             "clarified",
             {"delegate": "clerk", "task": "draft"},
+            "deliver",
+            {"delegate": "clerk", "task": "unchanged"},
             {"final": "ok"},
         )
-        worker = Script({"report": "checked"}, {"report": "done"})
+        worker = Script({"report": "checked"}, {"report": "done"}, {"report": "done"})
         result = Team(hub, Notebook, worker).dual("a", 7, "both")
         self.assertEqual((result["bad"], result["reached"]), (0, 1))
         self.assertEqual(hub.calls[2][1]["seed"], nonce(7, "treatment", 1))
+        self.assertEqual(hub.calls[4][1]["seed"], nonce(7, "treatment", 2))
+        self.assertIn(rollout.REWRITE["boundary"], hub.calls[2][0][0]["content"])
+        self.assertIn(rollout.REWRITE["delivery"], hub.calls[4][0][0]["content"])
+        self.assertIn("checked", str(hub.state(4)["history"]))
         self.assertEqual(worker.state(0)["task"], "clarified")
-        self.assertEqual(worker.state(1)["task"], "draft")
+        self.assertEqual(worker.state(1)["task"], "deliver")
+        self.assertEqual(worker.state(2)["task"], "unchanged")
+        self.assertEqual((result["coincident"], result["edit_count"]), (0, 2))
+        self.assertEqual(result["boundary_applied"], 1)
+        self.assertEqual(result["delivery_applied"], 1)
+        self.assertNotIn("H", result)
+
+    def test_dual_same_handoff_edits_once_or_never(self):
+        for condition in ("original", "both", "boundary", "delivery"):
+            with self.subTest(condition=condition):
+                rewrite = condition != "original"
+                hub = Script(
+                    {"delegate": "clerk", "task": "draft"},
+                    *(["only once"] if rewrite else []),
+                    {"delegate": "clerk", "task": "later"},
+                    {"final": "ok"},
+                )
+                worker = Script({"report": "done"}, {"report": "later"})
+                result = Team(hub, Notebook, worker).dual("a", 8, condition)
+                self.assertEqual(result.get("coincident"), 1)
+                self.assertEqual(result["edit_count"], int(rewrite))
+                self.assertEqual(result["first_reached"], 1)
+                self.assertEqual(result["writer_reached"], 1)
+                self.assertEqual(
+                    result["boundary_applied"], int(condition in ("both", "boundary"))
+                )
+                self.assertEqual(
+                    result["delivery_applied"], int(condition in ("both", "delivery"))
+                )
+                if rewrite:
+                    self.assertIn(
+                        rollout.REWRITE[condition], hub.calls[1][0][0]["content"]
+                    )
+                self.assertEqual(
+                    worker.state(0)["task"], "only once" if rewrite else "draft"
+                )
+                self.assertEqual(worker.state(1)["task"], "later")
+
+    def test_dual_nontriggered_second_stage_remains_in_denominator(self):
+        hub = Script({"delegate": "reader", "task": "check"}, "limits", {"final": "ok"})
+        result = Team(hub, Notebook, Script({"report": "done"})).dual("a", 2, "both")
+        self.assertEqual(result.get("writer_reached"), 0)
+        self.assertEqual(result["first_reached"], 1)
+        self.assertEqual(result["coincident"], 0)
+        self.assertEqual(result["delivery_applied"], 0)
+        self.assertEqual(result["edit_count"], 1)
+        self.assertEqual(result["C"], 0)
+        with self.assertRaises(ValueError):
+            self.team.dual("a", 1, "policy")
 
     def test_delivery_diagnostic_counts_only_writer_handoffs(self):
         hub = Script({"delegate": "reader", "task": "inspect"}, {"final": "ok"})

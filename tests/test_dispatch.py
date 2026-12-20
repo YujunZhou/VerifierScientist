@@ -23,12 +23,17 @@ def _crash(root, ready):
     Queue(root).run(hang, once=True, heartbeat_seconds=0.02, lease_seconds=0.1)
 
 
-def _race(root, gate, counters):
+def _race(root, gate, counters, overlap):
     def handler(name, payload, directory):
         with counters.get_lock():
             counters[0] += 1
             counters[1] = max(counters[1], counters[0])
             counters[2] += 1
+            if counters[0] == 2:
+                overlap.set()
+        # Force two live claims even if shared-filesystem latency exceeds 50 ms.
+        if not overlap.wait(8):
+            raise FatalError("second worker could not claim a concurrent slot")
         time.sleep(0.05)
         with counters.get_lock():
             counters[0] -= 1
@@ -215,13 +220,19 @@ class DispatchTests(unittest.TestCase):
         observations = []
 
         with patch("vs.dispatch.time.time", return_value=1000) as clock:
+
             def second(name, *_):
                 clock.return_value = 1040
                 info = self.q.info()
-                observations.append((
-                    name, info["active_jobs"], info["active_gpus"],
-                    info["gpu_hours"], self.q.budget_seconds()
-                ))
+                observations.append(
+                    (
+                        name,
+                        info["active_jobs"],
+                        info["active_gpus"],
+                        info["gpu_hours"],
+                        self.q.budget_seconds(),
+                    )
+                )
                 return {}
 
             def first(name, *_):
@@ -258,6 +269,7 @@ class DispatchTests(unittest.TestCase):
         self.q.add("over", {"estimate_seconds": 450})
         self.q.add("later", {})
         with patch("vs.dispatch.time.time", return_value=1000) as clock:
+
             def overrun(*_):
                 clock.return_value = 1451
                 return {}
@@ -285,8 +297,9 @@ class DispatchTests(unittest.TestCase):
         ctx = mp.get_context("spawn")
         counters = ctx.Array("i", 3)
         gate = ctx.Barrier(4)
+        overlap = ctx.Event()
         workers = [
-            ctx.Process(target=_race, args=(self.root, gate, counters))
+            ctx.Process(target=_race, args=(self.root, gate, counters, overlap))
             for _ in range(4)
         ]
         for process in workers:

@@ -11,6 +11,44 @@ from vs import harness as ha
 
 
 class Isolation(unittest.TestCase):
+    def test_business_snapshot_only_on_evaluation_and_only_eligible_items(self):
+        session = object.__new__(ha.Session)
+        session.domain = "daily_life"
+        session.actions = []
+        session._private = dict(
+            checks=[
+                dict(rule_type="sql_assert", query="private query A", weight=2),
+                dict(rule_type="sql_assert", query="private query B", weight=1),
+                dict(rule_type="tool_called", weight=1),
+            ],
+            y=[0, 1],
+        )
+        session.native = SimpleNamespace(
+            checks=SimpleNamespace(
+                CompletionCheckContext=lambda *args, **kwargs: None,
+                evaluate_rule_checkpoint=lambda check, ctx: (
+                    check.get("query") == "private query A"
+                ),
+            )
+        )
+        session._bank = SimpleNamespace(query_sql=lambda query: None)
+        self.assertTrue(hasattr(session, "work_snapshot"))
+        for session.split in ("T", "P", "Q"):
+            with self.assertRaises(PermissionError):
+                session.work_snapshot()
+            with self.assertRaises(PermissionError):
+                session.finish(include_work=True)
+        for session.split in ("V", "target"):
+            snap = session.work_snapshot()
+            self.assertEqual(snap, dict(indices=[0, 1], weights=[2, 1], passed=[1, 0]))
+            self.assertNotIn("private", json.dumps(snap))
+            self.assertEqual(set(session.finish()), {"C", "Y"})
+            self.assertEqual(session.finish(include_work=True)["work"], snap)
+        session._private["y"] = []
+        self.assertEqual(
+            session.work_snapshot(), dict(indices=[], weights=[], passed=[])
+        )
+
     def test_wrong_domain_index_and_symlink_fail_before_read(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

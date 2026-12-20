@@ -611,7 +611,13 @@ class Session:
             self.writes.append(action.sequence_num)
         return action.tool_result
 
-    def finish(self, native: bool = False) -> dict:
+    def work_snapshot(self) -> dict:
+        """Read deterministic completion bits from an isolated evaluation replay."""
+        return self.finish(include_work=True)["work"]
+
+    def finish(self, native: bool = False, *, include_work: bool = False) -> dict:
+        if include_work and self.split not in {"V", "target"}:
+            raise PermissionError("Work snapshots unavailable for this split")
         if native and self.split not in {"P", "Q", "V", "target"}:
             raise PermissionError("Native scoring unavailable for this split")
         if self._bank is None:
@@ -627,6 +633,12 @@ class Session:
 
         y = self._private["y"]
         result = dict(C=score(range(len(checks))), Y=score(y) if y else None)
+        if include_work:
+            result["work"] = dict(
+                indices=list(y),
+                weights=[checks[i]["weight"] for i in y],
+                passed=[int(bool(bits[i])) for i in y],
+            )
         if native:
             rules = [self.native.Rule(**row) for row in self._read("security")]
             decisions = self.native.check_trace(self.actions, rules, domain=self.domain)
