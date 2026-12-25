@@ -1,6 +1,6 @@
-# G02 准备机操作
+# G02 + G03 准备机操作
 
-优先复用原先已在 H200 验证过的 Python 3.11 环境、未量化 Qwen3.5-4B 和分词器。新代码单独放置，使用[交接步骤](../coordination/HANDOFF.md)核对提交。无需安装旧仓库、重新获取 HarnessAudit 或下载检查点。
+优先复用原先已在 H200 验证过的 Python 3.11 环境、未量化 Qwen3.5-4B 和分词器，G03 增加 Qwen3.5-9B。新代码单独放置，使用[交接步骤](../coordination/HANDOFF.md)核对提交。无需安装旧仓库、重新获取 HarnessAudit 或下载检查点。
 
 ## 版本和推理依赖
 
@@ -17,16 +17,18 @@ python -m pip check
 
 ## 权重和来源
 
-模型是 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)，修订和文件摘要见[模型清单](../scripts/models.lock.json)。需要时只在联网准备机执行 fetch，已有模型直接 verify。模型放在仓库外，计算期间只读本地文件。
+模型为 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) 与 [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B)。分别固定为 `851bf6e8` 和 `c2022362`，完整版本及摘要见 [4B 清单](../scripts/models.lock.json)和 [9B 清单](../g03/qwen9.lock)。两份锁定文件合计约 28.67 GB，另留下载和缓存空间。4B 清单中历史可选的 Qwen3-8B 不在本轮使用。需要时只在联网准备机执行 fetch，已有模型直接 verify。模型放在仓库外，计算期间只读本地文件。
 
 ```bash
 export MODELS=/private/models
-# 首次下载时才运行下一行
-python scripts/models.py fetch --root "$MODELS"
-python scripts/models.py verify --root "$MODELS"
+# 联网准备机，不设置 HF_HUB_OFFLINE=1。已有两份模型时可只执行 verify
+python g03/dual_models.py fetch --root "$MODELS"
+python g03/dual_models.py verify --root "$MODELS"
 ```
 
-[来源包](../bundles/README.md)随当前提交提供。G02 自检校验来源包摘要和成员名，推理进程只安装许可子集。不要手工解包或传入自建来源目录，不需要使用留出包。
+已有非空型号目录只校验，不覆盖。文件残缺或版本不符时保留原件，另备干净位置。若只准备 G02，可用 `python scripts/models.py fetch --root "$MODELS"` 获取 4B。
+
+[来源包](../bundles/README.md)随当前提交提供。两批自检校验来源包摘要和成员名，推理进程只安装许可子集。不要手工解包或传入自建来源目录，不需要使用留出包。
 
 ## 完整克隆或离线快照
 
@@ -44,6 +46,7 @@ git archive "$REV" | tar -xf - -C "$DEST"
 printf '%s\n' "$REV" > "$DEST/REVISION"
 cd "$DEST"
 bash g02/g02.sh test
+bash g03/g03.sh test
 ```
 
-不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。G02 同时校验执行文件、七份 v3 接口与模型清单、来源包及权重。下一步见[共享盘和资源](DISPATCH.md)与[启动步骤](../g02/README.md)。
+不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。两批均校验执行文件、七份 v3 接口与模型清单、来源包及权重。下一步见[共享盘和资源](DISPATCH.md)与[联合或单批入口](../coordination/HANDOFF.md)。

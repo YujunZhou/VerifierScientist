@@ -1,6 +1,6 @@
 # 首轮检查与选择门槛（历史参考）
 
-> 本页记录已停止的 v3 单种子方案。当前批次只按 [G02 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
+> 本页记录已停止的 v3 单种子方案。当前批次只按 [G02 与 G03 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
 
 首轮固定主线 N=64、审计间隔 B=16、每侧试训 h=4、观察期 L=16、最小挑战间隔 W=16。这些是探索设置，用于观察多个换版机会。单条 R 无法估计跨种子稳定性、收敛平台或最佳 h。不同锚点来自同一训练轨迹。执行细节见[首轮控制器](../vs/screen.py)、[噪声估计](../vs/calibration.py)与[配对判定](../vs/panel.py)。
 
