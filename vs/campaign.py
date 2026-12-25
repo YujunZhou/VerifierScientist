@@ -98,7 +98,7 @@ class Graph:
             for k, p, deps, priority in self.pending:
                 self.q.add(k, p, deps=deps, priority=priority)
 
-    def pilot(self, d, cap, budget, demo):
+    def pilot(self, d, cap, budget, demo, screen_seed=None):
         prev = "preflight"
         for timing in ("first", "writer"):
             for n in (8, 16):
@@ -131,7 +131,7 @@ class Graph:
                 timing=timing,
             )
         gate = prev
-        if not demo:
+        if not demo and screen_seed is None:
             for mode in ("timing", "noise"):
                 self.job(
                     d + "." + mode,
@@ -155,6 +155,10 @@ class Graph:
                 stop=self.read(survey).get("reason", "no_opportunity"),
                 timing=timing,
             )
+        if screen_seed is not None:
+            from .screen import prepare
+
+            return prepare(self, d, survey, timing, screen_seed, budget)
         roots = []
         for seed in PILOT[:1] if demo else PILOT:
             name = f"{d}.pilot.{seed}"
@@ -302,6 +306,7 @@ class Graph:
                     parent=parent,
                     current=current,
                     variant=ACTIVE[arm],
+                    screen=bool(conf.get("screen")),
                     history=history,
                     noise=conf["noise"],
                     branches=9 if arm == "Concentrated" else 3,
@@ -544,7 +549,7 @@ class Graph:
                 threshold=c["threshold"],
             )
 
-    def score(self, d, paths, split, parents, timing, alt, external):
+    def score(self, d, paths, split, parents, timing, alt, external, *, seeds=SEEDS):
         target = split == "target"
         gate = "holdout." + d if target else "seal"
         if not self.done(gate):
@@ -560,7 +565,7 @@ class Graph:
                 if change and arm not in ALT:
                     continue
                 ids = []
-                for seed, k in zip(SEEDS, line, strict=True):
+                for seed, k in zip(seeds, line, strict=True):
                     identity = (seed, dump(self.read(k)["digest"]))
                     name = reuse.setdefault(identity, prefix + mode + f"{arm}.{seed}")
                     ids.append(
@@ -609,7 +614,7 @@ class Graph:
                     style=style,
                     parent=None,
                 )
-                arms[style] = [k] * len(SEEDS)
+                arms[style] = [k] * len(seeds)
                 if target and not change:
                     for sys in external:
                         self.job(
@@ -638,7 +643,7 @@ class Graph:
                     45,
                     domain=d,
                     split=split,
-                    seeds=list(SEEDS),
+                    seeds=list(seeds),
                     names=[left, right],
                     alt=change,
                     left=a,

@@ -1029,6 +1029,7 @@ def search(
     history=None,
     branches=3,
     turns=3,
+    split_seed=None,
 ):
     """Nominate exactly one program before opening the separate P challenge."""
     if variant not in VARIANTS or not math.isfinite(noise) or noise < 0:
@@ -1041,7 +1042,7 @@ def search(
     ):
         raise ValueError("invalid proposal budget")
     noise = max(1e-6, noise)
-    learn, held = _split(tasks, seed)
+    learn, held = _split(tasks, seed if split_seed is None else split_seed)
     model = team.model
     if current != "0":
         _validate(decode(current), variant)

@@ -47,7 +47,7 @@ class Bundled(unittest.TestCase):
             MODEL=str(self.temp),
             MAX_JOBS="1",
             GPU_HOURS="1",
-            BUNDLED_HOLDOUT="1",
+            BUNDLED_HOLDOUT="0",
             CUDA_VISIBLE_DEVICES="",
         )
         env["PATH"] = str(Path(sys.executable).parent) + os.pathsep + env["PATH"]
@@ -55,16 +55,24 @@ class Bundled(unittest.TestCase):
             ["bash", str(ROOT / "run.sh"), "init"], env=env, cwd=self.temp, check=True
         )
         cfg = cli.load_run(self.root)
-        self.assertTrue(cfg["final"])
+        self.assertFalse(cfg["final"])
+        self.assertEqual(cfg["scope"], "screen")
+        self.assertEqual(cfg["screen_seed"], 11)
+        self.assertEqual(cfg["max_steps"], 64)
         self.assertIsNone(cfg["holdout"])
-        self.assertEqual(len(cfg["bundled_holdout_sha256"]), 64)
+        self.assertIsNone(cfg["bundled_holdout_sha256"])
         self.assertEqual(Path(cfg["data"]), self.root / "inputs" / "sources")
         self.assertFalse(list(self.root.rglob("train_r.txt")))
         self.assertEqual(Queue(self.root).status(), {})
         self.assertEqual(set(cfg["pins"]), {"finance", "daily_life"})
 
-    def test_default_source_only_and_pilot(self):
-        cli.main(self.args + ["--scope", "pilot"])
+    def test_screen_cannot_request_target(self):
+        with self.assertRaises(ValueError):
+            cli.main(self.args + ["--bundled-holdout"])
+        self.assertFalse(self.root.exists())
+
+    def test_default_source_only(self):
+        cli.main(self.args)
         cfg = cli.load_run(self.root)
         self.assertFalse(cfg["final"])
         self.assertIsNone(cfg["bundled_holdout_sha256"])
@@ -85,23 +93,10 @@ class Bundled(unittest.TestCase):
             cli.main(self.args)
         self.assertFalse(self.root.exists())
 
-    def test_missing_holdout_fails_before_creating_campaign(self):
-        bad = self.temp / "incomplete"
-        bad.mkdir()
-        (bad / "SHA256SUMS").write_bytes((unpack.BUNDLES / "SHA256SUMS").read_bytes())
-        (bad / "sources.tar.gz").write_bytes(
-            (unpack.BUNDLES / "sources.tar.gz").read_bytes()
-        )
-        with (
-            patch.object(unpack, "BUNDLES", bad),
-            self.assertRaisesRegex(ValueError, "holdout"),
-        ):
-            cli.main(self.args + ["--bundled-holdout"])
-        self.assertFalse(self.root.exists())
-
     def test_only_after_seal_and_only_temporary(self):
-        cli.main(self.args + ["--bundled-holdout"])
-        cfg = cli.load_run(self.root)
+        # Exercise the dormant target handler with a synthetic legacy config.
+        cli.main(self.args)
+        cfg = dict(cli.load_run(self.root), final=True, bundled_holdout_sha256="a" * 64)
         q = Queue(self.root)
         handler = runtime.Handler(q, cfg)
         p = dict(kind="holdout", domain="finance")

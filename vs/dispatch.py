@@ -14,6 +14,9 @@ import time
 import uuid
 
 
+REFERENCE_GPU_HOURS = 2000
+
+
 class FatalError(RuntimeError):
     """该逻辑任务不能按原配置安全重试。"""
 
@@ -406,6 +409,55 @@ class Queue:
         if self.budget_seconds() <= 0:
             raise _BudgetExhausted("queue budget exhausted")
 
+    @contextmanager
+    def group_clock(self, width):
+        """Account for the lifetime of one GPU group, including queue waits.
+
+        Keep this advisory meter independent of task admission. A process
+        that dies leaves a last heartbeat, never a permanently running timer.
+        """
+        directory = self._meta / "groups"
+        directory.mkdir(exist_ok=True, mode=0o700)
+        ticket = directory / (uuid.uuid4().hex + ".json")
+        pulse = ticket.with_suffix(".lock")
+        with _lock(pulse):
+            start = time.time()
+            record = dict(start=start, width=width)
+            _atomic(ticket, _encode(record))
+            stop = threading.Event()
+
+            def beat():
+                while not stop.wait(60):
+                    os.utime(pulse)
+
+            thread = threading.Thread(target=beat, daemon=True)
+            thread.start()
+            try:
+                yield
+            finally:
+                stop.set()
+                thread.join()
+                _atomic(ticket, _encode(dict(record, end=time.time())))
+
+    def _group_usage(self, now):
+        seconds = lost = live = 0
+        for ticket in (self._meta / "groups").glob("*.json"):
+            session = json.loads(ticket.read_bytes())
+            end = session.get("end")
+            if end is None:
+                pulse = ticket.with_suffix(".lock")
+                with _lock(pulse, blocking=False, create=False) as available:
+                    if available:
+                        end = json.loads(ticket.read_bytes()).get("end")
+                        if end is None:
+                            lost += 1
+                            end = min(now, pulse.stat().st_mtime)
+                    else:
+                        live += 1
+                        end = now
+            seconds += session["width"] * max(0, end - session["start"])
+        return seconds / 3600, lost, live
+
     def info(self):
         state = self._read()
         now = time.time()
@@ -415,7 +467,18 @@ class Queue:
         }
         active = list(_active(jobs))
         remaining = _remaining(state, now)
+        group_hours, lost, live = self._group_usage(now)
+        hours = max(group_hours, _usage(state, now) / 3600)
         report = dict(
+            group_gpu_hours=group_hours,
+            registered_groups=live,
+            interrupted_groups=lost,
+            reference_gpu_hours=REFERENCE_GPU_HOURS,
+            budget_notice="over"
+            if hours >= REFERENCE_GPU_HOURS
+            else "near"
+            if hours >= 0.9 * REFERENCE_GPU_HOURS
+            else "normal",
             paused=state["paused"],
             limits=state["limits"],
             active_jobs=len(active),

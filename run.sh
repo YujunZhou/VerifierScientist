@@ -22,14 +22,20 @@ PYTHON
     exec python3 -m vs demo --root "$RUN"
     ;;
   init)
-    : "${MODEL:?local Qwen3.5-4B}" "${MAX_JOBS:?concurrent GPU groups}" "${GPU_HOURS:?aggregate GPU hours}"
+    if [[ "${SCOPE:-screen}" != screen ]]; then
+      echo "Use SCOPE=screen and unset old HOLDOUT options." >&2
+      exit 1
+    fi
+    : "${MODEL:?local Qwen3.5-4B}" "${MAX_JOBS:?concurrent GPU groups}"
     for path in "$MODEL" "${SOURCES:-/}" "${HOLDOUT:-/}" "${ALTERNATE:-/}"; do
       [[ "$path" = /* && -d "$path" ]] || { echo 'Input directories must exist and be absolute' >&2; exit 1; }
     done
     flags=(--model "$MODEL" --max-jobs "$MAX_JOBS"
            --gpus-per-job "${GPUS_PER_JOB:-8}" --actor-gpus "${ACTOR_GPUS:-4}"
-           --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}"
-           --max-steps "${MAX_STEPS:-256}" --p-budget "${P_BUDGET:-4352}")
+           --scope screen --screen-seed "${SCREEN_SEED:-11}"
+           --screen-arms "${SCREEN_ARMS:-R,Open,Enhanced,Static}"
+           --max-steps "${MAX_STEPS:-64}" --p-budget "${P_BUDGET:-1024}")
+    if [[ -n "${GPU_HOURS:-}" ]]; then flags+=(--gpu-hours "$GPU_HOURS"); fi
     if [[ -n "${SOURCES:-}" ]]; then flags+=(--data "$SOURCES"); fi
     case "${BUNDLED_HOLDOUT:-0}" in
       0) ;;
@@ -39,7 +45,6 @@ PYTHON
     if [[ -n "${DEADLINE:-}" ]]; then flags+=(--deadline "$DEADLINE"); fi
     if [[ -n "${HOLDOUT:-}" ]]; then flags+=(--holdout "$HOLDOUT"); fi
     if [[ -n "${ALTERNATE:-}" ]]; then flags+=(--alternate "$ALTERNATE"); fi
-    if [[ "${NO_RESERVE:-0}" = 1 ]]; then flags+=(--no-reserve); fi
     exec python3 -m vs init --root "$RUN" "${flags[@]}"
     ;;
   start)

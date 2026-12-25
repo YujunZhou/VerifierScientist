@@ -98,29 +98,38 @@ def init(args):
         _model_family(args.model, "qwen3_5", "Qwen3.5-4B")
         if args.alternate:
             _model_family(args.alternate, "qwen3", "Qwen3-8B")
-        if (
-            args.max_jobs < 1
-            or not args.gpu_hours > 0
-            or not math.isfinite(args.gpu_hours)
+        if args.max_jobs < 1 or (
+            args.gpu_hours is not None
+            and (not math.isfinite(args.gpu_hours) or args.gpu_hours <= 0)
         ):
             raise ValueError("budget")
         from scripts import unpack
+        from .screen import validate
+        from .dispatch import REFERENCE_GPU_HOURS
 
-        final = bool(args.holdout or args.bundled_holdout)
-        if final and args.scope != "full":
-            raise ValueError("target only available for full study")
-        if args.bundled_holdout:
-            archive = unpack.BUNDLES / "holdout.tar.gz"
-            if archive.is_symlink() or not archive.is_file():
-                raise ValueError("Missing or invalid bundled holdout archive")
-        if args.external and not final:
-            raise ValueError("direct transfer requires final lock")
+        if (
+            args.scope != "screen"
+            or args.alternate
+            or args.external
+            or args.holdout
+            or args.bundled_holdout
+        ):
+            raise ValueError(
+                "Only single-seed source screening is enabled. Unset HOLDOUT, BUNDLED_HOLDOUT, ALTERNATE and legacy options."
+            )
+        arms = args.screen_arms.split(",")
+        validate(args.screen_seed, arms)
+        if args.max_steps != 64 or args.p_budget < 1024:
+            raise ValueError("screen requires 64 steps and P budget of at least 1024")
+        cfg.update(
+            screen_seed=args.screen_seed,
+            screen_arms=arms,
+            reference_gpu_hours=REFERENCE_GPU_HOURS,
+        )
         if args.deadline is not None and (
             not math.isfinite(args.deadline) or args.deadline <= time.time()
         ):
             raise ValueError("deadline invalid or expired")
-        if args.p_budget < 0:
-            raise ValueError("invalid P allowance")
         cfg.update(
             max_steps=args.max_steps,
             p_budget=args.p_budget,
@@ -129,26 +138,12 @@ def init(args):
             actor_gpus=args.actor_gpus,
             data=str(args.data.resolve() if args.data else root / "inputs" / "sources"),
             model=str(args.model.resolve()),
-            reserve=not args.no_reserve and args.scope == "full",
             pins={},
-            final=final,
-            bundled_holdout_sha256=unpack.checksum(unpack.BUNDLES, "holdout")
-            if args.bundled_holdout
-            else None,
-            holdout=str(args.holdout.resolve()) if args.holdout else None,
-            alternate=str(args.alternate.resolve()) if args.alternate else None,
+            bundled_holdout_sha256=None,
+            holdout=None,
+            alternate=None,
             external_manifest={},
         )
-        if args.holdout and args.holdout.resolve() == Path(cfg["data"]):
-            raise ValueError("separate raw storage required")
-        for s in args.external:
-            from .transfer import validate_external
-
-            system, path = s.split("=", 1)
-            if system not in ("mseval", "teambench"):
-                raise ValueError("unknown system")
-            cfg["external_manifest"][system] = validate_external(system, path)
-            cfg["external"][system] = str(Path(path).resolve())
     if root.exists():
         raise FileExistsError(root)
     root.parent.mkdir(parents=True, exist_ok=True)
@@ -274,6 +269,8 @@ def run(root, once=False, idle=5):
     cfg = load_run(root)
     if cfg["scope"] == "demo":
         return _work(root, cfg, once, idle)
+    if cfg["scope"] != "screen":
+        raise ValueError("only screen runs are enabled")
     devices = _visible_devices(cfg)
     if len(devices) != cfg["gpus_per_job"]:
         raise ValueError("Expose exactly one complete GPU group per worker")
@@ -281,7 +278,13 @@ def run(root, once=False, idle=5):
     if len(ids) != len(devices) or len(set(ids)) != len(devices):
         raise RuntimeError("CUDA did not expose the entire group as distinct GPUs")
     with _exclusive_gpus(root, ids):
-        return _work(root, cfg, once, idle)
+        q = Queue(root)
+        try:
+            with q.group_clock(len(ids)):
+                result = _work(root, cfg, once, idle)
+        finally:
+            publish(q, cfg["batch"])
+        return result
 
 
 def _work(root, cfg, once, idle):
@@ -294,16 +297,29 @@ def _work(root, cfg, once, idle):
         state = q.status()
         if state == prev:
             return
-        expand(
-            q,
-            scope=cfg["scope"],
-            reserve=cfg["reserve"],
-            extra_worker=bool(cfg.get("alternate")),
-            final=cfg["final"],
-            external=tuple(cfg["external"]),
-            cap=cfg.get("max_steps", 256),
-            p_budget=cfg.get("p_budget", 4352),
-        )
+        if cfg["scope"] == "screen":
+            expand(
+                q,
+                scope="screen",
+                screen_seed=cfg["screen_seed"],
+                screen_arms=cfg["screen_arms"],
+                p_budget=cfg["p_budget"],
+                final=cfg["final"],
+                reserve=cfg["reserve"],
+                extra_worker=cfg.get("alternate"),
+                external=cfg.get("external"),
+            )
+        else:
+            expand(
+                q,
+                scope=cfg["scope"],
+                reserve=cfg["reserve"],
+                extra_worker=bool(cfg.get("alternate")),
+                final=cfg["final"],
+                external=tuple(cfg["external"]),
+                cap=cfg.get("max_steps", 256),
+                p_budget=cfg.get("p_budget", 4352),
+            )
         prev = state
         try:
             publish(q, cfg["batch"], demo)
@@ -334,7 +350,7 @@ def _work(root, cfg, once, idle):
     if not once and (
         any(v == "pending" for v in state.values())
         or (
-            cfg.get("scope") == "full"
+            cfg.get("scope") in ("full", "screen")
             and state.get("release") != "done"
             and "running" not in state.values()
         )
@@ -346,8 +362,8 @@ def _work(root, cfg, once, idle):
 def launch(args):
     root = args.root.resolve()
     cfg = load_run(root)
-    if cfg["scope"] == "demo":
-        raise ValueError("use demo directly")
+    if cfg["scope"] != "screen":
+        raise ValueError("only single-seed screening is enabled")
     devices = _visible_devices(cfg)
     width = cfg["gpus_per_job"]
     cap = Queue(root).info()["limits"]["max_workers"]
@@ -409,28 +425,25 @@ def main(argv=None):
             )
             a.add_argument("--gpus-per-job", type=int, default=8)
             a.add_argument("--actor-gpus", type=int, default=4)
-            a.add_argument("--gpu-hours", type=float, required=True)
+            a.add_argument(
+                "--gpu-hours",
+                type=float,
+                help="Optional hard site limit on task GPU hours. The 2000 GPU hour reference does not impose a limit.",
+            )
             a.add_argument("--deadline", type=float, help="Unix UTC seconds")
+            a.add_argument("--max-steps", type=int, default=64)
+            a.add_argument("--p-budget", type=int, default=1024)
+            a.add_argument("--scope", default="screen", help="Only screen is available")
+            a.add_argument("--screen-seed", type=int, default=11)
+            a.add_argument("--screen-arms", default="R,Open,Enhanced,Static")
+            # Fail explicitly when an older handoff is used.
             a.add_argument(
-                "--max-steps", type=int, choices=(32, 64, 128, 256), default=256
+                "--bundled-holdout", action="store_true", help=argparse.SUPPRESS
             )
-            a.add_argument("--p-budget", type=int, default=4352)
-            a.add_argument("--scope", choices=("pilot", "full"), default="full")
-            a.add_argument("--no-reserve", action="store_true")
-            target = a.add_mutually_exclusive_group()
-            target.add_argument(
-                "--bundled-holdout",
-                action="store_true",
-                help="Unpack the bundled target archive only after seal",
-            )
-            target.add_argument(
-                "--holdout",
-                type=Path,
-                help="Authorizes automatic target export only after lock",
-            )
-            a.add_argument("--alternate", type=Path)
+            for name in ("holdout", "alternate"):
+                a.add_argument("--" + name, type=Path, help=argparse.SUPPRESS)
             a.add_argument(
-                "--external", action="append", default=[], metavar="SYSTEM=FOLDER"
+                "--external", action="append", default=[], help=argparse.SUPPRESS
             )
     args = parser.parse_args(argv)
     root = args.root.resolve()

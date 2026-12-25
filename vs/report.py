@@ -40,7 +40,7 @@ ALLOWED.update(
 def pilot_card(header, rows):
     lines = [
         header,
-        "先按方向查看可干预性和标定，再查 DECISIONS.md。空白表示尚无有效估计。完整批次自动继续，pilot 批次到此结束。推荐只确定先跑哪条研究臂，保留静态与试训两项。",
+        "先按方向查看可干预性和标定，再查 DECISIONS.md。空白表示尚无有效估计。单种子筛查固定 B、N 和 h，仅检查运行条件，完成来源评测后停止。",
         "",
         "|方向|决策|位置|B|N|h|冷却 L|步距 W|可挑战次数|门槛|优先|",
         "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|",
@@ -68,7 +68,7 @@ def pilot_card(header, rows):
         lines.append("|" + "|".join(cols) + "|")
     lines += [
         "",
-        "B 为审计间隔，N 为主线更新数，h 为每侧试训更新数。Step 对应 Open，Static 对应静态决策。少于两次挑战不能检验重复修订。独立块少于二十，门槛仅作探索。",
+        "B 为审计间隔，N 为主线更新数，h 为每侧试训更新数。Step 对应 Open，Static 对应静态决策。少于两次留存不能说明多轮修订有效。同版测量来自同一根轨迹，门槛仅作探索。",
         "",
     ]
     return "\n".join(lines)
@@ -134,7 +134,7 @@ def render(summary):
     badge = (
         "模拟自检，禁止作为研究结果"
         if summary["demo"]
-        else "真实运行，来源验证与封存终评分列"
+        else "单种子探索。V 仅供开发，不估计跨种子稳定性，不解包对向终评。"
     )
     header = f"# VerifierScientist · {summary['batch']}\n\n{badge}\n\n"
     status = {
@@ -174,7 +174,7 @@ def render(summary):
             if state != "done":
                 note = "保留现场，依赖项停止，独立实验可继续"
             elif name == "incomplete":
-                note = "必要任务未齐或两个方向均未触发，不能报告终评完成"
+                note = "必要任务未齐或两个方向均未触发，不能报告来源评测完成"
             elif r.get("abstained"):
                 note = "弃权并使用预定回退，不能归功于规则选择"
             elif name.endswith(".lock"):
@@ -234,10 +234,31 @@ def render(summary):
     }
 
 
+def budget_note(root, status):
+    notice = {
+        "normal": "低于参考值的 90%",
+        "near": "已接近参考值",
+        "over": "已达到或超过参考值",
+    }[status["budget_notice"]]
+    cap = status["limits"].get("gpu_hours")
+    text = (
+        "# 首轮 GPU 用量快照\n\n"
+        f"参考值为 {status['reference_gpu_hours']:,} GPU 小时。{notice}，提示本身不会中断任务。\n\n"
+        f"- 进程占卡合计 {status['group_gpu_hours']:,.2f} GPU 小时，含等待。当前在线 {status['registered_groups']} 组。\n"
+        f"- 其中任务尝试累计 {status['gpu_hours']:,.2f} GPU 小时，含失败和重试。两项不能相加。\n"
+        f"- 单独设置的任务卡时硬上限为 {cap if cap is not None else '无'}。异常结束的进程组数为 {status['interrupted_groups']}。\n"
+        "\n进程异常结束时只估至最后心跳。以运行方账单为准。运行 bash run.sh report 刷新。\n"
+    )
+    _atomic(root / "BUDGET.md", text.encode())
+
+
 def publish(q, batch, demo=False):
     folder = q.root / "outbox"
     with _lock(q.root / ".outbox.lock"):
-        info = q.info()["jobs"]
+        status = q.info()
+        if not demo:
+            budget_note(q.root, status)
+        info = status["jobs"]
         release = info.get("release", {}).get("state") == "done"
         states = {}
         for k, j in info.items():

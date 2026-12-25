@@ -4,10 +4,10 @@ import json
 from pathlib import Path
 
 
-def validate_panel(rows, eligibility, n):
+def validate_panel(rows, eligibility, n, roster=None):
     from .plan import SEEDS
 
-    if set(rows) != set(map(str, SEEDS)):
+    if set(rows) != set(map(str, SEEDS if roster is None else roster)):
         raise ValueError("incomplete seed roster")
     for observations in rows.values():
         if observations.keys() != eligibility.keys():
@@ -89,6 +89,7 @@ def compute(q, p, cfg, work):
             rows,
             {k: index[k]["has_y"] for k in keys},
             24 if p["split"] == "target" and d == "daily_life" else 32,
+            roster=(cfg["screen_seed"],) if cfg.get("scope") == "screen" else None,
         )
         return rows
 
@@ -100,13 +101,14 @@ def compute(q, p, cfg, work):
         meta.update(exposure(q, p))
         count = meta["abstentions"]
     if shared:
+        exploratory = cfg.get("scope") == "screen"
         row = dict(
             **meta,
             n_seeds=len(p["seeds"]),
             shared=1,
             support=0,
-            unsupported=int(not count),
-            uncertain=int(bool(count)),
+            unsupported=int(not count and not exploratory),
+            uncertain=int(bool(count) or exploratory),
             delta=0.0,
         )
         (work / "paired.json").write_text(json.dumps(row, sort_keys=True))

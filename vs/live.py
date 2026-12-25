@@ -59,7 +59,7 @@ def _pilot_panel(h, team, m, p, work):
     if p["anchor"] and not h.sim:
         result["static"] = {}
         result["costs"] = {}
-        for arm in ("U", "Soft", "AA", "validation"):
+        for arm in ("AA",) if p.get("screen") else ("U", "Soft", "AA", "validation"):
             control = arm in ("AA", "validation")
             started = time.monotonic()
             value = evaluate(
@@ -188,6 +188,7 @@ def inference(h, t, m, p, work):
         noise=p["noise"],
         history=history,
         branches=p["branches"],
+        split_seed=11 if p.get("screen") else None,
     )
     _write(work, result)
     return {k: result[k] for k in ("candidate", "reason", "edits", "p_exec", "t_exec")}
@@ -198,9 +199,12 @@ def _fork_task(p):
         mode = p["mode"]
         arm = p["arm"]
         stream = f"pilot:{p['step']}:{mode}" + (":independent" if arm == "AA" else "")
+        offsets = (32,) if mode == "long" else HORIZONS
+        if p.get("screen"):
+            offsets = (p["screen_h"],)
         return dict(
             p, arm="R" if arm == "AA" else arm, stream=stream, rule="0", scale=1.0
-        ), (32,) if mode == "long" else HORIZONS
+        ), offsets
     if p["kind"] == "fork_panel":
         return dict(p, arm="R", stream=f"common-short:{p['step']}", scale=1.0), sorted(
             {1, p["h"]}
@@ -385,6 +389,10 @@ def _assemble(q, p, work):
 def _lock(h, p, work):
     if p.get("stop"):
         result = dict(ready=False, reason=p["stop"])
+    elif p.get("screen"):
+        from .screen import lock
+
+        result = lock(h.q, p)
     elif h.sim:
         result = dict(
             ready=True,
