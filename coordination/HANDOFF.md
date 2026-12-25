@@ -1,30 +1,30 @@
-# 给执行端 Agent 的交接
+# 给执行端 Agent 的交接 · G02
 
-本轮只需读权限。研究方通知后手动获取指定提交。准备机可联网下载依赖和权重，计算节点只使用本地 GPU。不要轮询 GitHub、配置上传凭据或替换正在运行的副本。
+> 请只跑本次 G02。保留原仓库副本、已有 RUN 和正在执行的作业。在准备机取研究端指定的 GitHub 版本，复用 Qwen3.5-4B 和已跑通的推理环境，按[运行说明](../g02/README.md)操作。优先安排 12 台各 8 张同型 H200 或 H100，资源不足时按可用整机数减组。新 OUT 只 prepare 一次，每节点一个入口。主批和按题触发的追加连续跑完，无需逐轮询问。不要另跑 G01、旧 screen、训练或终评，不使用外部 API。异常保留现场，正常完成后释放卡，按[交回要求](../docs/SYNC.md)私下发回 return.zip 和分配记录。无需附件和仓库写权限。
 
-## 新批次取得固定版本
+## 1　锁定交付版本
 
-第一次按[首页](../README.md)克隆。已有仓库仅在干净的准备目录中更新 main。若当前分支是 main 且没有未提交修改，可在收到通知后手动执行 `git pull --ff-only origin main`。运行中的副本保持不变。`REV` 取研究方给出的完整提交号，`CODE_ROOT` 为仓库外的代码副本父目录。若本地已有同一版本，复用完整副本。
+新目录按[首页](../README.md)克隆。已有副本只在干净、空闲的准备目录手动执行 `git pull --ff-only origin main`。原来为训练改过显存设置的副本保持不动。若指定提交已不是 main 最新版，可在新的空目录这样获取。
 
 ```bash
 set -euo pipefail
 umask 077
-: "${REV:?}" "${CODE_ROOT:?}"
-git fetch origin main
-git rev-parse --verify "$REV^{commit}"
-test "$(git rev-parse "$REV^{commit}")" = "$REV"
-mkdir -p "$CODE_ROOT"
-mkdir "$CODE_ROOT/$REV"
-git archive "$REV" | tar -xf - -C "$CODE_ROOT/$REV"
-cd "$CODE_ROOT/$REV"
-printf '%s\n' "$REV" > REVISION
-(cd bundles && sha256sum -c SHA256SUMS)
+: "${REV:?研究端指定的完整提交号}"
+mkdir VerifierScientist-G02-pinned
+cd VerifierScientist-G02-pinned
+git init
+git remote add origin https://github.com/YujunZhou/VerifierScientist.git
+git fetch --depth=1 origin "$REV"
+git checkout --detach FETCH_HEAD
+test "$(git rev-parse HEAD)" = "$REV"
+test -z "$(git status --porcelain)"
 ```
 
-## 运行顺序
+全批使用一份固定代码。保留完整 Git 副本或按[离线准备](../docs/PREPARATION.md)导出带 REVISION 的快照。无需切回旧版。不要覆盖当前批次代码，不轮询 GitHub。
 
-1. 检查同一实验是否已有 RUN。新批次使用独立目录，按[首页](../README.md)准备环境、下载模型、离线自检。第一次操作前记录提交、模型清单、可用 GPU、计算端资源限制和共享盘空间。检查旧环境变量，禁用旧版 full、终评和额外 Worker。
-2. 只初始化一次。所有节点指向同一份 RUN。全批最多并发组数 `MAX_JOBS` 由执行端确定。先用一组八卡跑预检。根据就绪任务数和实测速率逐步扩组，不把一百张卡整批预留等待。2,000 卡时是参考值，不填入 `GPU_HOURS`。
-3. 通过检查的方向自动继续。没有人工回复时按[分支表](../docs/PROTOCOL.md)继续全部可执行任务。禁止为了继续训练而放宽门槛、重抽种子或打开终评。保留所有尝试与完整快照。
-4. 预检、R 检查、各正式臂结束时记录进展与消耗。`bash run.sh report` 刷新本地快照。检查 `BUDGET.md` 的总占卡与任务用量，接近或超过参考值只作记录。卡时异常时核查进程占用与调度器账单。
-5. 各领取进程结束后，按[本地报告](../docs/SYNC.md)检查完整性。交付本地摘要，列出两个方向的实际状态、停止原因、配对差、规则变更和下一轮建议。不自动启动 23 或 37，不上传任何新结果。
+## 2　先核对现场，再分配资源
+
+1. 检查是否已存在本批 OUT。已有结果先验收，未完先查 `status`。确认模型、数据与代码版本、共享路径、硬链接及跨机锁。保留原配置和批次号。
+2. 新批次在同一环境执行 `bash g02/g02.sh prepare` 一次，包含 CPU 自检。看到 `PREPARED` 后启动整机组。Slurm 已有整机分配时用 `slurm`，其他平台每台用不同编号运行 `node`。两种入口互斥，均不通过 torchrun 复制入口。
+3. 实际卡型、分配起止和重启逐项记录。任一任务未完成时，不以部分结果替代全批。运行中可随时用 `status` 查本地进度。暂停、恢复和故障隔离见[运行说明](../g02/README.md)。
+4. Slurm 正常完成时自动汇总，暂停时跳过。手动节点模式等所有节点退出后执行一次 `collect`。看到 `complete` 或 `complete_after_retry` 才交回结果。不要重复汇总覆盖旧包。

@@ -1,36 +1,49 @@
-# 准备机操作
+# G02 准备机操作
 
-将模型和运行目录放在代码仓库外。模型从官方仓库下载，两份数据包随代码提供。执行机不需要访问互联网。以下示例均在代码目录运行。
+优先复用原先已在 H200 验证过的 Python 3.11 环境、未量化 Qwen3.5-4B 和分词器。新代码单独放置，使用[交接步骤](../coordination/HANDOFF.md)核对提交。无需安装旧仓库、重新获取 HarnessAudit 或下载检查点。
 
-## 模型
+## 版本和推理依赖
 
-主模型是 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)，原版未量化，约 9.34 GB。训练和冻结服务从同一份原版文件分别加载。每组有多个 SGLang 副本，训练参数只更新 veRL 的 Router。本轮只需主模型。完整提交号、文件名、字节数与校验值见 [版本清单](../scripts/models.lock.json)。
+参考 Linux x86-64、PyTorch 2.11.0、Transformers 5.6.0、SGLang 0.5.12。所有节点使用同样的环境和固定代码。[原环境清单](../requirements.txt)包括原有训练依赖。上次实机还需要 `kernels>=0.12,<0.13`、`ninja`、`libnuma.so.1`、`which` 及可用的 CUDA 编译工具链。原训练环境另需 `cachetools`。保留已验证环境，不把旧混合训练的显存参数搬到冻结推理服务。
 
-在获准联网的机器上执行以下命令。若已安装项目依赖，可以省略安装步骤。下载使用 [Hugging Face 的 snapshot_download](https://huggingface.co/docs/huggingface_hub/en/guides/download)，限定仓库、提交和文件名。下载期间不要设置 HF_HUB_OFFLINE=1。
+若从空环境准备，在兼容平台上按本地 CUDA 和驱动选好匹配的包源。在独立环境构建依赖，按需将 wheel 目录带到离线机。本批只使用其中的推理和模拟依赖。
 
 ```bash
+export WHEELS=/private/wheels
+python -m pip wheel -r requirements.txt 'kernels>=0.12,<0.13' ninja cachetools --wheel-dir "$WHEELS"
+python -m pip install --no-index --find-links "$WHEELS" -r requirements.txt 'kernels>=0.12,<0.13' ninja cachetools
+python -m pip check
+```
+
+## 权重和来源
+
+模型是 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)，修订和文件摘要见[模型清单](../scripts/models.lock.json)。需要时只在联网准备机执行 fetch，已有模型直接 verify。模型放在仓库外，计算期间只读本地文件。
+
+```bash
+export MODELS=/private/models
+# 首次下载时才运行下一行
+python scripts/models.py fetch --root "$MODELS"
+python scripts/models.py verify --root "$MODELS"
+```
+
+[来源包](../bundles/README.md)随当前提交提供。G02 自检校验来源包摘要和成员名，推理进程只安装许可子集。不要手工解包或传入自建来源目录，不需要使用留出包。
+
+## 完整克隆或离线快照
+
+节点可访问同一完整 Git 克隆时直接使用它。要在无 Git 的节点上运行，请在干净的准备机仓库根目录导出固定提交，保留 REVISION 文件并把快照部署到所有节点相同的绝对路径。
+
+```bash
+set -euo pipefail
 umask 077
-export MODEL_ROOT=/private/models
-python3 -m pip install 'huggingface-hub==1.27.0'
-python3 scripts/models.py plan
-python3 scripts/models.py fetch --root "$MODEL_ROOT"
-export MODEL="$MODEL_ROOT/Qwen3.5-4B"
+REV="$(git rev-parse HEAD)"
+test -z "$(git status --porcelain)"
+DEST="/shared/private/code/$REV"
+mkdir -p "$(dirname "$DEST")"
+mkdir "$DEST"
+git archive "$REV" | tar -xf - -C "$DEST"
+printf '%s\n' "$REV" > "$DEST/REVISION"
+cd "$DEST"
+bash g02/g02.sh test
 ```
 
-模型下载只在准备机执行。计算端挂载完全相同的模型文件，按实际位置设置 MODEL_ROOT 和 MODEL。离线核对如下。
-
-```bash
-python3 scripts/models.py verify --root "$MODEL_ROOT"
-```
-
-校验失败先核对磁盘、文件完整性和版本。不要用其他规模、量化版、Base 版或旧适配器替代。代码仓库不提供模型文件。
-
-## 数据包
-
-[公开数据包](../bundles/README.md)已包含指定版本 HarnessAudit 的两域任务和沙箱运行材料。克隆仓库后保留整个 `bundles/` 目录。准备机可执行以下命令核对传输完整性。
-
-```bash
-(cd bundles && sha256sum -c SHA256SUMS)
-```
-
-`bash run.sh init` 自动将来源包安装到新批次的 `$RUN/inputs/sources`。无需手工解包或另找题单。已有同版目录时可用绝对路径 `SOURCES` 指向它。`HOLDOUT`、`ALTERNATE` 保持未设置，`BUNDLED_HOLDOUT=0`。不要将旧配置直接带入本批。
+不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。G02 同时校验执行文件、七份 v3 接口与模型清单、来源包及权重。下一步见[共享盘和资源](DISPATCH.md)与[启动步骤](../g02/README.md)。

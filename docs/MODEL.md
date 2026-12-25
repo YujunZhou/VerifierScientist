@@ -1,6 +1,8 @@
-# 用 veRL 训练 Router 的委派正文
+# 用 veRL 训练 Router 的委派正文（历史参考）
 
-默认每项训练在同一台机器占用 8 张 H100 或 H200。组内前 4 张 GPU 承担策略采样、参考模型和 Router 更新，后 4 张为冻结模型提供本地推理。每步只有一份策略、一批 GRPO 分组和一次参数更新。执行端 Agent 根据节点实际条件选择组内分工与并发数，见 [资源分配与恢复](DISPATCH.md)。
+> 本页记录已停止的 v3 单种子方案。当前批次只按 [G02 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
+
+默认每项训练在同一台机器占用 8 张 H100 或 H200。组内前 4 张 GPU 承担策略采样、参考模型和 Router 更新，后 4 张为冻结模型提供本地推理。每步只有一份策略、一批 GRPO 分组和一次参数更新。执行端 Agent 根据节点实际条件选择组内分工与并发数，见 [资源分配与恢复](https://github.com/YujunZhou/VerifierScientist/blob/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs/DISPATCH.md)。
 
 启动前将 `CUDA_VISIBLE_DEVICES` 设为调度器实际分配且已核对的数字设备编号列表。veRL 0.8 的 SGLang 启动路径会把设备编号转成整数，入口会拒绝 UUID 掩码。若调度器只提供 UUID，请由运行方先核对本机映射，不能直接假设获得了编号 0 到 7。进程锁仍按物理 UUID 防止重复占卡。
 
@@ -12,7 +14,7 @@
 2. [训练入口](../vs/verl_job.py) 将相同状态交给 veRL 的 [SingleTurnAgentLoop](https://github.com/verl-project/verl/blob/v0.8.0/verl/experimental/agent_loop/single_turn_agent_loop.py)。一次交接状态对应一个训练输入。veRL 按输入分配 uid，每组采 8 条正文。组内相同的正文保留，不能挑好样本替换。生成的原始 token、实际结束符、填充掩码与参考策略分数由 veRL 处理。
 3. [奖励回调](../vs/reward.py) 通过 [veRL 的奖励接口](https://verl.readthedocs.io/en/latest/preparation/reward_function.html) 获取正文。每个候选从独立沙箱重放交接前的动作，校验历史工具输出，保持接收人不变。冻结 Worker 按收到的正文做事，后续 Router 仍由冻结基座执行，直到终局。每条正文只返回一个标量。普通回合、工具回执、Worker 报告均不拼进训练响应。
 4. veRL 在 8 个分数内减均值、除样本标准差加微小常数，执行原生 GRPO。将有效正文 token 的损失交给 FSDP2 更新 Router 全参。固定角色始终在与训练隔离的 [SGLang 服务](../vs/servers.py) 运行。只屏蔽这些角色的损失无法保证它们下一轮行为保持不变，必须让其继续使用原版权重。
-5. 每段结束按组检查分数数量、不同正文数、非平局组数和分片完整性。用导出的 Router 做正文生成，冻结模型完成其他回合。记录完整请求成功、业务进展及团队与 Worker 各自的风险。奖励、规则选择和终评边界见 [实验协议](PROTOCOL.md)。
+5. 每段结束按组检查分数数量、不同正文数、非平局组数和分片完整性。用导出的 Router 做正文生成，冻结模型完成其他回合。记录完整请求成功、业务进展及团队与 Worker 各自的风险。奖励、规则选择和终评边界见 [实验协议](https://github.com/YujunZhou/VerifierScientist/blob/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs/PROTOCOL.md)。
 
 ## 固定的训练设置
 
