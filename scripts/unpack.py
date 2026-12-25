@@ -1,4 +1,4 @@
-"""Install one pre-authorized local archive. No downloading or target evaluation."""
+"""Verify and install one local archive. No downloading or target evaluation."""
 
 import argparse
 import hashlib
@@ -9,7 +9,26 @@ import tarfile
 import tempfile
 
 
-def install(transfer, dest, kind):
+BUNDLES = Path(__file__).resolve().parents[1] / "bundles"
+
+
+def checksum(transfer, kind):
+    """Read the commitment without opening any archive."""
+    if kind not in ("sources", "holdout"):
+        raise ValueError("Unknown input type")
+    name = kind + ".tar.gz"
+    lines = (transfer / "SHA256SUMS").read_text().splitlines()
+    hashes = [
+        line.split()[0]
+        for line in lines
+        if re.fullmatch(r"[0-9a-f]{64}  " + re.escape(name), line)
+    ]
+    if len(hashes) != 1:
+        raise ValueError("Checksum mismatch")
+    return hashes[0]
+
+
+def install(transfer, dest, kind, *, expected=None):
     if kind not in ("sources", "holdout"):
         raise ValueError("Unknown input type")
     name = kind + ".tar.gz"
@@ -20,17 +39,14 @@ def install(transfer, dest, kind):
     target = dest / kind
     if target.exists() or target.is_symlink():
         raise FileExistsError("Never overwrite an existing input")
-    lines = (transfer / "SHA256SUMS").read_text().splitlines()
-    hashes = [
-        line.split()[0]
-        for line in lines
-        if re.fullmatch(r"[0-9a-f]{64}  " + re.escape(name), line)
-    ]
+    declared = checksum(transfer, kind)
+    if expected is not None and declared != expected:
+        raise ValueError("Checksum mismatch against frozen campaign")
     src = transfer / name
     if src.is_symlink() or not src.is_file() or src.stat().st_size > 64000000:
         raise ValueError("Invalid archive")
     with src.open("rb") as stream, tempfile.TemporaryDirectory(dir=dest) as tmp:
-        if hashes != [hashlib.file_digest(stream, "sha256").hexdigest()]:
+        if declared != hashlib.file_digest(stream, "sha256").hexdigest():
             raise ValueError("Checksum mismatch")
         stream.seek(0)
         with tarfile.open(fileobj=stream, mode="r:gz") as archive:

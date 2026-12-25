@@ -101,7 +101,7 @@ CSV 全部行要求 `requires_seal=True`。训练臂的 `checkpoint` 是**字段
 
 ### 本地重放的调用与封存
 
-[命令行入口](../vs/cli.py)只在完整实验 `--scope full` 和留出评测 `--holdout` 同时启用时接受 `--external`。按系统追加 `--external mseval=/绝对路径/已审查目录` 或 `--external teambench=/绝对路径/已审查目录`。没有合规目录就省略相应选项。目录名须满足上述规则。
+[命令行入口](../vs/cli.py)只在完整实验 `--scope full` 和留出评测（`--bundled-holdout` 或 `--holdout`）同时启用时接受 `--external`。按系统追加 `--external mseval=/绝对路径/已审查目录` 或 `--external teambench=/绝对路径/已审查目录`。没有合规目录就省略相应选项。目录名须满足上述规则。
 
 1. 初始化时 `validate_external` 校验获准输入，封存路径及 `external_manifest`。模型尚未选定，此时不重放。
 2. 调度器等待全局 `seal` 和对应来源方向的 `holdout.<方向>` 完成，才下发本地重放。已训练条件的 `style` 一律为 `policy`，并附带臂、种子和实际父模型。基础写法的 `parent=None`，不带臂和种子。

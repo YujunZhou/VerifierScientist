@@ -6,7 +6,7 @@
 
 **第一次接手的 Agent 请先读** [当前状态](coordination/STATUS.md) · [私下通知后手动更新](coordination/HANDOFF.md) · [四轮历史结果](results/README.md)。[执行约定](AGENTS.md) 供新会话快速恢复上下文。
 
-**给执行者**　按下面四步运行即可。默认开启完整来源实验和备用队列。目标评测需要单独提供获准的封存目录。本仓库只公布经整理的历史参考。新批次的结果只保留在执行端，传递方式由双方另行商定。
+**数据已随仓库公开。** 直接克隆即可获取[来源包](bundles/sources.tar.gz)、[终评包](bundles/holdout.tar.gz)和[校验清单](bundles/SHA256SUMS)。两包都可匿名下载，含同一批 60 道题的不同版本，详见[数据说明](bundles/README.md)。模型按下文单独下载。新批次的结果只保存在执行端。
 
 **默认同一节点 8 张 GPU 共同执行一项训练。** 前 4 张用 veRL 0.8.0、Ray、FSDP2、原生 GRPO 和 SGLang 更新 Router，后 4 张提供本地冻结推理，执行普通 Router 回合、Worker 和判定。执行端 Agent 按显存、CPU、存储和实际吞吐决定并发组数及组内分工。先读 [分组指南](docs/DISPATCH.md) 和 [模型与更新](docs/MODEL.md)。当前版尚待 H100/H200 实机验收，旧版运行目录和检查点不可混用。
 
@@ -38,11 +38,11 @@ python3 -m pip check
 RUN="$(mktemp -d)/check" bash run.sh check
 ```
 
-自检使用临时目录、合成任务和模拟服务。确认 veRL 原生接口测试通过。默认跳过需要原版题库的两项集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
+自检在临时目录验证来源包初始化，并用合成任务和模拟服务检查流程。确认 veRL 原生接口测试通过。默认跳过依赖外部 HARNESS_ROOT 的两项集成测试。成功时末行的 done 与 total 相等。模拟结果没有科学含义。真实权重、显存和速度由实际节点验证。
 
 ## 2　准备输入并一次性初始化
 
-在联网准备机执行以下命令。可选第二个 Worker 时，给 fetch 加 `--with-worker`，并设置下表中的 ALTERNATE。对应模型的下载和离线校验、题包结构、已有授权原件时的制作方式见 [输入准备](docs/PREPARATION.md)。
+在联网准备机执行以下命令。可选第二个 Worker 时，给 fetch 加 `--with-worker`，并设置下表中的 ALTERNATE。对应模型的下载和离线校验、题包结构、手动导出方式见 [输入准备](docs/PREPARATION.md)。
 
 ```bash
 export MODEL_ROOT=/private/models
@@ -51,22 +51,17 @@ python3 scripts/models.py fetch --root "$MODEL_ROOT"
 export MODEL="$MODEL_ROOT/Qwen3.5-4B"
 ```
 
-执行端收到独立来源包与校验清单后，按下面的命令在仓库外安装。已有解包目录时跳过。权重和输入分别就位后，启动阶段完全离线。
+首次运行无需重建 HarnessAudit 或单独索取文件。把 `bundles/` 随代码带到所有节点。准备机可先在仓库根目录执行 `(cd bundles && sha256sum -c SHA256SUMS)`。初始化时程序自动校验来源包，解到 `$RUN/inputs/sources` 并核对两域版本。
 
-```bash
-python3 scripts/unpack.py sources --from-dir /private/incoming --dest /private/inputs
-export SOURCES=/private/inputs/sources
-```
-
-
-需要两项只读输入。第一项是未量化的 Qwen3.5-4B 原版权重、分词器和模板。第二项是私下提供的来源目录，含 `finance/`、`daily_life/`，两者都有 `manifest.json` 和 `integrity.json`。用预制包时无需导出题目。只有获准的数据管理方才需要看 [输入制作](docs/HARNESS.md)。
+**下面的示例包含双向终评。** 初始化前设置 `BUNDLED_HOLDOUT=1`。程序会记录终评包的预期摘要，等两个方向的名单统一锁定后再校验并解包。归档里的原始规则已公开。实验期间请勿提前用它们选模型或修改规则。
 
 先由调度环境给出允许的并发数、总卡时和硬截止。所有节点使用完全相同的绝对路径。批次目录应位于仓库外的私有存储，初次运行前不能存在。多机先做[共享锁检查](docs/DISPATCH.md)。
 
 ```bash
 export MODEL=/private/models/Qwen3.5-4B
-export SOURCES=/private/inputs/sources
-export RUN=/private/runs/vs03
+unset SOURCES HOLDOUT
+export SCOPE=full BUNDLED_HOLDOUT=1
+export RUN=/private/runs/vs04
 export GPUS_PER_JOB=8 ACTOR_GPUS=4
 # MAX_JOBS 按整组计数，GPU_HOURS 用已获准的总卡时。
 : "${MAX_JOBS:?}" "${GPU_HOURS:?}"
@@ -74,14 +69,16 @@ export MAX_JOBS GPU_HOURS
 bash run.sh init
 ```
 
-以下选项只能在初始化前设定。若目标评测已获准，记得在上一步执行 `init` 之前配置 `HOLDOUT`。同一批次不能事后追加目标、换版本或改实验设置。
+以下选项只能在初始化前设定。只做来源实验时，将上例改为 `BUNDLED_HOLDOUT=0`。同一批次不能事后追加目标、换版本或改实验设置。
 
 |可选环境变量|作用|
 |---|---|
-|`HOLDOUT=/private/inputs/holdout`|启用双向名单锁定后的终评。目录含两域独立原件，仅向受信任的导出端开放。不设置就只做来源实验|
-|`ALTERNATE=/private/models/Qwen3-8B`|有 HOLDOUT 时增加换冻结 Worker 的验证。需同时容纳主模型和该模型|
+|`BUNDLED_HOLDOUT=1`|启用仓库内的终评包。未设置时默认 0，仅运行来源实验|
+|`SOURCES=/private/inputs/sources`|可选，使用已解包的同版来源目录，跳过自动解包|
+|`HOLDOUT=/private/inputs/holdout`|可选，使用同版终评目录。与 `BUNDLED_HOLDOUT=1` 互斥|
+|`ALTERNATE=/private/models/Qwen3-8B`|启用终评时增加换冻结 Worker 的验证。需同时容纳主模型和该模型|
 |`DEADLINE`|UTC Unix 秒。另用集群限制实际墙钟和磁盘|
-|`SCOPE=pilot`|只做独立先导，到方向锁定即结束，不允许 HOLDOUT。希望自动接正式实验就保持默认 full|
+|`SCOPE=pilot`|只做独立先导，到方向锁定即结束，需取消 HOLDOUT 并设置 `BUNDLED_HOLDOUT=0`。希望自动接正式实验就保持默认 full|
 |`MAX_STEPS=256`|先导与同更新量主终点的上限，可选 32、64、128、256。另有独立分叉、回退及等成本补时|
 |`P_BUDGET=4352`|每种子每方法的发现和挑战 P 后缀上限。每次预留 256，影响审计间隔|
 |`NO_RESERVE=1`|关闭完整实验的备用任务。默认会在无人干预时继续获取新证据|

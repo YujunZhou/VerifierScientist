@@ -22,14 +22,20 @@ PYTHON
     exec python3 -m vs demo --root "$RUN"
     ;;
   init)
-    : "${MODEL:?local Qwen3.5-4B}" "${SOURCES:?prepared input parent}" "${MAX_JOBS:?concurrent GPU groups}" "${GPU_HOURS:?aggregate GPU hours}"
-    for path in "$MODEL" "$SOURCES" "${HOLDOUT:-/}" "${ALTERNATE:-/}"; do
+    : "${MODEL:?local Qwen3.5-4B}" "${MAX_JOBS:?concurrent GPU groups}" "${GPU_HOURS:?aggregate GPU hours}"
+    for path in "$MODEL" "${SOURCES:-/}" "${HOLDOUT:-/}" "${ALTERNATE:-/}"; do
       [[ "$path" = /* && -d "$path" ]] || { echo 'Input directories must exist and be absolute' >&2; exit 1; }
     done
-    flags=(--model "$MODEL" --data "$SOURCES" --max-jobs "$MAX_JOBS"
+    flags=(--model "$MODEL" --max-jobs "$MAX_JOBS"
            --gpus-per-job "${GPUS_PER_JOB:-8}" --actor-gpus "${ACTOR_GPUS:-4}"
            --gpu-hours "$GPU_HOURS" --scope "${SCOPE:-full}"
            --max-steps "${MAX_STEPS:-256}" --p-budget "${P_BUDGET:-4352}")
+    if [[ -n "${SOURCES:-}" ]]; then flags+=(--data "$SOURCES"); fi
+    case "${BUNDLED_HOLDOUT:-0}" in
+      0) ;;
+      1) flags+=(--bundled-holdout) ;;
+      *) echo "Use BUNDLED_HOLDOUT=0 or 1" >&2; exit 1 ;;
+    esac
     if [[ -n "${DEADLINE:-}" ]]; then flags+=(--deadline "$DEADLINE"); fi
     if [[ -n "${HOLDOUT:-}" ]]; then flags+=(--holdout "$HOLDOUT"); fi
     if [[ -n "${ALTERNATE:-}" ]]; then flags+=(--alternate "$ALTERNATE"); fi

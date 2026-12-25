@@ -1,6 +1,6 @@
 # 准备机操作
 
-使用独立于代码仓库的私有目录。模型从官方仓库下载，题包由获准的数据管理方提供。执行机不需要访问互联网。以下示例均在代码目录运行。
+将模型和运行目录放在代码仓库外。模型从官方仓库下载，两份数据包随代码提供。执行机不需要访问互联网。以下示例均在代码目录运行。
 
 ## 模型
 
@@ -34,30 +34,20 @@ python3 scripts/models.py verify --root "$MODEL_ROOT"
 
 ## 数据包
 
-数据包是离线沙箱运行时需要的任务、工具定义、初始数据库记录、确定性检查和受限规则。只包含指定版本 HarnessAudit Train-R 的金融和日常生活。模型不会看到完整题包。详见 [分域导出](HARNESS.md)。
+[公开数据包](../bundles/README.md)已包含指定版本 HarnessAudit 的两域任务和沙箱运行材料。克隆仓库后保留整个 `bundles/` 目录。准备机可执行以下命令核对传输完整性。
 
-|私下交付的文件|使用方|用途|
-|---|---|---|
-|sources.tar.gz|获准的执行端|两个来源方向的 P、Q、T、V 分组与运行材料。T 无原生安全标签。P、Q、V 的规则由评分程序按阶段读取|
-|holdout.tar.gz|另获终评权限的管理端|两个领域的原始输入副本，用于模型名单锁定后的反向评测。与来源包覆盖相同的 60 道母题，不是新增测试集|
-|SHA256SUMS|对应接收者|私下交付的文件校验值。接收方应核对来源。校验只检测传输差异，不授予数据权限|
+```bash
+(cd bundles && sha256sum -c SHA256SUMS)
+```
 
-**路径一，已有原版。** 获准的机器已有固定版本原件时，按 [制作输入](HARNESS.md) 分域生成，无须另外传题包。版本不符不要改掉摘要检查。
+**常规路径**　按[首页](../README.md)初始化。清除旧的 `SOURCES` 和 `HOLDOUT`，由程序将来源包安装在新批次中。完整双向终评使用 `SCOPE=full BUNDLED_HOLDOUT=1`。未启用终评时，程序只使用来源包。只做先导时用 `SCOPE=pilot BUNDLED_HOLDOUT=0`。
 
-**路径二，收到私有来源包。** TRANSFER 为接收目录，包含 sources.tar.gz 与相应 SHA256SUMS。不要解压到仓库里。以下命令只解来源包，目标目录必须尚不存在。
+**复用同版目录**　若多个批次需共用同一只读来源目录，可选用下列命令。输出子目录必须尚不存在。只在需要覆盖默认来源路径时设置 `SOURCES`。
 
 ```bash
 export INPUT_ROOT=/private/inputs
-export TRANSFER=/private/incoming
-python3 scripts/unpack.py sources --from-dir "$TRANSFER" --dest "$INPUT_ROOT"
+python3 scripts/unpack.py sources --from-dir "$PWD/bundles" --dest "$INPUT_ROOT"
 export SOURCES="$INPUT_ROOT/sources"
 ```
 
-**可选终评。** 只做来源实验时，保持 HOLDOUT 未设置。已授权终评时，管理方在独立存储解包，将路径作为只读目录提供给锁定后的导出阶段。采用延迟挂载时，初始化之前先创建空挂载点，确保锁定后由运行方提供原件。程序不自动申请权限或挂载卷。
-
-```bash
-python3 scripts/unpack.py holdout --from-dir "$CUSTODIAN_TRANSFER" --dest "$CUSTODIAN_ROOT"
-export HOLDOUT="$CUSTODIAN_ROOT/holdout"
-```
-
-不要把任何题包提交到 GitHub，也不要从旧提交、混合数据文件或未知镜像恢复输入。若既无授权原件也无来源包，可先完成模型准备和模拟自检。正式任务需要真实输入。
+已有同版本的独立终评原件时，可设置 `BUNDLED_HOLDOUT=0` 并指定 `HOLDOUT=/private/inputs/holdout`，其下应含 `finance/` 和 `daily_life/`。只在需要重新制作输入或核对原件时参考[分域导出](HARNESS.md)。版本不符时核对提交和文件完整性，保留所有摘要检查。

@@ -11,6 +11,7 @@ import socket
 import subprocess
 import sys
 import time
+import tempfile
 import uuid
 from contextlib import ExitStack, contextmanager
 from pathlib import Path
@@ -38,6 +39,9 @@ def version():
     h = hashlib.sha256()
     for file in sorted(Path(__file__).parent.glob("*.py")):
         h.update(file.name.encode() + file.read_bytes())
+    h.update(
+        (Path(__file__).resolve().parents[1] / "scripts" / "unpack.py").read_bytes()
+    )
     return h.hexdigest()
 
 
@@ -100,9 +104,16 @@ def init(args):
             or not math.isfinite(args.gpu_hours)
         ):
             raise ValueError("budget")
-        if args.holdout and args.scope != "full":
+        from scripts import unpack
+
+        final = bool(args.holdout or args.bundled_holdout)
+        if final and args.scope != "full":
             raise ValueError("target only available for full study")
-        if args.external and not args.holdout:
+        if args.bundled_holdout:
+            archive = unpack.BUNDLES / "holdout.tar.gz"
+            if archive.is_symlink() or not archive.is_file():
+                raise ValueError("Missing or invalid bundled holdout archive")
+        if args.external and not final:
             raise ValueError("direct transfer requires final lock")
         if args.deadline is not None and (
             not math.isfinite(args.deadline) or args.deadline <= time.time()
@@ -116,22 +127,20 @@ def init(args):
             scope=args.scope,
             gpus_per_job=args.gpus_per_job,
             actor_gpus=args.actor_gpus,
-            data=str(args.data.resolve()),
+            data=str(args.data.resolve() if args.data else root / "inputs" / "sources"),
             model=str(args.model.resolve()),
             reserve=not args.no_reserve and args.scope == "full",
             pins={},
-            final=bool(args.holdout),
+            final=final,
+            bundled_holdout_sha256=unpack.checksum(unpack.BUNDLES, "holdout")
+            if args.bundled_holdout
+            else None,
             holdout=str(args.holdout.resolve()) if args.holdout else None,
             alternate=str(args.alternate.resolve()) if args.alternate else None,
             external_manifest={},
         )
-        if args.holdout and args.holdout.resolve() == args.data.resolve():
+        if args.holdout and args.holdout.resolve() == Path(cfg["data"]):
             raise ValueError("separate raw storage required")
-        for d in DOMAINS:
-            f = args.data.resolve() / d
-            if not (f / "manifest.json").is_file() or f.is_symlink():
-                raise ValueError("prepare source first")
-            cfg["pins"][d] = data_pin(f)
         for s in args.external:
             from .transfer import validate_external
 
@@ -140,7 +149,28 @@ def init(args):
                 raise ValueError("unknown system")
             cfg["external_manifest"][system] = validate_external(system, path)
             cfg["external"][system] = str(Path(path).resolve())
-    root.mkdir(parents=True, exist_ok=False)
+    if root.exists():
+        raise FileExistsError(root)
+    root.parent.mkdir(parents=True, exist_ok=True)
+    with ExitStack() as stack:
+        staged = None
+        if cfg["scope"] != "demo":
+            if args.data:
+                source = Path(cfg["data"])
+            else:
+                stage = Path(
+                    stack.enter_context(tempfile.TemporaryDirectory(dir=root.parent))
+                )
+                staged = stage / "inputs"
+                source = unpack.install(unpack.BUNDLES, staged, "sources")
+            for d in DOMAINS:
+                f = source / d
+                if not (f / "manifest.json").is_file() or f.is_symlink():
+                    raise ValueError("prepare source first")
+                cfg["pins"][d] = data_pin(f)
+        root.mkdir(mode=0o700, exist_ok=False)
+        if staged is not None:
+            staged.rename(root / "inputs")
     q = Queue(root)
     if cfg["scope"] != "demo":
         q.limit(
@@ -368,8 +398,12 @@ def main(argv=None):
         if action in ("worker", "launch"):
             a.add_argument("--idle", type=int, default=900)
         if action == "init":
-            for opt in ("model", "data"):
-                a.add_argument("--" + opt, type=Path, required=True)
+            a.add_argument("--model", type=Path, required=True)
+            a.add_argument(
+                "--data",
+                type=Path,
+                help="Prepared sources directory. Defaults to bundled inputs.",
+            )
             a.add_argument(
                 "--max-jobs", type=int, required=True, help="concurrent groups"
             )
@@ -383,7 +417,13 @@ def main(argv=None):
             a.add_argument("--p-budget", type=int, default=4352)
             a.add_argument("--scope", choices=("pilot", "full"), default="full")
             a.add_argument("--no-reserve", action="store_true")
-            a.add_argument(
+            target = a.add_mutually_exclusive_group()
+            target.add_argument(
+                "--bundled-holdout",
+                action="store_true",
+                help="Unpack the bundled target archive only after seal",
+            )
+            target.add_argument(
                 "--holdout",
                 type=Path,
                 help="Authorizes automatic target export only after lock",

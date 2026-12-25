@@ -35,3 +35,6 @@ models/
 !scripts/models.lock.json
 !results/historical_endpoints.csv
 !results/historical_windows.csv
+
+!/bundles/sources.tar.gz
+!/bundles/holdout.tar.gz

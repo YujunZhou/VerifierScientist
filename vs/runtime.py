@@ -386,7 +386,11 @@ class Handler:
             put(work / "lock.json", roster)
             return dict(fingerprint=fingerprint(work / "lock.json"))
         if typ == "holdout":
-            if not self.cfg.get("final") or self.sim:
+            if (
+                not self.cfg.get("final")
+                or self.sim
+                or q.status().get("seal") != "done"
+            ):
                 raise FatalError("not authorized")
             from .harness import prepare_target
 
@@ -396,8 +400,18 @@ class Handler:
             ):
                 raise FatalError("seal")
             domain = other(p["domain"])
-            target = Path(self.cfg["holdout"]) / domain
-            m = prepare_target(target, work / "data", domain)
+            if expected := self.cfg.get("bundled_holdout_sha256"):
+                import tempfile
+                from scripts import unpack
+
+                with tempfile.TemporaryDirectory(dir=work) as folder:
+                    raw = unpack.install(
+                        unpack.BUNDLES, Path(folder), "holdout", expected=expected
+                    )
+                    m = prepare_target(raw / domain, work / "data", domain)
+            else:
+                target = Path(self.cfg["holdout"]) / domain
+                m = prepare_target(target, work / "data", domain)
             return {"count": len(m["target"])}
         if typ == "choose":
             keys = q.result(p["static"])["prefixes"]
