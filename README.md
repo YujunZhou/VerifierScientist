@@ -1,6 +1,8 @@
 # VerifierScientist · G04.2
 
-**一次交接完成八项冻结诊断。** 从[现场状态](coordination/STATUS.md)选择执行范围，再按[执行交接](coordination/HANDOFF.md)操作。所有模块共用一条队列，两项按预设条件自动复验。正常结束只发[编号文字报告](docs/SYNC.md)。
+**当前只做[中断批只读核账和单机诊断](audit042/README.md)。** [现场状态](coordination/STATUS.md) · [执行交接](coordination/HANDOFF.md) · [匿名文字回报](docs/SYNC.md)。原批 390/928 块完成，16 块报错，522 块未领取。保留原批，禁止恢复或重跑。
+
+## 原批研究设计，供查阅
 
 |模块|固定抽样|要回答的问题|
 |---|---|---|
@@ -13,7 +15,7 @@
 |[G 开放修订](series/SCIENCE.md)|224 个目标，4B、9B 各作评委|看见新证据后修改判断规则，能超越固定清单和自复查吗？|
 |[H 跨母题复用](series/SCIENCE.md)|复用 G 对应的目标和终局|把另一母题发现的规则移来，仍能选对吗？|
 
-本次从 G02/G03 接续，执行 `all`，共 928 块，5,696–7,488 个团队终局位，含复用。若已启动或完成 G04.1，保留原批，另选 `extra` 只补 D–H 的 560 块。两种范围互斥。建议 10 台同型号八卡 H200 或 H100，可用 1–12 组。仅金融、日常生活 Train-R 的 40 题，20 个母题，只有 8 道 P 题测原生风险。全程无训练、无外部模型 API。
+原批 all 共 928 块。仅金融、日常生活 Train-R 的 40 题，20 个母题，只有 8 道 P 题测原生风险。全程无训练、无外部模型 API。
 
 [队列与决策](series/DESIGN.md) · [A–C 协议](docs/PROTOCOL.md) · [局部提交的局限](g04/EFFECTS.md) · [环境](docs/PREPARATION.md) · [资源](docs/DISPATCH.md) · [约定](AGENTS.md)
 
