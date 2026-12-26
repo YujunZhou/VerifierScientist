@@ -1,64 +1,42 @@
-# 执行端 Agent · G02 和 G03
+# G04 一次交接
 
-**先查旧目录。** G02 已经在做或已经做完时，保留原提交、旧 RUN、OUT 和作业。新版本只补 G03，直接看下方单批入口。两批都没建时用联合入口。G02 子目录保持上一次交付的原件，其中“只跑 G02”限定该子目录的入口，本次联合范围按本页执行。只用本地 GPU，模型冻结。禁止改题单、跑训练或自动上传结果。
+[状态](STATUS.md) · [环境和导出](../docs/PREPARATION.md) · [共享盘](../docs/DISPATCH.md) · [失败恢复与回报](../docs/SYNC.md)
 
-## 1　准备机手动取版本
+## 先检查现场
 
-将研究方给出的完整提交号设为 REV。使用空闲准备目录。若有未改动且未被作业占用的 main 副本，可以手动 `git pull --ff-only origin main` 后核对提交。已有训练副本不改。以下命令在新目录取得确定的版本。
+确认收到的完整提交、已有 G04 作业与 OUT。若已有同一批次，不再 prepare。若没有，使用独立的干净检出或附 REVISION 的全量离线快照。准备、计算和汇总必须能用同一用户身份访问同一绝对路径。计算端继续沿用原来可读私有文件的授权作业身份。务必留存各节点标准输出直到回报完成。
+
+## 初始化一次
+
+在仓库根目录激活 Python 3.11 环境，把路径换成现场路径。MODELS 下有锁定的 Qwen3.5-4B 和 Qwen3.5-9B。若缺失，见[准备机说明](../docs/PREPARATION.md)。检查跨机锁和文件可见性。OUT 应当是尚不存在的共享目录，放在代码、模型与其他批次目录之外。
 
 ```bash
 set -euo pipefail
 umask 077
-: "${REV:?请填研究端发来的完整提交号}"
-mkdir VerifierScientist-"$REV"
-cd VerifierScientist-"$REV"
-git init
-git remote add origin https://github.com/YujunZhou/VerifierScientist.git
-git fetch --depth=1 origin "$REV"
-git checkout --detach FETCH_HEAD
-test "$(git rev-parse HEAD)" = "$REV"
-test -z "$(git status --porcelain)"
-```
-
-激活已验证的 Python 3.11 推理环境。在联网准备机设置模型父目录，复用已有 Qwen3.5-4B。下列 fetch 只下载缺少的型号，已有非空目录先校验，校验失败保留现场。两种原版模型、代码和依赖放到计算端。[环境与离线导出](../docs/PREPARATION.md) · [首次多机锁检查](../docs/DISPATCH.md)
-
-```bash
 export MODELS=/private/models
-python g03/dual_models.py fetch --root "$MODELS"
+export OUT=/shared/private/vs-g04-01
+export NODES=10
+python -B g03/dual_models.py verify --root "$MODELS"
+bash g04/g04.sh prepare
 ```
 
-## 2　执行环境与两种入口
+prepare 在 CPU 上验证三个包的摘要、模拟测试、题单、版本、采样器源文件和两份权重。检查 PREPARED 和组数。只检查代码可用 `bash g04/g04.sh test`。不可为通过检查而更改校验清单。
 
-下面均从本次仓库根目录运行。示例路径换成真实共享绝对路径，OUT02 和 OUT03 分开，**新目录由脚本创建**。每机导出相同变量和依赖。优先 12 组整机，每组独占同型号 8 张 H200 或 H100，每个节点入口需显式继承分配的八个不同 CUDA_VISIBLE_DEVICES。不要用 torchrun 再复制入口。
+## 运行一批
+
+每台同型号八卡机器只启一个入口进程，传入全组唯一的十进制编号 0 到 NODES−1。建议用 10 组，按现场取 1–12 组。传播上述环境变量、同一代码目录和本地私有 TMPDIR，调度器显式给每台分配八个不同的 CUDA_VISIBLE_DEVICES。首次使用新环境时可先启动编号 0 的一台，看 status 中 completed 开始增长后再让余下编号加入同一批次。先行组已经执行正式块，勿为试机重开 OUT。如果已整批分配好资源，允许一次并发。
 
 ```bash
-umask 077
-export MODELS=/private/models
-export OUT02=/shared/private/vs-g02-01
-export OUT03=/shared/private/vs-g03-01
-export NODES=12
+# 每节点一次，INDEX 由调度器设置，例如首节点为 0
+bash g04/g04.sh node "${INDEX:?set zero-based index}"
 ```
 
-**两批都未开始。** 同环境执行一次 `bash both.sh prepare`，包含 CPU 测试、来源及权重校验。先准备 G03，再准备 G02。确认两次 PREPARED 后再占卡。若仅一批准备成功，保留它，对另一批用单批入口补齐准备。
+若已有合适的 Slurm 整机分配，也可只执行一次 `bash g04/g04.sh slurm`。两种入口二选一。脚本不申请新资源。已领取块按原配置运行，空闲组退出后及时释放。失败、被暂停或部分完成时不要当作完整结果。独立模块可继续。
 
-|平台|开始计算|结束|
-|---|---|---|
-|已有 Slurm 多机分配|在分配内执行一次 `bash both.sh slurm`|先跑 G02 并汇总，再用同一分配跑 G03 并汇总|
-|其他平台或独立节点|每台执行一次 `bash both.sh node "$GROUP_INDEX"`，节点号从 0 到 NODES 减一|每台完成本机 G02 并释放服务后自动接 G03。所有节点退出后执行一次 `bash both.sh collect`|
+## 收尾
 
-**已有 G02，只补 G03。** 原 G02 使用原版入口，不动正在跑的进程。确保新 G03 输出目录不存在。可以在空闲整机上直接跑，不需要旧批返回包。若已有 G03，先以原版本检查状态，跳过 prepare。
+最后一个正常完成汇总的节点在退出前打印 `G04_REPORT_BEGIN` 到 `G04_REPORT_END`。在计算身份可读期间确认编号各段齐全。日志漏印时，在同一授权身份下所有进程退出后用 `bash g04/g04.sh collect` 重印，无需模型或 GPU。只回传各段文字和[调度记录](../docs/SYNC.md)。不需要对方读取本地路径。未经新指令不启动后续实验。
 
-```bash
-export OUT="$OUT03"
-bash g03/g03.sh prepare
-# 在已有 Slurm 整机分配里执行
-bash g03/g03.sh slurm
-```
+## 版本核对
 
-手动节点模式将最后一行换成每台 `bash g03/g03.sh node "$GROUP_INDEX"`。全部退出后执行一次 `bash g03/g03.sh collect`。两种模式互斥。单补 G02 时同理使用 OUT02 和 g02/g02.sh。脚本只在现有分配内运行，实际申请和释放由执行端处理。
-
-## 3　暂停、恢复与交回
-
-- 运行时查询 `bash both.sh status`。只运行一批时用其单批 status。暂停时在对应 OUT 下创建 PAUSE。若要暂停联合执行，在两个 OUT 都创建。已领块处理完再退出。停机、恢复和补齐仅针对对应批次。
-- 联合入口某步失败时保留现场。单独检查每批状态。可用独立资源继续未受影响的批次，不重复初始化、重算已完成批次或复用其输出目录。[G02 恢复](../g02/README.md) · [G03 恢复](../g03/README.md)
-- 正常时无需等待人工反馈。看到 complete 或 complete_after_retry 后释放资源。分别标明 G02、G03，私下交回各自的 return.zip 和[实际分配记录](../docs/SYNC.md)。已交过的包不重复发送。计算端不需要 GitHub 写权限。
+只在收到新派单且无作业使用的干净准备机副本中手动更新。跟踪 main 时可用 `git pull --ff-only`，再用 `git rev-parse HEAD` 核对完整 SHA。若 main 已前移，另检出派单指定提交，不用最新 HEAD 代替。无 Git 时从已核验的提交导出并写 REVISION。

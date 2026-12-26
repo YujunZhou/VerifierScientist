@@ -1,6 +1,6 @@
 # 从公开反例到判定规则（历史参考）
 
-> 本页记录已停止的 v3 单种子方案。当前批次只按 [G02 与 G03 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
+> 本页记录已停止的 v3 单种子方案。当前批次只按 [G04 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
 
 每个来源方向、每个正式种子从冻结的 V0 开始。第零步可审计，后续时点由[实验协议](https://github.com/YujunZhou/VerifierScientist/blob/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs/PROTOCOL.md)和[调度器](../vs/campaign.py)决定。一次审计最多提名一个挑战者。没有候选时继续使用当前版本。只有独立决策通过后，训练才在下一完整批次采用新程序。Router 学习给已选队友写的一条正文。Worker、判定与提案模型权重、工具权限保持冻结，部署策略无需加载发现器。
 

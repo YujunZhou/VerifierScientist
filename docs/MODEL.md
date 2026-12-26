@@ -1,6 +1,6 @@
 # 用 veRL 训练 Router 的委派正文（历史参考）
 
-> 本页记录已停止的 v3 单种子方案。当前批次只按 [G02 与 G03 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
+> 本页记录已停止的 v3 单种子方案。当前批次只按 [G04 交接](../coordination/HANDOFF.md) 执行。旧版[协议及调度说明](https://github.com/YujunZhou/VerifierScientist/tree/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs)保留在原提交。
 
 默认每项训练在同一台机器占用 8 张 H100 或 H200。组内前 4 张 GPU 承担策略采样、参考模型和 Router 更新，后 4 张为冻结模型提供本地推理。每步只有一份策略、一批 GRPO 分组和一次参数更新。执行端 Agent 根据节点实际条件选择组内分工与并发数，见 [资源分配与恢复](https://github.com/YujunZhou/VerifierScientist/blob/5c7bd437709c3f574a7660590c5ea5fdb84b91f7/docs/DISPATCH.md)。
 
