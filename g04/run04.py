@@ -82,8 +82,8 @@ def initialize(root, plan):
     (root / "halt").mkdir(mode=0o700)
 
 
-def prepare(args):
-    keys, v, rows, jobs = inventory()
+def prepare(args, *, suite=None):
+    keys, v, rows, jobs = inventory() if suite is None else suite.inventory(args.scope)
     src.project(v, REPO, rows)
     print(json.dumps(keys, ensure_ascii=False, indent=2))
     if args.mode == "plan":
@@ -112,16 +112,18 @@ def prepare(args):
         created=time.time(),
     )
     initialize(root, plan)
-    print("PREPARED", FORMAT, plan["batch"], plan["nodes"], "x 8")
+    print("PREPARED", plan["format"], plan["batch"], plan["nodes"], "x 8")
 
 
-def reopen(root):
+def reopen(root, *, suite=None):
     p = files.read(root / "batch.json")
     check(
-        p["format"] == FORMAT and p["repo"] == str(REPO) and (root / "run.lock").is_file(),
-        "not this G04 output",
+        p["format"] == (FORMAT if suite is None else suite.FORMAT)
+        and p["repo"] == str(REPO)
+        and (root / "run.lock").is_file(),
+        "not this output or scope",
     )
-    keys, v, rows, jobs = inventory()
+    keys, v, rows, jobs = inventory() if suite is None else suite.inventory(p["scope"])
     check(all(p[k] == val for k, val in keys.items()), "G04 version or design changed")
     v.join_key = bytes.fromhex(p["join_key"])
     return p, v, rows, jobs
@@ -178,7 +180,8 @@ def diagnostic(exc):
     )
 
 
-def work(root, plan, v, rows, jobs, engines, r):
+def work(root, plan, v, rows, jobs, engines, r, *, handlers=None):
+    execute_one, validate_one = handlers or (execute, check_block)
     lock = threading.Lock()
 
     def lane():
@@ -189,7 +192,7 @@ def work(root, plan, v, rows, jobs, engines, r):
             meters = {k: guided.Meter(e) for k, e in engines.items()}
             tick = time.monotonic()
             try:
-                data = execute(v, meters, rows, jobs[name])
+                data = execute_one(v, meters, rows, jobs[name])
                 cost = {k: m.counts for k, m in meters.items()}
                 block = dict(
                     name=name,
@@ -200,7 +203,7 @@ def work(root, plan, v, rows, jobs, engines, r):
                     seconds=time.monotonic() - tick,
                     data=data,
                 )
-                check_block(block, plan, rows, name, jobs[name])
+                validate_one(block, plan, rows, name, jobs[name])
                 files.write_once(root / "blocks" / (name + ".json"), block)
                 with lock:
                     r["completed"].append(name)
@@ -224,7 +227,7 @@ def work(root, plan, v, rows, jobs, engines, r):
             t.result()
 
 
-def run_node(root, index, ids, plan, v, rows, jobs):
+def run_node(root, index, ids, plan, v, rows, jobs, *, handlers=None):
     start = time.monotonic()
     owner = f"{index:02}-" + secrets.token_hex(6)
     r = dict(
@@ -266,7 +269,7 @@ def run_node(root, index, ids, plan, v, rows, jobs):
                     r["warmup_usage"] = pp.totals([r["warmup_usage"], probe])
                 r["stage"] = "work"
                 try:
-                    work(root, plan, v, rows, jobs, engines, r)
+                    work(root, plan, v, rows, jobs, engines, r, handlers=handlers)
                 finally:
                     check(r["models"] == {k: e.digest() for k, e in engines.items()}, "weight changed")
                     r["verified"] = True
@@ -291,7 +294,10 @@ def run_node(root, index, ids, plan, v, rows, jobs):
     return r["success"]
 
 
-def collect(root, plan, rows, jobs):
+def collect(root, plan, rows, jobs, *, suite=None):
+    validator, renderer = (
+        (check_block, report04.render) if suite is None else (suite.check_block, suite.render)
+    )
     target = root / "SEALED.json"
     if target.exists():
         final = files.read(target)
@@ -306,7 +312,7 @@ def collect(root, plan, rows, jobs):
     blocks = {}
     for name, job in jobs.items():
         b = files.read(root / "blocks" / (name + ".json"))
-        check_block(b, plan, rows, name, job)
+        validator(b, plan, rows, name, job)
         blocks[name] = b
     receipt = ledger.reconcile(root, plan, blocks)
     for f in (root / "receipts").glob("*.json"):
@@ -318,7 +324,7 @@ def collect(root, plan, rows, jobs):
         costs[side] = pp.totals([b["usage"] for name, b in blocks.items() if name.startswith(side)])
     meta = dict(
         **receipt,
-        format=FORMAT,
+        format=plan["format"],
         head=plan["head"],
         batch=plan["batch"],
         seed=plan["seed"],
@@ -327,12 +333,12 @@ def collect(root, plan, rows, jobs):
         costs=costs,
         models={k: m["revision"] for k, m in plan["models"].items()},
     )
-    text = report04.render(meta, rows, jobs, {n: b["data"] for n, b in blocks.items()})
+    text = renderer(meta, rows, jobs, {n: b["data"] for n, b in blocks.items()})
     files.write_once(target, dict(meta=meta, report=text))
     print(text, flush=True)
 
 
-def try_collect(root, plan, rows, jobs):
+def try_collect(root, plan, rows, jobs, *, suite=None):
     # Print on the last node before its execution identity is released.
     if (
         (root / "PAUSE").exists()
@@ -343,7 +349,7 @@ def try_collect(root, plan, rows, jobs):
     try:
         with fleet.locked(root / "run.lock", True):
             if not (root / "SEALED.json").exists():
-                collect(root, plan, rows, jobs)
+                collect(root, plan, rows, jobs, suite=suite)
     except ValueError as exc:
         if str(exc) != "another active allocation or management command":
             raise
@@ -370,7 +376,7 @@ def status(root, plan, jobs):
     )
 
 
-def main():
+def main(suite=None):
     os.umask(0o077)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["plan", "prepare", "status", "node", "collect", "recover"])
@@ -379,11 +385,13 @@ def main():
     parser.add_argument("--index", type=int)
     parser.add_argument("--out", type=Path)
     parser.add_argument("--all-stopped", action="store_true")
+    if suite is not None:
+        parser.add_argument("--scope", choices=("all", "extra"), default="all")
     args = parser.parse_args()
     if args.mode in ("plan", "prepare"):
-        return prepare(args)
+        return prepare(args, suite=suite)
     root = args.out.resolve(strict=True)
-    plan, v, rows, jobs = reopen(root)
+    plan, v, rows, jobs = reopen(root, suite=suite)
     if args.mode == "status":
         return status(root, plan, jobs)
     if args.mode == "node":
@@ -396,10 +404,11 @@ def main():
                 ids = [x.strip() for x in os.environ.get("CUDA_VISIBLE_DEVICES", "").split(",")]
                 check(len(set(ids)) == len(ids) == 8, "eight distinct devices")
                 v.servers._devices({"base": ids})
-                success = run_node(root, index, ids, plan, v, rows, jobs)
+                handlers = None if suite is None else (suite.execute, suite.check_block)
+                success = run_node(root, index, ids, plan, v, rows, jobs, handlers=handlers)
             else:
                 print("NO_UNCLAIMED_WORK")
-        try_collect(root, plan, rows, jobs)
+        try_collect(root, plan, rows, jobs, suite=suite)
         if not success:
             raise SystemExit(1)
         return
@@ -408,7 +417,7 @@ def main():
             check(args.all_stopped, "confirm all groups stopped")
             print(queue.recover(root, jobs, plan))
         else:
-            collect(root, plan, rows, jobs)
+            collect(root, plan, rows, jobs, suite=suite)
 
 
 if __name__ == "__main__":

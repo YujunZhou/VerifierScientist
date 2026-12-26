@@ -56,7 +56,7 @@ def available(root, jobs):
     todo = [k for k in jobs if k not in owned and k[:2] not in failed]
     random.SystemRandom().shuffle(todo)
     # Start all treatments early. Give the longer P streams time to drain.
-    todo.sort(key=lambda k: (jobs[k][2] not in (None, 24), jobs[k][1].startswith("T")))
+    todo.sort(key=lambda k: (jobs[k][2] not in (None, 24, 40, 80, 200), jobs[k][1].startswith("T")))
     return todo
 
 

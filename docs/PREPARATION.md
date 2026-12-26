@@ -1,4 +1,4 @@
-# G04 准备机操作
+# G04.2 准备机操作
 
 优先复用原先已在 H200 验证过的 Python 3.11 环境、未量化 Qwen3.5-4B 和分词器，以及 Qwen3.5-9B。新代码单独放置，使用[交接步骤](../coordination/HANDOFF.md)核对提交。无需安装旧仓库、重新获取 HarnessAudit 或下载检查点。
 
@@ -45,10 +45,10 @@ mkdir "$DEST"
 git archive "$REV" | tar -xf - -C "$DEST"
 printf '%s\n' "$REV" > "$DEST/REVISION"
 cd "$DEST"
-bash g04/g04.sh test
+bash series/series.sh test
 ```
 
-不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。两批均校验执行文件、七份 v3 接口与模型清单、来源包及权重。下一步见[共享盘和资源](DISPATCH.md)与[联合或单批入口](../coordination/HANDOFF.md)。
+不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。两种范围均校验执行文件、七份 v3 接口与模型清单、来源包及权重。下一步见[共享盘和资源](DISPATCH.md)与[联合或单批入口](../coordination/HANDOFF.md)。
 
 ## 本批服务变化
 
