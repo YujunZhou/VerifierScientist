@@ -1,6 +1,8 @@
-# VerifierScientist · G04.2
+# VerifierScientist · G04.3
 
-**当前只做[中断批只读核账和单机诊断](audit042/README.md)。** [现场状态](coordination/STATUS.md) · [执行交接](coordination/HANDOFF.md) · [匿名文字回报](docs/SYNC.md)。原批 390/928 块完成，16 块报错，522 块未领取。保留原批，禁止恢复或重跑。
+**当前执行 [G04.3 一次交接](chain/README.md)。** 首台只读核账与复现，程序择一放行 216 块主实验或 112 块名册对照。现场 Agent 根据 CHAIN_READY 加节点，无需中途等回信。旧 G04.2 已完成 390 块，禁止补跑、恢复或改动。
+
+[当前状态](coordination/STATUS.md) · [执行步骤](coordination/HANDOFF.md) · [匿名文字回报](docs/SYNC.md)
 
 ## 原批研究设计，供查阅
 
