@@ -170,6 +170,12 @@ def check_history(root, phase):
         )
 
 
+def _evidence(base, plan, meta, rows, records):
+    if hasattr(suite, "phase_evidence"):
+        return suite.phase_evidence(base, plan, meta, records)
+    return policy44.evidence(rows, records)
+
+
 def advance(root, phase, p, rows, jobs):
     # Exclusive lock held. All previous workers released their shared lock after writing receipts.
     base = root / phase
@@ -178,7 +184,7 @@ def advance(root, phase, p, rows, jobs):
     check_history(root, phase)
     meta, data = sealed(base, p, rows, jobs)
     records = list(policy44.flatten(jobs, data))
-    evidence = policy44.evidence(rows, records)
+    evidence = _evidence(base, p, meta, rows, records)
     history = history_for(root, phase)
     history[phase] = evidence
     nxt, why = policy44.route(history)
@@ -311,7 +317,7 @@ def node(root, index):
                     except Exception:
                         pause(base)
                         raise
-            if not close_or_wait(root, phase, values):
+            if not close_or_wait(root, phase, values, wait=getattr(suite, "BARRIER_SECONDS", STANDBY)):
                 print("WAVE_RELEASE", phase, index, flush=True)
                 return
 
@@ -329,7 +335,7 @@ def finish(root, echo=True):
         check(d["snapshot"] == digest_stage(base), "post-seal change")
         meta, data = sealed(base, plan, rows, jobs)
         records = list(policy44.flatten(jobs, data))
-        ev = policy44.evidence(rows, records)
+        ev = _evidence(base, plan, meta, rows, records)
         check(
             ev == d["evidence"]
             and report44.make(key, plan, meta, records, jobs, data, ev, *d["next"], prior(root, key, rows))

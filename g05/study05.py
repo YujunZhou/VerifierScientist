@@ -81,10 +81,12 @@ def _out(x):
         )
 
 
-def validate(d, job):
+def validate(d, job, *, natural_sites=None):
     side, alias, i, phase = job
-    natural = phase == "screen"
+    natural = phase == "screen" or natural_sites is not None
     sites = ({"first", "after"} if alias == "PD03" else {"first"}) if natural else {"contact"}
+    if natural_sites is not None:
+        sites = natural_sites
     check(
         set(d) == {"cells", "calls", "repeat", "replay"}
         and set(d["cells"]) == sites

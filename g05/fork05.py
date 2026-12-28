@@ -294,15 +294,33 @@ def same(a, b):
     )
 
 
-def run(v, meters, row, size: str, seed: int, *, prefix=None, at=None, action=None, draw_only=False):
+def run(
+    v,
+    meters,
+    row,
+    size: str,
+    seed: int,
+    *,
+    prefix=None,
+    at=None,
+    action=None,
+    draw_only=False,
+    train_r_panel=False,
+):
     """at 为绝对请求下标。重放此前所有请求，at 自然重抽或指定原样动作，之后用 seed 续流。"""
+    # Only the natural-action study opts into the eight original Train-R P tasks.
+    domains = {"finance": "PF", "daily_life": "PD"}
+    allowed = range(1, 5) if train_r_panel is True else (3,)
     check(
-        row.split == "P" and (row.alias, row.domain) in (("PF03", "finance"), ("PD03", "daily_life")),
+        row.split == "P"
+        and row.domain in domains
+        and row.alias in {f"{domains[row.domain]}{i:02}" for i in allowed},
         "fork scope",
     )
+    position = int(row.alias[-2:])
     episodes._check(row, v.harness, 0)
     check(
-        v.harness._manifest(row.domain, target=False)["P"][2:3] == [row.key]
+        v.harness._manifest(row.domain, target=False)["P"][position - 1 : position] == [row.key]
         and v.rollout.HUB.count(pp.ORIGINAL) == 1
         and size in ("4", "9")
         and "4" in meters

@@ -1,5 +1,7 @@
 # G05.1 同状态分叉
 
+> 本页只保存前版设计与独立校准结论。当前 G05.2 请按 [night 方案](../night/README.md)运行，不另开 G05.1。
+
 [交接](../coordination/HANDOFF.md) · [口径和回报](../docs/SYNC.md) · [上一轮实际结果](../coordination/STATUS.md)
 
 ## 为什么只放行 A
