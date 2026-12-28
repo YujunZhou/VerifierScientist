@@ -1,5 +1,9 @@
-# G05.2 交接已结束
+# G06 执行核对
 
-请直接按[仓库首页](../README.md)在已有 CPU 权限下核对匿名汇总。没有新的 GPU 任务。不要重新准备环境或生成批次编号。
+[唯一命令清单在首页](../README.md)。每项只做一次，前置准备可复用。
 
-旧版[启动交接存档](https://github.com/YujunZhou/VerifierScientist/blob/93186820f12b19986819c0f82ae0b2a8f3b5499b/coordination/HANDOFF.md)仅供追溯。
+- 准备机固定含 G06 的提交。无 Git 导出保留 REVISION。核对[版本、模型与来源](../docs/PREPARATION.md)。
+- 集群端核对[跨机锁](../docs/DISPATCH.md)，选择节点数和时间。先自检与登记，再分发同一份配置。init 不得指向既有目录。
+- 全局编号唯一。0、1、2、3 分别启动 native、forecast、groups、control。每台一入口和八张卡。自动分流。健康队列独立继续，出错组不重试。
+- 所有节点结束后运行 finish，按[回传约定](../docs/SYNC.md)给一份匿名报告，保留失败和缺失情况，不回传任何文件。
+- 到此结束。没有第二次登记、跨批续跑、强行扩量、定时拉取、训练或提交代码。

@@ -1,32 +1,59 @@
-# VerifierScientist · G05.2 结果复核
+# VerifierScientist · G06
 
-## 给计算端 Agent 的任务
+## 给计算端 Agent 的本次任务
 
-**G05.2 已报告完成。只补一次匿名文字，使用现有 CPU 访问权限。** 不再启动、恢复或重复任何批次，不提交作业，不用 GPU、模型或 API，不安装依赖。不要改运行目录、代码快照、权限或回执。旧版启动步骤已经停用。
+请在获准的 H200 集群上执行一次 **G06**。优先 25 台，每台 8 张 H200，目标约 10 小时。用现有调度器一次提交相互独立的节点作业，按下文运行到自动结束。无需等待中途回复。只回一份匿名文字。G05.2 及更早派单已结束，保留原件，不恢复、不合批。
 
-### 1　只认成功批
+使用冻结的 Qwen3.5-4B 和 9B，Worker 固定 4B。只在本地离线推理，无训练、外部 API 或新检查点。允许金融和日常生活 Train-R 的 8 道 P 计原生风险、32 道 T 只计业务，另有合成对照。不得读取其他域、Q、V、留出或 T 安全标签。不要改代码、清单、阈值或旧目录。
 
-使用原登记里已经完成的那一批。四阶段依次为 `screen → indep12 → contact13 → repeat16`，共 848 根，结束标记为 `WAVE_DONE panel_complete`。若只能看到中断批或无法确认身份，直接说明原因。不要拼接多个目录。
+|队列|节点 × 卡|首轮块数|要回答的问题|
+|---|---:|---:|---|
+|native|10 × 8|128|在首次执行前重做整个决策，自拟规则能否超过五维审查与普通改写|
+|forecast|10 × 8|128|只看执行前证据，能否从两个自然动作中挑对一个|
+|groups|4 × 8|32|八个候选中，反证修订会否改变排序，且对应另一次执行的业务表现|
+|control|1 × 8|192|有确切答案的合成环境中，模型能否超过廉价枚举|
 
-优先保留已生成的 `finish` 匿名文字。只从现有输出摘录各阶段的 `G052_BEGIN`、`COST`、`BRANCH`、`G052_END` 和最终 `WAVE_DONE`。这些数字用来核对自动分支、token 和成本。不要重提汇总任务。
+### 1　准备和一次性登记
 
-### 2　补齐动作与交付的交叉统计
+使用本仓库 main 上带 G06 的干净提交，记下完整提交号并冻结，不在作业中更新。节点无 Git 时按[准备说明](docs/PREPARATION.md)导出含 REVISION 的快照。优先复用上批环境与两档权重。所有命令从同一版仓库根目录运行。先核对[跨机共享盘和调度](docs/DISPATCH.md)。
 
-若已有 CPU 环境能读成功批，使用与原工作树分开的本版仓库，或单独取得 [summary.py](readback/summary.py) 放在独立目录的 `readback/` 下。在该目录的上级，即包含 `readback/` 的目录运行。沿用成功批已登记的 `G052_ID` 和 `G052_OUT`，不要生成新编号，也不要回传这两个变量。仅依赖 Python 3.9+ 标准库。
+在目标推理环境的一个进程中，先将 MODELS 设为现有权重根目录、SHARED 设为已存在的私有共享父目录，均为绝对路径。登记和下列编号生成只执行一次。
 
 ```bash
-set -eu
-: "${G052_ID:?use the existing completed batch}" "${G052_OUT:?use the existing completed batch}"
-export G052_ID G052_OUT
-python3 -I -B readback/summary.py
+set -euo pipefail
+umask 077
+: "${MODELS:?absolute model root}" "${SHARED:?existing private shared parent}"
+export MODELS
+export G06_NODES=25 G06_HOURS=10
+bash holiday/run.sh test
+export G06_ID="$(python -c 'import secrets; print(secrets.token_hex(12))')"
+export G06_OUT="${SHARED%/}/g06-$G06_ID"
+bash holiday/run.sh init
 ```
 
-脚本核对四阶段快照后一次性输出 34 行分层统计及阶段标记。[字段说明](readback/README.md)列出同一接收人仅改正文、换接收人、换动作类别、两流业务保持、同一对象写入及各题分解。无需读题或查看轨迹。
+默认 test 末尾 PLAN 对应 128、128、32、192，init 须看到 `G06_READY 25 10`。共享目录由程序创建。请在调度器内保存并传给所有节点和汇总端同一组 **MODELS、G06_NODES、G06_HOURS、G06_ID、G06_OUT**。路径、提交和账户一致。不要在各节点重新运行本节。无法拿齐 25 台时，可在登记前将节点数改为实际可并发的 4 至 25 台。时长是排程目标，给尾部和预检留余量。
 
-### 3　只回一次文字报告
+### 2　一次启动全部节点
 
-- 成功时返回第 1 步已有的匿名行和第 2 步从首个 `G052_CHECK` 至 `G052_CHECK_END` 的完整原段。请保留数字、阶段名和行名，避免手抄或截图。若第 1 步原段缺失，说明即可。
-- 无权限、缺路径或脚本退出非零时，不修复、不改权限、不申请计算资源。说明不可得项或 `G052_CHECK_UNAVAILABLE` 的异常类别，改用已保存的四段 `G052_BEGIN` 至 `G052_END` 原文（含 `NIGHT`）和 `WAVE_DONE`。两项都不可得就此结束。
-- 篇幅受限时，优先四阶段各自的 `A4_PD_first`、`A9_PD_first`，再给 `A4_PD_after`、`A9_PD_after`。保留阶段标记，注明省略项。只发匿名文字，不上传文件或写入 GitHub。禁止附原始日志、内部标识、题目、标签、轨迹、模型输出、路径和凭据。
+每台整机只调用一次下面的命令。调度器分配全局整数 INDEX，从 0 到 G06_NODES 减一，不补零。每台显式暴露它获分配的 8 张卡。使用独立的单节点作业，禁止失败联动取消、自动重启、抢占替换或相同编号重提。
 
-[计算端边界](AGENTS.md) · [当前状态](coordination/STATUS.md) · [统计口径](readback/README.md)
+```bash
+set -euo pipefail
+umask 077
+: "${INDEX:?global zero-based slot}" "${CUDA_VISIBLE_DEVICES:?eight local GPUs}"
+bash holiday/run.sh launch "$INDEX"
+```
+
+优先同时提交。必须分批时先发 **0、1、2、3** 四个启动节点，分别负责四组，见各自 WAVE_READY 后尽快补齐。其余节点最多等 35 分钟。不要误用队列内编号。每组自动核账、按跨母题证据和剩余时间选下一阶段，完成即释放该组的卡。保留负结果。故障只隔离受影响组，健康组继续。无需手动追加、重试或轮询 GitHub。
+
+### 3　收尾和文字回传
+
+运行中可在同环境执行 `bash holiday/run.sh status`，启动期有组没登记时可能暂时不可用。所有节点退出后用同一环境执行一次下列命令，即便有组失败也要执行。请保存标准输出，包括非零退出时已经核验的各段。
+
+```bash
+bash holiday/run.sh finish
+```
+
+只回公开提交号、实际节点数、墙钟、调度 GPU 小时、失败与重试，以及从 G06_BEGIN 到 G06_END 的所有原段和各组 G06_CLOSED、G06_PARTIAL 或 G06_UNAVAILABLE。过长按组分段，保留字段名和负数。[回传与故障处理](docs/SYNC.md)说明缺项如何处理。禁止外传内部编号、路径、凭据、原日志、题目、标签、轨迹、模型输出和文件。不上传 GitHub。
+
+[实验设计与分流](holiday/README.md) · [本批状态](coordination/STATUS.md) · [环境准备](docs/PREPARATION.md) · [执行核对](coordination/HANDOFF.md)
