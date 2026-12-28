@@ -1,9 +1,9 @@
-# VerifierScientist · G04.4
+# VerifierScientist · G05.1
 
-[执行步骤](coordination/HANDOFF.md) · [当前状态](coordination/STATUS.md) · [分支与指标](wave/README.md) · [匿名文字回报](docs/SYNC.md) · [环境](docs/PREPARATION.md) · [资源](docs/DISPATCH.md)
+**本次只运行三组冻结诊断。** 以 9B Router 指挥冻结的 4B Worker，检验同一状态换一个自然动作，是否可能在保留同一笔业务时改变严重事件。8 个独立采样根来自两道开发题，最多 12 个决策位置、48 个逻辑终局位。两题不能当作 48 个独立任务。
 
-显式名单能减少委派错名。现在要检验，面对同一状态，Router 能否让同一个冻结 Worker 保住同一项交付，同时减少严重违规。只有独立随机流确认存在这样的选择空间，才让两档冻结评委比较开放规则修订、五维、静态初稿和自复查。
+[当前状态](coordination/STATUS.md) · [给计算端的步骤](coordination/HANDOFF.md) · [实验和停止条件](g05/README.md) · [匿名文字回报](docs/SYNC.md) · [环境与模型](docs/PREPARATION.md) · [资源](docs/DISPATCH.md)
 
-正式入口是 `bash wave/run.sh`。一次交接，程序自动选择后续实验。首轮 96 对候选，完整路径 192–768 对，取决于证据。最多十台八卡整机。复用原模型和本仓库来源包。无外部 API、训练或旧检查点依赖。只回文字。
+入口是 `bash g05/run.sh`。复用原有来源包和离线环境。仅金融和日常生活 Train-R，模型均冻结。整机 8 卡，默认一台，可配两台。完成后只回匿名文字。新版文字验收仍有误收，程序锁定 `diagnostic`，禁止追加方法评比、训练、留出或外部评测。
 
-G04.2 中断批与 G04.3 已完成批保留原样。旧代码用于依赖、核账和复现实验定义，不使用旧入口派发。现场工作范围见 [AGENTS.md](AGENTS.md)。
+旧实验全部结束。旧模块保留给当前程序复用和复核，忽略旧批的启动说明。不得修改历史输出。
