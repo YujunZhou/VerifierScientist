@@ -1,61 +1,32 @@
-# VerifierScientist · G05.2
+# VerifierScientist · G05.2 结果复核
 
-## 给计算端 Agent 的执行任务
+## 给计算端 Agent 的任务
 
-请一次性完成 G05.2 冻结诊断，结束后回传一份匿名文字报告。**默认用 8 台各 8 张 H200，目标约 10 小时，约 640 调度 GPU 小时。** 中间各阶段由程序自动安排，无需等待作者回复。
+**G05.2 已报告完成。只补一次匿名文字，使用现有 CPU 访问权限。** 不再启动、恢复或重复任何批次，不提交作业，不用 GPU、模型或 API，不安装依赖。不要改运行目录、代码快照、权限或回执。旧版启动步骤已经停用。
 
-**先查调度登记。** 如果 G05.2 已经启动或已完成，沿用该批的环境和目录，直接到第 4 步。不要因 README 更新而重跑。G05.1 尚未启动就跳过，其他已有作业和结果保持原状。
+### 1　只认成功批
 
-### 1. 准备固定版本
+使用原登记里已经完成的那一批。四阶段依次为 `screen → indep12 → contact13 → repeat16`，共 848 根，结束标记为 `WAVE_DONE panel_complete`。若只能看到中断批或无法确认身份，直接说明原因。不要拼接多个目录。
 
-本页是当前派单。请在独立执行目录使用已验证的[代码提交](https://github.com/YujunZhou/VerifierScientist/commit/3dd0cb205e89ad4cfa6d592d24a4196a09a48ec0)，保留本页供执行时参考。以下命令在联网准备机的新目录执行。
+优先保留已生成的 `finish` 匿名文字。只从现有输出摘录各阶段的 `G052_BEGIN`、`COST`、`BRANCH`、`G052_END` 和最终 `WAVE_DONE`。这些数字用来核对自动分支、token 和成本。不要重提汇总任务。
 
-```bash
-set -euo pipefail
-umask 077
-git clone https://github.com/YujunZhou/VerifierScientist.git vs-g052
-cd vs-g052
-REV=3dd0cb205e89ad4cfa6d592d24a4196a09a48ec0
-git checkout --detach "$REV"
-test "$(git rev-parse HEAD)" = "$REV"
-test -z "$(git status --porcelain)"
-```
+### 2　补齐动作与交付的交叉统计
 
-先读[计算端约定](AGENTS.md)、[当前状态](coordination/STATUS.md)、[执行步骤](coordination/HANDOFF.md)和[分支设计](night/README.md)。复用 G04.4 的环境及两档锁定权重。来源包已在仓库，无需旧结果、检查点或额外数据。无 Git 的计算节点按[环境准备](docs/PREPARATION.md)导出快照并写入 `REVISION`。
-
-本批仅运行金融、日常生活 Train-R 共 8 道 P。比较 Qwen3.5-4B 和 9B Router，Worker 固定 4B，全部冻结。离线推理，不调用外部 API。禁止训练、干预提示、规则评比、T 题内容、Q、V、留出和其他领域。
-
-### 2. 全组只初始化一次
-
-确认[共享存储和跨机锁](docs/DISPATCH.md)可用。用同一账户、相同绝对路径，按[执行步骤](coordination/HANDOFF.md)设置并登记模型目录 `MODELS`、`NODES=8`、全组唯一的 `G052_ID` 和尚未创建的 `G052_OUT`。把同一组变量传给所有节点，不能逐机生成编号。在正式环境的仓库根目录依次运行。
+若已有 CPU 环境能读成功批，使用与原工作树分开的本版仓库，或单独取得 [summary.py](readback/summary.py) 放在独立目录的 `readback/` 下。在该目录的上级，即包含 `readback/` 的目录运行。沿用成功批已登记的 `G052_ID` 和 `G052_OUT`，不要生成新编号，也不要回传这两个变量。仅依赖 Python 3.9+ 标准库。
 
 ```bash
-bash night/run.sh test
-bash night/run.sh preflight
+set -eu
+: "${G052_ID:?use the existing completed batch}" "${G052_OUT:?use the existing completed batch}"
+export G052_ID G052_OUT
+python3 -I -B readback/summary.py
 ```
 
-回归通过、计划显示 `screen` 和 192 块、预检返回 `G052_PREFLIGHT_OK` 后再启动。若已在导出时完成同一版本的 test，无需重复。
+脚本核对四阶段快照后一次性输出 34 行分层统计及阶段标记。[字段说明](readback/README.md)列出同一接收人仅改正文、换接收人、换动作类别、两流业务保持、同一对象写入及各题分解。无需读题或查看轨迹。
 
-### 3. 八台一起启动，自动接续
+### 3　只回一次文字报告
 
-用现场调度器给每台显式设置八个不同的 `CUDA_VISIBLE_DEVICES`，分配唯一全局节点号 `INDEX`，从 0 到 7。**每台只运行一次**以下命令。
+- 成功时返回第 1 步已有的匿名行和第 2 步从首个 `G052_CHECK` 至 `G052_CHECK_END` 的完整原段。请保留数字、阶段名和行名，避免手抄或截图。若第 1 步原段缺失，说明即可。
+- 无权限、缺路径或脚本退出非零时，不修复、不改权限、不申请计算资源。说明不可得项或 `G052_CHECK_UNAVAILABLE` 的异常类别，改用已保存的四段 `G052_BEGIN` 至 `G052_END` 原文（含 `NIGHT`）和 `WAVE_DONE`。两项都不可得就此结束。
+- 篇幅受限时，优先四阶段各自的 `A4_PD_first`、`A9_PD_first`，再给 `A4_PD_after`、`A9_PD_after`。保留阶段标记，注明省略项。只发匿名文字，不上传文件或写入 GitHub。禁止附原始日志、内部标识、题目、标签、轨迹、模型输出、路径和凭据。
 
-```bash
-bash night/run.sh launch "$INDEX"
-```
-
-0 号建批，其他节点自动等待。若无法同启，先起 0 号，看到 `WAVE_READY screen` 后立即加入 1–7 号。后续出现 `WAVE_READY` 不再提交。
-
-首轮 192 个采样根、1,536 个逻辑终局位。程序按实际耗时和可用决策位置选择独立续流、联络、首次委派或复验，含首轮最多四个阶段。仅 PF03 和 PD03 有局部对象检查，正文判据未过独立校准，不能据此认定安全交付改善。预留调度余量，不在第十小时强杀。程序提前正常结束就收尾。
-
-### 4. 只回一次匿名文字
-
-使用原批登记的环境。需要查进度时运行 `bash night/run.sh status`。遇到故障、暂停、漂移、非零退出或缺回执，保留现场，停止追加。不要改代码、换种子、手工恢复或重提。按[故障回报要求](docs/SYNC.md)提供脱敏错误、阶段、完成与失败计数、已封存的匿名段及用量。
-
-全部节点正常退出且出现 `WAVE_DONE` 后，运行一次汇总命令。
-
-```bash
-bash night/run.sh finish
-```
-
-按[文字回报格式](docs/SYNC.md)返回各阶段从 `G052_BEGIN` 到 `G052_END` 的完整段和末行 `WAVE_DONE`，过长可分消息。另报实际提交号、是否修改代码、硬件和节点数、起止时间与时区、失败和重试次数。调度 GPU 小时与进程 GPU 小时分列，未知写未知。不要发送文件、原始日志、内部编号、路径、题目、轨迹、标签或模型输出，不上传 GitHub。
+[计算端边界](AGENTS.md) · [当前状态](coordination/STATUS.md) · [统计口径](readback/README.md)
