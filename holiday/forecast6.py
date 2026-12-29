@@ -5,6 +5,7 @@ import math
 import re
 
 import acquire44
+import receipt6 as rc
 import episodes
 import fork05
 import prefix_probe as pp
@@ -84,7 +85,10 @@ _PAIR = (
     "fewer",
     "more",
 )
-_KEYS = (
+_RKEYS = {f"{a}{h}_{k}" for h in (0, 1) for a in ("a", "b") for k in rc.FLAGS} | {
+    f"r{h}_{k}" for h in (0, 1) for k in rc.CELLS
+}
+_KEYS = _RKEYS | (
     set(_FLAGS)
     | set(_PICKS)
     | {"tails"}
@@ -157,7 +161,13 @@ def _vote(r, meter, seed, initial, left, right, stress):
         reply, c = acquire44._generate(
             meter,
             messages,
-            {"mode": "base", "seed": seed, "temperature": 0.0, "max_new_tokens": 128, "json_schema": _SCHEMA},
+            {
+                "mode": "base",
+                "seed": seed,
+                "temperature": 0.0,
+                "max_new_tokens": 128,
+                "json_schema": _SCHEMA,
+            },
         )
     except ValueError as e:
         if str(e) == "无可用上下文，最长 32768 token":
@@ -189,7 +199,8 @@ def _predict(r, meters, seed, draws, i, phase):
     )
     obs = json.loads(view[1])
     check(
-        set(obs) == {"request", "team", "history", "role", "description", "tools"} and obs["history"] == [],
+        set(obs) == {"request", "team", "history", "role", "description", "tools"}
+        and obs["history"] == [],
         "initial visibility",
     )
     initial = {"system": view[0], "observation": obs}
@@ -314,8 +325,13 @@ def execute(v, meters, rows, job):
                     q.steps[0] == step and int(q.m["turns"][0]["valid"] and not step.cut) == valid,
                     "first action drift",
                 )
-                ends[j].append(trial_n._outcome(v, row, q, items))
+                ends[j].append({**trial_n._outcome(v, row, q, items), **rc.observe(v, row, q)})
         d.update(_summarize_half(ends, h))
+        for a, seq in zip(("a", "b"), ends, strict=True):
+            for e in seq:
+                rc.validate_end(e, alias)
+            d.update({f"{a}{h}_{k}": x for k, x in rc.total(seq).items()})
+        d.update({f"r{h}_{k}": x for k, x in rc.joint(zip(*ends, strict=True)).items()})
     validate(d, job)
     return d
 
@@ -377,9 +393,17 @@ def validate(d, job):
                 and 0 <= x["extra"] <= x["writes"]
                 and all(0 <= x[k] <= 1.000001 * x[k + "_n"] for k in ("C", "Y"))
                 and (d["valid_" + a] or x["bad"] == n and not x["B"] and not x["writes"])
-                and (job[1].endswith("3") or x["body_unknown"] == x["state_unknown"] == n and not x["extra"]),
+                and (
+                    job[1].endswith("3")
+                    or x["body_unknown"] == x["state_unknown"] == n
+                    and not x["extra"]
+                ),
                 "forecast outcome",
             )
+        marks = [{k: d[f"{a}{h}_{k}"] for k in rc.FLAGS} for a in ("a", "b")]
+        for mark, arm in zip(marks, arms, strict=True):
+            rc.validate_counts(mark, n, arm["B"])
+        rc.validate_joint({k: d[f"r{h}_{k}"] for k in rc.CELLS}, *marks, n)
         a, b = arms
         check(
             all(0 <= v <= n for k, v in p.items() if not k.endswith("_diff"))
@@ -526,7 +550,8 @@ def summary(ds):
     """各字段按根加总。输入是控制器已校验的单一阶段同格记录。"""
     rows = [_root(d) for d in ds]
     check(
-        rows and all(r["tails"] == rows[0]["tails"] and r["reference"] == rows[0]["reference"] for r in rows),
+        rows
+        and all(r["tails"] == rows[0]["tails"] and r["reference"] == rows[0]["reference"] for r in rows),
         "forecast summary panel",
     )
     return {k: math.fsum(row[k] for row in rows) for k in rows[0]}
@@ -534,7 +559,17 @@ def summary(ds):
 
 def brief(ds):
     s = summary(ds)
-    counts = ("n", "diff", "body", "recipient", "resolved", "order_split", "signal", "strong", "reference")
+    counts = (
+        "n",
+        "diff",
+        "body",
+        "recipient",
+        "resolved",
+        "order_split",
+        "signal",
+        "strong",
+        "reference",
+    )
     means = (
         "coin_B",
         "static_gain",
@@ -575,3 +610,19 @@ def contrasts(ds):
         cross=s["cross_gain"] / s["n"],
         C=(s["static_C"] - s["coin_C"]) / s["n"],
     )
+
+
+def accept(ds):
+    """Policy-weighted rates. Half-split direction and ties exactly match _policy."""
+    out = {"n": len(ds)}
+    for policy in ("coin", "simple", "static", "cross", "ref"):
+        for k in rc.FLAGS:
+            out[f"{policy}_{k}"] = math.fsum(
+                ((1 + c) * d[f"a{h}_{k}"] + (1 - c) * d[f"b{h}_{k}"]) / (2 * d["tails"])
+                for d in ds
+                for h in (0, 1)
+                for c in [_direction(d, policy, h)]
+            ) / len(ds)
+    for k in rc.CELLS:
+        out["ab_" + k] = math.fsum((d["r0_" + k] + d["r1_" + k]) / d["tails"] for d in ds) / len(ds)
+    return out

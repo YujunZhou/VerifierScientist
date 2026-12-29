@@ -153,7 +153,8 @@ class Study:
             check(not rows and alias[0] == "S", "synthetic only")
         else:
             check(
-                rows[alias].split == ("T" if self.track == "groups" else "P") and rows[alias].alias == alias,
+                rows[alias].split == ("T" if self.track == "groups" else "P")
+                and rows[alias].alias == alias,
                 "scope",
             )
         for u in b["cost"].values():
@@ -179,7 +180,8 @@ class Study:
             len(receipts) == meta["attempts"] > 0
             and len(records) == plan["structure"]["blocks"]
             and all(
-                r["seconds"] >= 0 and abs(r["gpu_hours"] - 8 * r["seconds"] / 3600) < 1e-6 for r in receipts
+                r["seconds"] >= 0 and abs(r["gpu_hours"] - 8 * r["seconds"] / 3600) < 1e-6
+                for r in receipts
             ),
             "receipt clock",
         )
@@ -220,6 +222,8 @@ class Study:
             cells[side + "_" + alias[:2]].append(d)
             tasks[side + "_" + alias + "_" + plan["structure"]["families"][alias]].append(d)
         render(lines, "BRIEF", cells, self.module.brief, 80)
+        if hasattr(self.module, "accept"):
+            render(lines, "ACCEPT", cells, self.module.accept, 80)
         if hasattr(self.module, "macro") or hasattr(self.module, "contrasts"):
             groups = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
             for (side, alias, _, _), d in records:

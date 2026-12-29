@@ -1,11 +1,11 @@
-# G06 匿名回传
+# G06.1 匿名回传
 
 ## 发给项目方
 
 全部节点退出后，在同一环境按[首页](../README.md)执行 finish。保留退出码和每个可用队列的输出。只需一份匿名文字，过长按队列分段。无需截图、手抄表格或额外推理。
 
 1. 写公开提交号、卡型、实际节点数、目标时长、实测起止和时区、调度 GPU 小时、失败和重试次数、费用若已知。准备、作废和运行分别记账。进程和调度卡时分列。
-2. 每阶段回传完整的 G06_BEGIN、COST、TOTAL、BRIEF_KEY 和 BRIEF、如有 SENS_KEY 和 SENS 或 MACRO_KEY 和 MACRO、ROUTE、G06_END。最后保留各自 G06_CLOSED、G06_PARTIAL 或 G06_UNAVAILABLE。切勿只挑获益项。数字格式由程序给出，保留负号与字段头。缺段写明缺哪个队列与阶段。
+2. 每阶段回传完整的 G06_BEGIN、COST、TOTAL、BRIEF_KEY 和 BRIEF、native 与 forecast 的 ACCEPT_KEY 和 ACCEPT、如有 SENS_KEY 和 SENS 或 MACRO_KEY 和 MACRO、ROUTE、G06_END。最后保留各自 G06_CLOSED、G06_PARTIAL 或 G06_UNAVAILABLE。切勿只挑获益项。数字格式由程序给出，保留负号与字段头。缺段写明缺哪个队列与阶段。旧版 aa76579 不含 ACCEPT，继续按旧版输出。新版保留 parse、replay、未知与失败，现场不据此重跑、筛样或放宽判据。
 3. 不贴启动、status、detail、异常栈或模型服务原始日志。只报错误类别和代码文件行号。禁止回传内部标识、题目、原文、工具实参、轨迹、标签、模型输出、路径、主机名、密钥或文件。不更改任何仓库。
 
 ## 中止时

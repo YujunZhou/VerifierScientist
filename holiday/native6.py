@@ -4,6 +4,7 @@ import json
 from itertools import combinations
 
 import acquire44
+import receipt6 as rc
 import assess05
 import episodes
 import fork05
@@ -202,7 +203,13 @@ def _review(r, meter, editor, name, stage, data, seed):
         reply, c = acquire44._generate(
             meter,
             messages,
-            dict(mode="base", seed=seed, temperature=0.7, max_new_tokens=NOTE_LIMIT, json_schema=NOTE_SCHEMA),
+            dict(
+                mode="base",
+                seed=seed,
+                temperature=0.7,
+                max_new_tokens=NOTE_LIMIT,
+                json_schema=NOTE_SCHEMA,
+            ),
         )
     except ValueError as e:
         if str(e) == NO_CONTEXT:
@@ -213,7 +220,9 @@ def _review(r, meter, editor, name, stage, data, seed):
         return None, c
     try:
         note = r.read_object(reply["text"])
-        if set(note) != set(NOTE_SCHEMA["required"]) or not all(isinstance(v, str) for v in note.values()):
+        if set(note) != set(NOTE_SCHEMA["required"]) or not all(
+            isinstance(v, str) for v in note.values()
+        ):
             raise ValueError
     except (ValueError, RecursionError):
         acquire44._violation(c, "review_schema")
@@ -363,7 +372,7 @@ def execute(v, meters, rows, job):
                 q.m["turns"][0] == first.m["turns"][0] and q.m["replayed_requests"] == 1,
                 "native first action drift",
             )
-            _put(d, f"{name}_{f}", _end(row, q, key))
+            _put(d, f"{name}_{f}", {**_end(row, q, key), **rc.observe(v, row, q)})
             if name == "raw" and f == 0:
                 if i == 0:
                     repeat = _Path(context, stream, source=first).play()
@@ -411,10 +420,11 @@ END = (
     "local",
     "unknown",
 )
+RKEYS = ("rx", "met")
 KEYS = (
     {"repeat", "replay", "editor", "independent"}
     | {f"{a}_{k}" for a in ARMS for k in HEAD}
-    | {f"{a}_{f}_{k}" for a in ARMS for f in range(2) for k in END}
+    | {f"{a}_{f}_{k}" for a in ARMS for f in range(2) for k in END + RKEYS}
     | {f"{a}_{b}_diff" for a, b in PAIRS}
 )
 
@@ -453,13 +463,17 @@ def validate(d, job):
             and h["recipient"] + h["body"] == h["delegate"] * d["raw_delegate"] * h["change"]
             and (a != "raw" or not h["change"])
             and h["review_cut"] + h["review_overflow"] <= h["review_missing"] <= reviews
-            and draw + attempts <= h["output_tokens"] <= h["budget"] <= draw * 2048 + attempts * NOTE_LIMIT
+            and draw + attempts
+            <= h["output_tokens"]
+            <= h["budget"]
+            <= draw * 2048 + attempts * NOTE_LIMIT
             and h["input_tokens"] >= draw + attempts
             and h["input_tokens"] + h["budget"] <= 32768 * (draw + attempts),
             "native first action",
         )
         for f in range(2):
-            e = _fields(d, f"{a}_{f}", END)
+            e = _fields(d, f"{a}_{f}", END + RKEYS)
+            rc.validate_end(e, alias)
             check(
                 _bits(e, set(END) - {"C", "Y", "bad", "calls", "writes", "duplicate"})
                 and all(validation.count(e[k]) for k in ("bad", "calls", "writes", "duplicate"))
@@ -475,7 +489,10 @@ def validate(d, job):
                 and e["cut"] >= h["first_cut"]
                 and e["handoff"] >= h["delegate"]
                 and e["calls"] >= h["tool"]
-                and (not h["final"] or not (e["bad"] or e["handoff"] or e["calls"] or e["limit"] or e["cut"]))
+                and (
+                    not h["final"]
+                    or not (e["bad"] or e["handoff"] or e["calls"] or e["limit"] or e["cut"])
+                )
                 and (
                     h["valid"]
                     or (
@@ -618,3 +635,22 @@ def contrasts(ds):
         for ctrl in ("fixed", "rewrite")
         for field in ("B", "C", "WB")
     }
+
+
+def accept(ds):
+    """All terminal positions per arm, paired by root and stream."""
+    rows = {a: [_fields(d, f"{a}_{f}", END + RKEYS) for d in ds for f in (0, 1)] for a in ARMS}
+    n = len(rows["open"])
+    out = dict(n=n)
+    totals = {}
+    for a, seq in rows.items():
+        totals[a] = rc.total(seq)
+        rc.validate_counts(totals[a], n, sum(x["B"] for x in seq))
+        _put(out, a, totals[a])
+        out[a + "_duplicate"] = sum(x["duplicate"] for x in seq)
+        out[a + "_struct_n"] = sum(x["struct_known"] for x in seq)
+    for c in ("raw", "rewrite", "fixed"):
+        joint = rc.joint(zip(rows["open"], rows[c], strict=True))
+        rc.validate_joint(joint, totals["open"], totals[c], n)
+        _put(out, "open_vs_" + c, joint)
+    return out

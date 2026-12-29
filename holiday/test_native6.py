@@ -145,7 +145,7 @@ class TestNative(unittest.TestCase):
                         self.assertEqual(d["open_0_WB"], 0)
                         self.assertEqual(d["raw_1_handoff"], 1)
                         self.assertTrue(n.signal(d) and n.strong(d))
-                        self.assertEqual(sum(s.scored is True for s in z.x.fake.sessions), 10)
+                        self.assertEqual(sum(s.scored is True for s in z.x.fake.sessions), 10 + 8)
 
     def test_independent_streams_and_paired_tails_including_identical_actions(self):
         actions = dict.fromkeys(n.ARMS, DELEGATE)
@@ -160,7 +160,7 @@ class TestNative(unittest.TestCase):
             self.assertFalse(all_seeds & seen)
             seen.update(all_seeds)
             self.assertFalse(n.signal(d) or n.strong(d))
-            self.assertEqual(sum(s.scored is True for s in z.x.fake.sessions), 9)
+            self.assertEqual(sum(s.scored is True for s in z.x.fake.sessions), 9 + 8)
             self.assertEqual(d["raw_budget"], 2048)
             self.assertEqual([d[a + "_budget"] for a in n.ARMS[1:]], [2560] * 3)
 

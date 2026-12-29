@@ -1,4 +1,4 @@
-# G06 准备机操作
+# G06.1 准备机操作
 
 优先复用原先已在 H200 验证过的 Python 3.11 环境、未量化 Qwen3.5-4B 和分词器，以及 Qwen3.5-9B。新代码单独放置，使用[交接步骤](../coordination/HANDOFF.md)核对提交。无需安装旧仓库、重新获取 HarnessAudit 或下载检查点。
 
@@ -46,6 +46,7 @@ git archive "$REV" | tar -xf - -C "$DEST"
 printf '%s\n' "$REV" > "$DEST/REVISION"
 cd "$DEST"
 test -f holiday/run.sh
+test -f holiday/receipt6.py
 ```
 
 不要在当前任务下更新代码。若同版本快照已存在，核对版本后直接复用。离线标记记录导出的版本，无法替代准备机上的提交核对。计算环境统一按[首页](../README.md)执行 test 和 init。init 校验推理依赖、来源与权重，不启动模型服务。纯离线计算端无需另跑旧版 preflight。

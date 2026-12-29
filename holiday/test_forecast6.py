@@ -131,7 +131,7 @@ class TestForecast(unittest.TestCase):
                     self.assertEqual(x.calls[2], x.calls[3])
                     self.assertNotEqual(x.calls[0][-1]["seed"], x.calls[1][-1]["seed"])
                     self.assertEqual([c[0] for c in x.calls], [side[-1]] * 4)
-                    self.assertEqual(sum(bool(t.scored) for t in x.fake.sessions), 11)
+                    self.assertEqual(sum(bool(t.scored) for t in x.fake.sessions), 11 + 8)
                     self.assertEqual((s["same"], s["resolved"], s["diff"]), (1, 0, 0))
                     self.assertEqual((d["repeat"], d["replay"]), (1, 1))
                     self.assertFalse(fc.signal(d) or fc.strong(d))
