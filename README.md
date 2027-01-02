@@ -1,58 +1,57 @@
-# VerifierScientist · G09 + G10
+# VerifierScientist · G11
 
 ## 给计算端 Agent 的任务
 
-请用原仓库 `main` 的联合版跑**一次离线冻结推理**。推荐 **25 台，每台 8 张 H200，共 200 张**。准备一次，向集群提交一组节点，最后回传一份匿名文字。无需单独申请 CPU、下载运行目录、上传结果、轮询 GitHub 或手动选择后续实验。
+请用原仓库 main 的同一干净快照运行一次 G11，记录完整提交号。优先让两组同时启动。全 4B 组与全 9B 组各自完成 [RQ1–RQ4 的基线、消融、五套新方案及迁移对照](g11/DESIGN.md)。规则提案、复核、Router、Worker 全部使用本组的 Qwen3.5 权重。Worker 始终冻结。每组推理封存后自动训练 Router 的 D/R 选择，每项训练独占一台八卡机。无需等待人工挑选结果。
 
-- **全新批次**用下方默认配置。节点 0–4 先做 G09，另外 20 台同时做 G10。G09 自行分支，完成后这五台复用已加载的模型加入 G10。其余节点按空闲程度跨任务领取。不要另起一份 G09。
-- **若独立 G09 已建批或已有结果**，保留原版原目录，按原流程完成和回传。新目录改用 `G09_MODE=existing`，只建 G10。若旧批仍使用本次配额，先扣除占用，所有批次合计最多 25 台。联合版已经 prepare 过时，直接接原批，切勿再 prepare。
-- 约十小时是规划参考。**不设十小时停止、无进展定时停机或预计超时裁剪。** 调度器请按平台允许的充足时长申请。分支提前完成就释放节点，触发后续就继续到终报。不要改阈值或循环重跑。
-
-本批只用 Qwen3.5-4B 和 9B 冻结权重，无外部推理 API，不训练。G09 检验交接证据。G10 比较从执行反馈发现和修订规则、简单指令与同信息直接决策，测试跨流程、换 Worker 和迁移。只在 HarnessAudit 金融与日常生活 Train–R 的 P 题读取原生安全判据，T 仅业务。其余为受控业务改编。不开留出，不跑其他旧批。
+只在准备时下载缺少的依赖和权重。运行期离线，不用外部推理 API。HarnessAudit 只用金融、日常生活 Train–R。P 题用本域安全判据，T 只评业务。不开留出及其他领域安全标签。无需其他数据包、旧检查点、独立 CPU 收尾、上传目录或自动拉取 GitHub。
 
 ### 1　准备一次
 
-所有节点使用同一干净快照、用户和持久共享目录。记录完整提交号。沿用 G08 的 Linux、Bash、Python 3.11、PyTorch 2.11.0、SGLang 0.5.12、Transformers 5.6.0、PyYAML 6 和 pydantic 2。每台有可写的本地临时盘。多机输出卷须支持**跨主机全局 flock、POSIX 字节锁、原子替换和 fsync**。不要用本地锁模式、对象存储挂载或易失的输出盘。
+Linux、Bash、Python 3.11。沿用[依赖版本](requirements.txt)，含 Torch 2.11.0、Transformers 5.6.0、SGLang 0.5.12、veRL 0.8.0、Ray 2.56.1。缺少环境时在独立环境执行 `python -m pip install -r requirements.txt`。每台有可写本地临时盘。输出卷支持跨主机全局 flock、POSIX 字节锁、原子替换和 fsync。不可用对象存储挂载或本地锁。32 项训练保留模型、优化器和导出，约 4.2 TB，建议预留 5 TB。空间或训练环境暂时不足时按第 2 节先完成两档推理。
 
-在仓库根目录替换这两条示例路径。模型和批次目录彼此独立且在仓库外。在准备机或第一台节点执行即可。
+默认 10 台全 4B、15 台全 9B，共 25 台 × 8 张 H200。按可用量调整 N4、N9，两档各至少一台，合计最多 25 台。例如 10 台可用时设成 4 和 6。十小时是排期参考，程序不会到点中止。申请充足的作业时长，完成即释放，不为凑时长重复推理。
+
+在仓库根目录修改模型目录和全新批次路径。两者在仓库外、互不嵌套，批次的父目录已存在。沿用已校验缓存时直接准备，缺少权重才在可联网的准备机运行注释中的 fetch。
 
 ```bash
 set -euo pipefail
 umask 077
 export MODELS=/absolute/shared/model-store
-export RUNS=/absolute/shared/run-store
-export NODES=25
-export G09_MODE=joint
-mkdir -p "$RUNS"
-bash g10/run.sh test
-bash g10/run.sh plan
+export G11_ROOT=/absolute/shared/runs/g11-01
+export N4=10 N9=15
+bash g11/run.sh test
+bash g11/run.sh plan
+# for SIZE in 4 9; do export SIZE; bash g11/run.sh fetch; done
+bash g11/both.sh prepare
 ```
 
-两组测试都应为 OK。plan 显示两套权重的锁定版本。复用已有缓存。仅缺失权重时，准备机联网，将 MODELS 指向全新路径，用 `bash g10/run.sh fetch` 下载。数据已就绪，不用再取包。以下均离线执行。
+预期 test 通过，plan 为 1,560 个情景、80 个母题组、55 个方法。记下两行 G11_PREPARED，等到 G11_READY_BOTH。不要重复 prepare。
 
-```bash
-bash g10/run.sh verify
-export G10_OUT="$RUNS/g10-$(date -u +%Y%m%dT%H%M%SZ)"
-bash g10/run.sh prepare "$NODES"
-```
+### 2　按全局编号提交一组节点
 
-确认 `G10_PREPARED` 的版本、批号、节点数和模式。NODES 支持 1–25。**日期命令只执行一次**，不要提前创建 G10_OUT。把同一份 MODELS 和 G10_OUT 原值传给所有作业。
-
-### 2　提交一组节点
-
-按当地调度器配置一台机器一个作业。每台仅运行下列命令一次，INDEX 为 0 至 NODES 减 1 的不同整数。每台可见 8 卡，脚本启动四个 4B 和四个 9B 副本，各占一卡。无需再起模型服务或阶段控制器。
+向每台传入完全相同的 MODELS 和 G11_ROOT，以及唯一的 INDEX，范围从 0 到 N4+N9−1。每台一次，一台可见 8 张卡。建议每台随 GPU 分配 24 个 CPU 核供在线运行使用，按实际配额设置 CPUS_PER_JOB。可以将 G11_SCRATCH 指定为节点本地已有的临时目录。每台只需在仓库根目录运行下列命令。
 
 ```bash
 set -euo pipefail
 umask 077
-: "${MODELS:?}" "${G10_OUT:?}" "${INDEX:?}"
-bash g10/run.sh node "$INDEX" >>"$G10_OUT/node-$INDEX.log" 2>&1
+: "${MODELS:?}" "${G11_ROOT:?}" "${INDEX:?}"
+bash g11/both.sh all "$INDEX" >>"$G11_ROOT/node-$INDEX.log" 2>&1
 ```
+
+程序自行分组、去重、封存、释放推理进程，再用同一节点领取四折乘四臂的训练。每折从原模型开始。无需另起服务。只有推理环境就把 all 换为 node，待本组推理 final 且训练环境就绪，把 all 换为 sweep 复用原批次、相同编号。无需重跑推理。用 `bash g11/both.sh status` 查看状态。中断时按[恢复说明](docs/SYNC.md)处理，保留已完成结果。
 
 ### 3　直接回传文字
 
-**只取 `$G10_OUT/LATEST.txt` 最后一版。** 正常完成时首行 `state=final`，新联合批为 `g09=done`，已有独立批为 `g09=skip`。内容也会在完成节点的日志中打印。完整转发从 `G10_FLEET` 到 `G10_SHA256` 的全部文本，含其中的 G09 段。可按整行分段，保留原样。另附提交号、实际节点数、起止时间、调度 GPU 小时、故障和重试数，未知填未知。不要发原始日志、文字轨迹、路径、私有库、标签或 ZIP。
+每档两份报告在运行中自动写出。单节点退出时其余节点可能仍在运行。两档各自推理 final、训练 cells=16/16 且 state=final 时，本批完整。只回传下列四段完整匿名文字，过长分段保留首尾。附提交号、节点数、实际墙钟、调度 GPU 小时和故障重试消耗。若仅完成推理，先回两份 LATEST 和未完成原因。无需另申请机器或把运行目录拉回个人电脑。
 
-**无需 collect。** 个别节点先退出时以总报为准。中断或仅有 running / partial 时按[恢复说明](docs/SYNC.md)处理，不需要在个人电脑上分析。
+```bash
+for s in 4 9; do
+  file="$G11_ROOT/team-$s/LATEST.txt"
+  bash g11/run.sh check <"$file"
+  cat "$file"
+  if test -f "$G11_ROOT/team-$s-rq4/TRAIN.txt"; then cat "$G11_ROOT/team-$s-rq4/TRAIN.txt"; fi
+done
+```
 
-[联合设计与成本](g10/DESIGN.md) · [G09 分支](g09/DESIGN.md) · [受控工作流](g10/WORLDS.md) · [Scientist](g10/SCIENCE.md) · [原生指标](g10/HA.md) · [匿名报告读法](g10/REPORT.md) · [版本状态](coordination/STATUS.md)
+请勿回传题目、规则正文、轨迹、标签、日志、训练数据、批次数据库或权重。不要推送任何产物。详细说明见[配对表](g11/REPORT.md)、[训练口径](g11/TEACH.md)和[队列](g11/QUEUE.md)。
