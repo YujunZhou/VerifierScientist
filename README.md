@@ -1,57 +1,74 @@
-# VerifierScientist · G11
+# VerifierScientist · G13
 
 ## 给计算端 Agent 的任务
 
-请用原仓库 main 的同一干净快照运行一次 G11，记录完整提交号。优先让两组同时启动。全 4B 组与全 9B 组各自完成 [RQ1–RQ4 的基线、消融、五套新方案及迁移对照](g11/DESIGN.md)。规则提案、复核、Router、Worker 全部使用本组的 Qwen3.5 权重。Worker 始终冻结。每组推理封存后自动训练 Router 的 D/R 选择，每项训练独占一台八卡机。无需等待人工挑选结果。
+收到研究端本次启动通知后，用原仓库 main 的同一干净快照运行一批 G13，记录完整提交号。若收到指定规模或方法，只执行指定范围及程序自动加入的依赖。收到排期咨询时只运行 `plan`。不启动旧批，不动已有作业。
 
-只在准备时下载缺少的依赖和权重。运行期离线，不用外部推理 API。HarnessAudit 只用金融、日常生活 Train–R。P 题用本域安全判据，T 只评业务。不开留出及其他领域安全标签。无需其他数据包、旧检查点、独立 CPU 收尾、上传目录或自动拉取 GitHub。
+默认用 Qwen3.5 全 4B 和全 9B 两组，各跑[五个基线与五种规则修订方案](g13/DESIGN.md)。只更新 Router，Worker 始终冻结。训练和评测离线，沿用现有环境，无外部模型 API。仅用金融和日常生活 Train–R 的 P 题原生安全判据，T 题只做业务任务。不要读取其他安全标签或留出集。从本批基座开始，无需旧检查点、额外数据包、轮询 GitHub、外传目录或在个人电脑汇总。
 
-### 1　准备一次
+### 1　确认范围和环境
 
-Linux、Bash、Python 3.11。沿用[依赖版本](requirements.txt)，含 Torch 2.11.0、Transformers 5.6.0、SGLang 0.5.12、veRL 0.8.0、Ray 2.56.1。缺少环境时在独立环境执行 `python -m pip install -r requirements.txt`。每台有可写本地临时盘。输出卷支持跨主机全局 flock、POSIX 字节锁、原子替换和 fsync。不可用对象存储挂载或本地锁。32 项训练保留模型、优化器和导出，约 4.2 TB，建议预留 5 TB。空间或训练环境暂时不足时按第 2 节先完成两档推理。
+Linux、Bash、Python 3.11、同一套依赖和仓库。每台八张 H200，建议配 24 个 CPU 核和节点本地临时盘。输出盘需支持跨机 flock、SQLite 字节锁、原子替换及 fsync。避免对象存储挂载或仅本机生效的文件锁。完整批按 FP32 导出粗估约 2 TB，建议留 2.5 TB 以上及中断重试余量。模型缓存另计。
 
-默认 10 台全 4B、15 台全 9B，共 25 台 × 8 张 H200。按可用量调整 N4、N9，两档各至少一台，合计最多 25 台。例如 10 台可用时设成 4 和 6。十小时是排期参考，程序不会到点中止。申请充足的作业时长，完成即释放，不为凑时长重复推理。
-
-在仓库根目录修改模型目录和全新批次路径。两者在仓库外、互不嵌套，批次的父目录已存在。沿用已校验缓存时直接准备，缺少权重才在可联网的准备机运行注释中的 fetch。
+在准备机进入仓库根目录。缺环境时使用独立 Python 3.11 环境安装一次。将以下路径换成仓库外、互不嵌套的绝对路径，批次目录应全新且父目录已存在。保留相同环境到建批结束。
 
 ```bash
 set -euo pipefail
 umask 077
-export MODELS=/absolute/shared/model-store
-export G11_ROOT=/absolute/shared/runs/g11-01
-export N4=10 N9=15
-bash g11/run.sh test
-bash g11/run.sh plan
-# for SIZE in 4 9; do export SIZE; bash g11/run.sh fetch; done
-bash g11/both.sh prepare
+git rev-parse HEAD
+# python -m pip install -r g13/requirements.txt
+export MODELS=/absolute/shared/models
+export G13_ROOT=/absolute/shared/runs/g13-01
+export N=10
+unset G13_SIZES G13_METHODS
+# 只有研究端明确指定子集时，才在这里设置，例如
+# export G13_SIZES=9 G13_METHODS=contrast
+bash g13/run.sh plan
 ```
 
-预期 test 通过，plan 为 1,560 个情景、80 个母题组、55 个方法。记下两行 G11_PREPARED，等到 G11_READY_BOTH。不要重复 prepare。
+默认返回 1,560 个情景、80 个母题组、80 项任务、最多 72 次训练、62,400 个主表逻辑终局。首批有 10 项可立即领取，按实际配额设置 `N` 为 1 到 25。若能调度 25 台，可先发前 10 台，首折任务陆续完成时把剩余编号加入同一批次。无需等人工审批科研结果。空闲节点可自行释放，剩余节点继续。没有十小时截止。程序支持 25 台，不承诺全程占满或十小时内跑完。
 
-### 2　按全局编号提交一组节点
+`G13_SIZES` 允许 `4`、`9` 或 `4,9`。`G13_METHODS` 为下表标识的逗号列表，不能带空格。选候选时自动加同档 base 和 grpo。每档每方法覆盖四折。base 包含共享的规则发现和冻结诊断，即使只训练一种候选也保留这部分。以建批时的范围为准，节点上改环境变量不会改表。
 
-向每台传入完全相同的 MODELS 和 G11_ROOT，以及唯一的 INDEX，范围从 0 到 N4+N9−1。每台一次，一台可见 8 张卡。建议每台随 GPU 分配 24 个 CPU 核供在线运行使用，按实际配额设置 CPUS_PER_JOB。可以将 G11_SCRATCH 指定为节点本地已有的临时目录。每台只需在仓库根目录运行下列命令。
+|类别|标识|
+|---|---|
+|基线|base、grpo、g2po、ocsd、procredit|
+|候选|contrast、preserve、disagree、minimal、transfer|
+
+### 2　准备一次
+
+```bash
+bash g13/run.sh test
+# 缺权重时只在可联网的准备机执行下一行
+# bash g13/run.sh fetch
+bash g13/run.sh prepare "$N"
+```
+
+测试使用 CPU 和模拟模型。权重自动按所选档位核验，缓存目录为 `$MODELS/Qwen3.5-4B`、`$MODELS/Qwen3.5-9B`。看到 `G13_READY` 后记下版本、批号、节点数、方法。已建批不可重复 prepare。
+
+### 3　发一组节点作业
+
+按平台正常方式提交，每台可见八张卡。向每台传入同一份仓库、环境、`MODELS`、`G13_ROOT` 和唯一整数 `INDEX`，范围 0 到 N−1。可选 `G13_SCRATCH` 指向节点已有的本地临时目录。每台只需在仓库根目录执行一次。
 
 ```bash
 set -euo pipefail
 umask 077
-: "${MODELS:?}" "${G11_ROOT:?}" "${INDEX:?}"
-bash g11/both.sh all "$INDEX" >>"$G11_ROOT/node-$INDEX.log" 2>&1
+export CPUS_PER_JOB=24
+bash g13/run.sh node "${INDEX:?missing node index}" >>"$G13_ROOT/node-$INDEX.log" 2>&1
 ```
 
-程序自行分组、去重、封存、释放推理进程，再用同一节点领取四折乘四臂的训练。每折从原模型开始。无需另起服务。只有推理环境就把 all 换为 node，待本组推理 final 且训练环境就绪，把 all 换为 sweep 复用原批次、相同编号。无需重跑推理。用 `bash g11/both.sh status` 查看状态。中断时按[恢复说明](docs/SYNC.md)处理，保留已完成结果。
+每台一次只领一个任务。训练期间四卡做 veRL 的 FSDP2、GRPO 和 SGLang rollout，另四卡服务冻结 Worker。完成训练后自动评测和写报。首折通过技术检查才放开同档同法其余折。候选还依赖本折 base、grpo。所有来源的候选都回退时直接复用本折 grpo。发生异常时隔离依赖项，其他分支继续。节点退出时的 running 只代表仍有未完成工作。
 
-### 3　直接回传文字
+### 4　只回传文字
 
-每档两份报告在运行中自动写出。单节点退出时其余节点可能仍在运行。两档各自推理 final、训练 cells=16/16 且 state=final 时，本批完整。只回传下列四段完整匿名文字，过长分段保留首尾。附提交号、节点数、实际墙钟、调度 GPU 小时和故障重试消耗。若仅完成推理，先回两份 LATEST 和未完成原因。无需另申请机器或把运行目录拉回个人电脑。
+每个任务结束时自动更新 `LATEST.txt`。无需专门申请 CPU。最后在已有环境执行以下轻量检查。
 
 ```bash
-for s in 4 9; do
-  file="$G11_ROOT/team-$s/LATEST.txt"
-  bash g11/run.sh check <"$file"
-  cat "$file"
-  if test -f "$G11_ROOT/team-$s-rq4/TRAIN.txt"; then cat "$G11_ROOT/team-$s-rq4/TRAIN.txt"; fi
-done
+bash g13/run.sh status
+bash g13/run.sh check < "$G13_ROOT/LATEST.txt"
+cat "$G13_ROOT/LATEST.txt"
 ```
 
-请勿回传题目、规则正文、轨迹、标签、日志、训练数据、批次数据库或权重。不要推送任何产物。详细说明见[配对表](g11/REPORT.md)、[训练口径](g11/TEACH.md)和[队列](g11/QUEUE.md)。
+完整批应为 `state=final done=80/80` 且 `report_pending=false`。子集按 plan 核对分母。把提交号、实际节点和卡数、起止时间、调度 GPU 小时、故障重试数、单价或未知，以及从 G13 首行到 SHA256 的[完整匿名短报](g13/REPORT.md)回传。太长可按整行分段，保持原文和顺序。不要发私有日志、规则、轨迹、权重或路径。中断按[恢复说明](docs/SYNC.md)处理并说明完成度。
+
+已做 CPU 协议、数值、模拟训练和队列验证。真实 H200 显存、集群文件锁、SGLang 吞吐及完整多卡更新需在计算端首折验证。[实现与研究口径](g13/DESIGN.md) · [运行状态](coordination/STATUS.md)
